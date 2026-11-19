@@ -7,7 +7,10 @@
 /// * JSON decoding is one `tdObjectFactories` map lookup;
 /// * int64 values are read from strings and written back as strings;
 /// * nullable fields take `T? Function()?` in `copyWith`, so they can be
-///   cleared.
+///   cleared;
+/// * a parameter TDLib fills in when it is left out is optional: every
+///   `bool` and list, and any field whose documentation says an empty, zero
+///   or null value is valid.
 library;
 
 import 'dart:io';
@@ -151,6 +154,28 @@ String _doc(String text, [String indent = '']) {
 
 String _article(String word) => 'AEIOU'.contains(word[0]) ? 'An' : 'A';
 
+/// Documentation saying TDLib accepts an empty, zero or null value.
+final _defaultDoc = RegExp(
+  r'if empty|may be empty|can be empty|pass an empty|\bpass 0\b|\b0 if\b|'
+  r'\bif 0\b|\buse 0\b|\bmay be 0\b|\bcan be 0\b',
+  caseSensitive: false,
+);
+
+/// The value TDLib uses for a field left out of a request, as Dart source,
+/// or null when the field must be given. TDLib reads a missing field as
+/// null and null as the type's zero value (`td/tl/tl_json.h`).
+String? _defaultValue(TlType type, String doc) {
+  if (type.isVector) return 'const []';
+  if (type.name == 'Bool') return 'false';
+  if (!_defaultDoc.hasMatch(doc)) return null;
+  return switch (type.name) {
+    'int32' || 'int53' || 'int64' => '0',
+    'double' => '0.0',
+    'string' || 'bytes' => "''",
+    _ => null,
+  };
+}
+
 class _Field {
   _Field(TlParam param)
     : tlName = param.name,
@@ -160,7 +185,8 @@ class _Field {
       nullable =
           param.type.isObject &&
           (param.description.contains('may be null') ||
-              param.description.contains('pass null'));
+              param.description.contains('pass null')),
+      defaultValue = _defaultValue(param.type, param.description);
 
   static String _fieldName(String tlName) {
     final name = camelCase(tlName);
@@ -172,6 +198,17 @@ class _Field {
   final String doc;
   final String name;
   final bool nullable;
+
+  /// Default for an optional non-nullable parameter (Dart source).
+  final String? defaultValue;
+
+  /// The parameter in a constructor or method: `required this.x`,
+  /// `this.x = 0` or `this.x` (nullable).
+  String param(String target) => nullable
+      ? target
+      : defaultValue != null
+      ? '$target = $defaultValue'
+      : 'required $target';
 
   String get dartType => _dartType(type) + (nullable ? '?' : '');
 
@@ -318,7 +355,7 @@ class _Api {
 
     // Constructor.
     final params = [
-      for (final f in fields) '${f.nullable ? '' : 'required '}this.${f.name}',
+      for (final f in fields) f.param('this.${f.name}'),
       if (receivable) ...['this.extra', 'this.clientId'],
     ];
     out.write(_doc(c.description, '  '));
