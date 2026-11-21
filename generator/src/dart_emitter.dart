@@ -10,7 +10,8 @@
 ///   cleared;
 /// * a parameter TDLib fills in when it is left out is optional: every
 ///   `bool` and list, and any field whose documentation says an empty, zero
-///   or null value is valid.
+///   or null value is valid;
+/// * `methods.dart` adds `client.api`, one method per function.
 library;
 
 import 'dart:io';
@@ -54,6 +55,8 @@ void emitDartApi(TlSchema schema, TdlibInfo info, Directory outDir) {
       '${outDir.path}/$path',
     ).writeAsStringSync("$_header\npart of '../tdapi.dart';\n\n$body");
   }
+
+  File('${outDir.path}/methods.dart').writeAsStringSync(api.methods());
 
   final classes = [...schema.classes]..sort((a, b) => a.name.compareTo(b.name));
   for (final c in classes) {
@@ -268,6 +271,56 @@ class _Api {
 
   final TlSchema schema;
   final Set<String> receivable = {};
+
+  /// `methods.dart`: `client.api.<function>(...)` for every function.
+  String methods() {
+    final out = StringBuffer()
+      ..writeln(_header)
+      ..writeln("import '../engine/engine.dart';")
+      ..writeln("import 'tdapi.dart';")
+      ..writeln()
+      ..writeln('/// TDLib functions as methods of a [TdClient].')
+      ..writeln('extension TdClientApi on TdClient {')
+      ..writeln(
+        '  /// Every TDLib function as a method that sends it and completes',
+      )
+      ..writeln("  /// with TDLib's result, e.g. `await client.api.getMe()`.")
+      ..writeln('  TdApi get api => TdApi._(this);')
+      ..writeln('}')
+      ..writeln()
+      ..writeln(
+        '/// TDLib functions, named as in TDLib\'s documentation. Each method',
+      )
+      ..writeln(
+        '/// is `client.invoke(Function(...))`; it throws [TdException] when',
+      )
+      ..writeln('/// TDLib answers with an error.')
+      ..writeln('extension type const TdApi._(TdClient _client) {');
+    for (final f in schema.functions) {
+      final cls = dartClass(f.name);
+      final result = dartClass(f.result);
+      final fields = [for (final p in f.params) _Field(p)];
+      final params = [
+        for (final p in fields) p.param('${p.dartType} ${p.name}'),
+      ];
+      final call = fields.isEmpty
+          ? 'const $cls()'
+          : '$cls(${fields.map((p) => '${p.name}: ${p.name}').join(', ')})';
+      out
+        ..writeln()
+        ..write(_doc(f.description, '  '))
+        ..writeln('  ///')
+        ..writeln('  /// Returns [$result].')
+        ..writeln(
+          params.isEmpty
+              ? '  Future<$result> ${f.name}() => _client.invoke($call);'
+              : '  Future<$result> ${f.name}({${params.join(', ')}}) =>\n'
+                    '      _client.invoke($call);',
+        );
+    }
+    out.writeln('}');
+    return out.toString();
+  }
 
   String family(TlClass c) {
     final name = dartClass(c.name);
