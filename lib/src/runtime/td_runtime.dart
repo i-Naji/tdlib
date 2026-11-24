@@ -296,11 +296,10 @@ final class TdRuntime {
     final object = convertMapToObject(event);
     final extra = event['@extra'];
     if (extra is int) {
-      final pending = _pending.remove(extra);
-      if (pending != null) {
-        pending.complete(object);
-        return;
-      }
+      // A reply never reaches the update streams, also when its request
+      // already timed out.
+      _pending.remove(extra)?.complete(object);
+      return;
     }
     final clientId = event['@client_id'];
     if (clientId is int) _clients[clientId]?._handle(object);
