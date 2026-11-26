@@ -21,6 +21,7 @@ extension type TdWebPlatform._(JSObject _) implements JSObject {
   @JS('td_receive')
   external String? tdReceive();
 
+  /// Seconds until TDLib next needs `td_receive`; may be fractional.
   @JS('td_get_timeout')
-  external int tdGetTimeout();
+  external double tdGetTimeout();
 }

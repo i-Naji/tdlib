@@ -24,7 +24,11 @@ class TdWebPlugin extends TdPlugin {
   int tdCreate() => _platform.tdCreate();
 
   @override
-  String? tdReceive([double? timeout]) => _platform.tdReceive();
+  String? tdReceive([double? timeout]) {
+    // tdweb returns an empty string when nothing is waiting.
+    final event = _platform.tdReceive();
+    return event == null || event.isEmpty ? null : event;
+  }
 
   @override
   void tdSend(int clientId, String event) => _platform.tdSend(clientId, event);
