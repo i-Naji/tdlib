@@ -11,7 +11,7 @@ final class StarSubscriptionPricing extends TdObject {
     required this.starCount,
   });
 
-  /// The number of seconds between consecutive Telegram Star debiting
+  /// The number of seconds between consecutive Telegram Star debits
   final int period;
 
   /// The Telegram Star amount that must be paid for each period

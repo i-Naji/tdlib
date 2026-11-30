@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Optimizes storage usage, i.e. deletes some files and returns new storage usage statistics. Secret thumbnails can't be deleted
+/// Optimizes storage usage, i.e., deletes some files and returns new storage usage statistics. Secret thumbnails can't be deleted
 ///
 /// Returns [StorageStatistics].
 final class OptimizeStorage extends TdFunction<StorageStatistics> {
-  /// Optimizes storage usage, i.e. deletes some files and returns new storage usage statistics. Secret thumbnails can't be deleted
+  /// Optimizes storage usage, i.e., deletes some files and returns new storage usage statistics. Secret thumbnails can't be deleted
   const OptimizeStorage({
     required this.size,
     required this.ttl,
@@ -32,7 +32,7 @@ final class OptimizeStorage extends TdFunction<StorageStatistics> {
   /// The amount of time after the creation of a file during which it can't be deleted, in seconds. Pass -1 to use the default value
   final int immunityDelay;
 
-  /// If non-empty, only files with the given types are considered. By default, all types except thumbnails, profile photos, stickers and wallpapers are deleted
+  /// If non-empty, only files with the given types are considered. By default, all types except thumbnails, profile photos, stickers, and wallpapers are deleted
   final List<FileType> fileTypes;
 
   /// If non-empty, only files from the given chats are considered. Use 0 as chat identifier to delete files not belonging to any chat (e.g., profile photos)

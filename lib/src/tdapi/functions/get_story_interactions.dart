@@ -21,7 +21,7 @@ final class GetStoryInteractions extends TdFunction<StoryInteractions> {
   /// Story identifier
   final int storyId;
 
-  /// Query to search for in names, usernames and titles; may be empty to get all relevant interactions
+  /// Query to search for in names, usernames, and titles; may be empty to get all relevant interactions
   final String query;
 
   /// Pass true to get only interactions by contacts; pass false to get all relevant interactions
@@ -30,10 +30,10 @@ final class GetStoryInteractions extends TdFunction<StoryInteractions> {
   /// Pass true to get forwards and reposts first, then reactions, then other views; pass false to get interactions sorted just by interaction date
   final bool preferForwards;
 
-  /// Pass true to get interactions with reaction first; pass false to get interactions sorted just by interaction date. Ignored if prefer_forwards == true
+  /// Pass true to get interactions with a reaction first; pass false to get interactions sorted just by interaction date. Ignored if prefer_forwards == true
   final bool preferWithReaction;
 
-  /// Offset of the first entry to return as received from the previous request; use empty string to get the first chunk of results
+  /// Offset of the first entry to return as received from the previous request; use an empty string to get the first chunk of results
   final String offset;
 
   /// The maximum number of story interactions to return

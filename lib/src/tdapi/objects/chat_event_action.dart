@@ -314,7 +314,7 @@ final class ChatEventMemberJoinedByRequest extends ChatEventAction {
     this.inviteLink,
   });
 
-  /// User identifier of the chat administrator, approved user join request
+  /// User identifier of the chat administrator who approved the user join request
   final int approverUserId;
 
   /// Invite link used to join the chat; may be null
@@ -1418,13 +1418,13 @@ final class ChatEventProfileAccentColorChanged extends ChatEventAction {
     required this.newProfileBackgroundCustomEmojiId,
   });
 
-  /// Previous identifier of chat's profile accent color; -1 if none
+  /// Previous identifier of the chat's profile accent color; -1 if none
   final int oldProfileAccentColorId;
 
   /// Previous identifier of the custom emoji; 0 if none
   final int oldProfileBackgroundCustomEmojiId;
 
-  /// New identifier of chat's profile accent color; -1 if none
+  /// New identifier of the chat's profile accent color; -1 if none
   final int newProfileAccentColorId;
 
   /// New identifier of the custom emoji; 0 if none
@@ -1526,7 +1526,7 @@ final class ChatEventInvitesToggled extends ChatEventAction {
   /// The can_invite_users permission of a supergroup chat was toggled
   const ChatEventInvitesToggled({required this.canInviteUsers});
 
-  /// New value of can_invite_users permission
+  /// New value of the can_invite_users permission
   final bool canInviteUsers;
 
   /// Parses a [ChatEventInvitesToggled] from TDLib JSON.
@@ -2020,10 +2020,10 @@ final class ChatEventVideoChatParticipantIsMutedToggled
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A video chat participant volume level was changed
+/// A video chat participant's volume level was changed
 final class ChatEventVideoChatParticipantVolumeLevelChanged
     extends ChatEventAction {
-  /// A video chat participant volume level was changed
+  /// A video chat participant's volume level was changed
   const ChatEventVideoChatParticipantVolumeLevelChanged({
     required this.participantId,
     required this.volumeLevel,
@@ -2032,7 +2032,7 @@ final class ChatEventVideoChatParticipantVolumeLevelChanged
   /// Identifier of the affected group call participant
   final MessageSender participantId;
 
-  /// New value of volume_level; 1-20000 in hundreds of percents
+  /// New value of volume_level; 1-20000 in hundredths of a percent
   final int volumeLevel;
 
   /// Parses a [ChatEventVideoChatParticipantVolumeLevelChanged] from TDLib JSON.

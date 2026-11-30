@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes the slow mode delay of a chat. Available only for supergroups; requires can_restrict_members administrator right
+/// Changes the slow mode delay of a chat. Available only in supergroups; requires can_restrict_members administrator right
 ///
 /// Returns [Ok].
 final class SetChatSlowModeDelay extends TdFunction<Ok> {
-  /// Changes the slow mode delay of a chat. Available only for supergroups; requires can_restrict_members administrator right
+  /// Changes the slow mode delay of a chat. Available only in supergroups; requires can_restrict_members administrator right
   const SetChatSlowModeDelay({
     required this.chatId,
     required this.slowModeDelay,
@@ -16,7 +16,7 @@ final class SetChatSlowModeDelay extends TdFunction<Ok> {
   /// Chat identifier
   final int chatId;
 
-  /// New slow mode delay for the chat, in seconds; must be one of 0, 5, 10, 30, 60, 300, 900, 3600
+  /// New slow mode delay for the chat, in seconds; must be one of 0, 5, 10, 30, 60, 300, 900, or 3600
   final int slowModeDelay;
 
   @override

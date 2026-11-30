@@ -3,16 +3,16 @@
 
 part of '../tdapi.dart';
 
-/// A detailed statistics about poll votes
+/// Detailed statistics about poll votes
 final class PollVoteStatistics extends TdObject {
-  /// A detailed statistics about poll votes
+  /// Detailed statistics about poll votes
   const PollVoteStatistics({
     required this.voteGraph,
     this.extra,
     this.clientId,
   });
 
-  /// A graph containing distribution of votes in the poll
+  /// A graph containing the distribution of votes in the poll
   final StatisticalGraph voteGraph;
 
   /// "@extra" of the request this object answers.

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Joins a group call of an active live story. Returns join response payload for tgcalls
+/// Joins a group call of an active live story. Returns the join response payload for tgcalls
 ///
 /// Returns [Text].
 final class JoinLiveStory extends TdFunction<Text> {
-  /// Joins a group call of an active live story. Returns join response payload for tgcalls
+  /// Joins a group call of an active live story. Returns the join response payload for tgcalls
   const JoinLiveStory({
     required this.groupCallId,
     required this.joinParameters,

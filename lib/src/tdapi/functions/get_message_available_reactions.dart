@@ -3,12 +3,12 @@
 
 part of '../tdapi.dart';
 
-/// Returns reactions, which can be added to a message. The list can change after updateActiveEmojiReactions, updateChatAvailableReactions for the chat, or updateMessageInteractionInfo for the message
+/// Returns reactions that can be added to a message. The list can change after updateActiveEmojiReactions, updateChatAvailableReactions for the chat, or updateMessageInteractionInfo for the message
 ///
 /// Returns [AvailableReactions].
 final class GetMessageAvailableReactions
     extends TdFunction<AvailableReactions> {
-  /// Returns reactions, which can be added to a message. The list can change after updateActiveEmojiReactions, updateChatAvailableReactions for the chat, or updateMessageInteractionInfo for the message
+  /// Returns reactions that can be added to a message. The list can change after updateActiveEmojiReactions, updateChatAvailableReactions for the chat, or updateMessageInteractionInfo for the message
   const GetMessageAvailableReactions({
     required this.chatId,
     required this.messageId,
@@ -21,7 +21,7 @@ final class GetMessageAvailableReactions
   /// Identifier of the message
   final int messageId;
 
-  /// Number of reactions per row, 5-25
+  /// Number of reactions per row; 5-25
   final int rowSize;
 
   @override

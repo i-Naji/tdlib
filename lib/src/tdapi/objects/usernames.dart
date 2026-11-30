@@ -26,7 +26,7 @@ final class Usernames extends TdObject {
   /// Collectible usernames that were purchased at https://fragment.com and can be passed to getCollectibleItemInfo for more details
   final List<String> collectibleUsernames;
 
-  /// Secondary non-collectible username. Currently, must be non-empty only for bot accounts. Can't be used in toggleBotUsernameIsActive; use addBotSecondaryUsername or deleteBotSecondaryUsername to edit it. If the username is disabled, then Telegram Premium subscription is required to re-enable it
+  /// Secondary non-collectible username. Currently, must be non-empty only for bot accounts. Can't be used in toggleBotUsernameIsActive; use addBotSecondaryUsername or deleteBotSecondaryUsername to edit it. If the username is disabled, then a Telegram Premium subscription is required to re-enable it
   final String secondaryUsername;
 
   /// Parses a [Usernames] from TDLib JSON.

@@ -165,9 +165,9 @@ final class StoryContentLive extends StoryContent {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A story content that is not supported in the current TDLib version
+/// Story content that is not supported in the current TDLib version
 final class StoryContentUnsupported extends StoryContent {
-  /// A story content that is not supported in the current TDLib version
+  /// Story content that is not supported in the current TDLib version
   const StoryContentUnsupported();
 
   /// Parses a [StoryContentUnsupported] from TDLib JSON.

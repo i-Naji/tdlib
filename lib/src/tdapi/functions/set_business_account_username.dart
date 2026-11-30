@@ -13,7 +13,7 @@ final class SetBusinessAccountUsername extends TdFunction<Ok> {
     required this.username,
   });
 
-  /// Unique identifier of business connection
+  /// Unique identifier of the business connection
   final String businessConnectionId;
 
   /// The new value of the username

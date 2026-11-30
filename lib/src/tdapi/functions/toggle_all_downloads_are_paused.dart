@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes pause state of all files in the file download list
+/// Changes the pause state of all files in the file download list
 ///
 /// Returns [Ok].
 final class ToggleAllDownloadsArePaused extends TdFunction<Ok> {
-  /// Changes pause state of all files in the file download list
+  /// Changes the pause state of all files in the file download list
   const ToggleAllDownloadsArePaused({required this.arePaused});
 
   /// Pass true to pause all downloads; pass false to unpause them

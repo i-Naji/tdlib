@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Contains information about background to set
+/// Contains information about the background to set
 ///
 /// One of: [InputBackgroundLocal], [InputBackgroundRemote], [InputBackgroundPrevious]; or [UndecodedInputBackground] for a type newer than this API.
 sealed class InputBackground extends TdObject {

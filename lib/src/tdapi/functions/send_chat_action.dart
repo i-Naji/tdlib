@@ -21,7 +21,7 @@ final class SendChatAction extends TdFunction<Ok> {
   /// Identifier of the topic in which the action is performed; pass null if none
   final MessageTopic? topicId;
 
-  /// Unique identifier of business connection on behalf of which to send the request; for bots only
+  /// Unique identifier of the business connection on behalf of which to send the request; for bots only
   final String businessConnectionId;
 
   /// The action description; pass null to cancel the currently active action

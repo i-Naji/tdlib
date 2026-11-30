@@ -16,7 +16,7 @@ final class AnswerPreCheckoutQuery extends TdFunction<Ok> {
   /// Identifier of the pre-checkout query
   final int preCheckoutQueryId;
 
-  /// An error message, empty on success
+  /// An error message; empty on success
   final String errorMessage;
 
   @override

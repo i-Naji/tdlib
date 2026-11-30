@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes a color to highlight a bot added to attachment menu
+/// Describes a color to highlight a bot added to the attachment menu
 final class AttachmentMenuBotColor extends TdObject {
-  /// Describes a color to highlight a bot added to attachment menu
+  /// Describes a color to highlight a bot added to the attachment menu
   const AttachmentMenuBotColor({
     required this.lightColor,
     required this.darkColor,

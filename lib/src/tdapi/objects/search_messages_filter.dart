@@ -44,9 +44,9 @@ final class UndecodedSearchMessagesFilter extends SearchMessagesFilter {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// Returns all found messages, no filter is applied
+/// Returns all found messages; no filter is applied
 final class SearchMessagesFilterEmpty extends SearchMessagesFilter {
-  /// Returns all found messages, no filter is applied
+  /// Returns all found messages; no filter is applied
   const SearchMessagesFilterEmpty();
 
   /// Parses a [SearchMessagesFilterEmpty] from TDLib JSON.
@@ -389,9 +389,9 @@ final class SearchMessagesFilterMention extends SearchMessagesFilter {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Returns only messages with unread mentions of the current user, or messages that are replies to their messages. When using this filter the results can't be additionally filtered by a query or by the sending user
+/// Returns only messages with unread mentions of the current user, or messages that are replies to their messages. When using this filter, the results can't be additionally filtered by a query or by the sending user
 final class SearchMessagesFilterUnreadMention extends SearchMessagesFilter {
-  /// Returns only messages with unread mentions of the current user, or messages that are replies to their messages. When using this filter the results can't be additionally filtered by a query or by the sending user
+  /// Returns only messages with unread mentions of the current user, or messages that are replies to their messages. When using this filter, the results can't be additionally filtered by a query or by the sending user
   const SearchMessagesFilterUnreadMention();
 
   /// Parses a [SearchMessagesFilterUnreadMention] from TDLib JSON.
@@ -415,9 +415,9 @@ final class SearchMessagesFilterUnreadMention extends SearchMessagesFilter {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Returns only messages with unread reactions for the current user. When using this filter the results can't be additionally filtered by a query or by the sending user
+/// Returns only messages with unread reactions for the current user. When using this filter, the results can't be additionally filtered by a query or by the sending user
 final class SearchMessagesFilterUnreadReaction extends SearchMessagesFilter {
-  /// Returns only messages with unread reactions for the current user. When using this filter the results can't be additionally filtered by a query or by the sending user
+  /// Returns only messages with unread reactions for the current user. When using this filter, the results can't be additionally filtered by a query or by the sending user
   const SearchMessagesFilterUnreadReaction();
 
   /// Parses a [SearchMessagesFilterUnreadReaction] from TDLib JSON.
@@ -441,9 +441,9 @@ final class SearchMessagesFilterUnreadReaction extends SearchMessagesFilter {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Returns only messages with unread poll votes for the current user. When using this filter the results can't be additionally filtered by a query or by the sending user
+/// Returns only messages with unread poll votes for the current user. When using this filter, the results can't be additionally filtered by a query or by the sending user
 final class SearchMessagesFilterUnreadPollVote extends SearchMessagesFilter {
-  /// Returns only messages with unread poll votes for the current user. When using this filter the results can't be additionally filtered by a query or by the sending user
+  /// Returns only messages with unread poll votes for the current user. When using this filter, the results can't be additionally filtered by a query or by the sending user
   const SearchMessagesFilterUnreadPollVote();
 
   /// Parses a [SearchMessagesFilterUnreadPollVote] from TDLib JSON.
@@ -467,9 +467,9 @@ final class SearchMessagesFilterUnreadPollVote extends SearchMessagesFilter {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Returns only failed to send messages. This filter can be used only if the message database is used
+/// Returns only messages that failed to send. This filter can be used only if the message database is used
 final class SearchMessagesFilterFailedToSend extends SearchMessagesFilter {
-  /// Returns only failed to send messages. This filter can be used only if the message database is used
+  /// Returns only messages that failed to send. This filter can be used only if the message database is used
   const SearchMessagesFilterFailedToSend();
 
   /// Parses a [SearchMessagesFilterFailedToSend] from TDLib JSON.

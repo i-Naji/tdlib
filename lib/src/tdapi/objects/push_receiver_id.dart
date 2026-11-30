@@ -8,7 +8,7 @@ final class PushReceiverId extends TdObject {
   /// Contains a globally unique push receiver identifier, which can be used to identify which account has received a push notification
   const PushReceiverId({required this.id, this.extra, this.clientId});
 
-  /// The globally unique identifier of push notification subscription
+  /// The globally unique identifier of the push notification subscription
   final int id;
 
   /// "@extra" of the request this object answers.

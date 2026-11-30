@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Hides the list of contacts that have close birthdays for 24 hours
+/// Hides the list of contacts who have close birthdays for 24 hours
 ///
 /// Returns [Ok].
 final class HideContactCloseBirthdays extends TdFunction<Ok> {
-  /// Hides the list of contacts that have close birthdays for 24 hours
+  /// Hides the list of contacts who have close birthdays for 24 hours
   const HideContactCloseBirthdays();
 
   @override

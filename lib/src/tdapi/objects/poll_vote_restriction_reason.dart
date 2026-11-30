@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Reason of vote restriction in the poll for the current user
+/// Reason for vote restriction in the poll for the current user
 ///
 /// One of: [PollVoteRestrictionReasonClosed], [PollVoteRestrictionReasonYetUnsent], [PollVoteRestrictionReasonScheduled], [PollVoteRestrictionReasonCountryRestricted], [PollVoteRestrictionReasonMembershipRequired], [PollVoteRestrictionReasonOther]; or [UndecodedPollVoteRestrictionReason] for a type newer than this API.
 sealed class PollVoteRestrictionReason extends TdObject {
@@ -124,10 +124,10 @@ final class PollVoteRestrictionReasonScheduled
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The user is from a country, users from which aren't allowed to vote
+/// The user is from a country whose users aren't allowed to vote
 final class PollVoteRestrictionReasonCountryRestricted
     extends PollVoteRestrictionReason {
-  /// The user is from a country, users from which aren't allowed to vote
+  /// The user is from a country whose users aren't allowed to vote
   const PollVoteRestrictionReasonCountryRestricted({required this.countryCode});
 
   /// Two-letter ISO 3166-1 alpha-2 code of the current user's country
@@ -162,13 +162,13 @@ final class PollVoteRestrictionReasonCountryRestricted
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The user must be a member of the chat for at least a day to vote
+/// The user must have been a member of the chat for at least a day to vote
 final class PollVoteRestrictionReasonMembershipRequired
     extends PollVoteRestrictionReason {
-  /// The user must be a member of the chat for at least a day to vote
+  /// The user must have been a member of the chat for at least a day to vote
   const PollVoteRestrictionReasonMembershipRequired({required this.chatId});
 
-  /// Identifier of the chat which must be joined for at least a day before the user can vote
+  /// Identifier of the chat that must be joined for at least a day before the user can vote
   final int chatId;
 
   /// Parses a [PollVoteRestrictionReasonMembershipRequired] from TDLib JSON.
@@ -197,9 +197,9 @@ final class PollVoteRestrictionReasonMembershipRequired
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The poll can't be voted by the user due to some other reason
+/// The user can't vote in the poll due to some other reason
 final class PollVoteRestrictionReasonOther extends PollVoteRestrictionReason {
-  /// The poll can't be voted by the user due to some other reason
+  /// The user can't vote in the poll due to some other reason
   const PollVoteRestrictionReasonOther();
 
   /// Parses a [PollVoteRestrictionReasonOther] from TDLib JSON.

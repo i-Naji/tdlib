@@ -27,7 +27,7 @@ final class ChatAdministratorRights extends TdObject {
     required this.isAnonymous,
   });
 
-  /// True, if the administrator can access the chat event log, get boost list, see hidden supergroup and channel members, report supergroup spam messages, ignore slow mode, and send messages to the chat without paying Telegram Stars. Implied by any other privilege; applicable to supergroups and channels only
+  /// True, if the administrator can access the chat event log, get the boost list, see hidden supergroup and channel members, report supergroup spam messages, ignore slow mode, and send messages to the chat without paying Telegram Stars. Implied by any other privilege; applicable to supergroups and channels only
   final bool canManageChat;
 
   /// True, if the administrator can change the chat title, photo, and other settings
@@ -54,7 +54,7 @@ final class ChatAdministratorRights extends TdObject {
   /// True, if the administrator can create, rename, close, reopen, hide, and unhide forum topics; applicable to forum supergroups only
   final bool canManageTopics;
 
-  /// True, if the administrator can add new administrators with a subset of their own privileges or demote administrators that were directly or indirectly promoted by them; applicable to supergroups and channels only
+  /// True, if the administrator can add new administrators with a subset of their own privileges or demote administrators who were directly or indirectly promoted by them; applicable to supergroups and channels only
   final bool canPromoteMembers;
 
   /// True, if the administrator can manage video chats
@@ -63,13 +63,13 @@ final class ChatAdministratorRights extends TdObject {
   /// True, if the administrator can create new chat stories, or edit and delete posted stories; applicable to supergroups and channels only
   final bool canPostStories;
 
-  /// True, if the administrator can edit stories posted by other users, post stories to the chat page, pin chat stories, and access story archive; applicable to supergroups and channels only
+  /// True, if the administrator can edit stories posted by other users, post stories to the chat page, pin chat stories, and access the story archive; applicable to supergroups and channels only
   final bool canEditStories;
 
   /// True, if the administrator can delete stories posted by other users; applicable to supergroups and channels only
   final bool canDeleteStories;
 
-  /// True, if the administrator can answer to channel direct messages; applicable to channels only
+  /// True, if the administrator can answer channel direct messages; applicable to channels only
   final bool canManageDirectMessages;
 
   /// True, if the administrator can change tags of other users; applicable to basic groups and supergroups only

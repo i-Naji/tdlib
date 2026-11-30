@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Informs server about an in-store purchase of Telegram Premium before authorization. Works only when the current authorization state is authorizationStateWaitPremiumPurchase
+/// Informs the server about an in-store purchase of Telegram Premium before authorization. Works only when the current authorization state is authorizationStateWaitPremiumPurchase
 ///
 /// Returns [Ok].
 final class SetAuthenticationPremiumPurchaseTransaction extends TdFunction<Ok> {
-  /// Informs server about an in-store purchase of Telegram Premium before authorization. Works only when the current authorization state is authorizationStateWaitPremiumPurchase
+  /// Informs the server about an in-store purchase of Telegram Premium before authorization. Works only when the current authorization state is authorizationStateWaitPremiumPurchase
   const SetAuthenticationPremiumPurchaseTransaction({
     required this.transaction,
     required this.isRestore,
@@ -19,7 +19,7 @@ final class SetAuthenticationPremiumPurchaseTransaction extends TdFunction<Ok> {
   /// Information about the transaction
   final StoreTransaction transaction;
 
-  /// Pass true if this is a restore of a Telegram Premium purchase; only for App Store
+  /// Pass true if this is a restore of a Telegram Premium purchase; only for the App Store
   final bool isRestore;
 
   /// The number of days for which the Telegram Premium subscription will be granted

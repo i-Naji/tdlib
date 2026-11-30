@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Represents an NFT in the TON blockchain
+/// Represents an NFT on the TON blockchain
 final class TonNft extends TdObject {
-  /// Represents an NFT in the TON blockchain
+  /// Represents an NFT on the TON blockchain
   const TonNft({
     required this.collectionAddress,
     required this.address,

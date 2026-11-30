@@ -30,7 +30,7 @@ final class Invoice extends TdObject {
   /// A list of objects used to calculate the total price of the product
   final List<LabeledPricePart> priceParts;
 
-  /// The number of seconds between consecutive Telegram Star debiting for subscription invoices; 0 if the invoice doesn't create subscription
+  /// The number of seconds between consecutive Telegram Star debits for subscription invoices; 0 if the invoice doesn't create a subscription
   final int subscriptionPeriod;
 
   /// The maximum allowed amount of tip in the smallest units of the currency
@@ -39,10 +39,10 @@ final class Invoice extends TdObject {
   /// Suggested amounts of tip in the smallest units of the currency
   final List<int> suggestedTipAmounts;
 
-  /// An HTTP URL with terms of service for recurring payments. If non-empty, the invoice payment will result in recurring payments and the user must accept the terms of service before allowed to pay
+  /// An HTTP URL with terms of service for recurring payments. If non-empty, the invoice payment will result in recurring payments and the user must accept the terms of service before being allowed to pay
   final String recurringPaymentTermsOfServiceUrl;
 
-  /// An HTTP URL with terms of service for non-recurring payments. If non-empty, then the user must accept the terms of service before allowed to pay
+  /// An HTTP URL with terms of service for non-recurring payments. If non-empty, then the user must accept the terms of service before being allowed to pay
   final String termsOfServiceUrl;
 
   /// True, if the payment is a test payment

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes cover of a video story. Can be called only if story.can_be_edited == true and the story isn't being edited now
+/// Changes the cover of a video story. Can be called only if story.can_be_edited == true and the story isn't being edited now
 ///
 /// Returns [Ok].
 final class EditStoryCover extends TdFunction<Ok> {
-  /// Changes cover of a video story. Can be called only if story.can_be_edited == true and the story isn't being edited now
+  /// Changes the cover of a video story. Can be called only if story.can_be_edited == true and the story isn't being edited now
   const EditStoryCover({
     required this.storyPosterChatId,
     required this.storyId,
@@ -20,7 +20,7 @@ final class EditStoryCover extends TdFunction<Ok> {
   /// Identifier of the story to edit
   final int storyId;
 
-  /// New timestamp of the frame, which will be used as video thumbnail
+  /// New timestamp of the frame that will be used as the video thumbnail
   final double coverFrameTimestamp;
 
   @override

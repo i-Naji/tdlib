@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns saved notification sound by its identifier. Returns a 404 error if there is no saved notification sound with the specified identifier
+/// Returns a saved notification sound by its identifier. Returns a 404 error if there is no saved notification sound with the specified identifier
 ///
 /// Returns [NotificationSound].
 final class GetSavedNotificationSound extends TdFunction<NotificationSound> {
-  /// Returns saved notification sound by its identifier. Returns a 404 error if there is no saved notification sound with the specified identifier
+  /// Returns a saved notification sound by its identifier. Returns a 404 error if there is no saved notification sound with the specified identifier
   const GetSavedNotificationSound({required this.notificationSoundId});
 
   /// Identifier of the notification sound

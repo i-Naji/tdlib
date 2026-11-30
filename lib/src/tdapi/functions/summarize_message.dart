@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Summarizes content of the message with non-empty summary_language_code
+/// Summarizes the content of the message with a non-empty summary_language_code
 ///
 /// Returns [FormattedText].
 final class SummarizeMessage extends TdFunction<FormattedText> {
-  /// Summarizes content of the message with non-empty summary_language_code
+  /// Summarizes the content of the message with a non-empty summary_language_code
   const SummarizeMessage({
     required this.chatId,
     required this.messageId,

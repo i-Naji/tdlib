@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Extracts rich message of the given message and translates it to the given language
+/// Extracts the rich message of the given message and translates it to the given language
 ///
 /// Returns [RichMessage].
 final class TranslateMessageRichMessage extends TdFunction<RichMessage> {
-  /// Extracts rich message of the given message and translates it to the given language
+  /// Extracts the rich message of the given message and translates it to the given language
   const TranslateMessageRichMessage({
     required this.chatId,
     required this.messageId,

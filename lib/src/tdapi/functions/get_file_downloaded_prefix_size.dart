@@ -3,12 +3,12 @@
 
 part of '../tdapi.dart';
 
-/// Returns file downloaded prefix size from a given offset, in bytes
+/// Returns the size of the downloaded prefix of a file from a given offset, in bytes
 ///
 /// Returns [FileDownloadedPrefixSize].
 final class GetFileDownloadedPrefixSize
     extends TdFunction<FileDownloadedPrefixSize> {
-  /// Returns file downloaded prefix size from a given offset, in bytes
+  /// Returns the size of the downloaded prefix of a file from a given offset, in bytes
   const GetFileDownloadedPrefixSize({
     required this.fileId,
     required this.offset,
@@ -17,7 +17,7 @@ final class GetFileDownloadedPrefixSize
   /// Identifier of the file
   final int fileId;
 
-  /// Offset from which downloaded prefix size needs to be calculated
+  /// Offset from which the downloaded prefix size needs to be calculated
   final int offset;
 
   @override

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns approximate number of messages of the specified type in the chat or its topic
+/// Returns the approximate number of messages of the specified type in the chat or its topic
 ///
 /// Returns [Count].
 final class GetChatMessageCount extends TdFunction<Count> {
-  /// Returns approximate number of messages of the specified type in the chat or its topic
+  /// Returns the approximate number of messages of the specified type in the chat or its topic
   const GetChatMessageCount({
     required this.chatId,
     this.topicId,
@@ -18,7 +18,7 @@ final class GetChatMessageCount extends TdFunction<Count> {
   /// Identifier of the chat in which to count messages
   final int chatId;
 
-  /// Pass topic identifier to get number of messages only in specific topic; pass null to get number of messages in all topics; message threads aren't supported
+  /// Pass a topic identifier to get the number of messages only in a specific topic; pass null to get the number of messages in all topics; message threads aren't supported
   final MessageTopic? topicId;
 
   /// Filter for message content; searchMessagesFilterEmpty is unsupported in this function

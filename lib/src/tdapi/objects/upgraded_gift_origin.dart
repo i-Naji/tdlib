@@ -5,7 +5,7 @@ part of '../tdapi.dart';
 
 /// Describes origin from which the upgraded gift was obtained
 ///
-/// One of: [UpgradedGiftOriginUpgrade], [UpgradedGiftOriginTransfer], [UpgradedGiftOriginResale], [UpgradedGiftOriginBlockchain], [UpgradedGiftOriginPrepaidUpgrade], [UpgradedGiftOriginOffer], [UpgradedGiftOriginCraft]; or [UndecodedUpgradedGiftOrigin] for a type newer than this API.
+/// One of: [UpgradedGiftOriginUpgrade], [UpgradedGiftOriginTransfer], [UpgradedGiftOriginResale], [UpgradedGiftOriginBlockchain], [UpgradedGiftOriginPrepaidUpgrade], [UpgradedGiftOriginOffer], [UpgradedGiftOriginCraft], [UpgradedGiftOriginOnChainResale], [UpgradedGiftOriginOnChainOffer]; or [UndecodedUpgradedGiftOrigin] for a type newer than this API.
 sealed class UpgradedGiftOrigin extends TdObject {
   const UpgradedGiftOrigin();
 
@@ -44,9 +44,9 @@ final class UndecodedUpgradedGiftOrigin extends UpgradedGiftOrigin {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// The gift was obtained by upgrading of a previously received gift
+/// The gift was obtained by upgrading a previously received gift
 final class UpgradedGiftOriginUpgrade extends UpgradedGiftOrigin {
-  /// The gift was obtained by upgrading of a previously received gift
+  /// The gift was obtained by upgrading a previously received gift
   const UpgradedGiftOriginUpgrade({required this.giftMessageId});
 
   /// Identifier of the message with the regular gift that was upgraded; may be 0 or an identifier of a deleted message
@@ -136,9 +136,9 @@ final class UpgradedGiftOriginResale extends UpgradedGiftOrigin {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The gift was assigned from blockchain and isn't owned by the current user. The gift can't be transferred, resold, or withdrawn to blockchain
+/// The minted gift was linked to a user or a chat and isn't owned by the current user. The gift can't be transferred or resold
 final class UpgradedGiftOriginBlockchain extends UpgradedGiftOrigin {
-  /// The gift was assigned from blockchain and isn't owned by the current user. The gift can't be transferred, resold, or withdrawn to blockchain
+  /// The minted gift was linked to a user or a chat and isn't owned by the current user. The gift can't be transferred or resold
   const UpgradedGiftOriginBlockchain();
 
   /// Parses a [UpgradedGiftOriginBlockchain] from TDLib JSON.
@@ -161,9 +161,9 @@ final class UpgradedGiftOriginBlockchain extends UpgradedGiftOrigin {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The sender or receiver of the message has paid for upgrade of the gift, which has been completed
+/// The sender or receiver of the message has paid for the upgrade of the gift, which has been completed
 final class UpgradedGiftOriginPrepaidUpgrade extends UpgradedGiftOrigin {
-  /// The sender or receiver of the message has paid for upgrade of the gift, which has been completed
+  /// The sender or receiver of the message has paid for the upgrade of the gift, which has been completed
   const UpgradedGiftOriginPrepaidUpgrade();
 
   /// Parses a [UpgradedGiftOriginPrepaidUpgrade] from TDLib JSON.
@@ -239,6 +239,72 @@ final class UpgradedGiftOriginCraft extends UpgradedGiftOrigin {
 
   /// TDLib type name.
   static const String CONSTRUCTOR = 'upgradedGiftOriginCraft';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// The gift was bought on the TON blockchain using a fixed-price sale contract
+final class UpgradedGiftOriginOnChainResale extends UpgradedGiftOrigin {
+  /// The gift was bought on the TON blockchain using a fixed-price sale contract
+  const UpgradedGiftOriginOnChainResale({required this.gramAmount});
+
+  /// Price paid for the gift, in the smallest units of TON Grams
+  final int gramAmount;
+
+  /// Parses a [UpgradedGiftOriginOnChainResale] from TDLib JSON.
+  factory UpgradedGiftOriginOnChainResale.fromJson(Map<String, dynamic> json) =>
+      UpgradedGiftOriginOnChainResale(
+        gramAmount: _readInt(json['gram_amount']),
+      );
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'gram_amount': gramAmount.toString(),
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  UpgradedGiftOriginOnChainResale copyWith({int? gramAmount}) =>
+      UpgradedGiftOriginOnChainResale(
+        gramAmount: gramAmount ?? this.gramAmount,
+      );
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR = 'upgradedGiftOriginOnChainResale';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// The gift was bought through an on-chain purchase offer
+final class UpgradedGiftOriginOnChainOffer extends UpgradedGiftOrigin {
+  /// The gift was bought through an on-chain purchase offer
+  const UpgradedGiftOriginOnChainOffer({required this.gramAmount});
+
+  /// Price paid for the gift, in the smallest units of TON Grams
+  final int gramAmount;
+
+  /// Parses a [UpgradedGiftOriginOnChainOffer] from TDLib JSON.
+  factory UpgradedGiftOriginOnChainOffer.fromJson(Map<String, dynamic> json) =>
+      UpgradedGiftOriginOnChainOffer(gramAmount: _readInt(json['gram_amount']));
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'gram_amount': gramAmount.toString(),
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  UpgradedGiftOriginOnChainOffer copyWith({int? gramAmount}) =>
+      UpgradedGiftOriginOnChainOffer(gramAmount: gramAmount ?? this.gramAmount);
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR = 'upgradedGiftOriginOnChainOffer';
 
   @override
   String getConstructor() => CONSTRUCTOR;

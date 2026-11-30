@@ -29,10 +29,10 @@ final class SendPaymentForm extends TdFunction<PaymentResult> {
   /// Identifier of a chosen shipping option, if applicable
   final String shippingOptionId;
 
-  /// The credentials chosen by user for payment; pass null for a payment in Telegram Stars
+  /// The credentials chosen by the user for payment; pass null for a payment in Telegram Stars
   final InputCredentials? credentials;
 
-  /// Chosen by the user amount of tip in the smallest units of the currency
+  /// Amount of the tip chosen by the user, in the smallest units of the currency
   final int tipAmount;
 
   @override

@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Contains information about subscription to a channel chat, a bot, or a business account that was paid in Telegram Stars
+/// Contains information about a subscription to a channel chat, a bot, or a business account that was paid in Telegram Stars
 final class StarSubscription extends TdObject {
-  /// Contains information about subscription to a channel chat, a bot, or a business account that was paid in Telegram Stars
+  /// Contains information about a subscription to a channel chat, a bot, or a business account that was paid in Telegram Stars
   const StarSubscription({
     required this.id,
     required this.chatId,

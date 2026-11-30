@@ -13,7 +13,7 @@ final class VideoStoryboard extends TdObject {
     required this.mapFile,
   });
 
-  /// A JPEG file that contains tiled previews of video
+  /// A JPEG file that contains tiled previews of the video
   final File storyboardFile;
 
   /// Width of a tile
@@ -22,7 +22,7 @@ final class VideoStoryboard extends TdObject {
   /// Height of a tile
   final int height;
 
-  /// File that describes mapping of position in the video to a tile in the JPEG file
+  /// File that describes the mapping of a position in the video to a tile in the JPEG file
   final File mapFile;
 
   /// Parses a [VideoStoryboard] from TDLib JSON.

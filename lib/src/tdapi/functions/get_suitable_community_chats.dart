@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns a list of supergroup and channel chats owned by the current user, which can be added to a community
+/// Returns a list of supergroup and channel chats owned by the current user that can be added to a community
 ///
 /// Returns [Chats].
 final class GetSuitableCommunityChats extends TdFunction<Chats> {
-  /// Returns a list of supergroup and channel chats owned by the current user, which can be added to a community
+  /// Returns a list of supergroup and channel chats owned by the current user that can be added to a community
   const GetSuitableCommunityChats();
 
   @override

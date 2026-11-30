@@ -23,10 +23,10 @@ final class AccountInfo extends TdObject {
   /// A two-letter ISO 3166-1 alpha-2 country code based on the phone number of the user; may be empty if unknown
   final String phoneNumberCountryCode;
 
-  /// Point in time (Unix timestamp) when the user changed name last time; 0 if unknown
+  /// Point in time (Unix timestamp) when the user last changed their name; 0 if unknown
   final int lastNameChangeDate;
 
-  /// Point in time (Unix timestamp) when the user changed photo last time; 0 if unknown
+  /// Point in time (Unix timestamp) when the user last changed their photo; 0 if unknown
   final int lastPhotoChangeDate;
 
   /// Parses a [AccountInfo] from TDLib JSON.

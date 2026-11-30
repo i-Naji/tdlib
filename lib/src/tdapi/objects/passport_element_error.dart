@@ -12,7 +12,7 @@ final class PassportElementError extends TdObject {
     required this.source,
   });
 
-  /// Type of the Telegram Passport element which has the error
+  /// Type of the Telegram Passport element that has the error
   final PassportElementType type;
 
   /// Error message

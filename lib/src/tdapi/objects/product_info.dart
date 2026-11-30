@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Contains information about a product that can be paid with invoice
+/// Contains information about a product that can be paid for with an invoice
 final class ProductInfo extends TdObject {
-  /// Contains information about a product that can be paid with invoice
+  /// Contains information about a product that can be paid for with an invoice
   const ProductInfo({
     required this.title,
     required this.description,

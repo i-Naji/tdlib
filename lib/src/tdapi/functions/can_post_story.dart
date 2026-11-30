@@ -10,7 +10,7 @@ final class CanPostStory extends TdFunction<CanPostStoryResult> {
   /// Checks whether the current user can post a story on behalf of a chat; requires can_post_stories administrator right for supergroup and channel chats
   const CanPostStory({required this.chatId});
 
-  /// Chat identifier. Pass Saved Messages chat identifier when posting a story on behalf of the current user
+  /// Chat identifier. Pass the Saved Messages chat identifier when posting a story on behalf of the current user
   final int chatId;
 
   @override

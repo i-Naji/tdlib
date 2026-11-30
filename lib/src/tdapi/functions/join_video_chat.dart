@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Joins an active video chat. Returns join response payload for tgcalls
+/// Joins an active video chat. Returns the join response payload for tgcalls
 ///
 /// Returns [Text].
 final class JoinVideoChat extends TdFunction<Text> {
-  /// Joins an active video chat. Returns join response payload for tgcalls
+  /// Joins an active video chat. Returns the join response payload for tgcalls
   const JoinVideoChat({
     required this.groupCallId,
     this.participantId,
@@ -18,7 +18,7 @@ final class JoinVideoChat extends TdFunction<Text> {
   /// Group call identifier
   final int groupCallId;
 
-  /// Identifier of a group call participant, which will be used to join the call; pass null to join as self
+  /// Identifier of a group call participant that will be used to join the call; pass null to join as self
   final MessageSender? participantId;
 
   /// Parameters to join the call

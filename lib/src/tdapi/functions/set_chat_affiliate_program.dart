@@ -3,14 +3,14 @@
 
 part of '../tdapi.dart';
 
-/// Changes affiliate program for a bot
+/// Changes the affiliate program for a bot
 ///
 /// Returns [Ok].
 final class SetChatAffiliateProgram extends TdFunction<Ok> {
-  /// Changes affiliate program for a bot
+  /// Changes the affiliate program for a bot
   const SetChatAffiliateProgram({required this.chatId, this.parameters});
 
-  /// Identifier of the chat with an owned bot for which affiliate program is changed
+  /// Identifier of the chat with an owned bot for which the affiliate program is changed
   final int chatId;
 
   /// Parameters of the affiliate program; pass null to close the currently active program. If there is an active program, then commission and program duration can only be increased. If the active program is scheduled to be closed, then it can't be changed anymore

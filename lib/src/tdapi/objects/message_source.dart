@@ -66,9 +66,9 @@ final class MessageSourceChatHistory extends MessageSource {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The message is from history of a message thread
+/// The message is from the history of a message thread
 final class MessageSourceMessageThreadHistory extends MessageSource {
-  /// The message is from history of a message thread
+  /// The message is from the history of a message thread
   const MessageSourceMessageThreadHistory();
 
   /// Parses a [MessageSourceMessageThreadHistory] from TDLib JSON.
@@ -92,9 +92,9 @@ final class MessageSourceMessageThreadHistory extends MessageSource {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The message is from history of a forum topic
+/// The message is from the history of a forum topic
 final class MessageSourceForumTopicHistory extends MessageSource {
-  /// The message is from history of a forum topic
+  /// The message is from the history of a forum topic
   const MessageSourceForumTopicHistory();
 
   /// Parses a [MessageSourceForumTopicHistory] from TDLib JSON.
@@ -117,9 +117,9 @@ final class MessageSourceForumTopicHistory extends MessageSource {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The message is from history of a topic in a channel direct messages chat administered by the current user
+/// The message is from the history of a topic in a channel direct messages chat administered by the current user
 final class MessageSourceDirectMessagesChatTopicHistory extends MessageSource {
-  /// The message is from history of a topic in a channel direct messages chat administered by the current user
+  /// The message is from the history of a topic in a channel direct messages chat administered by the current user
   const MessageSourceDirectMessagesChatTopicHistory();
 
   /// Parses a [MessageSourceDirectMessagesChatTopicHistory] from TDLib JSON.
@@ -144,9 +144,9 @@ final class MessageSourceDirectMessagesChatTopicHistory extends MessageSource {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The message is from chat, message thread or forum topic history preview
+/// The message is from a chat, message thread or forum topic history preview
 final class MessageSourceHistoryPreview extends MessageSource {
-  /// The message is from chat, message thread or forum topic history preview
+  /// The message is from a chat, message thread or forum topic history preview
   const MessageSourceHistoryPreview();
 
   /// Parses a [MessageSourceHistoryPreview] from TDLib JSON.

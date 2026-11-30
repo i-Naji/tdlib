@@ -44,9 +44,9 @@ final class UndecodedEmailAddressResetState extends EmailAddressResetState {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// Email address can be reset after the given period. Call resetAuthenticationEmailAddress to reset it and allow the user to authorize with a code sent to the user's phone number
+/// The email address can be reset after the given period. Call resetAuthenticationEmailAddress to reset it and allow the user to authorize with a code sent to the user's phone number
 final class EmailAddressResetStateAvailable extends EmailAddressResetState {
-  /// Email address can be reset after the given period. Call resetAuthenticationEmailAddress to reset it and allow the user to authorize with a code sent to the user's phone number
+  /// The email address can be reset after the given period. Call resetAuthenticationEmailAddress to reset it and allow the user to authorize with a code sent to the user's phone number
   const EmailAddressResetStateAvailable({required this.waitPeriod});
 
   /// Time required to wait before the email address can be reset; 0 if the user is subscribed to Telegram Premium
@@ -84,7 +84,7 @@ final class EmailAddressResetStatePending extends EmailAddressResetState {
   /// Email address reset has already been requested. Call resetAuthenticationEmailAddress to check whether immediate reset is possible
   const EmailAddressResetStatePending({required this.resetIn});
 
-  /// Left time before the email address will be reset, in seconds. updateAuthorizationState is not sent when this field changes
+  /// Time left before the email address will be reset, in seconds. updateAuthorizationState is not sent when this field changes
   final int resetIn;
 
   /// Parses a [EmailAddressResetStatePending] from TDLib JSON.

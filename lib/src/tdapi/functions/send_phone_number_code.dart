@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Sends a code to the specified phone number. Aborts previous phone number verification if there was one. On success, returns information about the sent code
+/// Sends a code to the specified phone number. Aborts the previous phone number verification if there was one. On success, returns information about the sent code
 ///
 /// Returns [AuthenticationCodeInfo].
 final class SendPhoneNumberCode extends TdFunction<AuthenticationCodeInfo> {
-  /// Sends a code to the specified phone number. Aborts previous phone number verification if there was one. On success, returns information about the sent code
+  /// Sends a code to the specified phone number. Aborts the previous phone number verification if there was one. On success, returns information about the sent code
   const SendPhoneNumberCode({
     required this.phoneNumber,
     this.settings,

@@ -23,10 +23,10 @@ final class CommunityAdministratorRights extends TdObject {
   /// True, if the user can change the chats added to the community
   final bool canEditChatList;
 
-  /// True, if the administrator can add new administrators with a subset of their own privileges or demote administrators that were directly or indirectly promoted by them
+  /// True, if the administrator can add new administrators with a subset of their own privileges or demote administrators who were directly or indirectly promoted by them
   final bool canPromoteMembers;
 
-  /// True, if the administrator can ban, or unban community members
+  /// True, if the administrator can ban or unban community members
   final bool canBanMembers;
 
   /// Parses a [CommunityAdministratorRights] from TDLib JSON.

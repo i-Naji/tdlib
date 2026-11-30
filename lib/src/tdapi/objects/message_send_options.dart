@@ -20,7 +20,7 @@ final class MessageSendOptions extends TdObject {
     required this.onlyPreview,
   });
 
-  /// Information about the suggested post; pass null if none. For messages to channel direct messages chat only. Applicable only to sendMessage and addOffer
+  /// Information about the suggested post; pass null if none. For messages to a channel direct messages chat only. Applicable only to sendMessage and addOffer
   final InputSuggestedPostInfo? suggestedPostInfo;
 
   /// Pass true to disable notification for the message
@@ -41,16 +41,16 @@ final class MessageSendOptions extends TdObject {
   /// Pass true if the user has explicitly chosen a sticker or a custom emoji from an installed sticker set; applicable only to sendMessage and sendMessageAlbum
   final bool updateOrderOfInstalledStickerSets;
 
-  /// Message scheduling state; pass null to send message immediately. Messages sent to a secret chat, to a chat with paid messages, to a channel direct messages chat, live location messages and self-destructing messages can't be scheduled
+  /// Message scheduling state; pass null to send the message immediately. Messages sent to a secret chat, to a chat with paid messages, to a channel direct messages chat, live location messages and self-destructing messages can't be scheduled
   final MessageSchedulingState? schedulingState;
 
   /// Identifier of the effect to apply to the message; pass 0 if none; applicable only to sendMessage, sendMessageAlbum in private chats and forwardMessages with one message to private chats
   final int effectId;
 
-  /// Non-persistent identifier, which will be returned back in messageSendingStatePending object and can be used to match sent messages and corresponding updateNewMessage updates
+  /// Non-persistent identifier, which will be returned in the messageSendingStatePending object and can be used to match sent messages and corresponding updateNewMessage updates
   final int sendingId;
 
-  /// Pass true to get a fake message instead of actually sending them
+  /// Pass true to get fake messages instead of actually sending them
   final bool onlyPreview;
 
   /// Parses a [MessageSendOptions] from TDLib JSON.

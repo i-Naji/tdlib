@@ -25,7 +25,7 @@ final class SearchMessages extends TdFunction<FoundMessages> {
   /// Query to search for
   final String query;
 
-  /// Offset of the first entry to return as received from the previous request; use empty string to get the first chunk of results
+  /// Offset of the first entry to return as received from the previous request; use an empty string to get the first chunk of results
   final String offset;
 
   /// The maximum number of messages to be returned; up to 100. For optimal performance, the number of returned messages is chosen by TDLib and can be smaller than the specified limit
@@ -34,7 +34,7 @@ final class SearchMessages extends TdFunction<FoundMessages> {
   /// Additional filter for messages to search; pass null to search for all messages. Filters searchMessagesFilterMention, searchMessagesFilterUnreadMention, searchMessagesFilterUnreadReaction, searchMessagesFilterUnreadPollVote, searchMessagesFilterFailedToSend, and searchMessagesFilterPinned are unsupported in this function
   final SearchMessagesFilter? filter;
 
-  /// Additional filter for type of the chat of the searched messages; pass null to search for messages in all chats
+  /// Additional filter for the type of the chat of the searched messages; pass null to search for messages in all chats
   final SearchMessagesChatTypeFilter? chatTypeFilter;
 
   /// If not 0, the minimum date of the messages to return

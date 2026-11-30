@@ -16,7 +16,7 @@ final class ChatPosition extends TdObject {
   /// The chat list
   final ChatList list;
 
-  /// A parameter used to determine order of the chat in the chat list. Chats must be sorted by the pair (order, chat.id) in descending order
+  /// A parameter used to determine the order of the chat in the chat list. Chats must be sorted by the pair (order, chat.id) in descending order
   final int order;
 
   /// True, if the chat is pinned in the chat list

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Informs server about an in-store purchase. For official applications only
+/// Informs the server about an in-store purchase. For official applications only
 ///
 /// Returns [Ok].
 final class AssignStoreTransaction extends TdFunction<Ok> {
-  /// Informs server about an in-store purchase. For official applications only
+  /// Informs the server about an in-store purchase. For official applications only
   const AssignStoreTransaction({
     required this.transaction,
     required this.purpose,

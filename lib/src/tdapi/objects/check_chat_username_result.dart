@@ -213,10 +213,10 @@ final class CheckChatUsernameResultUsernamePurchasable
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The user has too many chats with username, one of them must be made private first
+/// The user has too many chats with a username; one of them must be made private first
 final class CheckChatUsernameResultPublicChatsTooMany
     extends CheckChatUsernameResult {
-  /// The user has too many chats with username, one of them must be made private first
+  /// The user has too many chats with a username; one of them must be made private first
   const CheckChatUsernameResultPublicChatsTooMany({this.extra, this.clientId});
 
   /// "@extra" of the request this object answers.

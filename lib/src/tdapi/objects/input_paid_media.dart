@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes a paid media to be sent
+/// Describes paid media to be sent
 final class InputPaidMedia extends TdObject {
-  /// Describes a paid media to be sent
+  /// Describes paid media to be sent
   const InputPaidMedia({
     required this.type,
     required this.media,

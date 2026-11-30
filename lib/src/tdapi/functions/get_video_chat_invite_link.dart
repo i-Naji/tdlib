@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns invite link to a video chat in a public chat
+/// Returns an invite link to a video chat in a public chat
 ///
 /// Returns [HttpUrl].
 final class GetVideoChatInviteLink extends TdFunction<HttpUrl> {
-  /// Returns invite link to a video chat in a public chat
+  /// Returns an invite link to a video chat in a public chat
   const GetVideoChatInviteLink({
     required this.groupCallId,
     required this.canSelfUnmute,

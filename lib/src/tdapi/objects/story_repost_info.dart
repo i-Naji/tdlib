@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Contains information about original story that was reposted
+/// Contains information about the original story that was reposted
 final class StoryRepostInfo extends TdObject {
-  /// Contains information about original story that was reposted
+  /// Contains information about the original story that was reposted
   const StoryRepostInfo({
     required this.origin,
     required this.isContentModified,
@@ -14,7 +14,7 @@ final class StoryRepostInfo extends TdObject {
   /// Origin of the story that was reposted
   final StoryOrigin origin;
 
-  /// True, if story content was modified during reposting; otherwise, story wasn't modified
+  /// True, if the story content was modified during reposting; otherwise, the story wasn't modified
   final bool isContentModified;
 
   /// Parses a [StoryRepostInfo] from TDLib JSON.

@@ -18,7 +18,7 @@ final class ProfileAccentColors extends TdObject {
   /// The list of 1-2 colors in RGB format, describing the colors, as expected to be used for the profile photo background
   final List<int> backgroundColors;
 
-  /// The list of 2 colors in RGB format, describing the colors of the gradient to be used for the unread active story indicator around profile photo
+  /// The list of 2 colors in RGB format, describing the colors of the gradient to be used for the unread active story indicator around the profile photo
   final List<int> storyColors;
 
   /// Parses a [ProfileAccentColors] from TDLib JSON.

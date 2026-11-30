@@ -13,7 +13,7 @@ final class OpenBotSimilarBot extends TdFunction<Ok> {
     required this.openedBotUserId,
   });
 
-  /// Identifier of the original bot, which similar bots were requested
+  /// Identifier of the original bot for which similar bots were requested
   final int botUserId;
 
   /// Identifier of the opened bot

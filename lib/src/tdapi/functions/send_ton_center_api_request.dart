@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Sends a request to TON Center API and returns its response in JSON format
+/// Sends a request to the TON Center API and returns its response in JSON format
 ///
 /// Returns [Text].
 final class SendTonCenterApiRequest extends TdFunction<Text> {
-  /// Sends a request to TON Center API and returns its response in JSON format
+  /// Sends a request to the TON Center API and returns its response in JSON format
   const SendTonCenterApiRequest({required this.endpoint, required this.type});
 
   /// The path of the requested endpoint. See https://toncenter.com/api/v3/index.html for the list of supported endpoints

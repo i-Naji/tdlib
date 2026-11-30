@@ -10,7 +10,7 @@ final class GetSavedMessagesTags extends TdFunction<SavedMessagesTags> {
   /// Returns tags used in Saved Messages or a Saved Messages topic
   const GetSavedMessagesTags({required this.savedMessagesTopicId});
 
-  /// Identifier of Saved Messages topic which tags will be returned; pass 0 to get all Saved Messages tags
+  /// Identifier of the Saved Messages topic whose tags will be returned; pass 0 to get all Saved Messages tags
   final int savedMessagesTopicId;
 
   @override

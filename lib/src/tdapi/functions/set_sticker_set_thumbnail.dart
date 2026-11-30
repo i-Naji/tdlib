@@ -24,7 +24,7 @@ final class SetStickerSetThumbnail extends TdFunction<Ok> {
   /// Thumbnail to set; pass null to remove the sticker set thumbnail
   final InputFile? thumbnail;
 
-  /// Format of the thumbnail; pass null if thumbnail is removed
+  /// Format of the thumbnail; pass null if the thumbnail is removed
   final StickerFormat? format;
 
   @override

@@ -3,17 +3,17 @@
 
 part of '../tdapi.dart';
 
-/// Searches public chats by looking for specified query in their username and title. Currently, only private chats, supergroups and channels can be public. Returns a meaningful number of results. Excludes private chats with contacts and chats from the chat list from the results
+/// Searches for public chats by looking for the specified query in their username and title. Currently, only private chats, supergroups, and channels can be public. Returns a meaningful number of results. Excludes private chats with contacts and chats from the chat list from the results
 ///
 /// Returns [Chats].
 final class SearchPublicChats extends TdFunction<Chats> {
-  /// Searches public chats by looking for specified query in their username and title. Currently, only private chats, supergroups and channels can be public. Returns a meaningful number of results. Excludes private chats with contacts and chats from the chat list from the results
+  /// Searches for public chats by looking for the specified query in their username and title. Currently, only private chats, supergroups, and channels can be public. Returns a meaningful number of results. Excludes private chats with contacts and chats from the chat list from the results
   const SearchPublicChats({required this.query, this.typeFilter});
 
   /// Query to search for
   final String query;
 
-  /// Additional filter for type of the chats to be returned; pass null to search for chats of all types
+  /// Additional filter for the type of the chats to be returned; pass null to search for chats of all types
   final SearchChatTypeFilter? typeFilter;
 
   @override

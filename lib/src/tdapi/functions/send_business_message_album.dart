@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Sends 2-10 messages grouped together into an album on behalf of a business account; for bots only. Currently, only audio, document, photo and video messages can be grouped into an album. Documents and audio files can be only grouped in an album with messages of the same type. Returns sent messages
+/// Sends 2-10 messages grouped together into an album on behalf of a business account; for bots only. Currently, only audio, document, photo, and video messages can be grouped into an album. Documents and audio files can only be grouped in an album with messages of the same type. Returns the sent messages
 ///
 /// Returns [BusinessMessages].
 final class SendBusinessMessageAlbum extends TdFunction<BusinessMessages> {
-  /// Sends 2-10 messages grouped together into an album on behalf of a business account; for bots only. Currently, only audio, document, photo and video messages can be grouped into an album. Documents and audio files can be only grouped in an album with messages of the same type. Returns sent messages
+  /// Sends 2-10 messages grouped together into an album on behalf of a business account; for bots only. Currently, only audio, document, photo, and video messages can be grouped into an album. Documents and audio files can only be grouped in an album with messages of the same type. Returns the sent messages
   const SendBusinessMessageAlbum({
     required this.businessConnectionId,
     required this.chatId,
@@ -18,13 +18,13 @@ final class SendBusinessMessageAlbum extends TdFunction<BusinessMessages> {
     required this.inputMessageContents,
   });
 
-  /// Unique identifier of business connection on behalf of which to send the request
+  /// Unique identifier of the business connection on behalf of which to send the request
   final String businessConnectionId;
 
   /// Target chat
   final int chatId;
 
-  /// Information about the message to be replied; pass null if none
+  /// Information about the message to be replied to; pass null if none
   final InputMessageReplyTo? replyTo;
 
   /// Pass true to disable notification for the message

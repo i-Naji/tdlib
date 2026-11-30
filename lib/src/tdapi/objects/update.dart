@@ -5,7 +5,7 @@ part of '../tdapi.dart';
 
 /// Contains notifications about data changes
 ///
-/// One of: [UpdateAuthorizationState], [UpdateNewMessage], [UpdateMessageSendAcknowledged], [UpdateMessageSendSucceeded], [UpdateMessageSendFailed], [UpdateMessageContent], [UpdateMessageEphemeralContent], [UpdateMessageEdited], [UpdateMessageIsPinned], [UpdateMessageInteractionInfo], [UpdateMessageContentOpened], [UpdateMessageMentionRead], [UpdateMessageUnreadReactions], [UpdateMessageContainsUnreadPollVotes], [UpdateMessageFactCheck], [UpdateMessageSuggestedPostInfo], [UpdateMessageLiveLocationViewed], [UpdateVideoPublished], [UpdateNewChat], [UpdateChatTitle], [UpdateChatPhoto], [UpdateChatAccentColors], [UpdateChatPermissions], [UpdateChatLastMessage], [UpdateChatPosition], [UpdateChatAddedToList], [UpdateChatRemovedFromList], [UpdateChatReadInbox], [UpdateChatReadOutbox], [UpdateChatActionBar], [UpdateChatBusinessBotManageBar], [UpdateChatAvailableReactions], [UpdateChatDraftMessage], [UpdateChatEmojiStatus], [UpdateChatMessageSender], [UpdateChatMessageAutoDeleteTime], [UpdateChatNotificationSettings], [UpdateChatPendingJoinRequests], [UpdateChatReplyMarkup], [UpdateChatBackground], [UpdateChatTheme], [UpdateChatUnreadMentionCount], [UpdateChatUnreadReactionCount], [UpdateChatUnreadPollVoteCount], [UpdateChatVideoChat], [UpdateChatDefaultDisableNotification], [UpdateChatHasProtectedContent], [UpdateChatIsTranslatable], [UpdateChatIsMarkedAsUnread], [UpdateChatViewAsTopics], [UpdateChatBlockList], [UpdateChatHasScheduledMessages], [UpdateChatHasWelcomeMessages], [UpdateChatFolders], [UpdateChatOnlineMemberCount], [UpdateSavedMessagesTopic], [UpdateSavedMessagesTopicCount], [UpdateDirectMessagesChatTopic], [UpdateTopicMessageCount], [UpdateQuickReplyShortcut], [UpdateQuickReplyShortcutDeleted], [UpdateQuickReplyShortcuts], [UpdateQuickReplyShortcutMessages], [UpdateChatWelcomeMessages], [UpdateForumTopicInfo], [UpdateForumTopic], [UpdateScopeNotificationSettings], [UpdateReactionNotificationSettings], [UpdateNotification], [UpdateNotificationGroup], [UpdateActiveNotifications], [UpdateHavePendingNotifications], [UpdateDeleteMessages], [UpdateChatAction], [UpdatePendingMessage], [UpdateStopMessageDraft], [UpdateCommunity], [UpdateUserStatus], [UpdateUser], [UpdateBasicGroup], [UpdateSupergroup], [UpdateSecretChat], [UpdateUserFullInfo], [UpdateBasicGroupFullInfo], [UpdateSupergroupFullInfo], [UpdateCommunityFullInfo], [UpdateServiceNotification], [UpdateNewOauthRequest], [UpdateFile], [UpdateFileGenerationStart], [UpdateFileGenerationStop], [UpdateFileDownloads], [UpdateFileAddedToDownloads], [UpdateFileDownload], [UpdateFileRemovedFromDownloads], [UpdateApplicationVerificationRequired], [UpdateApplicationRecaptchaVerificationRequired], [UpdateCall], [UpdateGroupCall], [UpdateGroupCallParticipant], [UpdateGroupCallParticipants], [UpdateGroupCallVerificationState], [UpdateNewGroupCallMessage], [UpdateNewGroupCallPaidReaction], [UpdateGroupCallMessageSendFailed], [UpdateGroupCallMessagesDeleted], [UpdateLiveStoryTopDonors], [UpdateNewCallSignalingData], [UpdateGiftAuctionState], [UpdateActiveGiftAuctions], [UpdateUserPrivacySettingRules], [UpdateUnreadMessageCount], [UpdateUnreadChatCount], [UpdateChatJoinResult], [UpdateStory], [UpdateStoryDeleted], [UpdateStoryPostSucceeded], [UpdateStoryPostFailed], [UpdateChatActiveStories], [UpdateStoryListChatCount], [UpdateStoryStealthMode], [UpdateAllowedBotUsernamePremiumSuffixes], [UpdateTrustedMiniAppBots], [UpdateOption], [UpdateStickerSet], [UpdateInstalledStickerSets], [UpdateTrendingStickerSets], [UpdateRecentStickers], [UpdateFavoriteStickers], [UpdateSavedAnimations], [UpdateSavedNotificationSounds], [UpdateDefaultBackground], [UpdateEmojiChatThemes], [UpdateAccentColors], [UpdateProfileAccentColors], [UpdateWebBrowserSettings], [UpdateLanguagePackStrings], [UpdateConnectionState], [UpdateWebProxyCarrierOpened], [UpdateWebProxyCarrierData], [UpdateWebProxyCarrierClosed], [UpdateFreezeState], [UpdateAgeVerificationParameters], [UpdateTermsOfService], [UpdateUnconfirmedSession], [UpdateAttachmentMenuBots], [UpdateWebAppMessageSent], [UpdateActiveEmojiReactions], [UpdateAvailableMessageEffects], [UpdateDefaultReactionType], [UpdateDefaultPaidReactionType], [UpdateSavedMessagesTags], [UpdateActiveLiveLocationMessages], [UpdateOwnedStarCount], [UpdateOwnedGramCount], [UpdateTonWalletState], [UpdateTonWalletGaslessTransfersInfo], [UpdateTonWalletTonConnectSession], [UpdateTonWalletTonConnectSessionDisconnectRequired], [UpdateChatRevenueAmount], [UpdateStarRevenueStatus], [UpdateGramRevenueStatus], [UpdateSpeechRecognitionTrial], [UpdateSpeechRecognitionInFile], [UpdateGroupCallMessageLevels], [UpdateDiceEmojis], [UpdateStakeDiceState], [UpdateAnimatedEmojiMessageClicked], [UpdateAnimationSearchParameters], [UpdateTextCompositionStyles], [UpdateSuggestedActions], [UpdateSpeedLimitNotification], [UpdateContactCloseBirthdays], [UpdateAutosaveSettings], [UpdateBusinessConnection], [UpdateNewBusinessMessage], [UpdateBusinessMessageEdited], [UpdateBusinessMessagesDeleted], [UpdateNewInlineQuery], [UpdateNewChosenInlineResult], [UpdateNewGuestQuery], [UpdateNewCallbackQuery], [UpdateNewInlineCallbackQuery], [UpdateNewBusinessCallbackQuery], [UpdateNewWidgetQuery], [UpdateNewInlineWidgetQuery], [UpdateNewWidgetCopyQuery], [UpdateNewShippingQuery], [UpdateNewPreCheckoutQuery], [UpdateNewCustomEvent], [UpdateNewCustomQuery], [UpdateUserSubscription], [UpdatePoll], [UpdatePollAnswer], [UpdateManagedBot], [UpdateChatMember], [UpdateNewChatJoinRequest], [UpdateChatBoost], [UpdateMessageReaction], [UpdateMessageReactions], [UpdatePaidMediaPurchased]; or [UndecodedUpdate] for a type newer than this API.
+/// One of: [UpdateAuthorizationState], [UpdateNewMessage], [UpdateMessageSendAcknowledged], [UpdateMessageSendSucceeded], [UpdateMessageSendFailed], [UpdateMessageContent], [UpdateMessageEphemeralContent], [UpdateMessageEdited], [UpdateMessageIsPinned], [UpdateMessageInteractionInfo], [UpdateMessageContentOpened], [UpdateMessageMentionRead], [UpdateMessageUnreadReactions], [UpdateMessageContainsUnreadPollVotes], [UpdateMessageFactCheck], [UpdateMessageSuggestedPostInfo], [UpdateMessageLiveLocationViewed], [UpdateVideoPublished], [UpdateNewChat], [UpdateChatTitle], [UpdateChatPhoto], [UpdateChatAccentColors], [UpdateChatPermissions], [UpdateChatLastMessage], [UpdateChatPosition], [UpdateChatAddedToList], [UpdateChatRemovedFromList], [UpdateChatReadInbox], [UpdateChatReadOutbox], [UpdateChatActionBar], [UpdateChatBusinessBotManageBar], [UpdateChatAvailableReactions], [UpdateChatDraftMessage], [UpdateChatTextCompositionParameters], [UpdateChatEmojiStatus], [UpdateChatMessageSender], [UpdateChatMessageAutoDeleteTime], [UpdateChatNotificationSettings], [UpdateChatPendingJoinRequests], [UpdateChatReplyMarkup], [UpdateChatBackground], [UpdateChatTheme], [UpdateChatUnreadMentionCount], [UpdateChatUnreadReactionCount], [UpdateChatUnreadPollVoteCount], [UpdateChatVideoChat], [UpdateChatDefaultDisableNotification], [UpdateChatHasProtectedContent], [UpdateChatIsTranslatable], [UpdateChatIsMarkedAsUnread], [UpdateChatViewAsTopics], [UpdateChatBlockList], [UpdateChatHasScheduledMessages], [UpdateChatHasWelcomeMessages], [UpdateChatFolders], [UpdateChatOnlineMemberCount], [UpdateSavedMessagesTopic], [UpdateSavedMessagesTopicCount], [UpdateDirectMessagesChatTopic], [UpdateTopicMessageCount], [UpdateQuickReplyShortcut], [UpdateQuickReplyShortcutDeleted], [UpdateQuickReplyShortcuts], [UpdateQuickReplyShortcutMessages], [UpdateChatWelcomeMessages], [UpdateForumTopicInfo], [UpdateForumTopic], [UpdateScopeNotificationSettings], [UpdateReactionNotificationSettings], [UpdateNotification], [UpdateNotificationGroup], [UpdateActiveNotifications], [UpdateHavePendingNotifications], [UpdateDeleteMessages], [UpdateChatAction], [UpdatePendingMessage], [UpdateStopMessageDraft], [UpdateCommunity], [UpdateUserStatus], [UpdateUser], [UpdateBasicGroup], [UpdateSupergroup], [UpdateSecretChat], [UpdateUserFullInfo], [UpdateBasicGroupFullInfo], [UpdateSupergroupFullInfo], [UpdateCommunityFullInfo], [UpdateServiceNotification], [UpdateNewOauthRequest], [UpdateFile], [UpdateFileGenerationStart], [UpdateFileGenerationStop], [UpdateFileDownloads], [UpdateFileAddedToDownloads], [UpdateFileDownload], [UpdateFileRemovedFromDownloads], [UpdateApplicationVerificationRequired], [UpdateApplicationRecaptchaVerificationRequired], [UpdateCall], [UpdateGroupCall], [UpdateGroupCallParticipant], [UpdateGroupCallParticipants], [UpdateGroupCallVerificationState], [UpdateNewGroupCallMessage], [UpdateNewGroupCallPaidReaction], [UpdateGroupCallMessageSendFailed], [UpdateGroupCallMessagesDeleted], [UpdateLiveStoryTopDonors], [UpdateNewCallSignalingData], [UpdateGiftAuctionState], [UpdateActiveGiftAuctions], [UpdateUserPrivacySettingRules], [UpdateUnreadMessageCount], [UpdateUnreadChatCount], [UpdateChatJoinResult], [UpdateStory], [UpdateStoryDeleted], [UpdateStoryPostSucceeded], [UpdateStoryPostFailed], [UpdateChatActiveStories], [UpdateStoryListChatCount], [UpdateStoryStealthMode], [UpdateAllowedBotUsernamePremiumSuffixes], [UpdateTrustedMiniAppBots], [UpdateOption], [UpdateStickerSet], [UpdateInstalledStickerSets], [UpdateTrendingStickerSets], [UpdateRecentStickers], [UpdateFavoriteStickers], [UpdateSavedAnimations], [UpdateSavedNotificationSounds], [UpdateDefaultBackground], [UpdateEmojiChatThemes], [UpdateAccentColors], [UpdateProfileAccentColors], [UpdateWebBrowserSettings], [UpdateLanguagePackStrings], [UpdateConnectionState], [UpdateWebProxyCarrierOpened], [UpdateWebProxyCarrierData], [UpdateWebProxyCarrierClosed], [UpdateFreezeState], [UpdateAgeVerificationParameters], [UpdateTermsOfService], [UpdateUnconfirmedSession], [UpdateAttachmentMenuBots], [UpdateWebAppMessageSent], [UpdateActiveEmojiReactions], [UpdateAvailableMessageEffects], [UpdateDefaultReactionType], [UpdateDefaultPaidReactionType], [UpdateSavedMessagesTags], [UpdateActiveLiveLocationMessages], [UpdateOwnedStarCount], [UpdateOwnedGramCount], [UpdateTonWalletState], [UpdateTonWalletGaslessTransfersInfo], [UpdateTonWalletTonConnectSession], [UpdateTonWalletTonConnectSessionDisconnectRequired], [UpdateChatRevenueAmount], [UpdateStarRevenueStatus], [UpdateGramRevenueStatus], [UpdateSpeechRecognitionTrial], [UpdateSpeechRecognitionInFile], [UpdateGroupCallMessageLevels], [UpdateDiceEmojis], [UpdateStakeDiceState], [UpdateAnimatedEmojiMessageClicked], [UpdateAnimationSearchParameters], [UpdateTextCompositionStyles], [UpdateSuggestedActions], [UpdateSpeedLimitNotification], [UpdateContactCloseBirthdays], [UpdateAutosaveSettings], [UpdateBusinessConnection], [UpdateNewBusinessMessage], [UpdateBusinessMessageEdited], [UpdateBusinessMessagesDeleted], [UpdateNewInlineQuery], [UpdateNewChosenInlineResult], [UpdateNewGuestQuery], [UpdateNewCallbackQuery], [UpdateNewInlineCallbackQuery], [UpdateNewBusinessCallbackQuery], [UpdateNewWidgetQuery], [UpdateNewInlineWidgetQuery], [UpdateNewWidgetCopyQuery], [UpdateNewShippingQuery], [UpdateNewPreCheckoutQuery], [UpdateNewCustomEvent], [UpdateNewCustomQuery], [UpdateUserSubscription], [UpdatePoll], [UpdatePollAnswer], [UpdateManagedBot], [UpdateChatMember], [UpdateNewChatJoinRequest], [UpdateChatBoost], [UpdateMessageReaction], [UpdateMessageReactions], [UpdatePaidMediaPurchased]; or [UndecodedUpdate] for a type newer than this API.
 sealed class Update extends TdObject {
   const Update();
 
@@ -218,7 +218,7 @@ final class UpdateMessageSendSucceeded extends Update {
     this.clientId,
   });
 
-  /// The sent message. Almost any field of the new message can be different from the corresponding field of the original message. For example, the field scheduling_state may change, making the message scheduled, or non-scheduled
+  /// The sent message. Almost any field of the new message can be different from the corresponding field of the original message. For example, the field scheduling_state may change, making the message scheduled or non-scheduled
   final Message message;
 
   /// The previous temporary message identifier
@@ -281,7 +281,7 @@ final class UpdateMessageSendFailed extends Update {
     this.clientId,
   });
 
-  /// The failed to send message
+  /// The message that failed to send
   final Message message;
 
   /// The previous temporary message identifier
@@ -708,9 +708,9 @@ final class UpdateMessageInteractionInfo extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The message content was opened. Updates voice note messages to "listened", video note messages to "viewed" and starts the self-destruct timer
+/// The message content was opened. Updates voice note messages to "listened", video note messages to "viewed", and starts the self-destruct timer
 final class UpdateMessageContentOpened extends Update {
-  /// The message content was opened. Updates voice note messages to "listened", video note messages to "viewed" and starts the self-destruct timer
+  /// The message content was opened. Updates voice note messages to "listened", video note messages to "viewed", and starts the self-destruct timer
   const UpdateMessageContentOpened({
     required this.chatId,
     required this.messageId,
@@ -921,9 +921,9 @@ final class UpdateMessageUnreadReactions extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Unread votes were added or removed from a poll message
+/// Unread votes were added to or removed from a poll message
 final class UpdateMessageContainsUnreadPollVotes extends Update {
-  /// Unread votes were added or removed from a poll message
+  /// Unread votes were added to or removed from a poll message
   const UpdateMessageContainsUnreadPollVotes({
     required this.chatId,
     required this.messageId,
@@ -1071,9 +1071,9 @@ final class UpdateMessageFactCheck extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Information about suggested post of a message was changed
+/// Information about the suggested post of a message was changed
 final class UpdateMessageSuggestedPostInfo extends Update {
-  /// Information about suggested post of a message was changed
+  /// Information about the suggested post of a message was changed
   const UpdateMessageSuggestedPostInfo({
     required this.chatId,
     required this.messageId,
@@ -1157,7 +1157,7 @@ final class UpdateMessageLiveLocationViewed extends Update {
   /// Identifier of the chat with the live location message
   final int chatId;
 
-  /// Identifier of the message with live location
+  /// Identifier of the message with the live location
   final int messageId;
 
   /// "@extra" of the request this object answers.
@@ -1206,9 +1206,9 @@ final class UpdateMessageLiveLocationViewed extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// An automatically scheduled message with video has been successfully sent after conversion
+/// An automatically scheduled message with a video has been successfully sent after conversion
 final class UpdateVideoPublished extends Update {
-  /// An automatically scheduled message with video has been successfully sent after conversion
+  /// An automatically scheduled message with a video has been successfully sent after conversion
   const UpdateVideoPublished({
     required this.chatId,
     required this.messageId,
@@ -1618,7 +1618,7 @@ final class UpdateChatLastMessage extends Update {
   /// Chat identifier
   final int chatId;
 
-  /// The new last message in the chat; may be null if the last message became unknown. While the last message is unknown, new messages can be added to the chat without corresponding updateNewMessage update
+  /// The new last message in the chat; may be null if the last message became unknown. While the last message is unknown, new messages can be added to the chat without the corresponding updateNewMessage update
   final Message? lastMessage;
 
   /// The new chat positions in the chat lists
@@ -1690,7 +1690,7 @@ final class UpdateChatPosition extends Update {
   /// Chat identifier
   final int chatId;
 
-  /// New chat position. If new order is 0, then the chat needs to be removed from the list
+  /// New chat position. If the new order is 0, then the chat needs to be removed from the list
   final ChatPosition position;
 
   /// "@extra" of the request this object answers.
@@ -1947,7 +1947,7 @@ final class UpdateChatReadOutbox extends Update {
   /// Chat identifier
   final int chatId;
 
-  /// Identifier of last read outgoing message
+  /// Identifier of the last read outgoing message
   final int lastReadOutboxMessageId;
 
   /// "@extra" of the request this object answers.
@@ -2059,9 +2059,9 @@ final class UpdateChatActionBar extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The bar for managing business bot was changed in a chat
+/// The bar for managing a business bot was changed in a chat
 final class UpdateChatBusinessBotManageBar extends Update {
-  /// The bar for managing business bot was changed in a chat
+  /// The bar for managing a business bot was changed in a chat
   const UpdateChatBusinessBotManageBar({
     required this.chatId,
     this.businessBotManageBar,
@@ -2139,7 +2139,7 @@ final class UpdateChatAvailableReactions extends Update {
   /// Chat identifier
   final int chatId;
 
-  /// The new reactions, available in the chat
+  /// The new reactions available in the chat
   final ChatAvailableReactions availableReactions;
 
   /// "@extra" of the request this object answers.
@@ -2267,9 +2267,77 @@ final class UpdateChatDraftMessage extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Chat emoji status has changed
+/// Default parameters for text composition with AI in a chat have changed
+final class UpdateChatTextCompositionParameters extends Update {
+  /// Default parameters for text composition with AI in a chat have changed
+  const UpdateChatTextCompositionParameters({
+    required this.chatId,
+    this.textCompositionParameters,
+    this.extra,
+    this.clientId,
+  });
+
+  /// Chat identifier
+  final int chatId;
+
+  /// The new default parameters; may be null if none
+  final TextCompositionParameters? textCompositionParameters;
+
+  /// "@extra" of the request this object answers.
+  @override
+  final dynamic extra;
+
+  /// Identifier of the TDLib client that sent this object.
+  @override
+  final int? clientId;
+
+  /// Parses a [UpdateChatTextCompositionParameters] from TDLib JSON.
+  factory UpdateChatTextCompositionParameters.fromJson(
+    Map<String, dynamic> json,
+  ) => UpdateChatTextCompositionParameters(
+    chatId: _readInt(json['chat_id']),
+    textCompositionParameters: _readOptional(
+      json['text_composition_parameters'],
+      TextCompositionParameters.fromJson,
+    ),
+    extra: json['@extra'],
+    clientId: _readClientId(json['@client_id']),
+  );
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'chat_id': chatId,
+    'text_composition_parameters': textCompositionParameters?.toJson(),
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  UpdateChatTextCompositionParameters copyWith({
+    int? chatId,
+    TextCompositionParameters? Function()? textCompositionParameters,
+    dynamic extra,
+    int? clientId,
+  }) => UpdateChatTextCompositionParameters(
+    chatId: chatId ?? this.chatId,
+    textCompositionParameters: textCompositionParameters != null
+        ? textCompositionParameters()
+        : this.textCompositionParameters,
+    extra: extra ?? this.extra,
+    clientId: clientId ?? this.clientId,
+  );
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR = 'updateChatTextCompositionParameters';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// The emoji status of a chat has changed
 final class UpdateChatEmojiStatus extends Update {
-  /// Chat emoji status has changed
+  /// The emoji status of a chat has changed
   const UpdateChatEmojiStatus({
     required this.chatId,
     this.emojiStatus,
@@ -2342,7 +2410,7 @@ final class UpdateChatMessageSender extends Update {
   /// Chat identifier
   final int chatId;
 
-  /// New value of message_sender_id; may be null if the user can't change message sender
+  /// New value of message_sender_id; may be null if the user can't change the message sender
   final MessageSender? messageSenderId;
 
   /// "@extra" of the request this object answers.
@@ -2670,7 +2738,7 @@ final class UpdateChatBackground extends Update {
   /// Chat identifier
   final int chatId;
 
-  /// The new chat background; may be null if background was reset to default
+  /// The new chat background; may be null if the background was reset to the default
   final ChatBackground? background;
 
   /// "@extra" of the request this object answers.
@@ -2732,7 +2800,7 @@ final class UpdateChatTheme extends Update {
   /// Chat identifier
   final int chatId;
 
-  /// The new theme of the chat; may be null if theme was reset to default
+  /// The new theme of the chat; may be null if the theme was reset to the default
   final ChatTheme? theme;
 
   /// "@extra" of the request this object answers.
@@ -2967,9 +3035,9 @@ final class UpdateChatUnreadPollVoteCount extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A chat video chat state has changed
+/// A chat's video chat state has changed
 final class UpdateChatVideoChat extends Update {
-  /// A chat video chat state has changed
+  /// A chat's video chat state has changed
   const UpdateChatVideoChat({
     required this.chatId,
     required this.videoChat,
@@ -3093,9 +3161,9 @@ final class UpdateChatDefaultDisableNotification extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A chat content was allowed or restricted for saving
+/// Chat content was allowed or restricted for saving
 final class UpdateChatHasProtectedContent extends Update {
-  /// A chat content was allowed or restricted for saving
+  /// Chat content was allowed or restricted for saving
   const UpdateChatHasProtectedContent({
     required this.chatId,
     required this.hasProtectedContent,
@@ -3279,9 +3347,9 @@ final class UpdateChatIsMarkedAsUnread extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A chat default appearance has changed
+/// A chat's default appearance has changed
 final class UpdateChatViewAsTopics extends Update {
-  /// A chat default appearance has changed
+  /// A chat's default appearance has changed
   const UpdateChatViewAsTopics({
     required this.chatId,
     required this.viewAsTopics,
@@ -3541,7 +3609,7 @@ final class UpdateChatFolders extends Update {
   /// The new list of chat folders
   final List<ChatFolderInfo> chatFolders;
 
-  /// Position of the main chat list among chat folders, 0-based
+  /// Position of the main chat list among chat folders; 0-based
   final int mainChatListPosition;
 
   /// True, if folder tags are enabled
@@ -3600,9 +3668,9 @@ final class UpdateChatFolders extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The number of online group members has changed. This update with non-zero number of online group members is sent only for currently opened chats. There is no guarantee that it is sent just after the number of online users has changed
+/// The number of online group members has changed. This update with a non-zero number of online group members is sent only for currently opened chats. There is no guarantee that it is sent just after the number of online users has changed
 final class UpdateChatOnlineMemberCount extends Update {
-  /// The number of online group members has changed. This update with non-zero number of online group members is sent only for currently opened chats. There is no guarantee that it is sent just after the number of online users has changed
+  /// The number of online group members has changed. This update with a non-zero number of online group members is sent only for currently opened chats. There is no guarantee that it is sent just after the number of online users has changed
   const UpdateChatOnlineMemberCount({
     required this.chatId,
     required this.onlineMemberCount,
@@ -3716,9 +3784,9 @@ final class UpdateSavedMessagesTopic extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Number of Saved Messages topics has changed
+/// The number of Saved Messages topics has changed
 final class UpdateSavedMessagesTopicCount extends Update {
-  /// Number of Saved Messages topics has changed
+  /// The number of Saved Messages topics has changed
   const UpdateSavedMessagesTopicCount({
     required this.topicCount,
     this.extra,
@@ -3824,9 +3892,9 @@ final class UpdateDirectMessagesChatTopic extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Number of messages in a topic has changed; for Saved Messages and channel direct messages chat topics only
+/// The number of messages in a topic has changed; for Saved Messages and channel direct messages chat topics only
 final class UpdateTopicMessageCount extends Update {
-  /// Number of messages in a topic has changed; for Saved Messages and channel direct messages chat topics only
+  /// The number of messages in a topic has changed; for Saved Messages and channel direct messages chat topics only
   const UpdateTopicMessageCount({
     required this.chatId,
     required this.topicId,
@@ -3835,7 +3903,7 @@ final class UpdateTopicMessageCount extends Update {
     this.clientId,
   });
 
-  /// Identifier of the chat in topic of which the number of messages has changed
+  /// Identifier of the chat in a topic of which the number of messages has changed
   final int chatId;
 
   /// Identifier of the topic
@@ -4581,13 +4649,13 @@ final class UpdateNotificationGroup extends Update {
   /// Identifier of a chat to which all notifications in the group belong
   final int chatId;
 
-  /// Chat identifier, which notification settings must be applied to the added notifications
+  /// Identifier of the chat whose notification settings must be applied to the added notifications
   final int notificationSettingsChatId;
 
   /// Identifier of the notification sound to be played; 0 if sound is disabled
   final int notificationSoundId;
 
-  /// Total number of unread notifications in the group, can be bigger than number of active notifications
+  /// Total number of unread notifications in the group; can be greater than the number of active notifications
   final int totalCount;
 
   /// List of added group notifications, sorted by notification identifier
@@ -4676,9 +4744,9 @@ final class UpdateNotificationGroup extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Contains active notifications that were shown on previous application launches. This update is sent only if the message database is used. In that case it comes once before any updateNotification and updateNotificationGroup update
+/// Contains active notifications that were shown on previous application launches. This update is sent only if the message database is used. In that case, it comes once before any updateNotification and updateNotificationGroup updates
 final class UpdateActiveNotifications extends Update {
-  /// Contains active notifications that were shown on previous application launches. This update is sent only if the message database is used. In that case it comes once before any updateNotification and updateNotificationGroup update
+  /// Contains active notifications that were shown on previous application launches. This update is sent only if the message database is used. In that case, it comes once before any updateNotification and updateNotificationGroup updates
   const UpdateActiveNotifications({
     required this.groups,
     this.extra,
@@ -4733,9 +4801,9 @@ final class UpdateActiveNotifications extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Describes whether there are some pending notification updates. Can be used to prevent application from killing, while there are some pending notifications
+/// Describes whether there are some pending notification updates. Can be used to prevent the application from being killed while there are some pending notifications
 final class UpdateHavePendingNotifications extends Update {
-  /// Describes whether there are some pending notification updates. Can be used to prevent application from killing, while there are some pending notifications
+  /// Describes whether there are some pending notification updates. Can be used to prevent the application from being killed while there are some pending notifications
   const UpdateHavePendingNotifications({
     required this.haveDelayedNotifications,
     required this.haveUnreceivedNotifications,
@@ -4877,9 +4945,9 @@ final class UpdateDeleteMessages extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A message sender activity in the chat has changed
+/// A message sender's activity in the chat has changed
 final class UpdateChatAction extends Update {
-  /// A message sender activity in the chat has changed
+  /// A message sender's activity in the chat has changed
   const UpdateChatAction({
     required this.chatId,
     this.topicId,
@@ -4972,7 +5040,7 @@ final class UpdatePendingMessage extends Update {
   /// Chat identifier
   final int chatId;
 
-  /// The forum topic identifier in which the message will be sent; 0 if none
+  /// The identifier of the forum topic in which the message will be sent; 0 if none
   final int forumTopicId;
 
   /// Unique identifier of the message draft within the message thread
@@ -5686,9 +5754,9 @@ final class UpdateCommunityFullInfo extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A service notification from the server was received. Upon receiving this the application must show a popup with the content of the notification
+/// A service notification from the server was received. Upon receiving this, the application must show a popup with the content of the notification
 final class UpdateServiceNotification extends Update {
-  /// A service notification from the server was received. Upon receiving this the application must show a popup with the content of the notification
+  /// A service notification from the server was received. Upon receiving this, the application must show a popup with the content of the notification
   const UpdateServiceNotification({
     required this.type,
     required this.content,
@@ -5696,7 +5764,7 @@ final class UpdateServiceNotification extends Update {
     this.clientId,
   });
 
-  /// Notification type. If type begins with "AUTH_KEY_DROP_", then two buttons "Cancel" and "Log out" must be shown under notification; if user presses the second, all local data must be destroyed using Destroy method
+  /// Notification type. If the type begins with "AUTH_KEY_DROP_", then two buttons "Cancel" and "Log out" must be shown under the notification; if the user presses the second, all local data must be destroyed using the Destroy method
   final String type;
 
   /// Notification content
@@ -6065,9 +6133,9 @@ final class UpdateFileDownloads extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A file was added to the file download list. This update is sent only after file download list is loaded for the first time
+/// A file was added to the file download list. This update is sent only after the file download list is loaded for the first time
 final class UpdateFileAddedToDownloads extends Update {
-  /// A file was added to the file download list. This update is sent only after file download list is loaded for the first time
+  /// A file was added to the file download list. This update is sent only after the file download list is loaded for the first time
   const UpdateFileAddedToDownloads({
     required this.fileDownload,
     required this.counts,
@@ -6078,7 +6146,7 @@ final class UpdateFileAddedToDownloads extends Update {
   /// The added file download
   final FileDownload fileDownload;
 
-  /// New number of being downloaded and recently downloaded files found
+  /// New number of files being downloaded and recently downloaded files found
   final DownloadedFileCounts counts;
 
   /// "@extra" of the request this object answers.
@@ -6127,9 +6195,9 @@ final class UpdateFileAddedToDownloads extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A file download was changed. This update is sent only after file download list is loaded for the first time
+/// A file download was changed. This update is sent only after the file download list is loaded for the first time
 final class UpdateFileDownload extends Update {
-  /// A file download was changed. This update is sent only after file download list is loaded for the first time
+  /// A file download was changed. This update is sent only after the file download list is loaded for the first time
   const UpdateFileDownload({
     required this.fileId,
     required this.completeDate,
@@ -6148,7 +6216,7 @@ final class UpdateFileDownload extends Update {
   /// True, if downloading of the file is paused
   final bool isPaused;
 
-  /// New number of being downloaded and recently downloaded files found
+  /// New number of files being downloaded and recently downloaded files found
   final DownloadedFileCounts counts;
 
   /// "@extra" of the request this object answers.
@@ -6205,9 +6273,9 @@ final class UpdateFileDownload extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A file was removed from the file download list. This update is sent only after file download list is loaded for the first time
+/// A file was removed from the file download list. This update is sent only after the file download list is loaded for the first time
 final class UpdateFileRemovedFromDownloads extends Update {
-  /// A file was removed from the file download list. This update is sent only after file download list is loaded for the first time
+  /// A file was removed from the file download list. This update is sent only after the file download list is loaded for the first time
   const UpdateFileRemovedFromDownloads({
     required this.fileId,
     required this.counts,
@@ -6218,7 +6286,7 @@ final class UpdateFileRemovedFromDownloads extends Update {
   /// File identifier
   final int fileId;
 
-  /// New number of being downloaded and recently downloaded files found
+  /// New number of files being downloaded and recently downloaded files found
   final DownloadedFileCounts counts;
 
   /// "@extra" of the request this object answers.
@@ -6281,7 +6349,7 @@ final class UpdateApplicationVerificationRequired extends Update {
   /// Unique identifier for the verification process
   final int verificationId;
 
-  /// Unique base64url-encoded nonce for the classic Play Integrity verification (https://developer.android.com/google/play/integrity/classic) for Android, or a unique string to compare with verify_nonce field from a push notification for iOS
+  /// Unique base64url-encoded nonce for the classic Play Integrity verification (https://developer.android.com/google/play/integrity/classic) for Android, or a unique string to compare with the verify_nonce field from a push notification for iOS
   final String nonce;
 
   /// Cloud project number to pass to the Play Integrity API on Android
@@ -6410,9 +6478,9 @@ final class UpdateApplicationRecaptchaVerificationRequired extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// New call was created or information about a call was updated
+/// A new call was created or information about a call was updated
 final class UpdateCall extends Update {
-  /// New call was created or information about a call was updated
+  /// A new call was created or information about a call was updated
   const UpdateCall({required this.call, this.extra, this.clientId});
 
   /// New data about a call
@@ -6570,9 +6638,9 @@ final class UpdateGroupCallParticipant extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The list of group call participants that can send and receive encrypted call data has changed; for group calls not bound to a chat only
+/// The list of group call participants who can send and receive encrypted call data has changed; for group calls not bound to a chat only
 final class UpdateGroupCallParticipants extends Update {
-  /// The list of group call participants that can send and receive encrypted call data has changed; for group calls not bound to a chat only
+  /// The list of group call participants who can send and receive encrypted call data has changed; for group calls not bound to a chat only
   const UpdateGroupCallParticipants({
     required this.groupCallId,
     required this.participantUserIds,
@@ -6649,7 +6717,7 @@ final class UpdateGroupCallVerificationState extends Update {
   /// Identifier of the group call
   final int groupCallId;
 
-  /// The call state generation to which the emoji corresponds. If generation is different for two users, then their emoji may be also different
+  /// The call state generation to which the emoji corresponds. If the generation is different for two users, then their emoji may also be different
   final int generation;
 
   /// Group call state fingerprint represented as 4 emoji; may be empty if the state isn't verified yet
@@ -6971,9 +7039,9 @@ final class UpdateGroupCallMessagesDeleted extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The list of top donors in live story group call has changed
+/// The list of top donors in the live story group call has changed
 final class UpdateLiveStoryTopDonors extends Update {
-  /// The list of top donors in live story group call has changed
+  /// The list of top donors in the live story group call has changed
   const UpdateLiveStoryTopDonors({
     required this.groupCallId,
     required this.donors,
@@ -7095,9 +7163,9 @@ final class UpdateNewCallSignalingData extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// State of a gift auction was updated
+/// The state of a gift auction was updated
 final class UpdateGiftAuctionState extends Update {
-  /// State of a gift auction was updated
+  /// The state of a gift auction was updated
   const UpdateGiftAuctionState({
     required this.state,
     this.extra,
@@ -7268,9 +7336,9 @@ final class UpdateUserPrivacySettingRules extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Number of unread messages in a chat list has changed. This update is sent only if the message database is used
+/// The number of unread messages in a chat list has changed. This update is sent only if the message database is used
 final class UpdateUnreadMessageCount extends Update {
-  /// Number of unread messages in a chat list has changed. This update is sent only if the message database is used
+  /// The number of unread messages in a chat list has changed. This update is sent only if the message database is used
   const UpdateUnreadMessageCount({
     required this.chatList,
     required this.unreadCount,
@@ -7279,7 +7347,7 @@ final class UpdateUnreadMessageCount extends Update {
     this.clientId,
   });
 
-  /// The chat list with changed number of unread messages
+  /// The chat list with a changed number of unread messages
   final ChatList chatList;
 
   /// Total number of unread messages
@@ -7338,9 +7406,9 @@ final class UpdateUnreadMessageCount extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Number of unread chats, i.e. with unread messages or marked as unread, has changed. This update is sent only if the message database is used
+/// The number of unread chats, i.e., with unread messages or marked as unread, has changed. This update is sent only if the message database is used
 final class UpdateUnreadChatCount extends Update {
-  /// Number of unread chats, i.e. with unread messages or marked as unread, has changed. This update is sent only if the message database is used
+  /// The number of unread chats, i.e., with unread messages or marked as unread, has changed. This update is sent only if the message database is used
   const UpdateUnreadChatCount({
     required this.chatList,
     required this.totalCount,
@@ -7352,7 +7420,7 @@ final class UpdateUnreadChatCount extends Update {
     this.clientId,
   });
 
-  /// The chat list with changed number of unread messages
+  /// The chat list with a changed number of unread messages
   final ChatList chatList;
 
   /// Approximate total number of chats in the chat list
@@ -7686,7 +7754,7 @@ final class UpdateStoryPostFailed extends Update {
     this.clientId,
   });
 
-  /// The failed to post story
+  /// The story that failed to post
   final Story story;
 
   /// The cause of the story posting failure
@@ -7805,9 +7873,9 @@ final class UpdateChatActiveStories extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Number of chats in a story list has changed
+/// The number of chats in a story list has changed
 final class UpdateStoryListChatCount extends Update {
-  /// Number of chats in a story list has changed
+  /// The number of chats in a story list has changed
   const UpdateStoryListChatCount({
     required this.storyList,
     required this.chatCount,
@@ -7877,7 +7945,7 @@ final class UpdateStoryStealthMode extends Update {
     this.clientId,
   });
 
-  /// Point in time (Unix timestamp) until stealth mode is active; 0 if it is disabled
+  /// Point in time (Unix timestamp) until which stealth mode is active; 0 if it is disabled
   final int activeUntilDate;
 
   /// Point in time (Unix timestamp) when stealth mode can be enabled again; 0 if there is no active cooldown
@@ -7929,9 +7997,9 @@ final class UpdateStoryStealthMode extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Lists of suffixes allowed in secondary bot usernames, which can be added additionally to the main username if the bot's owner has a Telegram Premium subscription
+/// Lists of suffixes allowed in secondary bot usernames, which can be added in addition to the main username if the bot's owner has a Telegram Premium subscription
 final class UpdateAllowedBotUsernamePremiumSuffixes extends Update {
-  /// Lists of suffixes allowed in secondary bot usernames, which can be added additionally to the main username if the bot's owner has a Telegram Premium subscription
+  /// Lists of suffixes allowed in secondary bot usernames, which can be added in addition to the main username if the bot's owner has a Telegram Premium subscription
   const UpdateAllowedBotUsernamePremiumSuffixes({
     required this.suffixes,
     this.extra,
@@ -7981,9 +8049,9 @@ final class UpdateAllowedBotUsernamePremiumSuffixes extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Lists of bots which Mini Apps must be allowed to read text from clipboard and must be opened without a warning
+/// Lists of bots whose Mini Apps must be allowed to read text from the clipboard and must be opened without a warning
 final class UpdateTrustedMiniAppBots extends Update {
-  /// Lists of bots which Mini Apps must be allowed to read text from clipboard and must be opened without a warning
+  /// Lists of bots whose Mini Apps must be allowed to read text from the clipboard and must be opened without a warning
   const UpdateTrustedMiniAppBots({
     required this.botUserIds,
     this.extra,
@@ -8512,7 +8580,7 @@ final class UpdateDefaultBackground extends Update {
     this.clientId,
   });
 
-  /// True, if default background for dark theme has changed
+  /// True, if the default background for a dark theme has changed
   final bool forDarkTheme;
 
   /// The new default background; may be null
@@ -9369,16 +9437,16 @@ final class UpdateUnconfirmedSession extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The list of bots added to attachment or side menu has changed
+/// The list of bots added to the attachment or side menu has changed
 final class UpdateAttachmentMenuBots extends Update {
-  /// The list of bots added to attachment or side menu has changed
+  /// The list of bots added to the attachment or side menu has changed
   const UpdateAttachmentMenuBots({
     required this.bots,
     this.extra,
     this.clientId,
   });
 
-  /// The new list of bots. The bots must not be shown on scheduled messages screen
+  /// The new list of bots. The bots must not be shown on the scheduled messages screen
   final List<AttachmentMenuBot> bots;
 
   /// "@extra" of the request this object answers.
@@ -9435,7 +9503,7 @@ final class UpdateWebAppMessageSent extends Update {
     this.clientId,
   });
 
-  /// Identifier of Web App launch
+  /// Identifier of the Web App launch
   final int webAppLaunchId;
 
   /// "@extra" of the request this object answers.
@@ -9714,7 +9782,7 @@ final class UpdateSavedMessagesTags extends Update {
     this.clientId,
   });
 
-  /// Identifier of Saved Messages topic which tags were changed; 0 if tags for the whole chat have changed
+  /// Identifier of the Saved Messages topic whose tags were changed; 0 if tags for the whole chat have changed
   final int savedMessagesTopicId;
 
   /// The new tags
@@ -9766,9 +9834,9 @@ final class UpdateSavedMessagesTags extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The list of messages with active live location that need to be updated by the application has changed. The list is persistent across application restarts only if the message database is used
+/// The list of messages with an active live location that need to be updated by the application has changed. The list is persistent across application restarts only if the message database is used
 final class UpdateActiveLiveLocationMessages extends Update {
-  /// The list of messages with active live location that need to be updated by the application has changed. The list is persistent across application restarts only if the message database is used
+  /// The list of messages with an active live location that need to be updated by the application has changed. The list is persistent across application restarts only if the message database is used
   const UpdateActiveLiveLocationMessages({
     required this.messages,
     this.extra,
@@ -9887,7 +9955,7 @@ final class UpdateOwnedGramCount extends Update {
     this.clientId,
   });
 
-  /// The new amount of owned Grams; in the smallest units of the cryptocurrency
+  /// The new owned amount, in the smallest units of TON Grams
   final int gramAmount;
 
   /// "@extra" of the request this object answers.
@@ -10037,9 +10105,9 @@ final class UpdateTonWalletGaslessTransfersInfo extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A session of a TON Connect has changed
+/// A TON Connect session has changed
 final class UpdateTonWalletTonConnectSession extends Update {
-  /// A session of a TON Connect has changed
+  /// A TON Connect session has changed
   const UpdateTonWalletTonConnectSession({
     required this.session,
     this.extra,
@@ -10148,9 +10216,9 @@ final class UpdateTonWalletTonConnectSessionDisconnectRequired extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The revenue earned from sponsored messages in a chat has changed. If chat revenue screen is opened, then getChatRevenueTransactions may be called to fetch new transactions
+/// The revenue earned from sponsored messages in a chat has changed. If the chat revenue screen is opened, then getChatRevenueTransactions may be called to fetch new transactions
 final class UpdateChatRevenueAmount extends Update {
-  /// The revenue earned from sponsored messages in a chat has changed. If chat revenue screen is opened, then getChatRevenueTransactions may be called to fetch new transactions
+  /// The revenue earned from sponsored messages in a chat has changed. If the chat revenue screen is opened, then getChatRevenueTransactions may be called to fetch new transactions
   const UpdateChatRevenueAmount({
     required this.chatId,
     required this.revenueAmount,
@@ -10213,9 +10281,9 @@ final class UpdateChatRevenueAmount extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The Telegram Star revenue earned by a user or a chat has changed. If Telegram Star transaction screen of the chat is opened, then getStarTransactions may be called to fetch new transactions
+/// The Telegram Star revenue earned by a user or a chat has changed. If the Telegram Star transaction screen of the chat is opened, then getStarTransactions may be called to fetch new transactions
 final class UpdateStarRevenueStatus extends Update {
-  /// The Telegram Star revenue earned by a user or a chat has changed. If Telegram Star transaction screen of the chat is opened, then getStarTransactions may be called to fetch new transactions
+  /// The Telegram Star revenue earned by a user or a chat has changed. If the Telegram Star transaction screen of the chat is opened, then getStarTransactions may be called to fetch new transactions
   const UpdateStarRevenueStatus({
     required this.ownerId,
     required this.status,
@@ -10275,9 +10343,9 @@ final class UpdateStarRevenueStatus extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The TON Gram revenue earned by the current user has changed. If Gram transaction screen of the chat is opened, then getTonTransactions may be called to fetch new transactions
+/// The TON Gram revenue earned by the current user has changed. If the Gram transaction screen of the chat is opened, then getTonTransactions may be called to fetch new transactions
 final class UpdateGramRevenueStatus extends Update {
-  /// The TON Gram revenue earned by the current user has changed. If Gram transaction screen of the chat is opened, then getTonTransactions may be called to fetch new transactions
+  /// The TON Gram revenue earned by the current user has changed. If the Gram transaction screen of the chat is opened, then getTonTransactions may be called to fetch new transactions
   const UpdateGramRevenueStatus({
     required this.status,
     this.extra,
@@ -10329,9 +10397,9 @@ final class UpdateGramRevenueStatus extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The parameters of speech recognition without Telegram Premium subscription have changed
+/// The parameters of speech recognition without a Telegram Premium subscription have changed
 final class UpdateSpeechRecognitionTrial extends Update {
-  /// The parameters of speech recognition without Telegram Premium subscription have changed
+  /// The parameters of speech recognition without a Telegram Premium subscription have changed
   const UpdateSpeechRecognitionTrial({
     required this.maxMediaDuration,
     required this.weeklyCount,
@@ -10341,13 +10409,13 @@ final class UpdateSpeechRecognitionTrial extends Update {
     this.clientId,
   });
 
-  /// The maximum allowed duration of media for speech recognition without Telegram Premium subscription, in seconds
+  /// The maximum allowed duration of media for speech recognition without a Telegram Premium subscription, in seconds
   final int maxMediaDuration;
 
   /// The total number of allowed speech recognitions per week; 0 if none
   final int weeklyCount;
 
-  /// Number of left speech recognition attempts this week
+  /// Number of remaining speech recognition attempts this week
   final int leftCount;
 
   /// Point in time (Unix timestamp) when the weekly number of tries will reset; 0 if unknown
@@ -10694,9 +10762,9 @@ final class UpdateAnimatedEmojiMessageClicked extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The parameters of animation search through getOption("animation_search_bot_username") bot have changed
+/// The parameters of animation search through the getOption("animation_search_bot_username") bot have changed
 final class UpdateAnimationSearchParameters extends Update {
-  /// The parameters of animation search through getOption("animation_search_bot_username") bot have changed
+  /// The parameters of animation search through the getOption("animation_search_bot_username") bot have changed
   const UpdateAnimationSearchParameters({
     required this.provider,
     required this.emojis,
@@ -10813,9 +10881,9 @@ final class UpdateTextCompositionStyles extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The list of suggested to the user actions has changed
+/// The list of actions suggested to the user has changed
 final class UpdateSuggestedActions extends Update {
-  /// The list of suggested to the user actions has changed
+  /// The list of actions suggested to the user has changed
   const UpdateSuggestedActions({
     required this.addedActions,
     required this.removedActions,
@@ -10881,9 +10949,9 @@ final class UpdateSuggestedActions extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Download or upload file speed for the user was limited, but it can be restored by subscription to Telegram Premium. The notification can be postponed until a file being downloaded or uploaded is visible to the user. Use getOption("premium_download_speedup") or getOption("premium_upload_speedup") to get expected speedup after subscription to Telegram Premium
+/// Download or upload file speed for the user was limited, but it can be restored by subscription to Telegram Premium. The notification can be postponed until a file being downloaded or uploaded is visible to the user. Use getOption("premium_download_speedup") or getOption("premium_upload_speedup") to get the expected speedup after subscription to Telegram Premium
 final class UpdateSpeedLimitNotification extends Update {
-  /// Download or upload file speed for the user was limited, but it can be restored by subscription to Telegram Premium. The notification can be postponed until a file being downloaded or uploaded is visible to the user. Use getOption("premium_download_speedup") or getOption("premium_upload_speedup") to get expected speedup after subscription to Telegram Premium
+  /// Download or upload file speed for the user was limited, but it can be restored by subscription to Telegram Premium. The notification can be postponed until a file being downloaded or uploaded is visible to the user. Use getOption("premium_download_speedup") or getOption("premium_upload_speedup") to get the expected speedup after subscription to Telegram Premium
   const UpdateSpeedLimitNotification({
     required this.isUpload,
     this.extra,
@@ -10935,16 +11003,16 @@ final class UpdateSpeedLimitNotification extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The list of contacts that had birthdays recently or will have birthday soon has changed
+/// The list of contacts who had birthdays recently or will have a birthday soon has changed
 final class UpdateContactCloseBirthdays extends Update {
-  /// The list of contacts that had birthdays recently or will have birthday soon has changed
+  /// The list of contacts who had birthdays recently or will have a birthday soon has changed
   const UpdateContactCloseBirthdays({
     required this.closeBirthdayUsers,
     this.extra,
     this.clientId,
   });
 
-  /// List of contact users with close birthday
+  /// List of contact users with close birthdays
   final List<CloseBirthdayUser> closeBirthdayUsers;
 
   /// "@extra" of the request this object answers.
@@ -11005,7 +11073,7 @@ final class UpdateAutosaveSettings extends Update {
   /// Type of chats for which autosave settings were updated
   final AutosaveSettingsScope scope;
 
-  /// The new autosave settings; may be null if the settings are reset to default
+  /// The new autosave settings; may be null if the settings are reset to the default
   final ScopeAutosaveSettings? settings;
 
   /// "@extra" of the request this object answers.
@@ -12173,9 +12241,9 @@ final class UpdateNewWidgetCopyQuery extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A new incoming shipping query; for bots only. Only for invoices with flexible price
+/// A new incoming shipping query; for bots only. Only for invoices with a flexible price
 final class UpdateNewShippingQuery extends Update {
-  /// A new incoming shipping query; for bots only. Only for invoices with flexible price
+  /// A new incoming shipping query; for bots only. Only for invoices with a flexible price
   const UpdateNewShippingQuery({
     required this.id,
     required this.senderUserId,
@@ -12473,9 +12541,9 @@ final class UpdateNewCustomQuery extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Subscription of a user to the bot was changed; for bots only
+/// The subscription of a user to the bot was changed; for bots only
 final class UpdateUserSubscription extends Update {
-  /// Subscription of a user to the bot was changed; for bots only
+  /// The subscription of a user to the bot was changed; for bots only
   const UpdateUserSubscription({
     required this.userId,
     required this.payload,
@@ -12622,10 +12690,10 @@ final class UpdatePollAnswer extends Update {
   /// Identifier of the message sender that changed the answer to the poll
   final MessageSender voterId;
 
-  /// Unique identifiers of answer options, that were chosen by the user
+  /// Unique identifiers of answer options that were chosen by the user
   final List<String> optionIds;
 
-  /// 0-based identifiers of answer options, that were chosen by the user
+  /// 0-based identifiers of answer options that were chosen by the user
   final List<int> optionPositions;
 
   /// "@extra" of the request this object answers.
@@ -12763,13 +12831,13 @@ final class UpdateChatMember extends Update {
   /// Chat identifier
   final int chatId;
 
-  /// Identifier of the user, changing the rights
+  /// Identifier of the user changing the rights
   final int actorUserId;
 
   /// Point in time (Unix timestamp) when the user rights were changed
   final int date;
 
-  /// If user has joined the chat using an invite link, the invite link; may be null
+  /// If the user has joined the chat using an invite link, the invite link; may be null
   final ChatInviteLink? inviteLink;
 
   /// True, if the user has joined the chat after sending a join request and being approved by an administrator
@@ -12878,7 +12946,7 @@ final class UpdateNewChatJoinRequest extends Update {
   /// Chat identifier of the private chat with the user
   final int userChatId;
 
-  /// The invite link, which was used to send join request; may be null
+  /// The invite link that was used to send the join request; may be null
   final ChatInviteLink? inviteLink;
 
   /// Identifier of the join request query, which can be used in answerChatJoinRequestQuery; 0 if none
@@ -13004,9 +13072,9 @@ final class UpdateChatBoost extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// User changed its reactions on a message with public reactions; for bots only
+/// A user changed their reactions on a message with public reactions; for bots only
 final class UpdateMessageReaction extends Update {
-  /// User changed its reactions on a message with public reactions; for bots only
+  /// A user changed their reactions on a message with public reactions; for bots only
   const UpdateMessageReaction({
     required this.chatId,
     required this.messageId,

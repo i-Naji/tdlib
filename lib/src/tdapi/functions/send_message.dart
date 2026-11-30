@@ -23,7 +23,7 @@ final class SendMessage extends TdFunction<Message> {
   /// Topic in which the message will be sent; pass null if none
   final MessageTopic? topicId;
 
-  /// Information about the message or story to be replied; pass null if none
+  /// Information about the message or story to be replied to; pass null if none
   final InputMessageReplyTo? replyTo;
 
   /// Options to be used to send the message; pass null to use default options

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes name of a gift collection. If the collection is owned by a channel chat, then requires can_post_messages administrator right in the channel chat. Returns the changed collection
+/// Changes the name of a gift collection. If the collection is owned by a channel chat, then requires can_post_messages administrator right in the channel chat. Returns the changed collection
 ///
 /// Returns [GiftCollection].
 final class SetGiftCollectionName extends TdFunction<GiftCollection> {
-  /// Changes name of a gift collection. If the collection is owned by a channel chat, then requires can_post_messages administrator right in the channel chat. Returns the changed collection
+  /// Changes the name of a gift collection. If the collection is owned by a channel chat, then requires can_post_messages administrator right in the channel chat. Returns the changed collection
   const SetGiftCollectionName({
     required this.ownerId,
     required this.collectionId,

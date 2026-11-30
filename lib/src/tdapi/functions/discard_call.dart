@@ -23,7 +23,7 @@ final class DiscardCall extends TdFunction<Ok> {
   /// Pass true if the user was disconnected
   final bool isDisconnected;
 
-  /// If the call was upgraded to a group call, pass invite link to the group call
+  /// If the call was upgraded to a group call, pass the invite link to the group call
   final String inviteLink;
 
   /// The call duration, in seconds

@@ -24,7 +24,7 @@ final class FoundPublicPosts extends TdObject {
   /// Updated public post search limits after the query; repeated requests with the same query will be free; may be null if they didn't change
   final PublicPostSearchLimits? searchLimits;
 
-  /// True, if the query has failed because search limits are exceeded. In this case search_limits.daily_free_query_count will be equal to 0
+  /// True, if the query has failed because search limits are exceeded. In this case, search_limits.daily_free_query_count will be equal to 0
   final bool areLimitsExceeded;
 
   /// "@extra" of the request this object answers.

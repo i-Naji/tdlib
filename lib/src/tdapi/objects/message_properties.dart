@@ -54,16 +54,16 @@ final class MessageProperties extends TdObject {
   /// True, if an offer can be added to the message using addOffer
   final bool canAddOffer;
 
-  /// True, if tasks can be added to the message's checklist using addChecklistTasks if the current user has Telegram Premium subscription
+  /// True, if tasks can be added to the message's checklist using addChecklistTasks if the current user has a Telegram Premium subscription
   final bool canAddTasks;
 
   /// True, if the message is a suggested post that can be approved by the user using approveSuggestedPost
   final bool canBeApproved;
 
-  /// True, if content of the message can be copied using inputMessageForwarded or forwardMessages with copy options
+  /// True, if the content of the message can be copied using inputMessageForwarded or forwardMessages with copy options
   final bool canBeCopied;
 
-  /// True, if content of the message can be copied to a secret chat using inputMessageForwarded or forwardMessages with copy options
+  /// True, if the content of the message can be copied to a secret chat using inputMessageForwarded or forwardMessages with copy options
   final bool canBeCopiedToSecretChat;
 
   /// True, if the message is a suggested post that can be declined by the user using declineSuggestedPost
@@ -75,25 +75,25 @@ final class MessageProperties extends TdObject {
   /// True, if the message can be deleted for all users using the method deleteMessages with revoke == true
   final bool canBeDeletedForAllUsers;
 
-  /// True, if the message can be edited using the methods editMessageText, editMessageCaption, or editMessageReplyMarkup. For live location, poll, and checklist messages this field shows whether editMessageLiveLocation, stopPoll, or editMessageChecklist respectively can be used with this message
+  /// True, if the message can be edited using the methods editMessageText, editMessageCaption, or editMessageReplyMarkup. For live location, poll, and checklist messages, this field shows whether editMessageLiveLocation, stopPoll, or editMessageChecklist respectively can be used with this message
   final bool canBeEdited;
 
   /// True, if the message can be forwarded using inputMessageForwarded or forwardMessages without copy options
   final bool canBeForwarded;
 
-  /// True, if the message can be paid using inputInvoiceMessage
+  /// True, if the message can be paid for using inputInvoiceMessage
   final bool canBePaid;
 
   /// True, if the message can be pinned or unpinned in the chat using pinChatMessage or unpinChatMessage
   final bool canBePinned;
 
-  /// True, if the message can be replied in the same chat and forum topic using inputMessageReplyToMessage. Ephemeral messages can be replied only by other ephemeral messages
+  /// True, if the message can be replied to in the same chat and forum topic using inputMessageReplyToMessage. Ephemeral messages can be replied to only by other ephemeral messages
   final bool canBeReplied;
 
-  /// True, if the message can be replied in another chat or forum topic using inputMessageReplyToExternalMessage
+  /// True, if the message can be replied to in another chat or forum topic using inputMessageReplyToExternalMessage
   final bool canBeRepliedInAnotherChat;
 
-  /// True, if content of the message can be saved locally
+  /// True, if the content of the message can be saved locally
   final bool canBeSaved;
 
   /// True, if the message can be shared in a story using inputStoryAreaTypeMessage
@@ -105,13 +105,13 @@ final class MessageProperties extends TdObject {
   /// True, if the message can be edited using the method editMessageMedia
   final bool canEditMedia;
 
-  /// True, if scheduling state of the message can be edited
+  /// True, if the scheduling state of the message can be edited
   final bool canEditSchedulingState;
 
   /// True, if another price or post send time can be suggested using addOffer
   final bool canEditSuggestedPostInfo;
 
-  /// True, if author of the message sent on behalf of a chat can be received through getMessageAuthor
+  /// True, if the author of the message sent on behalf of a chat can be received through getMessageAuthor
   final bool canGetAuthor;
 
   /// True, if code for message embedding can be received using getMessageEmbeddingCode
@@ -129,19 +129,19 @@ final class MessageProperties extends TdObject {
   /// True, if the message is a poll and vote statistics are available through getPollVoteStatistics
   final bool canGetPollVoteStatistics;
 
-  /// True, if read date of the message can be received through getMessageReadDate
+  /// True, if the read date of the message can be received through getMessageReadDate
   final bool canGetReadDate;
 
   /// True, if message statistics are available through getMessageStatistics and message forwards can be received using getMessagePublicForwards
   final bool canGetStatistics;
 
-  /// True, if advertisements for video of the message can be received through getVideoMessageAdvertisements
+  /// True, if advertisements for the video of the message can be received through getVideoMessageAdvertisements
   final bool canGetVideoAdvertisements;
 
-  /// True, if chat members already viewed the message can be received through getMessageViewers
+  /// True, if chat members who already viewed the message can be received through getMessageViewers
   final bool canGetViewers;
 
-  /// True, if tasks can be marked as done or not done in the message's checklist using markChecklistTasksAsDone if the current user has Telegram Premium subscription
+  /// True, if tasks can be marked as done or not done in the message's checklist using markChecklistTasksAsDone if the current user has a Telegram Premium subscription
   final bool canMarkTasksAsDone;
 
   /// True, if speech can be recognized for the message through recognizeSpeech
@@ -156,19 +156,19 @@ final class MessageProperties extends TdObject {
   /// True, if the message can be reported using reportSupergroupSpam
   final bool canReportSupergroupSpam;
 
-  /// True, if fact check for the message can be changed through setMessageFactCheck
+  /// True, if the fact-check for the message can be changed through setMessageFactCheck
   final bool canSetFactCheck;
 
   /// Identifiers of custom emoji used in the message
   final List<int> customEmojiIds;
 
-  /// True, if content of the message can't be saved locally, because it is protected by the current user; if true, then can_be_saved is false
+  /// True, if the content of the message can't be saved locally because it is protected by the current user; if true, then can_be_saved is false
   final bool hasProtectedContentByCurrentUser;
 
-  /// True, if content of the message can't be saved locally, because it is protected by the other user; if true, then can_be_saved is false
+  /// True, if the content of the message can't be saved locally because it is protected by the other user; if true, then can_be_saved is false
   final bool hasProtectedContentByOtherUser;
 
-  /// True, if message statistics must be available from context menu of the message
+  /// True, if message statistics must be available from the context menu of the message
   final bool needShowStatistics;
 
   /// "@extra" of the request this object answers.

@@ -15,7 +15,7 @@ final class AffiliateInfo extends TdObject {
   /// The number of Telegram Stars received by the affiliate for each 1000 Telegram Stars received by the program owner
   final int commissionPerMille;
 
-  /// Identifier of the chat which received the commission
+  /// Identifier of the chat that received the commission
   final int affiliateChatId;
 
   /// The Telegram Star amount that was received by the affiliate; can be negative for refunds

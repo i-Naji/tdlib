@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns name of a sticker set by its identifier
+/// Returns the name of a sticker set by its identifier
 ///
 /// Returns [Text].
 final class GetStickerSetName extends TdFunction<Text> {
-  /// Returns name of a sticker set by its identifier
+  /// Returns the name of a sticker set by its identifier
   const GetStickerSetName({required this.setId});
 
   /// Identifier of the sticker set

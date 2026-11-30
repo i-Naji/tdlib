@@ -42,9 +42,9 @@ final class UndecodedButtonStyle extends ButtonStyle {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// The button has default style
+/// The button has the default style
 final class ButtonStyleDefault extends ButtonStyle {
-  /// The button has default style
+  /// The button has the default style
   const ButtonStyleDefault();
 
   /// Parses a [ButtonStyleDefault] from TDLib JSON.
@@ -66,9 +66,9 @@ final class ButtonStyleDefault extends ButtonStyle {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The button has dark blue color
+/// The button has a dark blue color
 final class ButtonStylePrimary extends ButtonStyle {
-  /// The button has dark blue color
+  /// The button has a dark blue color
   const ButtonStylePrimary();
 
   /// Parses a [ButtonStylePrimary] from TDLib JSON.
@@ -90,9 +90,9 @@ final class ButtonStylePrimary extends ButtonStyle {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The button has red color
+/// The button has a red color
 final class ButtonStyleDanger extends ButtonStyle {
-  /// The button has red color
+  /// The button has a red color
   const ButtonStyleDanger();
 
   /// Parses a [ButtonStyleDanger] from TDLib JSON.
@@ -114,9 +114,9 @@ final class ButtonStyleDanger extends ButtonStyle {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The button has green color
+/// The button has a green color
 final class ButtonStyleSuccess extends ButtonStyle {
-  /// The button has green color
+  /// The button has a green color
   const ButtonStyleSuccess();
 
   /// Parses a [ButtonStyleSuccess] from TDLib JSON.

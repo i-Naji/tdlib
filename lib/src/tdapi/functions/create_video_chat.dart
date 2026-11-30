@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Creates a video chat (a group call bound to a chat); for basic groups, supergroups and channels only; requires can_manage_video_chats administrator right
+/// Creates a video chat (a group call bound to a chat); for basic groups, supergroups, and channels only; requires can_manage_video_chats administrator right
 ///
 /// Returns [GroupCallId].
 final class CreateVideoChat extends TdFunction<GroupCallId> {
-  /// Creates a video chat (a group call bound to a chat); for basic groups, supergroups and channels only; requires can_manage_video_chats administrator right
+  /// Creates a video chat (a group call bound to a chat); for basic groups, supergroups, and channels only; requires can_manage_video_chats administrator right
   const CreateVideoChat({
     required this.chatId,
     required this.title,
@@ -18,7 +18,7 @@ final class CreateVideoChat extends TdFunction<GroupCallId> {
   /// Identifier of a chat in which the video chat will be created
   final int chatId;
 
-  /// Group call title; if empty, chat title will be used
+  /// Group call title; if empty, the chat title will be used
   final String title;
 
   /// Point in time (Unix timestamp) when the group call is expected to be started by an administrator; 0 to start the video chat immediately. The date must be at least 10 seconds and at most 8 days in the future

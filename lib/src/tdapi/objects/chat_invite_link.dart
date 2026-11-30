@@ -31,7 +31,7 @@ final class ChatInviteLink extends TdObject {
   /// Name of the link
   final String name;
 
-  /// User identifier of an administrator created the link
+  /// User identifier of an administrator who created the link
   final int creatorUserId;
 
   /// Point in time (Unix timestamp) when the link was created
@@ -43,25 +43,25 @@ final class ChatInviteLink extends TdObject {
   /// Point in time (Unix timestamp) when the link will expire; 0 if never
   final int expirationDate;
 
-  /// Information about subscription plan that is applied to the users joining the chat by the link; may be null if the link doesn't require subscription
+  /// Information about the subscription plan that is applied to the users joining the chat by the link; may be null if the link doesn't require a subscription
   final StarSubscriptionPricing? subscriptionPricing;
 
-  /// The maximum number of members, which can join the chat using the link simultaneously; 0 if not limited. Always 0 if the link requires approval
+  /// The maximum number of members who can join the chat using the link simultaneously; 0 if not limited. Always 0 if the link requires approval
   final int memberLimit;
 
-  /// Number of chat members, which joined the chat using the link
+  /// Number of chat members who joined the chat using the link
   final int memberCount;
 
-  /// Number of chat members, which joined the chat using the link, but have already left because of expired subscription; for subscription links only
+  /// Number of chat members who joined the chat using the link, but have already left because of an expired subscription; for subscription links only
   final int expiredMemberCount;
 
   /// Number of pending join requests created using this link
   final int pendingJoinRequestCount;
 
-  /// True, if the link only creates join request. If true, total number of joining members will be unlimited
+  /// True, if the link only creates a join request. If true, the total number of joining members will be unlimited
   final bool createsJoinRequest;
 
-  /// True, if the link is primary. Primary invite link can't have name, expiration date, or usage limit. Primary link can create join requests only if this is set up using toggleSupergroupJoinByRequest. There is exactly one primary invite link for each administrator with can_invite_users right at a given time
+  /// True, if the link is primary. A primary invite link can't have a name, expiration date, or usage limit. A primary link can create join requests only if this is set up using toggleSupergroupJoinByRequest. There is exactly one primary invite link for each administrator with can_invite_users right at a given time
   final bool isPrimary;
 
   /// True, if the link was revoked

@@ -26,7 +26,7 @@ final class InputAudio extends TdObject {
   /// Title of the audio; 0-64 characters; may be replaced by the server
   final String title;
 
-  /// Performer of the audio; 0-64 characters, may be replaced by the server
+  /// Performer of the audio; 0-64 characters; may be replaced by the server
   final String performer;
 
   /// Parses a [InputAudio] from TDLib JSON.

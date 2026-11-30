@@ -97,10 +97,10 @@ final class MessageSendingStateFailed extends MessageSendingState {
   /// True, if the message can be re-sent only on behalf of a different sender
   final bool needAnotherSender;
 
-  /// True, if the message can be re-sent only if another quote is chosen in the message that is replied by the given message
+  /// True, if the message can be re-sent only if another quote is chosen in the message that is replied to by the given message
   final bool needAnotherReplyQuote;
 
-  /// True, if the message can be re-sent only if the message to be replied is removed. This will be done automatically by resendMessages
+  /// True, if the message can be re-sent only if the message to be replied to is removed. This will be done automatically by resendMessages
   final bool needDropReply;
 
   /// The number of Telegram Stars that must be paid to send the message; 0 if the current amount is correct

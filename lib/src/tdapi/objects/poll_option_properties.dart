@@ -18,10 +18,10 @@ final class PollOptionProperties extends TdObject {
   /// True, if the option can be deleted using deletePollOption
   final bool canBeDeleted;
 
-  /// True, if the poll option can be replied in the same chat and forum topic using inputMessageReplyToMessage
+  /// True, if the poll option can be replied to in the same chat and forum topic using inputMessageReplyToMessage
   final bool canBeReplied;
 
-  /// True, if the poll option can be replied in another chat or forum topic using inputMessageReplyToExternalMessage
+  /// True, if the poll option can be replied to in another chat or forum topic using inputMessageReplyToExternalMessage
   final bool canBeRepliedInAnotherChat;
 
   /// True, if a link can be generated for the poll option using getMessageLink

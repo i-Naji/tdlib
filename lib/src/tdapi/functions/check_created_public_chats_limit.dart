@@ -10,7 +10,7 @@ final class CheckCreatedPublicChatsLimit extends TdFunction<Ok> {
   /// Checks whether the maximum number of owned public chats has been reached. Returns corresponding error if the limit was reached. The limit can be increased with Telegram Premium
   const CheckCreatedPublicChatsLimit({required this.type});
 
-  /// Type of the public chats, for which to check the limit
+  /// Type of the public chats for which to check the limit
   final PublicChatType type;
 
   @override

@@ -20,7 +20,7 @@ final class SetBotInfoShortDescription extends TdFunction<Ok> {
   /// A two-letter ISO 639-1 language code. If empty, the short description will be shown to all users for whose languages there is no dedicated description
   final String languageCode;
 
-  /// New bot's short description on the specified language
+  /// New bot's short description in the specified language
   final String shortDescription;
 
   @override

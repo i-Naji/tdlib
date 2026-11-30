@@ -3,12 +3,12 @@
 
 part of '../tdapi.dart';
 
-/// Returns the list of message sender identifiers, which can be used to send a paid reaction in a chat
+/// Returns the list of message sender identifiers that can be used to send a paid reaction in a chat
 ///
 /// Returns [MessageSenders].
 final class GetChatAvailablePaidMessageReactionSenders
     extends TdFunction<MessageSenders> {
-  /// Returns the list of message sender identifiers, which can be used to send a paid reaction in a chat
+  /// Returns the list of message sender identifiers that can be used to send a paid reaction in a chat
   const GetChatAvailablePaidMessageReactionSenders({required this.chatId});
 
   /// Chat identifier

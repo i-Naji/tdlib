@@ -36,7 +36,7 @@ final class Poll extends TdObject {
   /// List of poll answer options
   final List<PollOption> options;
 
-  /// Total number of voters, participating in the poll
+  /// Total number of voters participating in the poll
   final int totalVoterCount;
 
   /// Identifiers of recent voters, if the poll is non-anonymous and poll results are available
@@ -45,7 +45,7 @@ final class Poll extends TdObject {
   /// True, if the current user can get voters in the poll using getPollVoters
   final bool canGetVoters;
 
-  /// True, if the current user can see results of the poll
+  /// True, if the current user can see the results of the poll
   final bool canSeeResults;
 
   /// True, if the poll is anonymous
@@ -57,13 +57,13 @@ final class Poll extends TdObject {
   /// True, if the poll can be answered multiple times
   final bool allowsRevoting;
 
-  /// True, if only the users that are members of the chat for more than a day will be able to vote
+  /// True, if only the users who have been members of the chat for more than a day will be able to vote
   final bool membersOnly;
 
-  /// The list of two-letter ISO 3166-1 alpha-2 codes of countries, users from which will be able to vote. If empty, then all users can participate in the poll
+  /// The list of two-letter ISO 3166-1 alpha-2 codes of countries whose users will be able to vote. If empty, then all users can participate in the poll
   final List<String> countryCodes;
 
-  /// The list of 0-based poll option identifiers in which the options of the poll must be shown; empty if the order of options must not be changed
+  /// The list of 0-based poll option identifiers in the order in which the options of the poll must be shown; empty if the order of options must not be changed
   final List<int> optionOrder;
 
   /// Type of the poll
@@ -78,7 +78,7 @@ final class Poll extends TdObject {
   /// True, if the poll is closed
   final bool isClosed;
 
-  /// The reason describing, why the current user can't vote in the poll; may be null if the user can vote in the poll
+  /// The reason describing why the current user can't vote in the poll; may be null if the user can vote in the poll
   final PollVoteRestrictionReason? voteRestrictionReason;
 
   /// Parses a [Poll] from TDLib JSON.

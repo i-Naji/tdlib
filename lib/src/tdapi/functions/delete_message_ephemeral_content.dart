@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Removes message ephemeral content and reverts message state to the original
+/// Removes the ephemeral content of a message and reverts the message state to the original
 ///
 /// Returns [Ok].
 final class DeleteMessageEphemeralContent extends TdFunction<Ok> {
-  /// Removes message ephemeral content and reverts message state to the original
+  /// Removes the ephemeral content of a message and reverts the message state to the original
   const DeleteMessageEphemeralContent({
     required this.chatId,
     required this.messageId,

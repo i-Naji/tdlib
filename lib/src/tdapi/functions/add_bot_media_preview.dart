@@ -17,7 +17,7 @@ final class AddBotMediaPreview extends TdFunction<BotMediaPreview> {
   /// Identifier of the target bot. The bot must be owned and must have the main Web App
   final int botUserId;
 
-  /// A two-letter ISO 639-1 language code for which preview is added. If empty, then the preview will be shown to all users for whose languages there are no dedicated previews. If non-empty, then there must be an official language pack of the same name, which is returned by getLocalizationTargetInfo
+  /// A two-letter ISO 639-1 language code for which the preview is added. If empty, then the preview will be shown to all users for whose languages there are no dedicated previews. If non-empty, then there must be an official language pack of the same name, which is returned by getLocalizationTargetInfo
   final String languageCode;
 
   /// Content of the added preview

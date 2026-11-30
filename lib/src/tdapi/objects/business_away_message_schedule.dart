@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Describes conditions for sending of away messages by a Telegram Business account
+/// Describes conditions for sending away messages by a Telegram Business account
 ///
 /// One of: [BusinessAwayMessageScheduleAlways], [BusinessAwayMessageScheduleOutsideOfOpeningHours], [BusinessAwayMessageScheduleCustom]; or [UndecodedBusinessAwayMessageSchedule] for a type newer than this API.
 sealed class BusinessAwayMessageSchedule extends TdObject {
@@ -112,7 +112,7 @@ final class BusinessAwayMessageScheduleCustom
   /// Point in time (Unix timestamp) when the away messages will start to be sent
   final int startDate;
 
-  /// Point in time (Unix timestamp) when the away messages will stop to be sent
+  /// Point in time (Unix timestamp) when the away messages will stop being sent
   final int endDate;
 
   /// Parses a [BusinessAwayMessageScheduleCustom] from TDLib JSON.

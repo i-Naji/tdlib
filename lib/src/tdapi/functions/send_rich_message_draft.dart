@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Sends a draft for a being generated rich message; for bots only
+/// Sends a draft for a rich message being generated; for bots only
 ///
 /// Returns [Ok].
 final class SendRichMessageDraft extends TdFunction<Ok> {
-  /// Sends a draft for a being generated rich message; for bots only
+  /// Sends a draft for a rich message being generated; for bots only
   const SendRichMessageDraft({
     required this.chatId,
     required this.forumTopicId,
@@ -20,7 +20,7 @@ final class SendRichMessageDraft extends TdFunction<Ok> {
   /// Chat identifier
   final int chatId;
 
-  /// The forum topic identifier in which the message will be sent; pass 0 if none
+  /// The identifier of the forum topic in which the message will be sent; pass 0 if none
   final int forumTopicId;
 
   /// Unique identifier of the draft

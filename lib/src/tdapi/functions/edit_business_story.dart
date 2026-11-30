@@ -26,7 +26,7 @@ final class EditBusinessStory extends TdFunction<Story> {
   /// New content of the story
   final InputStoryContent content;
 
-  /// New clickable rectangle areas to be shown on the story media
+  /// New clickable rectangular areas to be shown on the story media
   final InputStoryAreas areas;
 
   /// New story caption

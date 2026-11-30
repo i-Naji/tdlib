@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Describes type of a widget query
+/// Describes type of widget query
 ///
 /// One of: [WidgetQueryTypeData], [WidgetQueryTypeSignData], [WidgetQueryTypeSentTransaction]; or [UndecodedWidgetQueryType] for a type newer than this API.
 sealed class WidgetQueryType extends TdObject {

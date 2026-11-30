@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Describes a media from a link preview album
+/// Describes media from a link preview album
 ///
 /// One of: [LinkPreviewAlbumMediaPhoto], [LinkPreviewAlbumMediaVideo]; or [UndecodedLinkPreviewAlbumMedia] for a type newer than this API.
 sealed class LinkPreviewAlbumMedia extends TdObject {

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Loads state of the TON wallet of the current user; can be used only if getOption("can_use_ton_wallet")
+/// Loads the state of the TON wallet of the current user; can be used only if getOption("can_use_ton_wallet")
 ///
 /// Returns [Ok].
 final class LoadTonWalletState extends TdFunction<Ok> {
-  /// Loads state of the TON wallet of the current user; can be used only if getOption("can_use_ton_wallet")
+  /// Loads the state of the TON wallet of the current user; can be used only if getOption("can_use_ton_wallet")
   const LoadTonWalletState();
 
   @override

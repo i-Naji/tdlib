@@ -25,7 +25,7 @@ final class EditMessageCaption extends TdFunction<Message> {
   /// The new message reply markup; pass null if none; for bots only
   final ReplyMarkup? replyMarkup;
 
-  /// New message content caption; 0-getOption("message_caption_length_max") characters; pass null to remove caption
+  /// New message content caption; 0-getOption("message_caption_length_max") characters; pass null to remove the caption
   final FormattedText? caption;
 
   /// Pass true to show the caption above the media; otherwise, the caption will be shown below the media. May be true only for animation, photo, and video messages

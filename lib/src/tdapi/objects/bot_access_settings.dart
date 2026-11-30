@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes users that have access to a bot
+/// Describes users who have access to a bot
 final class BotAccessSettings extends TdObject {
-  /// Describes users that have access to a bot
+  /// Describes users who have access to a bot
   const BotAccessSettings({
     required this.isRestricted,
     required this.addedUserIds,
@@ -16,7 +16,7 @@ final class BotAccessSettings extends TdObject {
   /// True, if access to the bot is restricted to its owner and selected users
   final bool isRestricted;
 
-  /// Identifiers of the users who can use the bot additionally to the owner of the bot
+  /// Identifiers of the users who can use the bot in addition to the owner of the bot
   final List<int> addedUserIds;
 
   /// "@extra" of the request this object answers.

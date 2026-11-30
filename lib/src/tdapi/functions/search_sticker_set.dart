@@ -13,7 +13,7 @@ final class SearchStickerSet extends TdFunction<StickerSet> {
   /// Name of the sticker set
   final String name;
 
-  /// Pass true to ignore local cache of sticker sets and always send a network request
+  /// Pass true to ignore the local cache of sticker sets and always send a network request
   final bool ignoreCache;
 
   @override

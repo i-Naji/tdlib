@@ -29,7 +29,7 @@ final class OauthLinkInfo extends TdObject {
     this.clientId,
   });
 
-  /// Identifier of the user for which the link was generated; may be 0 if unknown. The corresponding user may be unknown. If the user is logged in the application, then they must be chosen for authorization by default
+  /// Identifier of the user for whom the link was generated; may be 0 if unknown. The corresponding user may be unknown. If the user is logged in to the application, then they must be chosen for authorization by default
   final int userId;
 
   /// An HTTP URL where the user authorizes
@@ -47,7 +47,7 @@ final class OauthLinkInfo extends TdObject {
   /// User identifier of a bot linked with the website
   final int botUserId;
 
-  /// True, if the user must be asked for the permission to the bot to send them messages
+  /// True, if the user must be asked for the permission for the bot to send them messages
   final bool requestWriteAccess;
 
   /// True, if the user must be asked for the permission to share their phone number
@@ -77,7 +77,7 @@ final class OauthLinkInfo extends TdObject {
   /// Human-readable description of a country and a region from which the authorization is performed, based on the IP address
   final String location;
 
-  /// True, if code matching dialog must be shown first and checkOauthRequestMatchCode must be called before acceptOauthRequest. Otherwise, checkOauthRequestMatchCode must not be called
+  /// True, if a code matching dialog must be shown first and checkOauthRequestMatchCode must be called before acceptOauthRequest. Otherwise, checkOauthRequestMatchCode must not be called
   final bool matchCodeFirst;
 
   /// The list of codes to match; may be empty if irrelevant

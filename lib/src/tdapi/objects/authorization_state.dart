@@ -141,10 +141,10 @@ final class AuthorizationStateWaitPremiumPurchase extends AuthorizationState {
   /// Identifier of the store product that must be bought
   final String storeProductId;
 
-  /// Duration of the Telegram Premium subscription after the purchase; may be 0 if Telegram Premium subscription will not be granted
+  /// Duration of the Telegram Premium subscription after the purchase; may be 0 if a Telegram Premium subscription will not be granted
   final int premiumDayCount;
 
-  /// Email address to use for support if the user has issues with Telegram Premium purchase
+  /// Email address to use for support if the user has issues with the Telegram Premium purchase
   final String supportEmailAddress;
 
   /// Subject for the email sent to the support email address
@@ -205,9 +205,9 @@ final class AuthorizationStateWaitPremiumPurchase extends AuthorizationState {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// TDLib needs the user's email address to authorize. Call setAuthenticationEmailAddress to provide the email address, or directly call checkAuthenticationEmailCode with Apple ID/Google ID token if allowed
+/// TDLib needs the user's email address to authorize. Call setAuthenticationEmailAddress to provide the email address, or directly call checkAuthenticationEmailCode with an Apple ID/Google ID token if allowed
 final class AuthorizationStateWaitEmailAddress extends AuthorizationState {
-  /// TDLib needs the user's email address to authorize. Call setAuthenticationEmailAddress to provide the email address, or directly call checkAuthenticationEmailCode with Apple ID/Google ID token if allowed
+  /// TDLib needs the user's email address to authorize. Call setAuthenticationEmailAddress to provide the email address, or directly call checkAuthenticationEmailCode with an Apple ID/Google ID token if allowed
   const AuthorizationStateWaitEmailAddress({
     required this.allowAppleId,
     required this.allowGoogleId,
@@ -411,10 +411,10 @@ final class AuthorizationStateWaitCode extends AuthorizationState {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The user needs to confirm authorization on another logged in device by scanning a QR code with the provided link
+/// The user needs to confirm authorization on another logged-in device by scanning a QR code with the provided link
 final class AuthorizationStateWaitOtherDeviceConfirmation
     extends AuthorizationState {
-  /// The user needs to confirm authorization on another logged in device by scanning a QR code with the provided link
+  /// The user needs to confirm authorization on another logged-in device by scanning a QR code with the provided link
   const AuthorizationStateWaitOtherDeviceConfirmation({
     required this.link,
     this.extra,
@@ -465,9 +465,9 @@ final class AuthorizationStateWaitOtherDeviceConfirmation
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The user is unregistered and needs to accept terms of service and enter their first name and last name to finish registration. Call registerUser to accept the terms of service and provide the data
+/// The user is unregistered and needs to accept the terms of service and enter their first name and last name to finish registration. Call registerUser to accept the terms of service and provide the data
 final class AuthorizationStateWaitRegistration extends AuthorizationState {
-  /// The user is unregistered and needs to accept terms of service and enter their first name and last name to finish registration. Call registerUser to accept the terms of service and provide the data
+  /// The user is unregistered and needs to accept the terms of service and enter their first name and last name to finish registration. Call registerUser to accept the terms of service and provide the data
   const AuthorizationStateWaitRegistration({
     required this.termsOfService,
     this.extra,
@@ -683,9 +683,9 @@ final class AuthorizationStateLoggingOut extends AuthorizationState {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// TDLib is closing, all subsequent queries will be answered with the error 500. Note that closing TDLib can take a while. All resources will be freed only after authorizationStateClosed has been received
+/// TDLib is closing; all subsequent queries will be answered with the error 500. Note that closing TDLib can take a while. All resources will be freed only after authorizationStateClosed has been received
 final class AuthorizationStateClosing extends AuthorizationState {
-  /// TDLib is closing, all subsequent queries will be answered with the error 500. Note that closing TDLib can take a while. All resources will be freed only after authorizationStateClosed has been received
+  /// TDLib is closing; all subsequent queries will be answered with the error 500. Note that closing TDLib can take a while. All resources will be freed only after authorizationStateClosed has been received
   const AuthorizationStateClosing({this.extra, this.clientId});
 
   /// "@extra" of the request this object answers.
@@ -722,9 +722,9 @@ final class AuthorizationStateClosing extends AuthorizationState {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// TDLib client is in its final state. All databases are closed and all resources are released. No other updates will be received after this. All queries will be responded to with error code 500. To continue working, one must create a new instance of the TDLib client
+/// The TDLib client is in its final state. All databases are closed and all resources are released. No other updates will be received after this. All queries will be responded to with error code 500. To continue working, one must create a new instance of the TDLib client
 final class AuthorizationStateClosed extends AuthorizationState {
-  /// TDLib client is in its final state. All databases are closed and all resources are released. No other updates will be received after this. All queries will be responded to with error code 500. To continue working, one must create a new instance of the TDLib client
+  /// The TDLib client is in its final state. All databases are closed and all resources are released. No other updates will be received after this. All queries will be responded to with error code 500. To continue working, one must create a new instance of the TDLib client
   const AuthorizationStateClosed({this.extra, this.clientId});
 
   /// "@extra" of the request this object answers.

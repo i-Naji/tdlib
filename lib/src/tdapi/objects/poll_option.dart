@@ -25,10 +25,10 @@ final class PollOption extends TdObject {
   /// Option text; 1-100 characters; may contain only custom emoji entities
   final FormattedText text;
 
-  /// Option media; may be null if none. If present, currently, can be only of the types pollMediaAnimation, pollMediaLink, pollMediaLocation, pollMediaPhoto, pollMediaSticker, pollMediaVenue, or pollMediaVideo
+  /// Option media; may be null if none. If present, currently, can only be of the types pollMediaAnimation, pollMediaLink, pollMediaLocation, pollMediaPhoto, pollMediaSticker, pollMediaVenue, or pollMediaVideo
   final PollMedia? media;
 
-  /// Number of voters for this option, available only for closed or voted polls, or if the current user is the creator of the poll
+  /// Number of voters for this option; available only for closed or voted polls, or if the current user is the creator of the poll
   final int voterCount;
 
   /// The percentage of votes for this option; 0-100
@@ -43,7 +43,7 @@ final class PollOption extends TdObject {
   /// True, if the option is being chosen by a pending setPollAnswer request
   final bool isBeingChosen;
 
-  /// Identifier of the user or chat who added the option; may be null if the option existed from creation of the poll
+  /// Identifier of the user or chat that added the option; may be null if the option existed from creation of the poll
   final MessageSender? author;
 
   /// Point in time (Unix timestamp) when the option was added; 0 if the option existed from creation of the poll

@@ -17,7 +17,7 @@ final class FoundWebApp extends TdObject {
   /// The Web App
   final WebApp webApp;
 
-  /// True, if the user must be asked for the permission to the bot to send them messages
+  /// True, if the user must be asked for the permission for the bot to send them messages
   final bool requestWriteAccess;
 
   /// True, if there is no need to show an ordinary open URL confirmation before opening the Web App. The field must be ignored and confirmation must be shown anyway if the Web App link was hidden

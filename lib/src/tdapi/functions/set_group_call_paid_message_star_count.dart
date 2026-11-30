@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes the minimum number of Telegram Stars that must be paid by general participant for each sent message to a live story call. Requires groupCall.can_be_managed right
+/// Changes the minimum number of Telegram Stars that must be paid by a general participant for each sent message to a live story call. Requires groupCall.can_be_managed right
 ///
 /// Returns [Ok].
 final class SetGroupCallPaidMessageStarCount extends TdFunction<Ok> {
-  /// Changes the minimum number of Telegram Stars that must be paid by general participant for each sent message to a live story call. Requires groupCall.can_be_managed right
+  /// Changes the minimum number of Telegram Stars that must be paid by a general participant for each sent message to a live story call. Requires groupCall.can_be_managed right
   const SetGroupCallPaidMessageStarCount({
     required this.groupCallId,
     required this.paidMessageStarCount,

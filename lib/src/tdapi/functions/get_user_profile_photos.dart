@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns the profile photos of a user. Personal and public photo aren't returned
+/// Returns the profile photos of a user. Personal and public photos aren't returned
 ///
 /// Returns [ChatPhotos].
 final class GetUserProfilePhotos extends TdFunction<ChatPhotos> {
-  /// Returns the profile photos of a user. Personal and public photo aren't returned
+  /// Returns the profile photos of a user. Personal and public photos aren't returned
   const GetUserProfilePhotos({
     required this.userId,
     required this.offset,

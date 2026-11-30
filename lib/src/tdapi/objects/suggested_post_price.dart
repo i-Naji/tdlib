@@ -80,7 +80,7 @@ final class SuggestedPostPriceGram extends SuggestedPostPrice {
   /// Describes price of a suggested post in TON Grams
   const SuggestedPostPriceGram({required this.gramCentCount});
 
-  /// The amount of 1/100 of Gram expected to be paid for the post; getOption("suggested_post_gram_cent_count_min")-getOption("suggested_post_gram_cent_count_max")
+  /// The amount of 1/100 of a Gram expected to be paid for the post; getOption("suggested_post_gram_cent_count_min")-getOption("suggested_post_gram_cent_count_max")
   final int gramCentCount;
 
   /// Parses a [SuggestedPostPriceGram] from TDLib JSON.

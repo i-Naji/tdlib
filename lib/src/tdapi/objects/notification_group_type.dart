@@ -44,9 +44,9 @@ final class UndecodedNotificationGroupType extends NotificationGroupType {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// A group containing notifications of type notificationTypeNewMessage and notificationTypeNewPushMessage with ordinary unread messages
+/// A group containing notifications of the types notificationTypeNewMessage and notificationTypeNewPushMessage with ordinary unread messages
 final class NotificationGroupTypeMessages extends NotificationGroupType {
-  /// A group containing notifications of type notificationTypeNewMessage and notificationTypeNewPushMessage with ordinary unread messages
+  /// A group containing notifications of the types notificationTypeNewMessage and notificationTypeNewPushMessage with ordinary unread messages
   const NotificationGroupTypeMessages();
 
   /// Parses a [NotificationGroupTypeMessages] from TDLib JSON.
@@ -69,9 +69,9 @@ final class NotificationGroupTypeMessages extends NotificationGroupType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A group containing notifications of type notificationTypeNewMessage and notificationTypeNewPushMessage with unread mentions of the current user, replies to their messages, or a pinned message
+/// A group containing notifications of the types notificationTypeNewMessage and notificationTypeNewPushMessage with unread mentions of the current user, replies to their messages, or a pinned message
 final class NotificationGroupTypeMentions extends NotificationGroupType {
-  /// A group containing notifications of type notificationTypeNewMessage and notificationTypeNewPushMessage with unread mentions of the current user, replies to their messages, or a pinned message
+  /// A group containing notifications of the types notificationTypeNewMessage and notificationTypeNewPushMessage with unread mentions of the current user, replies to their messages, or a pinned message
   const NotificationGroupTypeMentions();
 
   /// Parses a [NotificationGroupTypeMentions] from TDLib JSON.
@@ -94,9 +94,9 @@ final class NotificationGroupTypeMentions extends NotificationGroupType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A group containing a notification of type notificationTypeNewSecretChat
+/// A group containing a notification of the type notificationTypeNewSecretChat
 final class NotificationGroupTypeSecretChat extends NotificationGroupType {
-  /// A group containing a notification of type notificationTypeNewSecretChat
+  /// A group containing a notification of the type notificationTypeNewSecretChat
   const NotificationGroupTypeSecretChat();
 
   /// Parses a [NotificationGroupTypeSecretChat] from TDLib JSON.
@@ -119,9 +119,9 @@ final class NotificationGroupTypeSecretChat extends NotificationGroupType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A group containing notifications of type notificationTypeNewCall
+/// A group containing notifications of the type notificationTypeNewCall
 final class NotificationGroupTypeCalls extends NotificationGroupType {
-  /// A group containing notifications of type notificationTypeNewCall
+  /// A group containing notifications of the type notificationTypeNewCall
   const NotificationGroupTypeCalls();
 
   /// Parses a [NotificationGroupTypeCalls] from TDLib JSON.

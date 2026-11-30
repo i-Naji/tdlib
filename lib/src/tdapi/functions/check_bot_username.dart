@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Checks whether a username can be set for a new bot or assigned as a secondary username to an existing bot. Use checkChatUsername to check username for other chat types
+/// Checks whether a username can be set for a new bot or assigned as a secondary username to an existing bot. Use checkChatUsername to check a username for other chat types
 ///
 /// Returns [CheckChatUsernameResult].
 final class CheckBotUsername extends TdFunction<CheckChatUsernameResult> {
-  /// Checks whether a username can be set for a new bot or assigned as a secondary username to an existing bot. Use checkChatUsername to check username for other chat types
+  /// Checks whether a username can be set for a new bot or assigned as a secondary username to an existing bot. Use checkChatUsername to check a username for other chat types
   const CheckBotUsername({required this.username, required this.isSecondary});
 
   /// Username to be checked

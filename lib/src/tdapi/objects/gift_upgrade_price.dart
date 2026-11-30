@@ -3,15 +3,15 @@
 
 part of '../tdapi.dart';
 
-/// Describes a price required to pay to upgrade a gift
+/// Describes a price that must be paid to upgrade a gift
 final class GiftUpgradePrice extends TdObject {
-  /// Describes a price required to pay to upgrade a gift
+  /// Describes a price that must be paid to upgrade a gift
   const GiftUpgradePrice({required this.date, required this.starCount});
 
   /// Point in time (Unix timestamp) when the price will be in effect
   final int date;
 
-  /// The Telegram Star amount required to pay to upgrade the gift
+  /// The Telegram Star amount that must be paid to upgrade the gift
   final int starCount;
 
   /// Parses a [GiftUpgradePrice] from TDLib JSON.

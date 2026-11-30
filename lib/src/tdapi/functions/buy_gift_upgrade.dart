@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Pays for upgrade of a regular gift that is owned by another user or channel chat
+/// Pays for the upgrade of a regular gift that is owned by another user or channel chat
 ///
 /// Returns [Ok].
 final class BuyGiftUpgrade extends TdFunction<Ok> {
-  /// Pays for upgrade of a regular gift that is owned by another user or channel chat
+  /// Pays for the upgrade of a regular gift that is owned by another user or channel chat
   const BuyGiftUpgrade({
     required this.ownerId,
     required this.prepaidUpgradeHash,

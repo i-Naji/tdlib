@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Deletes background in a specific chat
+/// Deletes the background in a specific chat
 ///
 /// Returns [Ok].
 final class DeleteChatBackground extends TdFunction<Ok> {
-  /// Deletes background in a specific chat
+  /// Deletes the background in a specific chat
   const DeleteChatBackground({
     required this.chatId,
     required this.restorePrevious,
@@ -16,7 +16,7 @@ final class DeleteChatBackground extends TdFunction<Ok> {
   /// Chat identifier
   final int chatId;
 
-  /// Pass true to restore previously set background. Can be used only in private and secret chats with non-deleted users if userFullInfo.set_chat_background == true. Supposed to be used from messageChatSetBackground messages with the currently set background that was set for both sides by the other user
+  /// Pass true to restore the previously set background. Can be used only in private and secret chats with non-deleted users if userFullInfo.set_chat_background == true. Supposed to be used from messageChatSetBackground messages with the currently set background that was set for both sides by the other user
   final bool restorePrevious;
 
   @override

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Loads an asynchronous or a zoomed in statistical graph
+/// Loads an asynchronous or a zoomed-in statistical graph
 ///
 /// Returns [StatisticalGraph].
 final class GetStatisticalGraph extends TdFunction<StatisticalGraph> {
-  /// Loads an asynchronous or a zoomed in statistical graph
+  /// Loads an asynchronous or a zoomed-in statistical graph
   const GetStatisticalGraph({
     required this.chatId,
     required this.token,
@@ -20,7 +20,7 @@ final class GetStatisticalGraph extends TdFunction<StatisticalGraph> {
   /// The token for graph loading
   final String token;
 
-  /// X-value for zoomed in graph or 0 otherwise
+  /// X-value for a zoomed-in graph or 0 otherwise
   final int x;
 
   @override

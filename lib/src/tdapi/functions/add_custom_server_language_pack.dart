@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Adds a custom server language pack to the list of installed language packs in current localization target. Can be called before authorization
+/// Adds a custom server language pack to the list of installed language packs in the current localization target. Can be called before authorization
 ///
 /// Returns [Ok].
 final class AddCustomServerLanguagePack extends TdFunction<Ok> {
-  /// Adds a custom server language pack to the list of installed language packs in current localization target. Can be called before authorization
+  /// Adds a custom server language pack to the list of installed language packs in the current localization target. Can be called before authorization
   const AddCustomServerLanguagePack({required this.languagePackId});
 
   /// Identifier of a language pack to be added

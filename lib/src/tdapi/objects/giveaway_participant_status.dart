@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Contains information about status of a user in a giveaway
+/// Contains information about the status of a user in a giveaway
 ///
 /// One of: [GiveawayParticipantStatusEligible], [GiveawayParticipantStatusParticipating], [GiveawayParticipantStatusAlreadyWasMember], [GiveawayParticipantStatusAdministrator], [GiveawayParticipantStatusDisallowedCountry]; or [UndecodedGiveawayParticipantStatus] for a type newer than this API.
 sealed class GiveawayParticipantStatus extends TdObject {
@@ -99,10 +99,10 @@ final class GiveawayParticipantStatusParticipating
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The user can't participate in the giveaway, because they have already been member of the chat
+/// The user can't participate in the giveaway because they have already been a member of the chat
 final class GiveawayParticipantStatusAlreadyWasMember
     extends GiveawayParticipantStatus {
-  /// The user can't participate in the giveaway, because they have already been member of the chat
+  /// The user can't participate in the giveaway because they have already been a member of the chat
   const GiveawayParticipantStatusAlreadyWasMember({
     required this.joinedChatDate,
   });
@@ -138,10 +138,10 @@ final class GiveawayParticipantStatusAlreadyWasMember
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The user can't participate in the giveaway, because they are an administrator in one of the chats that created the giveaway
+/// The user can't participate in the giveaway because they are an administrator in one of the chats that created the giveaway
 final class GiveawayParticipantStatusAdministrator
     extends GiveawayParticipantStatus {
-  /// The user can't participate in the giveaway, because they are an administrator in one of the chats that created the giveaway
+  /// The user can't participate in the giveaway because they are an administrator in one of the chats that created the giveaway
   const GiveawayParticipantStatusAdministrator({required this.chatId});
 
   /// Identifier of the chat administered by the user
@@ -169,10 +169,10 @@ final class GiveawayParticipantStatusAdministrator
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The user can't participate in the giveaway, because their phone number is from a disallowed country
+/// The user can't participate in the giveaway because their phone number is from a disallowed country
 final class GiveawayParticipantStatusDisallowedCountry
     extends GiveawayParticipantStatus {
-  /// The user can't participate in the giveaway, because their phone number is from a disallowed country
+  /// The user can't participate in the giveaway because their phone number is from a disallowed country
   const GiveawayParticipantStatusDisallowedCountry({
     required this.userCountryCode,
   });

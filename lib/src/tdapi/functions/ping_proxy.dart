@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Computes time needed to receive a response from a Telegram server through a proxy. Can be called before authorization
+/// Computes the time needed to receive a response from a Telegram server through a proxy. Can be called before authorization
 ///
 /// Returns [Seconds].
 final class PingProxy extends TdFunction<Seconds> {
-  /// Computes time needed to receive a response from a Telegram server through a proxy. Can be called before authorization
+  /// Computes the time needed to receive a response from a Telegram server through a proxy. Can be called before authorization
   const PingProxy({this.proxy});
 
   /// The proxy to test; pass null to ping a Telegram server without a proxy

@@ -3,22 +3,22 @@
 
 part of '../tdapi.dart';
 
-/// Contains information about subscription plan that must be paid by the user to use a chat invite link
+/// Contains information about the subscription plan that must be paid for by the user to use a chat invite link
 final class ChatInviteLinkSubscriptionInfo extends TdObject {
-  /// Contains information about subscription plan that must be paid by the user to use a chat invite link
+  /// Contains information about the subscription plan that must be paid for by the user to use a chat invite link
   const ChatInviteLinkSubscriptionInfo({
     required this.pricing,
     required this.canReuse,
     required this.formId,
   });
 
-  /// Information about subscription plan that must be paid by the user to use the link
+  /// Information about the subscription plan that must be paid for by the user to use the link
   final StarSubscriptionPricing pricing;
 
   /// True, if the user has already paid for the subscription and can use joinChatByInviteLink to join the subscribed chat again
   final bool canReuse;
 
-  /// Identifier of the payment form to use for subscription payment; 0 if the subscription can't be paid
+  /// Identifier of the payment form to use for subscription payment; 0 if the subscription can't be paid for
   final int formId;
 
   /// Parses a [ChatInviteLinkSubscriptionInfo] from TDLib JSON.

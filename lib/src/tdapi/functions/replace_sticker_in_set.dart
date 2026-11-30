@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Replaces existing sticker in a set. The function is equivalent to removeStickerFromSet, then addStickerToSet, then setStickerPositionInSet
+/// Replaces an existing sticker in a set. The function is equivalent to removeStickerFromSet, then addStickerToSet, then setStickerPositionInSet
 ///
 /// Returns [Ok].
 final class ReplaceStickerInSet extends TdFunction<Ok> {
-  /// Replaces existing sticker in a set. The function is equivalent to removeStickerFromSet, then addStickerToSet, then setStickerPositionInSet
+  /// Replaces an existing sticker in a set. The function is equivalent to removeStickerFromSet, then addStickerToSet, then setStickerPositionInSet
   const ReplaceStickerInSet({
     required this.userId,
     required this.name,

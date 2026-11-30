@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes the location of a chat. Available only for some location-based supergroups, use supergroupFullInfo.can_set_location to check whether the method is allowed to use
+/// Changes the location of a chat. Use supergroupFullInfo.can_set_location to check whether the method can be used
 ///
 /// Returns [Ok].
 final class SetChatLocation extends TdFunction<Ok> {
-  /// Changes the location of a chat. Available only for some location-based supergroups, use supergroupFullInfo.can_set_location to check whether the method is allowed to use
+  /// Changes the location of a chat. Use supergroupFullInfo.can_set_location to check whether the method can be used
   const SetChatLocation({required this.chatId, required this.location});
 
   /// Chat identifier

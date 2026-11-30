@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Searches specified query by word prefixes in the provided strings. Returns 0-based positions of strings that matched. Can be called synchronously
+/// Searches for the specified query by word prefixes in the provided strings. Returns 0-based positions of strings that matched. Can be called synchronously
 ///
 /// Returns [FoundPositions].
 final class SearchStringsByPrefix extends TdFunction<FoundPositions> {
-  /// Searches specified query by word prefixes in the provided strings. Returns 0-based positions of strings that matched. Can be called synchronously
+  /// Searches for the specified query by word prefixes in the provided strings. Returns 0-based positions of strings that matched. Can be called synchronously
   const SearchStringsByPrefix({
     required this.strings,
     required this.query,

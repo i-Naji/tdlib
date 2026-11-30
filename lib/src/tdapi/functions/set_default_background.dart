@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Sets default background for chats; adds the background to the list of installed backgrounds
+/// Sets the default background for chats; adds the background to the list of installed backgrounds
 ///
 /// Returns [Background].
 final class SetDefaultBackground extends TdFunction<Background> {
-  /// Sets default background for chats; adds the background to the list of installed backgrounds
+  /// Sets the default background for chats; adds the background to the list of installed backgrounds
   const SetDefaultBackground({
     this.background,
     this.type,

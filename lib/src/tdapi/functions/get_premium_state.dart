@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns state of Telegram Premium subscription and promotion videos for Premium features
+/// Returns the state of the Telegram Premium subscription and promotion videos for Premium features
 ///
 /// Returns [PremiumState].
 final class GetPremiumState extends TdFunction<PremiumState> {
-  /// Returns state of Telegram Premium subscription and promotion videos for Premium features
+  /// Returns the state of the Telegram Premium subscription and promotion videos for Premium features
   const GetPremiumState();
 
   @override

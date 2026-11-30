@@ -12,10 +12,10 @@ final class TonWalletGaslessTransfersInfo extends TdObject {
     required this.relayerAddress,
   });
 
-  /// Number of left gasless transfers. The daily available number of gasless transfers is available as getOption("ton_wallet_gasless_transfer_daily_count_max")
+  /// Number of remaining gasless transfers. The daily available number of gasless transfers is available as getOption("ton_wallet_gasless_transfer_daily_count_max")
   final int leftCount;
 
-  /// Point in time (Unix timestamp) when the number of left transfers will be reset; 0 if never
+  /// Point in time (Unix timestamp) when the number of remaining transfers will be reset; 0 if never
   final int resetDate;
 
   /// Address of the relayer for gasless transfers; may be empty if unavailable

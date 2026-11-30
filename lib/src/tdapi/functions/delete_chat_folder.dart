@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Deletes existing chat folder
+/// Deletes an existing chat folder
 ///
 /// Returns [Ok].
 final class DeleteChatFolder extends TdFunction<Ok> {
-  /// Deletes existing chat folder
+  /// Deletes an existing chat folder
   const DeleteChatFolder({
     required this.chatFolderId,
     required this.leaveChatIds,

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns upgraded gifts of the current user, which can be used to craft other gifts
+/// Returns upgraded gifts of the current user that can be used to craft other gifts
 ///
 /// Returns [GiftsForCrafting].
 final class GetGiftsForCrafting extends TdFunction<GiftsForCrafting> {
-  /// Returns upgraded gifts of the current user, which can be used to craft other gifts
+  /// Returns upgraded gifts of the current user that can be used to craft other gifts
   const GetGiftsForCrafting({
     required this.regularGiftId,
     required this.offset,
@@ -17,7 +17,7 @@ final class GetGiftsForCrafting extends TdFunction<GiftsForCrafting> {
   /// Identifier of the regular gift that will be used for crafting
   final int regularGiftId;
 
-  /// Offset of the first entry to return as received from the previous request; use empty string to get the first chunk of results
+  /// Offset of the first entry to return as received from the previous request; use an empty string to get the first chunk of results
   final String offset;
 
   /// The maximum number of gifts to be returned; must be positive and can't be greater than 100. For optimal performance, the number of returned objects is chosen by TDLib and can be smaller than the specified limit

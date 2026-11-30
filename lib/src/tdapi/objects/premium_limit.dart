@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Contains information about a limit, increased for Premium users
+/// Contains information about a limit increased for Premium users
 final class PremiumLimit extends TdObject {
-  /// Contains information about a limit, increased for Premium users
+  /// Contains information about a limit increased for Premium users
   const PremiumLimit({
     required this.type,
     required this.defaultValue,

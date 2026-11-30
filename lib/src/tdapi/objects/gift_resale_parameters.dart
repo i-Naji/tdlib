@@ -9,24 +9,39 @@ final class GiftResaleParameters extends TdObject {
   const GiftResaleParameters({
     required this.starCount,
     required this.gramCentCount,
+    required this.gramAmount,
     required this.gramOnly,
+    required this.isFixedOnChain,
+    required this.canBeManaged,
   });
 
   /// Resale price of the gift in Telegram Stars
   final int starCount;
 
-  /// Resale price of the gift in 1/100 of TON Gram
+  /// Resale price of the gift in 1/100 of a TON Gram
   final int gramCentCount;
+
+  /// Exact resale price of the gift, in the smallest units of TON Grams; must be passed to getGiftOnChainPurchaseTransaction if upgradedGift.uses_on_chain_resale is true
+  final int gramAmount;
 
   /// True, if the gift can be bought only using Grams
   final bool gramOnly;
+
+  /// True, if the gift is sold on-chain using a fixed-price sale contract
+  final bool isFixedOnChain;
+
+  /// True, if the sale of the gift is managed by the current user. If upgradedGift.uses_on_chain_resale is true, then the sale can be canceled using getGiftOnChainDelistingTransaction, and the price can be changed using getGiftOnChainListingTransaction if is_fixed_on_chain is true. Otherwise, the price can be changed and the sale can be canceled using setGiftResalePrice
+  final bool canBeManaged;
 
   /// Parses a [GiftResaleParameters] from TDLib JSON.
   factory GiftResaleParameters.fromJson(Map<String, dynamic> json) =>
       GiftResaleParameters(
         starCount: _readInt(json['star_count']),
         gramCentCount: _readInt(json['gram_cent_count']),
+        gramAmount: _readInt(json['gram_amount']),
         gramOnly: _readBool(json['gram_only']),
+        isFixedOnChain: _readBool(json['is_fixed_on_chain']),
+        canBeManaged: _readBool(json['can_be_managed']),
       );
 
   @override
@@ -34,7 +49,10 @@ final class GiftResaleParameters extends TdObject {
     '@type': CONSTRUCTOR,
     'star_count': starCount,
     'gram_cent_count': gramCentCount,
+    'gram_amount': gramAmount.toString(),
     'gram_only': gramOnly,
+    'is_fixed_on_chain': isFixedOnChain,
+    'can_be_managed': canBeManaged,
   };
 
   /// Returns a copy with the given fields replaced. For a nullable
@@ -42,11 +60,17 @@ final class GiftResaleParameters extends TdObject {
   GiftResaleParameters copyWith({
     int? starCount,
     int? gramCentCount,
+    int? gramAmount,
     bool? gramOnly,
+    bool? isFixedOnChain,
+    bool? canBeManaged,
   }) => GiftResaleParameters(
     starCount: starCount ?? this.starCount,
     gramCentCount: gramCentCount ?? this.gramCentCount,
+    gramAmount: gramAmount ?? this.gramAmount,
     gramOnly: gramOnly ?? this.gramOnly,
+    isFixedOnChain: isFixedOnChain ?? this.isFixedOnChain,
+    canBeManaged: canBeManaged ?? this.canBeManaged,
   );
 
   /// TDLib type name.

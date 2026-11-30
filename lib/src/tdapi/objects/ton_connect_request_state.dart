@@ -44,9 +44,9 @@ final class UndecodedTonConnectRequestState extends TonConnectRequestState {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// The request must be accepted or rejected if it isn't expired yet
+/// The request must be accepted or rejected if it hasn't expired yet
 final class TonConnectRequestStatePending extends TonConnectRequestState {
-  /// The request must be accepted or rejected if it isn't expired yet
+  /// The request must be accepted or rejected if it hasn't expired yet
   const TonConnectRequestStatePending({required this.expirationDate});
 
   /// Point in time (Unix timestamp) when the request will expire or has expired

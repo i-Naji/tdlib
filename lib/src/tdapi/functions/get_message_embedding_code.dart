@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns an HTML code for embedding the message. Available only if messageProperties.can_get_embedding_code
+/// Returns HTML code for embedding the message. Available only if messageProperties.can_get_embedding_code
 ///
 /// Returns [Text].
 final class GetMessageEmbeddingCode extends TdFunction<Text> {
-  /// Returns an HTML code for embedding the message. Available only if messageProperties.can_get_embedding_code
+  /// Returns HTML code for embedding the message. Available only if messageProperties.can_get_embedding_code
   const GetMessageEmbeddingCode({
     required this.chatId,
     required this.messageId,
@@ -20,7 +20,7 @@ final class GetMessageEmbeddingCode extends TdFunction<Text> {
   /// Identifier of the message
   final int messageId;
 
-  /// Pass true to return an HTML code for embedding of the whole media album
+  /// Pass true to return HTML code for embedding the whole media album
   final bool forAlbum;
 
   @override

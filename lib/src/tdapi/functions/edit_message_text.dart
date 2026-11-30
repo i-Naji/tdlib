@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Edits the text of a message (or a text of a game message). Returns the edited message after the edit is completed on the server side
+/// Edits the text of a message (or the text of a game message). Returns the edited message after the edit is completed on the server side
 ///
 /// Returns [Message].
 final class EditMessageText extends TdFunction<Message> {
-  /// Edits the text of a message (or a text of a game message). Returns the edited message after the edit is completed on the server side
+  /// Edits the text of a message (or the text of a game message). Returns the edited message after the edit is completed on the server side
   const EditMessageText({
     required this.chatId,
     required this.messageId,
@@ -24,7 +24,7 @@ final class EditMessageText extends TdFunction<Message> {
   /// The new message reply markup; pass null if none; for bots only
   final ReplyMarkup? replyMarkup;
 
-  /// New text content of the message. Must be of type inputMessageText or inputMessageRichMessage
+  /// New text content of the message. Must be of the type inputMessageText or inputMessageRichMessage
   final InputMessageContent inputMessageContent;
 
   @override

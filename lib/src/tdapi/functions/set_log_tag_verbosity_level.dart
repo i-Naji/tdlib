@@ -13,7 +13,7 @@ final class SetLogTagVerbosityLevel extends TdFunction<Ok> {
     required this.newVerbosityLevel,
   });
 
-  /// Logging tag to change verbosity level
+  /// Logging tag for which to change the verbosity level
   final String tag;
 
   /// New verbosity level; 1-1024

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Removes a special handling for the opening of the specified URL
+/// Removes special handling for the opening of the specified URL
 ///
 /// Returns [Ok].
 final class RemoveWebBrowserSettingsException extends TdFunction<Ok> {
-  /// Removes a special handling for the opening of the specified URL
+  /// Removes special handling for the opening of the specified URL
   const RemoveWebBrowserSettingsException({required this.url});
 
   /// URL of the website

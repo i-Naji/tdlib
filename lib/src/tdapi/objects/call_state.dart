@@ -136,7 +136,7 @@ final class CallStateReady extends CallState {
   /// Encryption key fingerprint represented as 4 emoji
   final List<String> emojis;
 
-  /// True, if peer-to-peer connection is allowed by users privacy settings
+  /// True, if a peer-to-peer connection is allowed by users' privacy settings
   final bool allowP2p;
 
   /// True, if the other party supports upgrading of the call to a group call

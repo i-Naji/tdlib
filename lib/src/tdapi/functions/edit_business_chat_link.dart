@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Edits a business chat link of the current account. Requires Telegram Business subscription. Returns the edited link
+/// Edits a business chat link of the current account. Requires a Telegram Business subscription. Returns the edited link
 ///
 /// Returns [BusinessChatLink].
 final class EditBusinessChatLink extends TdFunction<BusinessChatLink> {
-  /// Edits a business chat link of the current account. Requires Telegram Business subscription. Returns the edited link
+  /// Edits a business chat link of the current account. Requires a Telegram Business subscription. Returns the edited link
   const EditBusinessChatLink({required this.link, required this.linkInfo});
 
   /// The link to edit

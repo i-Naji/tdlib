@@ -3,12 +3,12 @@
 
 part of '../tdapi.dart';
 
-/// Returns pending requests to add chats to a community. Administrators of the community with can_edit_chat_list right receive all requests; other users receive only requests sent by them
+/// Returns pending requests to add chats to a community. Administrators of the community with can_edit_chat_list administrator right receive all requests; other users receive only requests sent by them
 ///
 /// Returns [CommunityAddChatRequests].
 final class GetCommunityAddChatRequests
     extends TdFunction<CommunityAddChatRequests> {
-  /// Returns pending requests to add chats to a community. Administrators of the community with can_edit_chat_list right receive all requests; other users receive only requests sent by them
+  /// Returns pending requests to add chats to a community. Administrators of the community with can_edit_chat_list administrator right receive all requests; other users receive only requests sent by them
   const GetCommunityAddChatRequests({
     required this.communityId,
     required this.offset,
@@ -18,7 +18,7 @@ final class GetCommunityAddChatRequests
   /// Identifier of the community
   final int communityId;
 
-  /// Offset of the first entry to return as received from the previous request; use empty string to get the first chunk of results
+  /// Offset of the first entry to return as received from the previous request; use an empty string to get the first chunk of results
   final String offset;
 
   /// The maximum number of requests to return

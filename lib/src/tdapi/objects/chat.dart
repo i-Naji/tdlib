@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// A chat. (Can be a private chat, basic group, supergroup, or secret chat)
+/// A chat; can be a private chat, basic group, supergroup, or secret chat
 final class Chat extends TdObject {
-  /// A chat. (Can be a private chat, basic group, supergroup, or secret chat)
+  /// A chat; can be a private chat, basic group, supergroup, or secret chat
   const Chat({
     required this.id,
     required this.type,
@@ -50,6 +50,7 @@ final class Chat extends TdObject {
     this.pendingJoinRequests,
     required this.replyMarkupMessageId,
     this.draftMessage,
+    this.textCompositionParameters,
     required this.clientData,
     this.extra,
     this.clientId,
@@ -94,7 +95,7 @@ final class Chat extends TdObject {
   /// Chat lists to which the chat belongs. A chat can have a non-zero position in a chat list even if it doesn't belong to the chat list and have no position in a chat list even if it belongs to the chat list
   final List<ChatList> chatLists;
 
-  /// Identifier of a user or chat that is selected to send messages in the chat; may be null if the user can't change message sender
+  /// Identifier of a user or chat that is selected to send messages in the chat; may be null if the user can't change the message sender
   final MessageSender? messageSenderId;
 
   /// Block list to which the chat is added; may be null if none
@@ -109,7 +110,7 @@ final class Chat extends TdObject {
   /// True, if the chat is marked as unread
   final bool isMarkedAsUnread;
 
-  /// True, if the chat is a forum supergroup that must be shown in the "View as topics" mode, or Saved Messages chat that must be shown in the "View as chats"
+  /// True, if the chat is a forum supergroup that must be shown in the "View as topics" mode, or the Saved Messages chat that must be shown in the "View as chats" mode
   final bool viewAsTopics;
 
   /// True, if the chat has scheduled messages
@@ -151,13 +152,13 @@ final class Chat extends TdObject {
   /// Notification settings for the chat
   final ChatNotificationSettings notificationSettings;
 
-  /// Types of reaction, available in the chat
+  /// Types of reaction available in the chat
   final ChatAvailableReactions availableReactions;
 
-  /// Current message auto-delete or self-destruct timer setting for the chat, in seconds; 0 if disabled. Self-destruct timer in secret chats starts after the message or its content is viewed. Auto-delete timer in other chats starts from the send date
+  /// Current message auto-delete or self-destruct timer setting for the chat, in seconds; 0 if disabled. The self-destruct timer in secret chats starts after the message or its content is viewed. The auto-delete timer in other chats starts from the send date
   final int messageAutoDeleteTime;
 
-  /// Emoji status to be shown along with chat title; may be null
+  /// Emoji status to be shown along with the chat title; may be null
   final EmojiStatus? emojiStatus;
 
   /// Background set for the chat; may be null if none
@@ -166,25 +167,28 @@ final class Chat extends TdObject {
   /// Theme set for the chat; may be null if none
   final ChatTheme? theme;
 
-  /// Information about actions which must be possible to do through the chat action bar; may be null if none
+  /// Information about actions that must be possible to do through the chat action bar; may be null if none
   final ChatActionBar? actionBar;
 
-  /// Information about bar for managing a business bot in the chat; may be null if none
+  /// Information about the bar for managing a business bot in the chat; may be null if none
   final BusinessBotManageBar? businessBotManageBar;
 
-  /// Information about video chat of the chat
+  /// Information about the video chat of the chat
   final VideoChat videoChat;
 
   /// Information about pending join requests; may be null if none
   final ChatJoinRequestsInfo? pendingJoinRequests;
 
-  /// Identifier of the message from which reply markup needs to be used; 0 if there is no reply markup in the chat
+  /// Identifier of the message from which the reply markup needs to be used; 0 if there is no reply markup in the chat
   final int replyMarkupMessageId;
 
   /// A draft of a message in the chat; may be null if none
   final DraftMessage? draftMessage;
 
-  /// Application-specific data associated with the chat. (For example, the chat scroll position or local chat notification settings can be stored here.) Persistent if the message database is used
+  /// Default parameters for text composition with AI in the chat; may be null if none
+  final TextCompositionParameters? textCompositionParameters;
+
+  /// Application-specific data associated with the chat, for example, the chat scroll position or local chat notification settings. Persistent if the message database is used
   final String clientData;
 
   /// "@extra" of the request this object answers.
@@ -266,6 +270,10 @@ final class Chat extends TdObject {
     ),
     replyMarkupMessageId: _readInt(json['reply_markup_message_id']),
     draftMessage: _readOptional(json['draft_message'], DraftMessage.fromJson),
+    textCompositionParameters: _readOptional(
+      json['text_composition_parameters'],
+      TextCompositionParameters.fromJson,
+    ),
     clientData: _readString(json['client_data']),
     extra: json['@extra'],
     clientId: _readClientId(json['@client_id']),
@@ -318,6 +326,7 @@ final class Chat extends TdObject {
     'pending_join_requests': pendingJoinRequests?.toJson(),
     'reply_markup_message_id': replyMarkupMessageId,
     'draft_message': draftMessage?.toJson(),
+    'text_composition_parameters': textCompositionParameters?.toJson(),
     'client_data': clientData,
   };
 
@@ -367,6 +376,7 @@ final class Chat extends TdObject {
     ChatJoinRequestsInfo? Function()? pendingJoinRequests,
     int? replyMarkupMessageId,
     DraftMessage? Function()? draftMessage,
+    TextCompositionParameters? Function()? textCompositionParameters,
     String? clientData,
     dynamic extra,
     int? clientId,
@@ -429,6 +439,9 @@ final class Chat extends TdObject {
         : this.pendingJoinRequests,
     replyMarkupMessageId: replyMarkupMessageId ?? this.replyMarkupMessageId,
     draftMessage: draftMessage != null ? draftMessage() : this.draftMessage,
+    textCompositionParameters: textCompositionParameters != null
+        ? textCompositionParameters()
+        : this.textCompositionParameters,
     clientData: clientData ?? this.clientData,
     extra: extra ?? this.extra,
     clientId: clientId ?? this.clientId,

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes order of gifts in a collection. If the collection is owned by a channel chat, then requires can_post_messages administrator right in the channel chat. Returns the changed collection
+/// Changes the order of gifts in a collection. If the collection is owned by a channel chat, then requires can_post_messages administrator right in the channel chat. Returns the changed collection
 ///
 /// Returns [GiftCollection].
 final class ReorderGiftCollectionGifts extends TdFunction<GiftCollection> {
-  /// Changes order of gifts in a collection. If the collection is owned by a channel chat, then requires can_post_messages administrator right in the channel chat. Returns the changed collection
+  /// Changes the order of gifts in a collection. If the collection is owned by a channel chat, then requires can_post_messages administrator right in the channel chat. Returns the changed collection
   const ReorderGiftCollectionGifts({
     required this.ownerId,
     required this.collectionId,
@@ -20,7 +20,7 @@ final class ReorderGiftCollectionGifts extends TdFunction<GiftCollection> {
   /// Identifier of the gift collection
   final int collectionId;
 
-  /// Identifier of the gifts to move to the beginning of the collection. All other gifts are placed in the current order after the specified gifts
+  /// Identifiers of the gifts to move to the beginning of the collection. All other gifts are placed in the current order after the specified gifts
   final List<String> receivedGiftIds;
 
   @override

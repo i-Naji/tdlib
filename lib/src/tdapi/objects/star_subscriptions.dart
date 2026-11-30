@@ -21,7 +21,7 @@ final class StarSubscriptions extends TdObject {
   /// List of subscriptions for Telegram Stars
   final List<StarSubscription> subscriptions;
 
-  /// The number of Telegram Stars required to buy to extend subscriptions expiring soon
+  /// The number of Telegram Stars that must be bought to extend subscriptions expiring soon
   final int requiredStarCount;
 
   /// The offset for the next request. If empty, then there are no more results

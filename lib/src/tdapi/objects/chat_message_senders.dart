@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Represents a list of message senders, which can be used to send messages in a chat
+/// Represents a list of message senders that can be used to send messages in a chat
 final class ChatMessageSenders extends TdObject {
-  /// Represents a list of message senders, which can be used to send messages in a chat
+  /// Represents a list of message senders that can be used to send messages in a chat
   const ChatMessageSenders({required this.senders, this.extra, this.clientId});
 
   /// List of available message senders

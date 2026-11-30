@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns information about actual author of a message sent on behalf of a channel. The method can be called if messageProperties.can_get_author == true
+/// Returns information about the actual author of a message sent on behalf of a channel. The method can be called if messageProperties.can_get_author == true
 ///
 /// Returns [User].
 final class GetMessageAuthor extends TdFunction<User> {
-  /// Returns information about actual author of a message sent on behalf of a channel. The method can be called if messageProperties.can_get_author == true
+  /// Returns information about the actual author of a message sent on behalf of a channel. The method can be called if messageProperties.can_get_author == true
   const GetMessageAuthor({required this.chatId, required this.messageId});
 
   /// Chat identifier

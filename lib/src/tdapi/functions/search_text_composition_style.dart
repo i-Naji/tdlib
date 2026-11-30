@@ -3,12 +3,12 @@
 
 part of '../tdapi.dart';
 
-/// Searches a custom text composition style by its name
+/// Searches for a custom text composition style by its name
 ///
 /// Returns [TextCompositionStyle].
 final class SearchTextCompositionStyle
     extends TdFunction<TextCompositionStyle> {
-  /// Searches a custom text composition style by its name
+  /// Searches for a custom text composition style by its name
   const SearchTextCompositionStyle({required this.name});
 
   /// Name of the style

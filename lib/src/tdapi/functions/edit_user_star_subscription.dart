@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Cancels or re-enables Telegram Star subscription for a user; for bots only
+/// Cancels or re-enables a Telegram Star subscription for a user; for bots only
 ///
 /// Returns [Ok].
 final class EditUserStarSubscription extends TdFunction<Ok> {
-  /// Cancels or re-enables Telegram Star subscription for a user; for bots only
+  /// Cancels or re-enables a Telegram Star subscription for a user; for bots only
   const EditUserStarSubscription({
     required this.userId,
     required this.telegramPaymentChargeId,

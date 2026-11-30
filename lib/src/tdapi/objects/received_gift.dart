@@ -28,7 +28,7 @@ final class ReceivedGift extends TdObject {
     required this.dropOriginalDetailsStarCount,
     required this.nextTransferDate,
     required this.nextResaleDate,
-    required this.exportDate,
+    required this.mintDate,
     required this.prepaidUpgradeHash,
     required this.craftDate,
     this.extra,
@@ -77,19 +77,19 @@ final class ReceivedGift extends TdObject {
   /// Identifiers of collections to which the gift is added; only for the receiver of the gift
   final List<int> collectionIds;
 
-  /// Number of Telegram Stars that can be claimed by the receiver instead of the regular gift; 0 if the gift can't be sold by the current user
+  /// Number of Telegram Stars that can be claimed by the receiver instead of the regular gift within getOption("gift_sell_period") seconds from its sending; 0 if the gift can't be sold by the receiver
   final int sellStarCount;
 
   /// Number of Telegram Stars that were paid by the sender for the ability to upgrade the gift
   final int prepaidUpgradeStarCount;
 
-  /// True, if the upgrade was bought after the gift was sent. In this case, prepaid upgrade cost must not be added to the gift cost
+  /// True, if the upgrade was bought after the gift was sent. In this case, the prepaid upgrade cost must not be added to the gift cost
   final bool isUpgradeSeparate;
 
   /// Number of Telegram Stars that must be paid to transfer the upgraded gift; only for the receiver of the gift
   final int transferStarCount;
 
-  /// Number of Telegram Stars that must be paid to drop original details of the upgraded gift; 0 if not available; only for the receiver of the gift
+  /// Number of Telegram Stars that must be paid to drop the original details of the upgraded gift; 0 if not available; only for the receiver of the gift
   final int dropOriginalDetailsStarCount;
 
   /// Point in time (Unix timestamp) when the gift can be transferred to another owner; can be in the past; 0 if the gift can be transferred immediately or transfer isn't possible; only for the receiver of the gift
@@ -98,8 +98,8 @@ final class ReceivedGift extends TdObject {
   /// Point in time (Unix timestamp) when the gift can be resold to another user; can be in the past; 0 if the gift can't be resold; only for the receiver of the gift
   final int nextResaleDate;
 
-  /// Point in time (Unix timestamp) when the upgraded gift can be transferred to the TON blockchain as an NFT; can be in the past; 0 if NFT export isn't possible; only for the receiver of the gift
-  final int exportDate;
+  /// Point in time (Unix timestamp) when the upgraded gift can be minted as an NFT; can be in the past; 0 if the gift can't be minted; only for the receiver of the gift
+  final int mintDate;
 
   /// If non-empty, then the user can pay for an upgrade of the gift using buyGiftUpgrade
   final String prepaidUpgradeHash;
@@ -140,7 +140,7 @@ final class ReceivedGift extends TdObject {
     ),
     nextTransferDate: _readInt(json['next_transfer_date']),
     nextResaleDate: _readInt(json['next_resale_date']),
-    exportDate: _readInt(json['export_date']),
+    mintDate: _readInt(json['mint_date']),
     prepaidUpgradeHash: _readString(json['prepaid_upgrade_hash']),
     craftDate: _readInt(json['craft_date']),
     extra: json['@extra'],
@@ -171,7 +171,7 @@ final class ReceivedGift extends TdObject {
     'drop_original_details_star_count': dropOriginalDetailsStarCount,
     'next_transfer_date': nextTransferDate,
     'next_resale_date': nextResaleDate,
-    'export_date': exportDate,
+    'mint_date': mintDate,
     'prepaid_upgrade_hash': prepaidUpgradeHash,
     'craft_date': craftDate,
   };
@@ -200,7 +200,7 @@ final class ReceivedGift extends TdObject {
     int? dropOriginalDetailsStarCount,
     int? nextTransferDate,
     int? nextResaleDate,
-    int? exportDate,
+    int? mintDate,
     String? prepaidUpgradeHash,
     int? craftDate,
     dynamic extra,
@@ -229,7 +229,7 @@ final class ReceivedGift extends TdObject {
         dropOriginalDetailsStarCount ?? this.dropOriginalDetailsStarCount,
     nextTransferDate: nextTransferDate ?? this.nextTransferDate,
     nextResaleDate: nextResaleDate ?? this.nextResaleDate,
-    exportDate: exportDate ?? this.exportDate,
+    mintDate: mintDate ?? this.mintDate,
     prepaidUpgradeHash: prepaidUpgradeHash ?? this.prepaidUpgradeHash,
     craftDate: craftDate ?? this.craftDate,
     extra: extra ?? this.extra,

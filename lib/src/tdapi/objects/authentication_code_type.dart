@@ -74,9 +74,9 @@ final class AuthenticationCodeTypeTelegramMessage
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A digit-only authentication code is delivered via an SMS message to the specified phone number; non-official applications may not receive this type of code
+/// A digit-only authentication code is delivered via an SMS message to the specified phone number; unofficial applications may not receive this type of code
 final class AuthenticationCodeTypeSms extends AuthenticationCodeType {
-  /// A digit-only authentication code is delivered via an SMS message to the specified phone number; non-official applications may not receive this type of code
+  /// A digit-only authentication code is delivered via an SMS message to the specified phone number; unofficial applications may not receive this type of code
   const AuthenticationCodeTypeSms({required this.length});
 
   /// Length of the code
@@ -102,9 +102,9 @@ final class AuthenticationCodeTypeSms extends AuthenticationCodeType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// An authentication code is a word delivered via an SMS message to the specified phone number; non-official applications may not receive this type of code
+/// An authentication code is a word delivered via an SMS message to the specified phone number; unofficial applications may not receive this type of code
 final class AuthenticationCodeTypeSmsWord extends AuthenticationCodeType {
-  /// An authentication code is a word delivered via an SMS message to the specified phone number; non-official applications may not receive this type of code
+  /// An authentication code is a word delivered via an SMS message to the specified phone number; unofficial applications may not receive this type of code
   const AuthenticationCodeTypeSmsWord({required this.firstLetter});
 
   /// The first letters of the word if known
@@ -137,9 +137,9 @@ final class AuthenticationCodeTypeSmsWord extends AuthenticationCodeType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// An authentication code is a phrase from multiple words delivered via an SMS message to the specified phone number; non-official applications may not receive this type of code
+/// An authentication code is a phrase of multiple words delivered via an SMS message to the specified phone number; unofficial applications may not receive this type of code
 final class AuthenticationCodeTypeSmsPhrase extends AuthenticationCodeType {
-  /// An authentication code is a phrase from multiple words delivered via an SMS message to the specified phone number; non-official applications may not receive this type of code
+  /// An authentication code is a phrase of multiple words delivered via an SMS message to the specified phone number; unofficial applications may not receive this type of code
   const AuthenticationCodeTypeSmsPhrase({required this.firstWord});
 
   /// The first word of the phrase if known
@@ -378,10 +378,10 @@ final class AuthenticationCodeTypeFirebaseIos extends AuthenticationCodeType {
     required this.length,
   });
 
-  /// Receipt of successful application token validation to compare with receipt from push notification
+  /// Receipt of successful application token validation to compare with the receipt from a push notification
   final String receipt;
 
-  /// Time after the next authentication method is expected to be used if verification push notification isn't received, in seconds
+  /// Time after which the next authentication method is expected to be used if the verification push notification isn't received, in seconds
   final int pushTimeout;
 
   /// Length of the code

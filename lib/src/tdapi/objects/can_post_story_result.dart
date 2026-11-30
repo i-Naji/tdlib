@@ -137,9 +137,9 @@ final class CanPostStoryResultPremiumNeeded extends CanPostStoryResult {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The chat must be boosted first by Telegram Premium subscribers to post more stories. Call getChatBoostStatus to get current boost status of the chat
+/// The chat must be boosted first by Telegram Premium subscribers to post more stories. Call getChatBoostStatus to get the current boost status of the chat
 final class CanPostStoryResultBoostNeeded extends CanPostStoryResult {
-  /// The chat must be boosted first by Telegram Premium subscribers to post more stories. Call getChatBoostStatus to get current boost status of the chat
+  /// The chat must be boosted first by Telegram Premium subscribers to post more stories. Call getChatBoostStatus to get the current boost status of the chat
   const CanPostStoryResultBoostNeeded({this.extra, this.clientId});
 
   /// "@extra" of the request this object answers.
@@ -176,10 +176,10 @@ final class CanPostStoryResultBoostNeeded extends CanPostStoryResult {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The limit for the number of active stories exceeded. The user can buy Telegram Premium, delete an active story, or wait for the oldest story to expire
+/// The limit for the number of active stories was exceeded. The user can buy Telegram Premium, delete an active story, or wait for the oldest story to expire
 final class CanPostStoryResultActiveStoryLimitExceeded
     extends CanPostStoryResult {
-  /// The limit for the number of active stories exceeded. The user can buy Telegram Premium, delete an active story, or wait for the oldest story to expire
+  /// The limit for the number of active stories was exceeded. The user can buy Telegram Premium, delete an active story, or wait for the oldest story to expire
   const CanPostStoryResultActiveStoryLimitExceeded({this.extra, this.clientId});
 
   /// "@extra" of the request this object answers.
@@ -220,9 +220,9 @@ final class CanPostStoryResultActiveStoryLimitExceeded
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The weekly limit for the number of posted stories exceeded. The user needs to buy Telegram Premium or wait specified time
+/// The weekly limit for the number of posted stories was exceeded. The user needs to buy Telegram Premium or wait for the specified time
 final class CanPostStoryResultWeeklyLimitExceeded extends CanPostStoryResult {
-  /// The weekly limit for the number of posted stories exceeded. The user needs to buy Telegram Premium or wait specified time
+  /// The weekly limit for the number of posted stories was exceeded. The user needs to buy Telegram Premium or wait for the specified time
   const CanPostStoryResultWeeklyLimitExceeded({
     required this.retryAfter,
     this.extra,
@@ -275,9 +275,9 @@ final class CanPostStoryResultWeeklyLimitExceeded extends CanPostStoryResult {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The monthly limit for the number of posted stories exceeded. The user needs to buy Telegram Premium or wait specified time
+/// The monthly limit for the number of posted stories was exceeded. The user needs to buy Telegram Premium or wait for the specified time
 final class CanPostStoryResultMonthlyLimitExceeded extends CanPostStoryResult {
-  /// The monthly limit for the number of posted stories exceeded. The user needs to buy Telegram Premium or wait specified time
+  /// The monthly limit for the number of posted stories was exceeded. The user needs to buy Telegram Premium or wait for the specified time
   const CanPostStoryResultMonthlyLimitExceeded({
     required this.retryAfter,
     this.extra,

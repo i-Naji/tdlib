@@ -13,7 +13,7 @@ final class SetBusinessAccountGiftSettings extends TdFunction<Ok> {
     required this.settings,
   });
 
-  /// Unique identifier of business connection
+  /// Unique identifier of the business connection
   final String businessConnectionId;
 
   /// The new settings

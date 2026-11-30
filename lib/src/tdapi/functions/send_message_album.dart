@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Sends 2-10 messages grouped together into an album. Currently, only audio, document, photo and video messages can be grouped into an album. Documents and audio files can be only grouped in an album with messages of the same type. Returns sent messages
+/// Sends 2-10 messages grouped together into an album. Currently, only audio, document, photo, and video messages can be grouped into an album. Documents and audio files can only be grouped in an album with messages of the same type. Returns the sent messages
 ///
 /// Returns [Messages].
 final class SendMessageAlbum extends TdFunction<Messages> {
-  /// Sends 2-10 messages grouped together into an album. Currently, only audio, document, photo and video messages can be grouped into an album. Documents and audio files can be only grouped in an album with messages of the same type. Returns sent messages
+  /// Sends 2-10 messages grouped together into an album. Currently, only audio, document, photo, and video messages can be grouped into an album. Documents and audio files can only be grouped in an album with messages of the same type. Returns the sent messages
   const SendMessageAlbum({
     required this.chatId,
     this.topicId,
@@ -22,7 +22,7 @@ final class SendMessageAlbum extends TdFunction<Messages> {
   /// Topic in which the messages will be sent; pass null if none
   final MessageTopic? topicId;
 
-  /// Information about the message or story to be replied; pass null if none
+  /// Information about the message or story to be replied to; pass null if none
   final InputMessageReplyTo? replyTo;
 
   /// Options to be used to send the messages; pass null to use default options

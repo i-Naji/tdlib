@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Contains information about the message or the story to be replied
+/// Contains information about the message or the story to be replied to
 ///
 /// One of: [InputMessageReplyToMessage], [InputMessageReplyToExternalMessage], [InputMessageReplyToStory], [InputMessageReplyToEphemeralMessage]; or [UndecodedInputMessageReplyTo] for a type newer than this API.
 sealed class InputMessageReplyTo extends TdObject {
@@ -44,9 +44,9 @@ final class UndecodedInputMessageReplyTo extends InputMessageReplyTo {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// Describes a message to be replied in the same chat and forum topic
+/// Describes a message to be replied to in the same chat and forum topic
 final class InputMessageReplyToMessage extends InputMessageReplyTo {
-  /// Describes a message to be replied in the same chat and forum topic
+  /// Describes a message to be replied to in the same chat and forum topic
   const InputMessageReplyToMessage({
     required this.messageId,
     this.quote,
@@ -54,16 +54,16 @@ final class InputMessageReplyToMessage extends InputMessageReplyTo {
     required this.pollOptionId,
   });
 
-  /// The identifier of the message to be replied in the same chat and forum topic. A message can be replied in the same chat and forum topic only if messageProperties.can_be_replied
+  /// The identifier of the message to be replied to in the same chat and forum topic. A message can be replied to in the same chat and forum topic only if messageProperties.can_be_replied
   final int messageId;
 
-  /// Quote from the message to be replied; pass null if none. Must always be null for replies in secret chats
+  /// Quote from the message to be replied to; pass null if none. Must always be null for replies in secret chats
   final InputTextQuote? quote;
 
-  /// Identifier of the checklist task in the message to be replied; pass 0 to reply to the whole message
+  /// Identifier of the checklist task in the message to be replied to; pass 0 to reply to the whole message
   final int checklistTaskId;
 
-  /// Identifier of the poll option in the message to be replied; pass an empty string if none
+  /// Identifier of the poll option in the message to be replied to; pass an empty string if none
   final String pollOptionId;
 
   /// Parses a [InputMessageReplyToMessage] from TDLib JSON.
@@ -106,9 +106,9 @@ final class InputMessageReplyToMessage extends InputMessageReplyTo {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Describes a message to be replied that is from a different chat or a forum topic; not supported in secret chats
+/// Describes a message to be replied to that is from a different chat or a forum topic; not supported in secret chats
 final class InputMessageReplyToExternalMessage extends InputMessageReplyTo {
-  /// Describes a message to be replied that is from a different chat or a forum topic; not supported in secret chats
+  /// Describes a message to be replied to that is from a different chat or a forum topic; not supported in secret chats
   const InputMessageReplyToExternalMessage({
     required this.chatId,
     required this.messageId,
@@ -117,19 +117,19 @@ final class InputMessageReplyToExternalMessage extends InputMessageReplyTo {
     required this.pollOptionId,
   });
 
-  /// The identifier of the chat to which the message to be replied belongs
+  /// The identifier of the chat to which the message to be replied to belongs
   final int chatId;
 
-  /// The identifier of the message to be replied in the specified chat. A message can be replied in another chat or forum topic only if messageProperties.can_be_replied_in_another_chat
+  /// The identifier of the message to be replied to in the specified chat. A message can be replied to in another chat or forum topic only if messageProperties.can_be_replied_in_another_chat
   final int messageId;
 
-  /// Quote from the message to be replied; pass null if none
+  /// Quote from the message to be replied to; pass null if none
   final InputTextQuote? quote;
 
-  /// Identifier of the checklist task in the message to be replied; pass 0 to reply to the whole message
+  /// Identifier of the checklist task in the message to be replied to; pass 0 to reply to the whole message
   final int checklistTaskId;
 
-  /// Identifier of the poll option in the message to be replied; pass an empty string if none
+  /// Identifier of the poll option in the message to be replied to; pass an empty string if none
   final String pollOptionId;
 
   /// Parses a [InputMessageReplyToExternalMessage] from TDLib JSON.
@@ -177,15 +177,15 @@ final class InputMessageReplyToExternalMessage extends InputMessageReplyTo {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Describes a story to be replied
+/// Describes a story to be replied to
 final class InputMessageReplyToStory extends InputMessageReplyTo {
-  /// Describes a story to be replied
+  /// Describes a story to be replied to
   const InputMessageReplyToStory({
     required this.storyPosterChatId,
     required this.storyId,
   });
 
-  /// The identifier of the poster of the story. Currently, stories can be replied only in the chat that posted the story; channel stories can't be replied
+  /// The identifier of the poster of the story. Currently, stories can be replied to only in the chat that posted the story; channel stories can't be replied to
   final int storyPosterChatId;
 
   /// The identifier of the story
@@ -221,12 +221,12 @@ final class InputMessageReplyToStory extends InputMessageReplyTo {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Describes an ephemeral message to be replied; for bots only
+/// Describes an ephemeral message to be replied to; for bots only
 final class InputMessageReplyToEphemeralMessage extends InputMessageReplyTo {
-  /// Describes an ephemeral message to be replied; for bots only
+  /// Describes an ephemeral message to be replied to; for bots only
   const InputMessageReplyToEphemeralMessage({required this.ephemeralMessageId});
 
-  /// The identifier of the ephemeral message to be replied
+  /// The identifier of the ephemeral message to be replied to
   final int ephemeralMessageId;
 
   /// Parses a [InputMessageReplyToEphemeralMessage] from TDLib JSON.

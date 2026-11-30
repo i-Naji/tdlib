@@ -44,9 +44,9 @@ final class UndecodedRevenueWithdrawalState extends RevenueWithdrawalState {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// Withdrawal is pending
+/// The withdrawal is pending
 final class RevenueWithdrawalStatePending extends RevenueWithdrawalState {
-  /// Withdrawal is pending
+  /// The withdrawal is pending
   const RevenueWithdrawalStatePending();
 
   /// Parses a [RevenueWithdrawalStatePending] from TDLib JSON.
@@ -69,9 +69,9 @@ final class RevenueWithdrawalStatePending extends RevenueWithdrawalState {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Withdrawal succeeded
+/// The withdrawal succeeded
 final class RevenueWithdrawalStateSucceeded extends RevenueWithdrawalState {
-  /// Withdrawal succeeded
+  /// The withdrawal succeeded
   const RevenueWithdrawalStateSucceeded({
     required this.date,
     required this.url,
@@ -113,9 +113,9 @@ final class RevenueWithdrawalStateSucceeded extends RevenueWithdrawalState {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Withdrawal failed
+/// The withdrawal failed
 final class RevenueWithdrawalStateFailed extends RevenueWithdrawalState {
-  /// Withdrawal failed
+  /// The withdrawal failed
   const RevenueWithdrawalStateFailed();
 
   /// Parses a [RevenueWithdrawalStateFailed] from TDLib JSON.

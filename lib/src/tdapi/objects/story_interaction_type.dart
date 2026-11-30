@@ -90,7 +90,7 @@ final class StoryInteractionTypeForward extends StoryInteractionType {
   /// A forward of the story as a message
   const StoryInteractionTypeForward({required this.message});
 
-  /// The message with story forward
+  /// The message with the story forward
   final Message message;
 
   /// Parses a [StoryInteractionTypeForward] from TDLib JSON.

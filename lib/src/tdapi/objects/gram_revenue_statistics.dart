@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// A detailed statistics about TON Grams earned by the current user
+/// Detailed statistics about TON Grams earned by the current user
 final class GramRevenueStatistics extends TdObject {
-  /// A detailed statistics about TON Grams earned by the current user
+  /// Detailed statistics about TON Grams earned by the current user
   const GramRevenueStatistics({
     required this.revenueByDayGraph,
     required this.status,
@@ -14,13 +14,13 @@ final class GramRevenueStatistics extends TdObject {
     this.clientId,
   });
 
-  /// A graph containing amount of revenue in a given day
+  /// A graph containing the amount of revenue on a given day
   final StatisticalGraph revenueByDayGraph;
 
   /// Amount of earned revenue
   final GramRevenueStatus status;
 
-  /// Current exchange rate of nanogram to USD cents
+  /// Current exchange rate of a nanogram to USD cents
   final double usdRate;
 
   /// "@extra" of the request this object answers.

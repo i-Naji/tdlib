@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Contains number of being downloaded and recently downloaded files found
+/// Contains the number of files being downloaded and recently downloaded files found
 final class DownloadedFileCounts extends TdObject {
-  /// Contains number of being downloaded and recently downloaded files found
+  /// Contains the number of files being downloaded and recently downloaded files found
   const DownloadedFileCounts({
     required this.activeCount,
     required this.pausedCount,

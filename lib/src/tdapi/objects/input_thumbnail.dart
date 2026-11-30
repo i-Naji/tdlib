@@ -15,10 +15,10 @@ final class InputThumbnail extends TdObject {
   /// Thumbnail file to send. Sending thumbnails by inputFileId or inputFileRemote is currently not supported
   final InputFile thumbnail;
 
-  /// Thumbnail width, usually shouldn't exceed 320. Use 0 if unknown
+  /// Thumbnail width; usually shouldn't exceed 320. Use 0 if unknown
   final int width;
 
-  /// Thumbnail height, usually shouldn't exceed 320. Use 0 if unknown
+  /// Thumbnail height; usually shouldn't exceed 320. Use 0 if unknown
   final int height;
 
   /// Parses a [InputThumbnail] from TDLib JSON.

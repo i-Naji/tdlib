@@ -13,7 +13,7 @@ final class WalletBotBalance extends TdObject {
     this.clientId,
   });
 
-  /// True, if the user has positive TON Gram balance
+  /// True, if the user has a positive TON Gram balance
   final bool hasBalance;
 
   /// The URL to open to launch the bot; may be empty if none

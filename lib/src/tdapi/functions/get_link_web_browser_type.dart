@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns a type of the web browser which must be used to open the link
+/// Returns the type of the web browser that must be used to open the link
 ///
 /// Returns [WebBrowserType].
 final class GetLinkWebBrowserType extends TdFunction<WebBrowserType> {
-  /// Returns a type of the web browser which must be used to open the link
+  /// Returns the type of the web browser that must be used to open the link
   const GetLinkWebBrowserType({required this.link});
 
   /// The HTTP link

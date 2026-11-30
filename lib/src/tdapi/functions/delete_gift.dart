@@ -3,17 +3,17 @@
 
 part of '../tdapi.dart';
 
-/// Deletes a gift without receiving Telegram Stars for it. Use receivedGift.can_be_deleted or messageGift.can_be_deleted to check whether the gift can be deleted
+/// Deletes a gift without receiving Telegram Stars for it. Use receivedGift.can_be_deleted or messageGift.can_be_deleted to check whether the gift can be deleted. The gift may be deleted even if it can still be sold using sellGift
 ///
 /// Returns [Ok].
 final class DeleteGift extends TdFunction<Ok> {
-  /// Deletes a gift without receiving Telegram Stars for it. Use receivedGift.can_be_deleted or messageGift.can_be_deleted to check whether the gift can be deleted
+  /// Deletes a gift without receiving Telegram Stars for it. Use receivedGift.can_be_deleted or messageGift.can_be_deleted to check whether the gift can be deleted. The gift may be deleted even if it can still be sold using sellGift
   const DeleteGift({
     required this.businessConnectionId,
     required this.receivedGiftId,
   });
 
-  /// Unique identifier of business connection on behalf of which to send the request; for bots only
+  /// Unique identifier of the business connection on behalf of which to send the request; for bots only
   final String businessConnectionId;
 
   /// Identifier of the gift

@@ -77,7 +77,7 @@ final class PaymentFormTypeRegular extends PaymentFormType {
   /// True, if the user can choose to save credentials
   final bool canSaveCredentials;
 
-  /// True, if the user will be able to save credentials, if sets up a 2-step verification password
+  /// True, if the user will be able to save credentials if they set up a 2-step verification password
   final bool needPassword;
 
   /// Parses a [PaymentFormTypeRegular] from TDLib JSON.
@@ -184,12 +184,12 @@ final class PaymentFormTypeStars extends PaymentFormType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The payment form is for a payment in Telegram Stars for subscription
+/// The payment form is for a payment in Telegram Stars for a subscription
 final class PaymentFormTypeStarSubscription extends PaymentFormType {
-  /// The payment form is for a payment in Telegram Stars for subscription
+  /// The payment form is for a payment in Telegram Stars for a subscription
   const PaymentFormTypeStarSubscription({required this.pricing});
 
-  /// Information about subscription plan
+  /// Information about the subscription plan
   final StarSubscriptionPricing pricing;
 
   /// Parses a [PaymentFormTypeStarSubscription] from TDLib JSON.

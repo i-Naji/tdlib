@@ -17,7 +17,7 @@ final class SearchPublicMessagesByTag extends TdFunction<FoundMessages> {
   /// Hashtag or cashtag to search for
   final String tag;
 
-  /// Offset of the first entry to return as received from the previous request; use empty string to get the first chunk of results
+  /// Offset of the first entry to return as received from the previous request; use an empty string to get the first chunk of results
   final String offset;
 
   /// The maximum number of messages to be returned; up to 100. For optimal performance, the number of returned messages is chosen by TDLib and can be smaller than the specified limit

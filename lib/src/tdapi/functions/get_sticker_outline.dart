@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns outline of a sticker. This is an offline method. Returns a 404 error if the outline isn't known
+/// Returns the outline of a sticker. This is an offline method. Returns a 404 error if the outline isn't known
 ///
 /// Returns [Outline].
 final class GetStickerOutline extends TdFunction<Outline> {
-  /// Returns outline of a sticker. This is an offline method. Returns a 404 error if the outline isn't known
+  /// Returns the outline of a sticker. This is an offline method. Returns a 404 error if the outline isn't known
   const GetStickerOutline({
     required this.stickerFileId,
     required this.forAnimatedEmoji,
@@ -20,7 +20,7 @@ final class GetStickerOutline extends TdFunction<Outline> {
   /// Pass true to get the outline scaled for animated emoji
   final bool forAnimatedEmoji;
 
-  /// Pass true to get the outline scaled for clicked animated emoji message
+  /// Pass true to get the outline scaled for a clicked animated emoji message
   final bool forClickedAnimatedEmojiMessage;
 
   @override

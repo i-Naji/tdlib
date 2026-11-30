@@ -47,7 +47,7 @@ final class ChatThemeEmoji extends ChatTheme {
   /// A chat theme based on an emoji
   const ChatThemeEmoji({required this.name});
 
-  /// Name of the theme; full theme description is received through updateEmojiChatThemes
+  /// Name of the theme; the full theme description is received through updateEmojiChatThemes
   final String name;
 
   /// Parses a [ChatThemeEmoji] from TDLib JSON.

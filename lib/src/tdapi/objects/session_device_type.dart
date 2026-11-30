@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Represents the type of device from which session was created
+/// Represents the type of device from which the session was created
 ///
 /// One of: [SessionDeviceTypeAndroid], [SessionDeviceTypeApple], [SessionDeviceTypeBrave], [SessionDeviceTypeChrome], [SessionDeviceTypeEdge], [SessionDeviceTypeFirefox], [SessionDeviceTypeIpad], [SessionDeviceTypeIphone], [SessionDeviceTypeLinux], [SessionDeviceTypeMac], [SessionDeviceTypeOpera], [SessionDeviceTypeSafari], [SessionDeviceTypeUbuntu], [SessionDeviceTypeUnknown], [SessionDeviceTypeVivaldi], [SessionDeviceTypeWindows], [SessionDeviceTypeXbox]; or [UndecodedSessionDeviceType] for a type newer than this API.
 sealed class SessionDeviceType extends TdObject {

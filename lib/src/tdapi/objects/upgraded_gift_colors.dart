@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Contains information about color scheme for user's name, background of empty chat photo, replies to messages and link previews
+/// Contains information about color scheme for user's name, background of empty chat photo, replies to messages, and link previews
 final class UpgradedGiftColors extends TdObject {
-  /// Contains information about color scheme for user's name, background of empty chat photo, replies to messages and link previews
+  /// Contains information about color scheme for user's name, background of empty chat photo, replies to messages, and link previews
   const UpgradedGiftColors({
     required this.id,
     required this.modelCustomEmojiId,

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Checks whether the current user is required to set login email address
+/// Checks whether the current user is required to set a login email address
 ///
 /// Returns [Ok].
 final class IsLoginEmailAddressRequired extends TdFunction<Ok> {
-  /// Checks whether the current user is required to set login email address
+  /// Checks whether the current user is required to set a login email address
   const IsLoginEmailAddressRequired();
 
   @override

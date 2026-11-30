@@ -10,7 +10,7 @@ final class DeleteSavedMessagesTopicHistory extends TdFunction<Ok> {
   /// Deletes all messages in a Saved Messages topic
   const DeleteSavedMessagesTopicHistory({required this.savedMessagesTopicId});
 
-  /// Identifier of Saved Messages topic which messages will be deleted
+  /// Identifier of the Saved Messages topic whose messages will be deleted
   final int savedMessagesTopicId;
 
   @override

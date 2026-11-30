@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Searches a chat with an affiliate program. Returns the chat if found and the program is active
+/// Searches for a chat with an affiliate program. Returns the chat if found and the program is active
 ///
 /// Returns [Chat].
 final class SearchChatAffiliateProgram extends TdFunction<Chat> {
-  /// Searches a chat with an affiliate program. Returns the chat if found and the program is active
+  /// Searches for a chat with an affiliate program. Returns the chat if found and the program is active
   const SearchChatAffiliateProgram({
     required this.username,
     required this.referrer,

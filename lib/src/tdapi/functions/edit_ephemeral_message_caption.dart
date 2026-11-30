@@ -29,7 +29,7 @@ final class EditEphemeralMessageCaption extends TdFunction<Ok> {
   /// The new message reply markup; pass null if none
   final ReplyMarkup? replyMarkup;
 
-  /// New message content caption; pass null to remove caption; 0-getOption("message_caption_length_max") characters
+  /// New message content caption; pass null to remove the caption; 0-getOption("message_caption_length_max") characters
   final FormattedText? caption;
 
   /// Pass true to show the caption above the media; otherwise, the caption will be shown below the media. May be true only for animation, photo, and video messages

@@ -10,7 +10,7 @@ final class ResendPhoneNumberCode extends TdFunction<AuthenticationCodeInfo> {
   /// Resends the authentication code sent to a phone number. Works only if the previously received authenticationCodeInfo.next_type was not null and the server-specified timeout has passed
   const ResendPhoneNumberCode({this.reason});
 
-  /// Reason of code resending; pass null if unknown
+  /// Reason for code resending; pass null if unknown
   final ResendCodeReason? reason;
 
   @override

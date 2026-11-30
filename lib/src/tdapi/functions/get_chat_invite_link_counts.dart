@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns the list of chat administrators with number of their invite links. Requires owner privileges in the chat
+/// Returns the list of chat administrators with the number of their invite links. Requires owner privileges in the chat
 ///
 /// Returns [ChatInviteLinkCounts].
 final class GetChatInviteLinkCounts extends TdFunction<ChatInviteLinkCounts> {
-  /// Returns the list of chat administrators with number of their invite links. Requires owner privileges in the chat
+  /// Returns the list of chat administrators with the number of their invite links. Requires owner privileges in the chat
   const GetChatInviteLinkCounts({required this.chatId});
 
   /// Chat identifier

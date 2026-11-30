@@ -86,13 +86,13 @@ final class User extends TdObject {
   /// The user is a close friend of the current user; implies that the user is a contact
   final bool isCloseFriend;
 
-  /// Information about verification status of the user; may be null if none
+  /// Information about the verification status of the user; may be null if none
   final VerificationStatus? verificationStatus;
 
   /// True, if the user is a Telegram Premium user
   final bool isPremium;
 
-  /// True, if the user is Telegram support account
+  /// True, if the user is a Telegram support account
   final bool isSupport;
 
   /// Information about restrictions that must be applied to the corresponding private chat; may be null if none
@@ -104,10 +104,10 @@ final class User extends TdObject {
   /// True, if the user may restrict new chats with non-contacts. Use canSendMessageToUser to check whether the current user can message the user or try to create a chat with them
   final bool restrictsNewChats;
 
-  /// Number of Telegram Stars that must be paid by general user for each sent message to the user. If positive and userFullInfo is unknown, use canSendMessageToUser to check whether the current user must pay
+  /// Number of Telegram Stars that must be paid by a general user for each sent message to the user. If positive and userFullInfo is unknown, use canSendMessageToUser to check whether the current user must pay
   final int paidMessageStarCount;
 
-  /// If false, the user is inaccessible, and the only information known about the user is inside this class. Identifier of the user can't be passed to any method
+  /// If false, the user is inaccessible, and the only information known about the user is inside this class. The identifier of the user can't be passed to any method
   final bool haveAccess;
 
   /// Type of the user
@@ -116,7 +116,7 @@ final class User extends TdObject {
   /// IETF language tag of the user's language; only available to bots
   final String languageCode;
 
-  /// True, if the user added the current bot to attachment menu; only available to bots
+  /// True, if the user added the current bot to the attachment menu; only available to bots
   final bool addedToAttachmentMenu;
 
   /// "@extra" of the request this object answers.

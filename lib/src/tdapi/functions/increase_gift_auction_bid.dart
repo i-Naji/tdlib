@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Increases a bid for an auction gift without changing gift text and receiver
+/// Increases a bid for an auction gift without changing the gift text and receiver
 ///
 /// Returns [Ok].
 final class IncreaseGiftAuctionBid extends TdFunction<Ok> {
-  /// Increases a bid for an auction gift without changing gift text and receiver
+  /// Increases a bid for an auction gift without changing the gift text and receiver
   const IncreaseGiftAuctionBid({required this.giftId, required this.starCount});
 
   /// Identifier of the gift to put the bid on

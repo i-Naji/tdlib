@@ -45,10 +45,10 @@ final class UndecodedBotWriteAccessAllowReason
   String getConstructor() => _readString(json['@type']);
 }
 
-/// The user connected a website by logging in using Telegram Login Widget on it
+/// The user connected a website by logging in using the Telegram Login Widget on it
 final class BotWriteAccessAllowReasonConnectedWebsite
     extends BotWriteAccessAllowReason {
-  /// The user connected a website by logging in using Telegram Login Widget on it
+  /// The user connected a website by logging in using the Telegram Login Widget on it
   const BotWriteAccessAllowReasonConnectedWebsite({required this.domainName});
 
   /// Domain name of the connected website
@@ -82,10 +82,10 @@ final class BotWriteAccessAllowReasonConnectedWebsite
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The user added the bot to attachment or side menu using toggleBotIsAddedToAttachmentMenu
+/// The user added the bot to the attachment or side menu using toggleBotIsAddedToAttachmentMenu
 final class BotWriteAccessAllowReasonAddedToAttachmentMenu
     extends BotWriteAccessAllowReason {
-  /// The user added the bot to attachment or side menu using toggleBotIsAddedToAttachmentMenu
+  /// The user added the bot to the attachment or side menu using toggleBotIsAddedToAttachmentMenu
   const BotWriteAccessAllowReasonAddedToAttachmentMenu();
 
   /// Parses a [BotWriteAccessAllowReasonAddedToAttachmentMenu] from TDLib JSON.
@@ -145,10 +145,10 @@ final class BotWriteAccessAllowReasonLaunchedWebApp
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The user accepted bot's request to send messages with allowBotToSendMessages
+/// The user accepted the bot's request to send messages with allowBotToSendMessages
 final class BotWriteAccessAllowReasonAcceptedRequest
     extends BotWriteAccessAllowReason {
-  /// The user accepted bot's request to send messages with allowBotToSendMessages
+  /// The user accepted the bot's request to send messages with allowBotToSendMessages
   const BotWriteAccessAllowReasonAcceptedRequest();
 
   /// Parses a [BotWriteAccessAllowReasonAcceptedRequest] from TDLib JSON.

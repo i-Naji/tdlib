@@ -3,16 +3,16 @@
 
 part of '../tdapi.dart';
 
-/// Contains privacy settings for message read date in private chats. Read dates are always shown to the users that can see online status of the current user regardless of this setting
+/// Contains privacy settings for message read date in private chats. Read dates are always shown to the users who can see the online status of the current user regardless of this setting
 final class ReadDatePrivacySettings extends TdObject {
-  /// Contains privacy settings for message read date in private chats. Read dates are always shown to the users that can see online status of the current user regardless of this setting
+  /// Contains privacy settings for message read date in private chats. Read dates are always shown to the users who can see the online status of the current user regardless of this setting
   const ReadDatePrivacySettings({
     required this.showReadDate,
     this.extra,
     this.clientId,
   });
 
-  /// True, if message read date is shown to other users in private chats. If false and the current user isn't a Telegram Premium user, then they will not be able to see others' message read date
+  /// True, if the message read date is shown to other users in private chats. If false and the current user isn't a Telegram Premium user, then they will not be able to see others' message read date
   final bool showReadDate;
 
   /// "@extra" of the request this object answers.

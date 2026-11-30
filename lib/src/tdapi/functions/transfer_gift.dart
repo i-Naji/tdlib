@@ -15,7 +15,7 @@ final class TransferGift extends TdFunction<Ok> {
     required this.starCount,
   });
 
-  /// Unique identifier of business connection on behalf of which to send the request; for bots only
+  /// Unique identifier of the business connection on behalf of which to send the request; for bots only
   final String businessConnectionId;
 
   /// Identifier of the gift
@@ -24,7 +24,7 @@ final class TransferGift extends TdFunction<Ok> {
   /// Identifier of the user or the channel chat that will receive the gift
   final MessageSender newOwnerId;
 
-  /// The Telegram Star amount required to pay for the transfer
+  /// The Telegram Star amount that must be paid for the transfer
   final int starCount;
 
   @override

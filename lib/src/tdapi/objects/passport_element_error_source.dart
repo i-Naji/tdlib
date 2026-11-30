@@ -190,10 +190,10 @@ final class PassportElementErrorSourceSelfie
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// One of files with the translation of the document contains an error. The error will be considered resolved when the file changes
+/// One of the files with the translation of the document contains an error. The error will be considered resolved when the file changes
 final class PassportElementErrorSourceTranslationFile
     extends PassportElementErrorSource {
-  /// One of files with the translation of the document contains an error. The error will be considered resolved when the file changes
+  /// One of the files with the translation of the document contains an error. The error will be considered resolved when the file changes
   const PassportElementErrorSourceTranslationFile({required this.fileIndex});
 
   /// Index of a file with the error

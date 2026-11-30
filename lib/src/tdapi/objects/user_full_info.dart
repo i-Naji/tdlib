@@ -54,7 +54,7 @@ final class UserFullInfo extends TdObject {
   /// User profile photo visible if the main photo is hidden by privacy settings; may be null. If null and user.profile_photo is null, then the photo is empty; otherwise, it is unknown. If non-null and both photo and personal_photo are null, then it is the same photo as in user.profile_photo and chat.photo. This photo isn't returned in the list of user photos
   final ChatPhoto? publicPhoto;
 
-  /// Identifier of the community to which chat with the bot was added; for bots only
+  /// Identifier of the community to which the chat with the bot was added; for bots only
   final int communityId;
 
   /// Block list to which the user is added; may be null if none
@@ -81,10 +81,10 @@ final class UserFullInfo extends TdObject {
   /// True, if the user always enabled sponsored messages; known only for the current user
   final bool hasSponsoredMessagesEnabled;
 
-  /// True, if the current user needs to explicitly allow to share their phone number with the user when the method addContact is used
+  /// True, if the current user needs to explicitly allow sharing their phone number with the user when the method addContact is used
   final bool needPhoneNumberPrivacyException;
 
-  /// True, if the user set chat background for both chat users and it wasn't reverted yet
+  /// True, if the user set the chat background for both chat users and it hasn't been reverted yet
   final bool setChatBackground;
 
   /// True, if the user uses an unofficial application that poses a security risk
@@ -99,10 +99,10 @@ final class UserFullInfo extends TdObject {
   /// Identifier of the personal chat of the user; 0 if none
   final int personalChatId;
 
-  /// Number of saved to profile gifts for other users or the total number of received gifts for the current user
+  /// Number of gifts saved to the profile for other users or the total number of received gifts for the current user
   final int giftCount;
 
-  /// Number of group chats where both the other user and the current user are a member; 0 for the current user
+  /// Number of group chats where both the other user and the current user are members; 0 for the current user
   final int groupInCommonCount;
 
   /// Number of Telegram Stars that must be paid by the user for each sent message to the current user
@@ -114,7 +114,7 @@ final class UserFullInfo extends TdObject {
   /// Settings for gift receiving for the user
   final GiftSettings giftSettings;
 
-  /// Information about verification status of the user provided by a bot; may be null if none or unknown
+  /// Information about the verification status of the user provided by a bot; may be null if none or unknown
   final BotVerification? botVerification;
 
   /// The main tab chosen by the user; may be null if not chosen manually
@@ -129,7 +129,7 @@ final class UserFullInfo extends TdObject {
   /// The rating of the user after the next change; may be null if the user isn't the current user or there are no pending rating changes
   final UserRating? pendingRating;
 
-  /// Unix timestamp when rating of the user will change to pending_rating; 0 if the user isn't the current user or there are no pending rating changes
+  /// Unix timestamp when the rating of the user will change to pending_rating; 0 if the user isn't the current user or there are no pending rating changes
   final int pendingRatingDate;
 
   /// Note added to the user's contact; may be null if none

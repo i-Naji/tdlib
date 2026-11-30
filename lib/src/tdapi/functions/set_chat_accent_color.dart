@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes accent color and background custom emoji of a channel chat. Requires can_change_info administrator right
+/// Changes the accent color and background custom emoji of a channel chat. Requires can_change_info administrator right
 ///
 /// Returns [Ok].
 final class SetChatAccentColor extends TdFunction<Ok> {
-  /// Changes accent color and background custom emoji of a channel chat. Requires can_change_info administrator right
+  /// Changes the accent color and background custom emoji of a channel chat. Requires can_change_info administrator right
   const SetChatAccentColor({
     required this.chatId,
     required this.accentColorId,

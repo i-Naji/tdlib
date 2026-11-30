@@ -24,7 +24,7 @@ final class SendInlineQueryResultMessage extends TdFunction<Message> {
   /// Topic in which the message will be sent; pass null if none
   final MessageTopic? topicId;
 
-  /// Information about the message or story to be replied; pass null if none
+  /// Information about the message or story to be replied to; pass null if none
   final InputMessageReplyTo? replyTo;
 
   /// Options to be used to send the message; pass null to use default options
@@ -36,7 +36,7 @@ final class SendInlineQueryResultMessage extends TdFunction<Message> {
   /// Identifier of the inline query result
   final String resultId;
 
-  /// Pass true to hide the bot, via which the message is sent. Can be used only for bots getOption("animation_search_bot_username") and getOption("photo_search_bot_username")
+  /// Pass true to hide the bot via which the message is sent. Can be used only for bots getOption("animation_search_bot_username") and getOption("photo_search_bot_username")
   final bool hideViaBot;
 
   @override

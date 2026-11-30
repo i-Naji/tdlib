@@ -3,17 +3,17 @@
 
 part of '../tdapi.dart';
 
-/// Changes accent color and background custom emoji for profile of the current user; for Telegram Premium users only
+/// Changes the accent color and background custom emoji for the profile of the current user; for Telegram Premium users only
 ///
 /// Returns [Ok].
 final class SetProfileAccentColor extends TdFunction<Ok> {
-  /// Changes accent color and background custom emoji for profile of the current user; for Telegram Premium users only
+  /// Changes the accent color and background custom emoji for the profile of the current user; for Telegram Premium users only
   const SetProfileAccentColor({
     required this.profileAccentColorId,
     required this.profileBackgroundCustomEmojiId,
   });
 
-  /// Identifier of the accent color to use for profile; pass -1 if none
+  /// Identifier of the accent color to use for the profile; pass -1 if none
   final int profileAccentColorId;
 
   /// Identifier of a custom emoji to be shown on the user's profile photo background; 0 if none
