@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes default participant identifier, on whose behalf a video chat in the chat will be joined
+/// Changes the default participant identifier on whose behalf a video chat in the chat will be joined
 ///
 /// Returns [Ok].
 final class SetVideoChatDefaultParticipant extends TdFunction<Ok> {
-  /// Changes default participant identifier, on whose behalf a video chat in the chat will be joined
+  /// Changes the default participant identifier on whose behalf a video chat in the chat will be joined
   const SetVideoChatDefaultParticipant({
     required this.chatId,
     required this.defaultParticipantId,

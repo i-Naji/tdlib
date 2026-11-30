@@ -16,7 +16,7 @@ final class DisconnectTonConnectSession extends TdFunction<Ok> {
   /// Unique identifier of the TON Connect session to close
   final int sessionId;
 
-  /// Encrypted body of the disconnect event; may be empty if the session has already been closed. Use getTonConnectSessionNextEventId to get event identifier for the event
+  /// Encrypted body of the disconnect event; may be empty if the session has already been closed. Use getTonConnectSessionNextEventId to get the event identifier for the event
   final String body;
 
   @override

@@ -50,7 +50,7 @@ final class InputPageBlockSectionHeading extends InputPageBlock {
   /// Text of the section heading
   final RichText text;
 
-  /// Relative size of the text font; 1-6, 1 is the largest, 6 is the smallest
+  /// Relative size of the text font; 1-6; 1 is the largest, 6 is the smallest
   final int size;
 
   /// Parses a [InputPageBlockSectionHeading] from TDLib JSON.
@@ -399,10 +399,10 @@ final class InputPageBlockBlockQuote extends InputPageBlock {
 /// An expandable block quote
 final class InputPageBlockExpandableBlockQuote extends InputPageBlock {
   /// An expandable block quote
-  const InputPageBlockExpandableBlockQuote({required this.text, this.credit});
+  const InputPageBlockExpandableBlockQuote({required this.blocks, this.credit});
 
-  /// Quote text
-  final RichText text;
+  /// Quote blocks
+  final List<InputPageBlock> blocks;
 
   /// Quote credit; pass null if none
   final RichText? credit;
@@ -411,14 +411,17 @@ final class InputPageBlockExpandableBlockQuote extends InputPageBlock {
   factory InputPageBlockExpandableBlockQuote.fromJson(
     Map<String, dynamic> json,
   ) => InputPageBlockExpandableBlockQuote(
-    text: _readObject(json['text'], RichText.fromJson),
+    blocks: _readList<InputPageBlock>(
+      json['blocks'],
+      (e) => _readObject(e, InputPageBlock.fromJson),
+    ),
     credit: _readOptional(json['credit'], RichText.fromJson),
   );
 
   @override
   Map<String, dynamic> toJson() => {
     '@type': CONSTRUCTOR,
-    'text': text.toJson(),
+    'blocks': [for (final e in blocks) e.toJson()],
     'credit': credit?.toJson(),
   };
 
@@ -426,10 +429,10 @@ final class InputPageBlockExpandableBlockQuote extends InputPageBlock {
   /// field pass a function, e.g. `field: () => null` to clear it.
   @override
   InputPageBlockExpandableBlockQuote copyWith({
-    RichText? text,
+    List<InputPageBlock>? blocks,
     RichText? Function()? credit,
   }) => InputPageBlockExpandableBlockQuote(
-    text: text ?? this.text,
+    blocks: blocks ?? this.blocks,
     credit: credit != null ? credit() : this.credit,
   );
 

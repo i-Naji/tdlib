@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes actions which must be possible to do through a chat action bar
+/// Describes actions that must be possible to do through a chat action bar
 ///
-/// One of: [ChatActionBarReportSpam], [ChatActionBarInviteMembers], [ChatActionBarReportAddBlock], [ChatActionBarAddContact], [ChatActionBarSharePhoneNumber], [ChatActionBarJoinRequest]; or [UndecodedChatActionBar] for a type newer than this API.
+/// One of: [ChatActionBarReportSpam], [ChatActionBarInviteMembers], [ChatActionBarReportAddBlock], [ChatActionBarAddContact], [ChatActionBarSharePhoneNumber], [ChatActionBarJoinRequest], [ChatActionBarBotInvite]; or [UndecodedChatActionBar] for a type newer than this API.
 sealed class ChatActionBar extends TdObject {
   const ChatActionBar();
 
@@ -192,9 +192,9 @@ final class ChatActionBarSharePhoneNumber extends ChatActionBar {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The chat is a private chat with an administrator of a chat to which the user sent join request
+/// The chat is a private chat with an administrator of a chat to which the user sent a join request
 final class ChatActionBarJoinRequest extends ChatActionBar {
-  /// The chat is a private chat with an administrator of a chat to which the user sent join request
+  /// The chat is a private chat with an administrator of a chat to which the user sent a join request
   const ChatActionBarJoinRequest({
     required this.title,
     required this.isChannel,
@@ -241,6 +241,60 @@ final class ChatActionBarJoinRequest extends ChatActionBar {
 
   /// TDLib type name.
   static const String CONSTRUCTOR = 'chatActionBarJoinRequest';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// The chat is a private chat with a bot to which the current user was invited by another user. The chat can be reported as spam using the method reportChat with an empty option_id and message_ids; the user who sent the invitation will be reported. The bot can be blocked using the method setMessageSenderBlockList
+final class ChatActionBarBotInvite extends ChatActionBar {
+  /// The chat is a private chat with a bot to which the current user was invited by another user. The chat can be reported as spam using the method reportChat with an empty option_id and message_ids; the user who sent the invitation will be reported. The bot can be blocked using the method setMessageSenderBlockList
+  const ChatActionBarBotInvite({
+    required this.canUnarchive,
+    required this.inviterUserId,
+    required this.ownerUserId,
+  });
+
+  /// If true, the chat was automatically archived and can be moved back to the main chat list using addChatToList simultaneously with setting chat notification settings to default using setChatNotificationSettings
+  final bool canUnarchive;
+
+  /// Identifier of the user who invited the current user to the bot
+  final int inviterUserId;
+
+  /// Identifier of the current owner of the bot; 0 if unknown
+  final int ownerUserId;
+
+  /// Parses a [ChatActionBarBotInvite] from TDLib JSON.
+  factory ChatActionBarBotInvite.fromJson(Map<String, dynamic> json) =>
+      ChatActionBarBotInvite(
+        canUnarchive: _readBool(json['can_unarchive']),
+        inviterUserId: _readInt(json['inviter_user_id']),
+        ownerUserId: _readInt(json['owner_user_id']),
+      );
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'can_unarchive': canUnarchive,
+    'inviter_user_id': inviterUserId,
+    'owner_user_id': ownerUserId,
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  ChatActionBarBotInvite copyWith({
+    bool? canUnarchive,
+    int? inviterUserId,
+    int? ownerUserId,
+  }) => ChatActionBarBotInvite(
+    canUnarchive: canUnarchive ?? this.canUnarchive,
+    inviterUserId: inviterUserId ?? this.inviterUserId,
+    ownerUserId: ownerUserId ?? this.ownerUserId,
+  );
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR = 'chatActionBarBotInvite';
 
   @override
   String getConstructor() => CONSTRUCTOR;

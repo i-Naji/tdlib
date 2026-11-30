@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns information about value of an upgraded gift by its name
+/// Returns information about the value of an upgraded gift by its name
 ///
 /// Returns [UpgradedGiftValueInfo].
 final class GetUpgradedGiftValueInfo extends TdFunction<UpgradedGiftValueInfo> {
-  /// Returns information about value of an upgraded gift by its name
+  /// Returns information about the value of an upgraded gift by its name
   const GetUpgradedGiftValueInfo({required this.name});
 
   /// Unique name of the upgraded gift

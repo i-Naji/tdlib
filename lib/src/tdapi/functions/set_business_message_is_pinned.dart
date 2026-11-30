@@ -15,7 +15,7 @@ final class SetBusinessMessageIsPinned extends TdFunction<Ok> {
     required this.isPinned,
   });
 
-  /// Unique identifier of business connection on behalf of which the message was sent
+  /// Unique identifier of the business connection on behalf of which the message was sent
   final String businessConnectionId;
 
   /// The chat the message belongs to
@@ -24,7 +24,7 @@ final class SetBusinessMessageIsPinned extends TdFunction<Ok> {
   /// Identifier of the message
   final int messageId;
 
-  /// Pass true to pin the message, pass false to unpin it
+  /// Pass true to pin the message; pass false to unpin it
   final bool isPinned;
 
   @override

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns auction state for a gift
+/// Returns the auction state for a gift
 ///
 /// Returns [GiftAuctionState].
 final class GetGiftAuctionState extends TdFunction<GiftAuctionState> {
-  /// Returns auction state for a gift
+  /// Returns the auction state for a gift
   const GetGiftAuctionState({required this.auctionId});
 
   /// Unique identifier of the auction

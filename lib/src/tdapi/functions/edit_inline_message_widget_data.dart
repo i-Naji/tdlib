@@ -25,10 +25,10 @@ final class EditInlineMessageWidgetData extends TdFunction<Ok> {
   /// New public data of the widget; ignored if edit_public_data is false
   final String publicData;
 
-  /// Pass true to edit data of the widget, which is specific to the chat
+  /// Pass true to edit data of the widget that is specific to the chat
   final bool editChatData;
 
-  /// New data of the widget, which is specific to the chat; ignored if edit_chat_data is false
+  /// New data of the widget that is specific to the chat; ignored if edit_chat_data is false
   final String chatData;
 
   @override

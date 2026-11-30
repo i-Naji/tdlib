@@ -19,7 +19,7 @@ final class MessageForwardInfo extends TdObject {
   /// Point in time (Unix timestamp) when the message was originally sent
   final int date;
 
-  /// For messages forwarded to the chat with the current user (Saved Messages), to the Replies bot chat, or to the channel's discussion group, information about the source message from which the message was forwarded last time; may be null for other forwards or if unknown
+  /// For messages forwarded to the chat with the current user (Saved Messages), to the Replies bot chat, or to the channel's discussion group, information about the source message from which the message was last forwarded; may be null for other forwards or if unknown
   final ForwardSource? source;
 
   /// The type of public service announcement for the forwarded message

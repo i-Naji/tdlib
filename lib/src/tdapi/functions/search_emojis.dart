@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Searches for emojis by keywords. Supported only if the file database is enabled. Order of results is unspecified
+/// Searches for emojis by keywords. Supported only if the file database is enabled. The order of results is unspecified
 ///
 /// Returns [EmojiKeywords].
 final class SearchEmojis extends TdFunction<EmojiKeywords> {
-  /// Searches for emojis by keywords. Supported only if the file database is enabled. Order of results is unspecified
+  /// Searches for emojis by keywords. Supported only if the file database is enabled. The order of results is unspecified
   const SearchEmojis({required this.text, required this.inputLanguageCodes});
 
   /// Text to search for

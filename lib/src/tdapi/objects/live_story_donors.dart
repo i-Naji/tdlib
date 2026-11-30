@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Contains a list of users and chats that spend most money on paid messages and reactions in a live story
+/// Contains a list of users and chats that spend the most money on paid messages and reactions in a live story
 final class LiveStoryDonors extends TdObject {
-  /// Contains a list of users and chats that spend most money on paid messages and reactions in a live story
+  /// Contains a list of users and chats that spend the most money on paid messages and reactions in a live story
   const LiveStoryDonors({
     required this.totalStarCount,
     required this.topDonors,

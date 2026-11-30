@@ -120,10 +120,10 @@ final class UserPrivacySettingRuleAllowBots extends UserPrivacySettingRule {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A rule to allow all Premium Users to do something; currently, allowed only for userPrivacySettingAllowChatInvites
+/// A rule to allow all Premium users to do something; currently, allowed only for userPrivacySettingAllowChatInvites
 final class UserPrivacySettingRuleAllowPremiumUsers
     extends UserPrivacySettingRule {
-  /// A rule to allow all Premium Users to do something; currently, allowed only for userPrivacySettingAllowChatInvites
+  /// A rule to allow all Premium users to do something; currently, allowed only for userPrivacySettingAllowChatInvites
   const UserPrivacySettingRuleAllowPremiumUsers();
 
   /// Parses a [UserPrivacySettingRuleAllowPremiumUsers] from TDLib JSON.
@@ -152,7 +152,7 @@ final class UserPrivacySettingRuleAllowUsers extends UserPrivacySettingRule {
   /// A rule to allow certain specified users to do something
   const UserPrivacySettingRuleAllowUsers({required this.userIds});
 
-  /// The user identifiers, total number of users in all rules must not exceed 1000
+  /// The user identifiers; the total number of users in all rules must not exceed 1000
   final List<int> userIds;
 
   /// Parses a [UserPrivacySettingRuleAllowUsers] from TDLib JSON.
@@ -184,7 +184,7 @@ final class UserPrivacySettingRuleAllowChatMembers
   /// A rule to allow all members of certain specified basic groups and supergroups to do something
   const UserPrivacySettingRuleAllowChatMembers({required this.chatIds});
 
-  /// The chat identifiers, total number of chats in all rules must not exceed 20
+  /// The chat identifiers; the total number of chats in all rules must not exceed 20
   final List<int> chatIds;
 
   /// Parses a [UserPrivacySettingRuleAllowChatMembers] from TDLib JSON.
@@ -294,7 +294,7 @@ final class UserPrivacySettingRuleRestrictUsers extends UserPrivacySettingRule {
   /// A rule to restrict all specified users from doing something
   const UserPrivacySettingRuleRestrictUsers({required this.userIds});
 
-  /// The user identifiers, total number of users in all rules must not exceed 1000
+  /// The user identifiers; the total number of users in all rules must not exceed 1000
   final List<int> userIds;
 
   /// Parses a [UserPrivacySettingRuleRestrictUsers] from TDLib JSON.
@@ -326,7 +326,7 @@ final class UserPrivacySettingRuleRestrictChatMembers
   /// A rule to restrict all members of specified basic groups and supergroups from doing something
   const UserPrivacySettingRuleRestrictChatMembers({required this.chatIds});
 
-  /// The chat identifiers, total number of chats in all rules must not exceed 20
+  /// The chat identifiers; the total number of chats in all rules must not exceed 20
   final List<int> chatIds;
 
   /// Parses a [UserPrivacySettingRuleRestrictChatMembers] from TDLib JSON.

@@ -42,9 +42,9 @@ final class UndecodedBusinessFeature extends BusinessFeature {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// The ability to set location
+/// The ability to set the location
 final class BusinessFeatureLocation extends BusinessFeature {
-  /// The ability to set location
+  /// The ability to set the location
   const BusinessFeatureLocation();
 
   /// Parses a [BusinessFeatureLocation] from TDLib JSON.
@@ -187,9 +187,9 @@ final class BusinessFeatureAccountLinks extends BusinessFeature {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The ability to customize start page
+/// The ability to customize the start page
 final class BusinessFeatureStartPage extends BusinessFeature {
-  /// The ability to customize start page
+  /// The ability to customize the start page
   const BusinessFeatureStartPage();
 
   /// Parses a [BusinessFeatureStartPage] from TDLib JSON.

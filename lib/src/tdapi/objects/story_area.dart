@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes a clickable rectangle area on a story media
+/// Describes a clickable rectangular area on story media
 final class StoryArea extends TdObject {
-  /// Describes a clickable rectangle area on a story media
+  /// Describes a clickable rectangular area on story media
   const StoryArea({required this.position, required this.type});
 
   /// Position of the area

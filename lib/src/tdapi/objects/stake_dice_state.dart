@@ -20,16 +20,16 @@ final class StakeDiceState extends TdObject {
   /// Hash of the state to use for sending the next dice; may be empty if the stake dice can't be sent by the current user
   final String stateHash;
 
-  /// The amount of TON Grams staked in the previous roll; in the smallest units of the currency
+  /// The amount of TON Grams staked in the previous roll, in the smallest units of the currency
   final int stakeGramAmount;
 
-  /// The amounts of Grams that are suggested to be staked; in the smallest units of the currency
+  /// The amounts of Grams that are suggested to be staked, in the smallest units of the currency
   final List<int> suggestedStakeGramAmounts;
 
   /// The number of rolled sixes towards the streak; 0-2
   final int currentStreak;
 
-  /// The number of Grams received by the user for each 1000 Grams staked if the dice outcome is 1-6 correspondingly; may be empty if the stake dice can't be sent by the current user
+  /// The number of Grams received by the user for each 1000 Grams staked if the dice outcome is 1-6 respectively; may be empty if the stake dice can't be sent by the current user
   final List<int> prizePerMille;
 
   /// The number of Grams received by the user for each 1000 Grams staked if the dice outcome is 6 three times in a row with the same stake

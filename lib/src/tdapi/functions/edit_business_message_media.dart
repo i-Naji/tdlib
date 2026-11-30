@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Edits the media content of a message with a text, an animation, an audio, a document, a photo or a video in a message sent on behalf of a business account; for bots only
+/// Edits the media content of a message with a text, an animation, an audio, a document, a photo, or a video in a message sent on behalf of a business account; for bots only
 ///
 /// Returns [BusinessMessage].
 final class EditBusinessMessageMedia extends TdFunction<BusinessMessage> {
-  /// Edits the media content of a message with a text, an animation, an audio, a document, a photo or a video in a message sent on behalf of a business account; for bots only
+  /// Edits the media content of a message with a text, an animation, an audio, a document, a photo, or a video in a message sent on behalf of a business account; for bots only
   const EditBusinessMessageMedia({
     required this.businessConnectionId,
     required this.chatId,
@@ -16,7 +16,7 @@ final class EditBusinessMessageMedia extends TdFunction<BusinessMessage> {
     required this.inputMessageContent,
   });
 
-  /// Unique identifier of business connection on behalf of which the message was sent
+  /// Unique identifier of the business connection on behalf of which the message was sent
   final String businessConnectionId;
 
   /// The chat the message belongs to

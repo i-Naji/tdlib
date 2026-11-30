@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes an upgraded gift that can be transferred to another owner or transferred to the TON blockchain as an NFT
+/// Describes an upgraded gift that can be transferred to another owner or minted as an NFT on the TON blockchain
 final class UpgradedGift extends TdObject {
-  /// Describes an upgraded gift that can be transferred to another owner or transferred to the TON blockchain as an NFT
+  /// Describes an upgraded gift that can be transferred to another owner or minted as an NFT on the TON blockchain
   const UpgradedGift({
     required this.id,
     required this.regularGiftId,
@@ -31,8 +31,11 @@ final class UpgradedGift extends TdObject {
     required this.backdrop,
     this.originalDetails,
     this.colors,
+    required this.usesOnChainResale,
     this.resaleParameters,
+    required this.feeBasisPoints,
     required this.canSendPurchaseOffer,
+    required this.minOnChainPurchaseOfferGramAmount,
     required this.craftProbabilityPerMille,
     required this.valueCurrency,
     required this.valueAmount,
@@ -44,7 +47,7 @@ final class UpgradedGift extends TdObject {
   /// Unique identifier of the gift
   final int id;
 
-  /// Unique identifier of the regular gift from which the gift was upgraded; may be 0 for short period of time for old gifts from database
+  /// Unique identifier of the regular gift from which the gift was upgraded; may be 0 for a short period of time for old gifts from the database
   final int regularGiftId;
 
   /// Identifier of the chat that published the gift; 0 if none
@@ -80,19 +83,19 @@ final class UpgradedGift extends TdObject {
   /// Identifier of the chat for which the gift is used to set a theme; 0 if none or the gift isn't owned by the current user
   final int usedThemeChatId;
 
-  /// Identifier of the user or the chat to which the upgraded gift was assigned from blockchain; may be null if none or unknown
+  /// Identifier of the user or the chat to which the minted gift is linked; may be null if none or unknown
   final MessageSender? hostId;
 
   /// Identifier of the user or the chat that owns the upgraded gift; may be null if none or unknown
   final MessageSender? ownerId;
 
-  /// Address of the gift NFT owner in TON blockchain; may be empty if none. Append the address to getOption("ton_blockchain_explorer_url") to get a link with information about the address
+  /// Address of the gift NFT owner on the TON blockchain; may be empty if none. Append the address to getOption("ton_blockchain_explorer_url") to get a link with information about the address
   final String ownerAddress;
 
-  /// Name of the owner for the case when owner identifier and address aren't known
+  /// Name of the owner for the case when the owner identifier and address aren't known
   final String ownerName;
 
-  /// Address of the gift NFT in TON blockchain; may be empty if none. Append the address to getOption("ton_blockchain_explorer_url") to get a link with information about the address
+  /// Address of the gift NFT on the TON blockchain; empty if the gift isn't minted. Append the address to getOption("ton_blockchain_explorer_url") to get a link with information about the address
   final String giftAddress;
 
   /// True, if the gift NFT can be used as background_nft_address in setTonWalletCardStickers
@@ -110,22 +113,31 @@ final class UpgradedGift extends TdObject {
   /// Information about the originally sent gift; may be null if unknown
   final UpgradedGiftOriginalDetails? originalDetails;
 
-  /// Colors that can be set for user's name, background of empty chat photo, replies to messages and link previews; may be null if none or unknown
+  /// Colors that can be set for user's name, background of empty chat photo, replies to messages, and link previews; may be null if none or unknown
   final UpgradedGiftColors? colors;
+
+  /// True, if the gift must be bought, put up for sale, and delisted using getGiftOnChainPurchaseTransaction, getGiftOnChainListingTransaction, and getGiftOnChainDelistingTransaction; otherwise, sendResoldGift and setGiftResalePrice must be used
+  final bool usesOnChainResale;
 
   /// Resale parameters of the gift; may be null if resale isn't possible
   final GiftResaleParameters? resaleParameters;
 
+  /// The fee for the sale of the gift, in basis points; 1 basis point is 0.01%; 0 if unknown. The fee is deducted from the price received by the seller
+  final int feeBasisPoints;
+
   /// True, if an offer to purchase the gift can be sent using sendGiftPurchaseOffer
   final bool canSendPurchaseOffer;
+
+  /// The minimum price for an on-chain offer to purchase the gift, in the smallest units of TON Grams; 0 if on-chain purchase offers can't be sent for the gift
+  final int minOnChainPurchaseOfferGramAmount;
 
   /// Probability that the gift adds to the chance of successful crafting of a new gift; 0 if the gift can't be used for crafting
   final int craftProbabilityPerMille;
 
-  /// ISO 4217 currency code of the currency in which value of the gift is represented; may be empty if unavailable
+  /// ISO 4217 currency code of the currency in which the value of the gift is represented; may be empty if unavailable
   final String valueCurrency;
 
-  /// Estimated value of the gift; in the smallest units of the currency; 0 if unavailable
+  /// Estimated value of the gift, in the smallest units of the currency; 0 if unavailable
   final int valueAmount;
 
   /// Estimated value of the gift in USD; in USD cents; 0 if unavailable
@@ -170,11 +182,16 @@ final class UpgradedGift extends TdObject {
       UpgradedGiftOriginalDetails.fromJson,
     ),
     colors: _readOptional(json['colors'], UpgradedGiftColors.fromJson),
+    usesOnChainResale: _readBool(json['uses_on_chain_resale']),
     resaleParameters: _readOptional(
       json['resale_parameters'],
       GiftResaleParameters.fromJson,
     ),
+    feeBasisPoints: _readInt(json['fee_basis_points']),
     canSendPurchaseOffer: _readBool(json['can_send_purchase_offer']),
+    minOnChainPurchaseOfferGramAmount: _readInt(
+      json['min_on_chain_purchase_offer_gram_amount'],
+    ),
     craftProbabilityPerMille: _readInt(json['craft_probability_per_mille']),
     valueCurrency: _readString(json['value_currency']),
     valueAmount: _readInt(json['value_amount']),
@@ -210,8 +227,12 @@ final class UpgradedGift extends TdObject {
     'backdrop': backdrop.toJson(),
     'original_details': originalDetails?.toJson(),
     'colors': colors?.toJson(),
+    'uses_on_chain_resale': usesOnChainResale,
     'resale_parameters': resaleParameters?.toJson(),
+    'fee_basis_points': feeBasisPoints,
     'can_send_purchase_offer': canSendPurchaseOffer,
+    'min_on_chain_purchase_offer_gram_amount': minOnChainPurchaseOfferGramAmount
+        .toString(),
     'craft_probability_per_mille': craftProbabilityPerMille,
     'value_currency': valueCurrency,
     'value_amount': valueAmount,
@@ -245,8 +266,11 @@ final class UpgradedGift extends TdObject {
     UpgradedGiftBackdrop? backdrop,
     UpgradedGiftOriginalDetails? Function()? originalDetails,
     UpgradedGiftColors? Function()? colors,
+    bool? usesOnChainResale,
     GiftResaleParameters? Function()? resaleParameters,
+    int? feeBasisPoints,
     bool? canSendPurchaseOffer,
+    int? minOnChainPurchaseOfferGramAmount,
     int? craftProbabilityPerMille,
     String? valueCurrency,
     int? valueAmount,
@@ -281,10 +305,15 @@ final class UpgradedGift extends TdObject {
         ? originalDetails()
         : this.originalDetails,
     colors: colors != null ? colors() : this.colors,
+    usesOnChainResale: usesOnChainResale ?? this.usesOnChainResale,
     resaleParameters: resaleParameters != null
         ? resaleParameters()
         : this.resaleParameters,
+    feeBasisPoints: feeBasisPoints ?? this.feeBasisPoints,
     canSendPurchaseOffer: canSendPurchaseOffer ?? this.canSendPurchaseOffer,
+    minOnChainPurchaseOfferGramAmount:
+        minOnChainPurchaseOfferGramAmount ??
+        this.minOnChainPurchaseOfferGramAmount,
     craftProbabilityPerMille:
         craftProbabilityPerMille ?? this.craftProbabilityPerMille,
     valueCurrency: valueCurrency ?? this.valueCurrency,

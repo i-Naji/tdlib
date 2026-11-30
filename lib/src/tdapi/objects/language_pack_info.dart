@@ -27,7 +27,7 @@ final class LanguagePackInfo extends TdObject {
   /// Unique language pack identifier
   final String id;
 
-  /// Identifier of a base language pack; may be empty. If a string is missed in the language pack, then it must be fetched from base language pack. Unsupported in custom language packs
+  /// Identifier of a base language pack; may be empty. If a string is missing in the language pack, then it must be fetched from the base language pack. Unsupported in custom language packs
   final String baseLanguagePackId;
 
   /// Language name
@@ -60,7 +60,7 @@ final class LanguagePackInfo extends TdObject {
   /// Total number of non-deleted strings from the language pack available locally
   final int localStringCount;
 
-  /// Link to language translation interface; empty for custom local language packs
+  /// Link to the language translation interface; empty for custom local language packs
   final String translationUrl;
 
   /// "@extra" of the request this object answers.

@@ -1,3 +1,7 @@
+## 1.8.71
+* Update tdlib to **1.8.71** (`fb93d5345`), objects +51/−0/~11, functions +17/−2/~2.
+* macOS, Linux and Windows build is from `1b9efe84d`, its schema differs.
+
 ## 1.8.70
 * Update tdlib to **1.8.70** (`c8828d50f`), objects +20/−1/~14, functions +23/−0/~4.
 * iOS build is from `23383aef2`, `replyToCallbackQueryWithEphemeralMessage` returns `Ok` there.

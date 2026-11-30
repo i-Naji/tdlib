@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Contains information about features, available to Premium users
+/// Contains information about features available to Premium users
 final class PremiumFeatures extends TdObject {
-  /// Contains information about features, available to Premium users
+  /// Contains information about features available to Premium users
   const PremiumFeatures({
     required this.features,
     required this.limits,
@@ -17,7 +17,7 @@ final class PremiumFeatures extends TdObject {
   /// The list of available features
   final List<PremiumFeature> features;
 
-  /// The list of limits, increased for Premium users
+  /// The list of limits increased for Premium users
   final List<PremiumLimit> limits;
 
   /// An internal link to be opened to pay for Telegram Premium if store payment isn't possible; may be null if direct payment isn't available

@@ -122,10 +122,10 @@ final class PremiumStoryFeaturePermanentViewsHistory
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The ability to set custom expiration duration for stories
+/// The ability to set a custom expiration duration for stories
 final class PremiumStoryFeatureCustomExpirationDuration
     extends PremiumStoryFeature {
-  /// The ability to set custom expiration duration for stories
+  /// The ability to set a custom expiration duration for stories
   const PremiumStoryFeatureCustomExpirationDuration();
 
   /// Parses a [PremiumStoryFeatureCustomExpirationDuration] from TDLib JSON.
@@ -175,9 +175,9 @@ final class PremiumStoryFeatureSaveStories extends PremiumStoryFeature {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The ability to use links and formatting in story caption, and use inputStoryAreaTypeLink areas
+/// The ability to use links and formatting in story captions and to use inputStoryAreaTypeLink areas
 final class PremiumStoryFeatureLinksAndFormatting extends PremiumStoryFeature {
-  /// The ability to use links and formatting in story caption, and use inputStoryAreaTypeLink areas
+  /// The ability to use links and formatting in story captions and to use inputStoryAreaTypeLink areas
   const PremiumStoryFeatureLinksAndFormatting();
 
   /// Parses a [PremiumStoryFeatureLinksAndFormatting] from TDLib JSON.

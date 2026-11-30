@@ -162,9 +162,9 @@ final class TopChatCategoryInlineBots extends TopChatCategory {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A category containing frequently used chats with bots, which were used as guest bots
+/// A category containing frequently used chats with bots that were used as guest bots
 final class TopChatCategoryGuestBots extends TopChatCategory {
-  /// A category containing frequently used chats with bots, which were used as guest bots
+  /// A category containing frequently used chats with bots that were used as guest bots
   const TopChatCategoryGuestBots();
 
   /// Parses a [TopChatCategoryGuestBots] from TDLib JSON.
@@ -186,9 +186,9 @@ final class TopChatCategoryGuestBots extends TopChatCategory {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A category containing frequently used chats with bots, which Web Apps were opened
+/// A category containing frequently used chats with bots whose Web Apps were opened
 final class TopChatCategoryWebAppBots extends TopChatCategory {
-  /// A category containing frequently used chats with bots, which Web Apps were opened
+  /// A category containing frequently used chats with bots whose Web Apps were opened
   const TopChatCategoryWebAppBots();
 
   /// Parses a [TopChatCategoryWebAppBots] from TDLib JSON.

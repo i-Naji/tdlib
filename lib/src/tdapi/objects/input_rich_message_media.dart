@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes a media to be used in a sent rich message
+/// Describes media to be used in a sent rich message
 final class InputRichMessageMedia extends TdObject {
-  /// Describes a media to be used in a sent rich message
+  /// Describes media to be used in a sent rich message
   const InputRichMessageMedia({required this.id, required this.media});
 
   /// Unique identifier of the media; 1-64 base64url characters

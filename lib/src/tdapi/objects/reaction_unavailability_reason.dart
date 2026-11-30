@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Describes why the current user can't add reactions to the message, despite some other users can
+/// Describes why the current user can't add reactions to the message, even though some other users can
 ///
 /// One of: [ReactionUnavailabilityReasonAnonymousAdministrator], [ReactionUnavailabilityReasonGuest], [ReactionUnavailabilityReasonRestricted]; or [UndecodedReactionUnavailabilityReason] for a type newer than this API.
 sealed class ReactionUnavailabilityReason extends TdObject {

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns information about features, available to Business users
+/// Returns information about features available to Business users
 ///
 /// Returns [BusinessFeatures].
 final class GetBusinessFeatures extends TdFunction<BusinessFeatures> {
-  /// Returns information about features, available to Business users
+  /// Returns information about features available to Business users
   const GetBusinessFeatures({this.source});
 
   /// Source of the request; pass null if the method is called from settings or some non-standard source

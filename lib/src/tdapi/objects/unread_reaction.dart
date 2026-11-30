@@ -15,7 +15,7 @@ final class UnreadReaction extends TdObject {
   /// Type of the reaction
   final ReactionType type;
 
-  /// Identifier of the sender, added the reaction
+  /// Identifier of the sender who added the reaction
   final MessageSender senderId;
 
   /// True, if the reaction was added with a big animation

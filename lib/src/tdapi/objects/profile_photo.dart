@@ -27,10 +27,10 @@ final class ProfilePhoto extends TdObject {
   /// User profile photo minithumbnail; may be null
   final Minithumbnail? minithumbnail;
 
-  /// True, if the photo has animated variant
+  /// True, if the photo has an animated variant
   final bool hasAnimation;
 
-  /// True, if the photo is visible only for the current user
+  /// True, if the photo is visible only to the current user
   final bool isPersonal;
 
   /// Parses a [ProfilePhoto] from TDLib JSON.

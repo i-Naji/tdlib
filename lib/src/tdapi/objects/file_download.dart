@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes a file added to file download list
+/// Describes a file added to the file download list
 final class FileDownload extends TdObject {
-  /// Describes a file added to file download list
+  /// Describes a file added to the file download list
   const FileDownload({
     required this.fileId,
     required this.message,

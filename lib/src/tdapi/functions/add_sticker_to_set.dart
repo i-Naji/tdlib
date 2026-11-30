@@ -17,7 +17,7 @@ final class AddStickerToSet extends TdFunction<Ok> {
   /// Sticker set owner; ignored for regular users
   final int userId;
 
-  /// Sticker set name. The sticker set must be owned by the current user, and contain less than 200 stickers for custom emoji sticker sets and less than 120 otherwise
+  /// Sticker set name. The sticker set must be owned by the current user, and contain fewer than 200 stickers for custom emoji sticker sets and fewer than 120 otherwise
   final String name;
 
   /// Sticker to add to the set

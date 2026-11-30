@@ -31,7 +31,7 @@ final class ThemeSettings extends TdObject {
   /// If true, the freeform gradient fill needs to be animated on every sent message
   final bool animateOutgoingMessageFill;
 
-  /// True, if there is chosen accent color for outgoing messages; otherwise, the color must be deduced from other theme settings
+  /// True, if there is a chosen accent color for outgoing messages; otherwise, the color must be deduced from other theme settings
   final bool hasOutgoingMessageAccentColor;
 
   /// Accent color of outgoing messages in ARGB format; must be ignored if has_outgoing_message_accent_color is false

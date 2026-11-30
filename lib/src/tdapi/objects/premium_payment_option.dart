@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes an option for buying Telegram Premium to a user
+/// Describes an option for buying Telegram Premium for a user
 final class PremiumPaymentOption extends TdObject {
-  /// Describes an option for buying Telegram Premium to a user
+  /// Describes an option for buying Telegram Premium for a user
   const PremiumPaymentOption({
     required this.currency,
     required this.amount,
@@ -30,7 +30,7 @@ final class PremiumPaymentOption extends TdObject {
   /// Identifier of the store product associated with the option
   final String storeProductId;
 
-  /// An internal link to be opened for buying Telegram Premium to the user if store payment isn't possible; may be null if direct payment isn't available
+  /// An internal link to be opened for buying Telegram Premium for the user if store payment isn't possible; may be null if direct payment isn't available
   final InternalLinkType? paymentLink;
 
   /// Parses a [PremiumPaymentOption] from TDLib JSON.

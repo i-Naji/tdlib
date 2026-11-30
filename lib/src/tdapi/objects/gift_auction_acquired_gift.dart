@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Represents a gift that was acquired by the current user on an auction
+/// Represents a gift that was acquired by the current user at an auction
 final class GiftAuctionAcquiredGift extends TdObject {
-  /// Represents a gift that was acquired by the current user on an auction
+  /// Represents a gift that was acquired by the current user at an auction
   const GiftAuctionAcquiredGift({
     required this.receiverId,
     required this.date,

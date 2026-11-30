@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Adds a passkey allowed to be used for the login by the current user and returns the added passkey. Call getPasskeyParameters to get parameters for creating of the passkey
+/// Adds a passkey allowed to be used for the login by the current user and returns the added passkey. Call getPasskeyParameters to get parameters for creating the passkey
 ///
 /// Returns [Passkey].
 final class AddLoginPasskey extends TdFunction<Passkey> {
-  /// Adds a passkey allowed to be used for the login by the current user and returns the added passkey. Call getPasskeyParameters to get parameters for creating of the passkey
+  /// Adds a passkey allowed to be used for the login by the current user and returns the added passkey. Call getPasskeyParameters to get parameters for creating the passkey
   const AddLoginPasskey({
     required this.clientData,
     required this.attestationObject,

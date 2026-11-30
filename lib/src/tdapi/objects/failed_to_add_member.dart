@@ -15,10 +15,10 @@ final class FailedToAddMember extends TdObject {
   /// User identifier
   final int userId;
 
-  /// True, if subscription to Telegram Premium would have allowed to add the user to the chat
+  /// True, if a subscription to Telegram Premium would have allowed adding the user to the chat
   final bool premiumWouldAllowInvite;
 
-  /// True, if subscription to Telegram Premium is required to send the user chat invite link
+  /// True, if a subscription to Telegram Premium is required to send the user a chat invite link
   final bool premiumRequiredToSendMessages;
 
   /// Parses a [FailedToAddMember] from TDLib JSON.

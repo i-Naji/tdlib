@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Contains a detailed statistics about a chat
+/// Contains detailed statistics about a chat
 ///
 /// One of: [ChatStatisticsSupergroup], [ChatStatisticsChannel]; or [UndecodedChatStatistics] for a type newer than this API.
 sealed class ChatStatistics extends TdObject {
@@ -42,9 +42,9 @@ final class UndecodedChatStatistics extends ChatStatistics {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// A detailed statistics about a supergroup chat
+/// Detailed statistics about a supergroup chat
 final class ChatStatisticsSupergroup extends ChatStatistics {
-  /// A detailed statistics about a supergroup chat
+  /// Detailed statistics about a supergroup chat
   const ChatStatisticsSupergroup({
     required this.period,
     required this.memberCount,
@@ -66,7 +66,7 @@ final class ChatStatisticsSupergroup extends ChatStatistics {
     this.clientId,
   });
 
-  /// A period to which the statistics applies
+  /// A period to which the statistics apply
   final DateRange period;
 
   /// Number of members in the chat
@@ -81,37 +81,37 @@ final class ChatStatisticsSupergroup extends ChatStatistics {
   /// Number of users who sent messages to the chat
   final StatisticalValue senderCount;
 
-  /// A graph containing number of members in the chat
+  /// A graph containing the number of members in the chat
   final StatisticalGraph memberCountGraph;
 
-  /// A graph containing number of members joined and left the chat
+  /// A graph containing the number of members who joined and left the chat
   final StatisticalGraph joinGraph;
 
-  /// A graph containing number of new member joins per source
+  /// A graph containing the number of new member joins per source
   final StatisticalGraph joinBySourceGraph;
 
-  /// A graph containing distribution of active users per language
+  /// A graph containing the distribution of active users per language
   final StatisticalGraph languageGraph;
 
-  /// A graph containing distribution of sent messages by content type
+  /// A graph containing the distribution of sent messages by content type
   final StatisticalGraph messageContentGraph;
 
-  /// A graph containing number of different actions in the chat
+  /// A graph containing the number of different actions in the chat
   final StatisticalGraph actionGraph;
 
-  /// A graph containing distribution of message views per hour
+  /// A graph containing the distribution of message views per hour
   final StatisticalGraph dayGraph;
 
-  /// A graph containing distribution of message views per day of week
+  /// A graph containing the distribution of message views per day of the week
   final StatisticalGraph weekGraph;
 
-  /// List of users sent most messages in the last week
+  /// List of users who sent the most messages in the last week
   final List<ChatStatisticsMessageSenderInfo> topSenders;
 
-  /// List of most active administrators in the last week
+  /// List of the most active administrators in the last week
   final List<ChatStatisticsAdministratorActionsInfo> topAdministrators;
 
-  /// List of most active inviters of new members in the last week
+  /// List of the most active inviters of new members in the last week
   final List<ChatStatisticsInviterInfo> topInviters;
 
   /// "@extra" of the request this object answers.
@@ -238,9 +238,9 @@ final class ChatStatisticsSupergroup extends ChatStatistics {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A detailed statistics about a channel chat
+/// Detailed statistics about a channel chat
 final class ChatStatisticsChannel extends ChatStatistics {
-  /// A detailed statistics about a channel chat
+  /// Detailed statistics about a channel chat
   const ChatStatisticsChannel({
     required this.period,
     required this.memberCount,
@@ -268,7 +268,7 @@ final class ChatStatisticsChannel extends ChatStatistics {
     this.clientId,
   });
 
-  /// A period to which the statistics applies
+  /// A period to which the statistics apply
   final DateRange period;
 
   /// Number of members in the chat
@@ -295,43 +295,43 @@ final class ChatStatisticsChannel extends ChatStatistics {
   /// A percentage of users with enabled notifications for the chat; 0-100
   final double enabledNotificationsPercentage;
 
-  /// A graph containing number of members in the chat
+  /// A graph containing the number of members in the chat
   final StatisticalGraph memberCountGraph;
 
-  /// A graph containing number of members joined and left the chat
+  /// A graph containing the number of members who joined and left the chat
   final StatisticalGraph joinGraph;
 
-  /// A graph containing number of members muted and unmuted the chat
+  /// A graph containing the number of members who muted and unmuted the chat
   final StatisticalGraph muteGraph;
 
-  /// A graph containing number of message views in a given hour in the last two weeks
+  /// A graph containing the number of message views in a given hour in the last two weeks
   final StatisticalGraph viewCountByHourGraph;
 
-  /// A graph containing number of message views per source
+  /// A graph containing the number of message views per source
   final StatisticalGraph viewCountBySourceGraph;
 
-  /// A graph containing number of new member joins per source
+  /// A graph containing the number of new member joins per source
   final StatisticalGraph joinBySourceGraph;
 
-  /// A graph containing number of users viewed chat messages per language
+  /// A graph containing the number of users who viewed chat messages per language
   final StatisticalGraph languageGraph;
 
-  /// A graph containing number of chat message views and shares
+  /// A graph containing the number of chat message views and shares
   final StatisticalGraph messageInteractionGraph;
 
-  /// A graph containing number of reactions on messages
+  /// A graph containing the number of reactions on messages
   final StatisticalGraph messageReactionGraph;
 
-  /// A graph containing number of story views and shares
+  /// A graph containing the number of story views and shares
   final StatisticalGraph storyInteractionGraph;
 
-  /// A graph containing number of reactions on stories
+  /// A graph containing the number of reactions on stories
   final StatisticalGraph storyReactionGraph;
 
-  /// A graph containing number of views of associated with the chat instant views
+  /// A graph containing the number of views of instant views associated with the chat
   final StatisticalGraph instantViewInteractionGraph;
 
-  /// Detailed statistics about number of views and shares of recently sent messages and posted stories
+  /// Detailed statistics about the number of views and shares of recently sent messages and posted stories
   final List<ChatStatisticsInteractionInfo> recentInteractions;
 
   /// "@extra" of the request this object answers.

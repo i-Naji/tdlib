@@ -50,10 +50,10 @@ final class BackgroundTypeWallpaper extends BackgroundType {
     required this.isMoving,
   });
 
-  /// True, if the wallpaper must be downscaled to fit in 450x450 square and then box-blurred with radius 12
+  /// True, if the wallpaper must be downscaled to fit in a 450x450 square and then box-blurred with a radius of 12
   final bool isBlurred;
 
-  /// True, if the background needs to be slightly moved when device is tilted
+  /// True, if the background needs to be slightly moved when the device is tilted
   final bool isMoving;
 
   /// Parses a [BackgroundTypeWallpaper] from TDLib JSON.
@@ -105,7 +105,7 @@ final class BackgroundTypePattern extends BackgroundType {
   /// True, if the background fill must be applied only to the pattern itself. All other pixels are black in this case. For dark themes only
   final bool isInverted;
 
-  /// True, if the background needs to be slightly moved when device is tilted
+  /// True, if the background needs to be slightly moved when the device is tilted
   final bool isMoving;
 
   /// Parses a [BackgroundTypePattern] from TDLib JSON.

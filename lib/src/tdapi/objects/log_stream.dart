@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Describes a stream to which TDLib internal log is written
+/// Describes a stream to which the TDLib internal log is written
 ///
 /// One of: [LogStreamDefault], [LogStreamFile], [LogStreamEmpty]; or [UndecodedLogStream] for a type newer than this API.
 sealed class LogStream extends TdObject {
@@ -42,9 +42,9 @@ final class UndecodedLogStream extends LogStream {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// The log is written to stderr or an OS specific log
+/// The log is written to stderr or an OS-specific log
 final class LogStreamDefault extends LogStream {
-  /// The log is written to stderr or an OS specific log
+  /// The log is written to stderr or an OS-specific log
   const LogStreamDefault({this.extra, this.clientId});
 
   /// "@extra" of the request this object answers.
@@ -91,10 +91,10 @@ final class LogStreamFile extends LogStream {
     this.clientId,
   });
 
-  /// Path to the file to where the internal TDLib log will be written
+  /// Path to the file to which the internal TDLib log will be written
   final String path;
 
-  /// The maximum size of the file to where the internal TDLib log is written before the file will automatically be rotated, in bytes
+  /// The maximum size of the file to which the internal TDLib log is written before the file will automatically be rotated, in bytes
   final int maxFileSize;
 
   /// Pass true to additionally redirect stderr to the log file. Ignored on Windows

@@ -24,7 +24,7 @@ final class AddPendingPaidMessageReaction extends TdFunction<Ok> {
   /// Number of Telegram Stars to be used for the reaction. The total number of pending paid reactions must not exceed getOption("paid_reaction_star_count_max")
   final int starCount;
 
-  /// Type of the paid reaction; pass null if the user didn't choose reaction type explicitly, for example, the reaction is set from the message bubble
+  /// Type of the paid reaction; pass null if the user didn't choose the reaction type explicitly, for example, if the reaction is set from the message bubble
   final PaidReactionType? type;
 
   @override

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Checks validness of a name for a quick reply shortcut. Can be called synchronously
+/// Checks the validity of a name for a quick reply shortcut. Can be called synchronously
 ///
 /// Returns [Ok].
 final class CheckQuickReplyShortcutName extends TdFunction<Ok> {
-  /// Checks validness of a name for a quick reply shortcut. Can be called synchronously
+  /// Checks the validity of a name for a quick reply shortcut. Can be called synchronously
   const CheckQuickReplyShortcutName({required this.name});
 
   /// The name of the shortcut; 1-32 characters

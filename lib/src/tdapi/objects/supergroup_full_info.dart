@@ -72,7 +72,7 @@ final class SupergroupFullInfo extends TdObject {
   /// Number of restricted users in the supergroup; 0 if unknown
   final int restrictedCount;
 
-  /// Number of users banned from chat; 0 if unknown
+  /// Number of users banned from the chat; 0 if unknown
   final int bannedCount;
 
   /// Chat identifier of a discussion group for the channel, or a channel, for which the supergroup is the designated discussion group; 0 if none or unknown
@@ -84,13 +84,13 @@ final class SupergroupFullInfo extends TdObject {
   /// Delay between consecutive sent messages for non-administrator supergroup members, in seconds
   final int slowModeDelay;
 
-  /// Time left before next message can be sent in the supergroup, in seconds. An updateSupergroupFullInfo update is not triggered when value of this field changes, but both new and old values are non-zero
+  /// Time left before the next message can be sent in the supergroup, in seconds. An updateSupergroupFullInfo update is not triggered when the value of this field changes, but both new and old values are non-zero
   final double slowModeDelayExpiresIn;
 
-  /// True, if paid messages can be enabled in the supergroup chat; for supergroup only
+  /// True, if paid messages can be enabled in the supergroup chat; for supergroups only
   final bool canEnablePaidMessages;
 
-  /// True, if paid reaction can be enabled in the channel chat; for channels only
+  /// True, if the paid reaction can be enabled in the channel chat; for channels only
   final bool canEnablePaidReaction;
 
   /// True, if members of the chat can be retrieved via getSupergroupMembers or searchChatMembers
@@ -138,7 +138,7 @@ final class SupergroupFullInfo extends TdObject {
   /// True, if the supergroup or channel has pinned stories
   final bool hasPinnedStories;
 
-  /// Number of saved to profile gifts for channels without can_post_messages administrator right, otherwise, the total number of received gifts
+  /// Number of gifts saved to the profile for channels without can_post_messages administrator right; otherwise, the total number of received gifts
   final int giftCount;
 
   /// Number of times the current user boosted the supergroup or channel
@@ -153,7 +153,7 @@ final class SupergroupFullInfo extends TdObject {
   /// Identifier of the supergroup sticker set that must be shown before user sticker sets; 0 if none
   final int stickerSetId;
 
-  /// Identifier of the custom emoji sticker set that can be used in the supergroup without Telegram Premium subscription; 0 if none
+  /// Identifier of the custom emoji sticker set that can be used in the supergroup without a Telegram Premium subscription; 0 if none
   final int customEmojiStickerSetId;
 
   /// Location to which the supergroup is connected; may be null if none
@@ -168,7 +168,7 @@ final class SupergroupFullInfo extends TdObject {
   /// List of commands of bots in the group
   final List<BotCommands> botCommands;
 
-  /// Information about verification status of the supergroup or the channel provided by a bot; may be null if none or unknown
+  /// Information about the verification status of the supergroup or the channel provided by a bot; may be null if none or unknown
   final BotVerification? botVerification;
 
   /// The main tab chosen by the administrators of the channel; may be null if not chosen manually
@@ -177,10 +177,10 @@ final class SupergroupFullInfo extends TdObject {
   /// Theme of the screen for sharing a link to the supergroup or the channel; may be null if the default theme is used
   final ProfileShareTheme? shareTheme;
 
-  /// Identifier of the basic group from which supergroup was upgraded; 0 if none
+  /// Identifier of the basic group from which the supergroup was upgraded; 0 if none
   final int upgradedFromBasicGroupId;
 
-  /// Identifier of the last message in the basic group from which supergroup was upgraded; 0 if none
+  /// Identifier of the last message in the basic group from which the supergroup was upgraded; 0 if none
   final int upgradedFromMaxMessageId;
 
   /// "@extra" of the request this object answers.

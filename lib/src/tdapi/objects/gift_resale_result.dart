@@ -44,9 +44,9 @@ final class UndecodedGiftResaleResult extends GiftResaleResult {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// Operation was successfully completed
+/// The operation was successfully completed
 final class GiftResaleResultOk extends GiftResaleResult {
-  /// Operation was successfully completed
+  /// The operation was successfully completed
   const GiftResaleResultOk({
     required this.receivedGiftId,
     this.extra,
@@ -98,9 +98,9 @@ final class GiftResaleResultOk extends GiftResaleResult {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Operation has failed, because price has increased. If the price has decreased, then the buying will succeed anyway
+/// The operation has failed because the price has increased. If the price has decreased, then the buying will succeed anyway
 final class GiftResaleResultPriceIncreased extends GiftResaleResult {
-  /// Operation has failed, because price has increased. If the price has decreased, then the buying will succeed anyway
+  /// The operation has failed because the price has increased. If the price has decreased, then the buying will succeed anyway
   const GiftResaleResultPriceIncreased({
     required this.price,
     this.extra,

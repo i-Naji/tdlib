@@ -330,7 +330,7 @@ final class InputPassportElementErrorSourceFile
   /// The file contains an error. The error is considered resolved when the file changes
   const InputPassportElementErrorSourceFile({required this.fileHash});
 
-  /// Current hash of the file which has the error
+  /// Current hash of the file that has the error
   final String fileHash;
 
   /// Parses a [InputPassportElementErrorSourceFile] from TDLib JSON.

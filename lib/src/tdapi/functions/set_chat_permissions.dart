@@ -3,17 +3,17 @@
 
 part of '../tdapi.dart';
 
-/// Changes the chat members permissions. Supported only for basic groups and supergroups. Requires can_restrict_members administrator right
+/// Changes the chat members' permissions. Supported only for basic groups and supergroups. Requires can_restrict_members administrator right
 ///
 /// Returns [Ok].
 final class SetChatPermissions extends TdFunction<Ok> {
-  /// Changes the chat members permissions. Supported only for basic groups and supergroups. Requires can_restrict_members administrator right
+  /// Changes the chat members' permissions. Supported only for basic groups and supergroups. Requires can_restrict_members administrator right
   const SetChatPermissions({required this.chatId, required this.permissions});
 
   /// Chat identifier
   final int chatId;
 
-  /// New non-administrator members permissions in the chat
+  /// New non-administrator members' permissions in the chat
   final ChatPermissions permissions;
 
   @override

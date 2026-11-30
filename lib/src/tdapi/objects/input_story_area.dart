@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes a clickable rectangle area on a story media to be added
+/// Describes a clickable rectangular area on story media to be added
 final class InputStoryArea extends TdObject {
-  /// Describes a clickable rectangle area on a story media to be added
+  /// Describes a clickable rectangular area on story media to be added
   const InputStoryArea({required this.position, required this.type});
 
   /// Position of the area

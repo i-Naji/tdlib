@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes order of stories in an album. If the album is owned by a supergroup or a channel chat, then requires can_edit_stories administrator right in the chat. Returns the changed album
+/// Changes the order of stories in an album. If the album is owned by a supergroup or a channel chat, then requires can_edit_stories administrator right in the chat. Returns the changed album
 ///
 /// Returns [StoryAlbum].
 final class ReorderStoryAlbumStories extends TdFunction<StoryAlbum> {
-  /// Changes order of stories in an album. If the album is owned by a supergroup or a channel chat, then requires can_edit_stories administrator right in the chat. Returns the changed album
+  /// Changes the order of stories in an album. If the album is owned by a supergroup or a channel chat, then requires can_edit_stories administrator right in the chat. Returns the changed album
   const ReorderStoryAlbumStories({
     required this.chatId,
     required this.storyAlbumId,
@@ -20,7 +20,7 @@ final class ReorderStoryAlbumStories extends TdFunction<StoryAlbum> {
   /// Identifier of the story album
   final int storyAlbumId;
 
-  /// Identifier of the stories to move to the beginning of the album. All other stories are placed in the current order after the specified stories
+  /// Identifiers of the stories to move to the beginning of the album. All other stories are placed in the current order after the specified stories
   final List<int> storyIds;
 
   @override

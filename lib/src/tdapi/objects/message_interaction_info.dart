@@ -19,7 +19,7 @@ final class MessageInteractionInfo extends TdObject {
   /// Number of times the message was forwarded
   final int forwardCount;
 
-  /// Information about direct or indirect replies to the message; may be null. Currently, available only in channels with a discussion supergroup and discussion supergroups for messages, which are not replies itself
+  /// Information about direct or indirect replies to the message; may be null. Currently, available only in channels with a discussion supergroup and discussion supergroups for messages that are not replies themselves
   final MessageReplyInfo? replyInfo;
 
   /// The list of reactions or tags added to the message; may be null

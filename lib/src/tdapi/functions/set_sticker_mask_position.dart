@@ -13,7 +13,7 @@ final class SetStickerMaskPosition extends TdFunction<Ok> {
   /// Sticker
   final InputFile sticker;
 
-  /// Position where the mask is placed; pass null to remove mask position
+  /// Position where the mask is placed; pass null to remove the mask position
   final MaskPosition? maskPosition;
 
   @override

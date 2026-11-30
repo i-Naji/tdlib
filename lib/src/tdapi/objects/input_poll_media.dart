@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// The content of a poll media to send
+/// The content of poll media to send
 ///
 /// One of: [InputPollMediaAnimation], [InputPollMediaAudio], [InputPollMediaDocument], [InputPollMediaLink], [InputPollMediaLocation], [InputPollMediaPhoto], [InputPollMediaSticker], [InputPollMediaVenue], [InputPollMediaVideo]; or [UndecodedInputPollMedia] for a type newer than this API.
 sealed class InputPollMedia extends TdObject {

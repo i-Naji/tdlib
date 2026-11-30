@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Removes a custom text composition style from the list of used by the user styles. If the style was created by the current user, then it can only be deleted
+/// Removes a custom text composition style from the list of styles used by the user. If the style was created by the current user, then it can only be deleted
 ///
 /// Returns [Ok].
 final class RemoveTextCompositionStyle extends TdFunction<Ok> {
-  /// Removes a custom text composition style from the list of used by the user styles. If the style was created by the current user, then it can only be deleted
+  /// Removes a custom text composition style from the list of styles used by the user. If the style was created by the current user, then it can only be deleted
   const RemoveTextCompositionStyle({required this.name});
 
   /// Name of the style

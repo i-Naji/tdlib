@@ -3,12 +3,12 @@
 
 part of '../tdapi.dart';
 
-/// Allows to send unpaid messages to the given topic of the channel direct messages chat administered by the current user
+/// Allows sending unpaid messages to the given topic of the channel direct messages chat administered by the current user
 ///
 /// Returns [Ok].
 final class ToggleDirectMessagesChatTopicCanSendUnpaidMessages
     extends TdFunction<Ok> {
-  /// Allows to send unpaid messages to the given topic of the channel direct messages chat administered by the current user
+  /// Allows sending unpaid messages to the given topic of the channel direct messages chat administered by the current user
   const ToggleDirectMessagesChatTopicCanSendUnpaidMessages({
     required this.chatId,
     required this.topicId,

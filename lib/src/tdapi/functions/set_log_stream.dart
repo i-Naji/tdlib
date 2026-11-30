@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Sets new log stream for internal logging of TDLib. Can be called synchronously
+/// Sets a new log stream for internal logging of TDLib. Can be called synchronously
 ///
 /// Returns [Ok].
 final class SetLogStream extends TdFunction<Ok> {
-  /// Sets new log stream for internal logging of TDLib. Can be called synchronously
+  /// Sets a new log stream for internal logging of TDLib. Can be called synchronously
   const SetLogStream({required this.logStream});
 
   /// New log stream

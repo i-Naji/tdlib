@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes an option for creating of Telegram Premium giveaway or manual distribution of Telegram Premium among chat members. Use telegramPaymentPurposePremiumGiftCodes or telegramPaymentPurposePremiumGiveaway for out-of-store payments
+/// Describes an option for creating a Telegram Premium giveaway or manual distribution of Telegram Premium among chat members. Use telegramPaymentPurposePremiumGiftCodes or telegramPaymentPurposePremiumGiveaway for out-of-store payments
 final class PremiumGiveawayPaymentOption extends TdObject {
-  /// Describes an option for creating of Telegram Premium giveaway or manual distribution of Telegram Premium among chat members. Use telegramPaymentPurposePremiumGiftCodes or telegramPaymentPurposePremiumGiveaway for out-of-store payments
+  /// Describes an option for creating a Telegram Premium giveaway or manual distribution of Telegram Premium among chat members. Use telegramPaymentPurposePremiumGiftCodes or telegramPaymentPurposePremiumGiveaway for out-of-store payments
   const PremiumGiveawayPaymentOption({
     required this.currency,
     required this.amount,
@@ -30,7 +30,7 @@ final class PremiumGiveawayPaymentOption extends TdObject {
   /// Identifier of the store product associated with the option; may be empty if none
   final String storeProductId;
 
-  /// Number of times the store product must be paid
+  /// Number of times the store product must be paid for
   final int storeProductQuantity;
 
   /// Parses a [PremiumGiveawayPaymentOption] from TDLib JSON.

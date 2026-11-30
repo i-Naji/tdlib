@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns token of a managed bot; for bots only
+/// Returns the token of a managed bot; for bots only
 ///
 /// Returns [Text].
 final class GetManagedBotToken extends TdFunction<Text> {
-  /// Returns token of a managed bot; for bots only
+  /// Returns the token of a managed bot; for bots only
   const GetManagedBotToken({required this.botUserId, required this.revoke});
 
   /// Identifier of the managed bot

@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Options to be used when a message content is copied without reference to the original sender. Service messages, messages with messageInvoice, messagePaidMedia, messageGiveaway, or messageGiveawayWinners content can't be copied
+/// Options to be used when message content is copied without reference to the original sender. Service messages, messages with messageInvoice, messagePaidMedia, messageGiveaway, or messageGiveawayWinners content can't be copied
 final class MessageCopyOptions extends TdObject {
-  /// Options to be used when a message content is copied without reference to the original sender. Service messages, messages with messageInvoice, messagePaidMedia, messageGiveaway, or messageGiveawayWinners content can't be copied
+  /// Options to be used when message content is copied without reference to the original sender. Service messages, messages with messageInvoice, messagePaidMedia, messageGiveaway, or messageGiveawayWinners content can't be copied
   const MessageCopyOptions({
     required this.sendCopy,
     required this.replaceCaption,
@@ -13,16 +13,16 @@ final class MessageCopyOptions extends TdObject {
     required this.newShowCaptionAboveMedia,
   });
 
-  /// True, if content of the message needs to be copied without reference to the original sender. Always true if the message is forwarded to a secret chat or is local. Use messageProperties.can_be_copied and messageProperties.can_be_copied_to_secret_chat to check whether the message is suitable
+  /// True, if the content of the message needs to be copied without reference to the original sender. Always true if the message is forwarded to a secret chat or is local. Use messageProperties.can_be_copied and messageProperties.can_be_copied_to_secret_chat to check whether the message is suitable
   final bool sendCopy;
 
-  /// True, if media caption of the message copy needs to be replaced. Ignored if send_copy is false
+  /// True, if the media caption of the message copy needs to be replaced. Ignored if send_copy is false
   final bool replaceCaption;
 
-  /// New message caption; pass null to copy message without caption. Ignored if replace_caption is false
+  /// New message caption; pass null to copy the message without caption. Ignored if replace_caption is false
   final FormattedText? newCaption;
 
-  /// True, if new caption must be shown above the media; otherwise, new caption must be shown below the media; not supported in secret chats. Ignored if replace_caption is false
+  /// True, if the new caption must be shown above the media; otherwise, the new caption must be shown below the media; not supported in secret chats. Ignored if replace_caption is false
   final bool newShowCaptionAboveMedia;
 
   /// Parses a [MessageCopyOptions] from TDLib JSON.

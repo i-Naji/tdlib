@@ -58,7 +58,7 @@ final class ChatPermissions extends TdObject {
   /// True, if the user can react to messages
   final bool canReactToMessages;
 
-  /// True, if the user may change the tag of self
+  /// True, if the user may change their own tag
   final bool canEditTag;
 
   /// True, if the user can change the chat title, photo, and other settings

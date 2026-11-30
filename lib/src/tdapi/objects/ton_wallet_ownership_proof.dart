@@ -15,7 +15,7 @@ final class TonWalletOwnershipProof extends TdObject {
   /// Public key of the wallet
   final String publicKey;
 
-  /// The current UNIX timestamp which was used to create the proof
+  /// The current Unix timestamp that was used to create the proof
   final int timestamp;
 
   /// The signature proving the ownership

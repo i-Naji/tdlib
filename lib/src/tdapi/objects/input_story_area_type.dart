@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Describes type of clickable area on a story media to be added
+/// Describes type of clickable area on story media to be added
 ///
 /// One of: [InputStoryAreaTypeLocation], [InputStoryAreaTypePreviousVenue], [InputStoryAreaTypeSuggestedReaction], [InputStoryAreaTypeMessage], [InputStoryAreaTypeLink], [InputStoryAreaTypeWeather], [InputStoryAreaTypeUpgradedGift]; or [UndecodedInputStoryAreaType] for a type newer than this API.
 sealed class InputStoryAreaType extends TdObject {
@@ -145,10 +145,10 @@ final class InputStoryAreaTypeSuggestedReaction extends InputStoryAreaType {
   /// Type of the reaction
   final ReactionType reactionType;
 
-  /// True, if reaction has a dark background
+  /// True, if the reaction has a dark background
   final bool isDark;
 
-  /// True, if reaction corner is flipped
+  /// True, if the reaction corner is flipped
   final bool isFlipped;
 
   /// Parses a [InputStoryAreaTypeSuggestedReaction] from TDLib JSON.
@@ -269,7 +269,7 @@ final class InputStoryAreaTypeWeather extends InputStoryAreaType {
     required this.backgroundColor,
   });
 
-  /// Temperature, in degree Celsius
+  /// Temperature, in degrees Celsius
   final double temperature;
 
   /// Emoji representing the weather

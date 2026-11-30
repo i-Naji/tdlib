@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Adds a chat to a chat list. A chat can't be simultaneously in Main and Archive chat lists, so it is automatically removed from another one if needed
+/// Adds a chat to a chat list. A chat can't be simultaneously in the Main and Archive chat lists, so it is automatically removed from the other one if needed
 ///
 /// Returns [Ok].
 final class AddChatToList extends TdFunction<Ok> {
-  /// Adds a chat to a chat list. A chat can't be simultaneously in Main and Archive chat lists, so it is automatically removed from another one if needed
+  /// Adds a chat to a chat list. A chat can't be simultaneously in the Main and Archive chat lists, so it is automatically removed from the other one if needed
   const AddChatToList({required this.chatId, required this.chatList});
 
   /// Chat identifier

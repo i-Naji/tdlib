@@ -3,15 +3,15 @@
 
 part of '../tdapi.dart';
 
-/// Returns available options for creating of Telegram Premium giveaway or manual distribution of Telegram Premium among chat members
+/// Returns available options for creating a Telegram Premium giveaway or manual distribution of Telegram Premium among chat members
 ///
 /// Returns [PremiumGiveawayPaymentOptions].
 final class GetPremiumGiveawayPaymentOptions
     extends TdFunction<PremiumGiveawayPaymentOptions> {
-  /// Returns available options for creating of Telegram Premium giveaway or manual distribution of Telegram Premium among chat members
+  /// Returns available options for creating a Telegram Premium giveaway or manual distribution of Telegram Premium among chat members
   const GetPremiumGiveawayPaymentOptions({required this.boostedChatId});
 
-  /// Identifier of the supergroup or channel chat, which will be automatically boosted by receivers of the gift codes and which is administered by the user
+  /// Identifier of the supergroup or channel chat that will be automatically boosted by receivers of the gift codes and that is administered by the user
   final int boostedChatId;
 
   @override

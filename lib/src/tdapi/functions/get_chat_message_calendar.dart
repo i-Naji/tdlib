@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns information about the next messages of the specified type in the chat split by days. Returns the results in reverse chronological order. Can return partial result for the last returned day. Behavior of this method depends on the value of the option "utc_time_offset"
+/// Returns information about the next messages of the specified type in the chat split by days. Returns the results in reverse chronological order. Can return a partial result for the last returned day. The behavior of this method depends on the value of the option "utc_time_offset"
 ///
 /// Returns [MessageCalendar].
 final class GetChatMessageCalendar extends TdFunction<MessageCalendar> {
-  /// Returns information about the next messages of the specified type in the chat split by days. Returns the results in reverse chronological order. Can return partial result for the last returned day. Behavior of this method depends on the value of the option "utc_time_offset"
+  /// Returns information about the next messages of the specified type in the chat split by days. Returns the results in reverse chronological order. Can return a partial result for the last returned day. The behavior of this method depends on the value of the option "utc_time_offset"
   const GetChatMessageCalendar({
     required this.chatId,
     this.topicId,
@@ -18,7 +18,7 @@ final class GetChatMessageCalendar extends TdFunction<MessageCalendar> {
   /// Identifier of the chat in which to return information about messages
   final int chatId;
 
-  /// Pass topic identifier to get the result only in specific topic; pass null to get the result in all topics; forum topics and message threads aren't supported
+  /// Pass a topic identifier to get the result only in a specific topic; pass null to get the result in all topics; forum topics and message threads aren't supported
   final MessageTopic? topicId;
 
   /// Filter for message content. Filters searchMessagesFilterEmpty, searchMessagesFilterMention, searchMessagesFilterUnreadMention, searchMessagesFilterUnreadReaction, and searchMessagesFilterUnreadPollVote are unsupported in this function

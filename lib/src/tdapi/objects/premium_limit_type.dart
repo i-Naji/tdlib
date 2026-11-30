@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Describes type of limit, increased for Premium users
+/// Describes type of limit increased for Premium users
 ///
 /// One of: [PremiumLimitTypeSupergroupCount], [PremiumLimitTypePinnedChatCount], [PremiumLimitTypeCreatedPublicChatCount], [PremiumLimitTypeSavedAnimationCount], [PremiumLimitTypeFavoriteStickerCount], [PremiumLimitTypeChatFolderCount], [PremiumLimitTypeChatFolderChosenChatCount], [PremiumLimitTypePinnedArchivedChatCount], [PremiumLimitTypePinnedSavedMessagesTopicCount], [PremiumLimitTypeMessageTextLength], [PremiumLimitTypeCaptionLength], [PremiumLimitTypeBioLength], [PremiumLimitTypeChatFolderInviteLinkCount], [PremiumLimitTypeShareableChatFolderCount], [PremiumLimitTypeActiveStoryCount], [PremiumLimitTypeWeeklyPostedStoryCount], [PremiumLimitTypeMonthlyPostedStoryCount], [PremiumLimitTypeStoryCaptionLength], [PremiumLimitTypeStorySuggestedReactionAreaCount], [PremiumLimitTypeSimilarChatCount], [PremiumLimitTypeOwnedBotCount], [PremiumLimitTypeCustomTextCompositionStyleCount]; or [UndecodedPremiumLimitType] for a type newer than this API.
 sealed class PremiumLimitType extends TdObject {
@@ -197,9 +197,9 @@ final class PremiumLimitTypeChatFolderCount extends PremiumLimitType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The maximum number of pinned and always included, or always excluded chats in a chat folder
+/// The maximum number of pinned and always included or always excluded chats in a chat folder
 final class PremiumLimitTypeChatFolderChosenChatCount extends PremiumLimitType {
-  /// The maximum number of pinned and always included, or always excluded chats in a chat folder
+  /// The maximum number of pinned and always included or always excluded chats in a chat folder
   const PremiumLimitTypeChatFolderChosenChatCount();
 
   /// Parses a [PremiumLimitTypeChatFolderChosenChatCount] from TDLib JSON.
@@ -303,9 +303,9 @@ final class PremiumLimitTypeMessageTextLength extends PremiumLimitType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The maximum length of sent media caption
+/// The maximum length of sent media captions
 final class PremiumLimitTypeCaptionLength extends PremiumLimitType {
-  /// The maximum length of sent media caption
+  /// The maximum length of sent media captions
   const PremiumLimitTypeCaptionLength();
 
   /// Parses a [PremiumLimitTypeCaptionLength] from TDLib JSON.

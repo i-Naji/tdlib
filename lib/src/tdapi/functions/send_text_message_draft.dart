@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Sends a draft for a being generated text message; for bots only
+/// Sends a draft for a text message being generated; for bots only
 ///
 /// Returns [Ok].
 final class SendTextMessageDraft extends TdFunction<Ok> {
-  /// Sends a draft for a being generated text message; for bots only
+  /// Sends a draft for a text message being generated; for bots only
   const SendTextMessageDraft({
     required this.chatId,
     required this.forumTopicId,
@@ -20,7 +20,7 @@ final class SendTextMessageDraft extends TdFunction<Ok> {
   /// Chat identifier
   final int chatId;
 
-  /// The forum topic identifier in which the message will be sent; pass 0 if none
+  /// The identifier of the forum topic in which the message will be sent; pass 0 if none
   final int forumTopicId;
 
   /// Unique identifier of the draft

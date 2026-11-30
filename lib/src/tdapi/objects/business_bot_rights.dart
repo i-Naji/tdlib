@@ -35,19 +35,19 @@ final class BusinessBotRights extends TdObject {
   /// True, if the bot can delete any message
   final bool canDeleteAllMessages;
 
-  /// True, if the bot can edit name of the business account
+  /// True, if the bot can edit the name of the business account
   final bool canEditName;
 
-  /// True, if the bot can edit bio of the business account
+  /// True, if the bot can edit the bio of the business account
   final bool canEditBio;
 
-  /// True, if the bot can edit profile photo of the business account
+  /// True, if the bot can edit the profile photo of the business account
   final bool canEditProfilePhoto;
 
-  /// True, if the bot can edit username of the business account
+  /// True, if the bot can edit the username of the business account
   final bool canEditUsername;
 
-  /// True, if the bot can view gifts and Telegram Star amount owned by the business account
+  /// True, if the bot can view gifts and the Telegram Star amount owned by the business account
   final bool canViewGiftsAndStars;
 
   /// True, if the bot can sell or delete regular gifts received by the business account
@@ -59,7 +59,7 @@ final class BusinessBotRights extends TdObject {
   /// True, if the bot can transfer and upgrade gifts received by the business account
   final bool canTransferAndUpgradeGifts;
 
-  /// True, if the bot can transfer Telegram Stars received by the business account to account of the bot, or use them to upgrade and transfer gifts
+  /// True, if the bot can transfer Telegram Stars received by the business account to the account of the bot, or use them to upgrade and transfer gifts
   final bool canTransferStars;
 
   /// True, if the bot can post, edit and delete stories

@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes a TON wallet of the user, who is used in a widget query
+/// Describes the user's TON wallet used in a widget query
 final class WidgetQueryWallet extends TdObject {
-  /// Describes a TON wallet of the user, who is used in a widget query
+  /// Describes the user's TON wallet used in a widget query
   const WidgetQueryWallet({
     required this.address,
     required this.gramAmount,
@@ -16,7 +16,7 @@ final class WidgetQueryWallet extends TdObject {
   /// Address of the wallet
   final String address;
 
-  /// Balance of the wallet, in the smallest units of the cryptocurrency
+  /// Balance of the wallet, in the smallest units of TON Grams
   final int gramAmount;
 
   /// Public key of the wallet; may be empty if unknown

@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Represents interaction with a story
+/// Represents an interaction with a story
 final class StoryInteraction extends TdObject {
-  /// Represents interaction with a story
+  /// Represents an interaction with a story
   const StoryInteraction({
     required this.actorId,
     required this.interactionDate,

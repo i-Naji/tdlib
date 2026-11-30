@@ -63,7 +63,7 @@ final class Story extends TdObject {
   /// True, if the story is saved in the profile of the chat that posted it and will be available there after expiration
   final bool isPostedToChatPage;
 
-  /// True, if the story is visible only for the current user
+  /// True, if the story is visible only to the current user
   final bool isVisibleOnlyForSelf;
 
   /// True, if the story can be added to an album using createStoryAlbum and addStoryAlbumStories
@@ -75,10 +75,10 @@ final class Story extends TdObject {
   /// True, if the story can be edited
   final bool canBeEdited;
 
-  /// True, if the story can be forwarded as a message or reposted as a story. Otherwise, screenshotting and saving of the story content must be also forbidden
+  /// True, if the story can be forwarded as a message or reposted as a story. Otherwise, screenshotting and saving of the story content must also be forbidden
   final bool canBeForwarded;
 
-  /// True, if the story can be replied in the chat with the user who posted the story
+  /// True, if the story can be replied to in the chat with the user who posted the story
   final bool canBeReplied;
 
   /// True, if the story privacy settings can be changed
@@ -93,7 +93,7 @@ final class Story extends TdObject {
   /// True, if interactions with the story can be received through getStoryInteractions
   final bool canGetInteractions;
 
-  /// True, if users who viewed the story can't be received, because the story has expired more than getOption("story_viewers_expiration_delay") seconds ago
+  /// True, if users who viewed the story can't be received because the story expired more than getOption("story_viewers_expiration_delay") seconds ago
   final bool hasExpiredViewers;
 
   /// Information about the original story; may be null if the story wasn't reposted

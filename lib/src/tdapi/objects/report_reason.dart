@@ -114,9 +114,9 @@ final class ReportReasonPornography extends ReportReason {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The chat has child abuse related content
+/// The chat has content related to child abuse
 final class ReportReasonChildAbuse extends ReportReason {
-  /// The chat has child abuse related content
+  /// The chat has content related to child abuse
   const ReportReasonChildAbuse();
 
   /// Parses a [ReportReasonChildAbuse] from TDLib JSON.
@@ -211,9 +211,9 @@ final class ReportReasonFake extends ReportReason {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The chat has illegal drugs related content
+/// The chat has content related to illegal drugs
 final class ReportReasonIllegalDrugs extends ReportReason {
-  /// The chat has illegal drugs related content
+  /// The chat has content related to illegal drugs
   const ReportReasonIllegalDrugs();
 
   /// Parses a [ReportReasonIllegalDrugs] from TDLib JSON.

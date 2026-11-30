@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Contains information about supported accent color for user/chat name, background of empty chat photo, replies to messages and link previews
+/// Contains information about a supported accent color for user/chat name, background of empty chat photo, replies to messages, and link previews
 final class AccentColor extends TdObject {
-  /// Contains information about supported accent color for user/chat name, background of empty chat photo, replies to messages and link previews
+  /// Contains information about a supported accent color for user/chat name, background of empty chat photo, replies to messages, and link previews
   const AccentColor({
     required this.id,
     required this.builtInAccentColorId,
@@ -17,7 +17,7 @@ final class AccentColor extends TdObject {
   /// Accent color identifier
   final int id;
 
-  /// Identifier of a built-in color to use in places, where only one color is needed; 0-6
+  /// Identifier of a built-in color to use in places where only one color is needed; 0-6
   final int builtInAccentColorId;
 
   /// The list of 1-3 colors in RGB format, describing the accent color, as expected to be shown in light themes

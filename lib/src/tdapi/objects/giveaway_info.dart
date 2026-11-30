@@ -59,7 +59,7 @@ final class GiveawayInfoOngoing extends GiveawayInfo {
   /// Status of the current user in the giveaway
   final GiveawayParticipantStatus status;
 
-  /// True, if the giveaway has ended and results are being prepared
+  /// True, if the giveaway has ended and the results are being prepared
   final bool isEnded;
 
   /// "@extra" of the request this object answers.
@@ -131,7 +131,7 @@ final class GiveawayInfoCompleted extends GiveawayInfo {
   /// Point in time (Unix timestamp) when the giveaway was created
   final int creationDate;
 
-  /// Point in time (Unix timestamp) when the winners were selected. May be bigger than winners selection date specified in parameters of the giveaway
+  /// Point in time (Unix timestamp) when the winners were selected. May be later than the winners selection date specified in the parameters of the giveaway
   final int actualWinnersSelectionDate;
 
   /// True, if the giveaway was canceled and was fully refunded
@@ -143,7 +143,7 @@ final class GiveawayInfoCompleted extends GiveawayInfo {
   /// Number of winners in the giveaway
   final int winnerCount;
 
-  /// Number of winners, which activated their gift codes; for Telegram Premium giveaways only
+  /// Number of winners who activated their gift codes; for Telegram Premium giveaways only
   final int activationCount;
 
   /// Telegram Premium gift code that was received by the current user; empty if the user isn't a winner in the giveaway or the giveaway isn't a Telegram Premium giveaway

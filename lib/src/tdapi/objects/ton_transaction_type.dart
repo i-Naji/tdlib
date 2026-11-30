@@ -258,10 +258,10 @@ final class TonTransactionTypeUpgradedGiftSale extends TonTransactionType {
   /// The gift
   final UpgradedGift gift;
 
-  /// The number of Grams received by the Telegram for each 1000 Grams received by the seller of the gift
+  /// The number of Grams received by Telegram for each 1000 Grams received by the seller of the gift
   final int commissionPerMille;
 
-  /// The Gram amount that was received by the Telegram; in the smallest units of the currency
+  /// The Gram amount that was received by Telegram, in the smallest units of the currency
   final int commissionGramAmount;
 
   /// True, if the gift was sold through a purchase offer
@@ -312,9 +312,9 @@ final class TonTransactionTypeUpgradedGiftSale extends TonTransactionType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The transaction is a payment for stake dice throw
+/// The transaction is a payment for a stake dice throw
 final class TonTransactionTypeStakeDiceStake extends TonTransactionType {
-  /// The transaction is a payment for stake dice throw
+  /// The transaction is a payment for a stake dice throw
   const TonTransactionTypeStakeDiceStake();
 
   /// Parses a [TonTransactionTypeStakeDiceStake] from TDLib JSON.
@@ -338,9 +338,9 @@ final class TonTransactionTypeStakeDiceStake extends TonTransactionType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The transaction is a payment for successful stake dice throw
+/// The transaction is a payment for a successful stake dice throw
 final class TonTransactionTypeStakeDicePayout extends TonTransactionType {
-  /// The transaction is a payment for successful stake dice throw
+  /// The transaction is a payment for a successful stake dice throw
   const TonTransactionTypeStakeDicePayout();
 
   /// Parses a [TonTransactionTypeStakeDicePayout] from TDLib JSON.

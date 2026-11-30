@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes a button to be shown instead of bot commands menu button
+/// Describes a button to be shown instead of the bot commands menu button
 final class BotMenuButton extends TdObject {
-  /// Describes a button to be shown instead of bot commands menu button
+  /// Describes a button to be shown instead of the bot commands menu button
   const BotMenuButton({
     required this.text,
     required this.url,

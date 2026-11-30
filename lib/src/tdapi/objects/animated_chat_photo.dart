@@ -18,7 +18,7 @@ final class AnimatedChatPhoto extends TdObject {
   /// Information about the animation file
   final File file;
 
-  /// Timestamp of the frame, used as a static chat photo
+  /// Timestamp of the frame used as a static chat photo
   final double mainFrameTimestamp;
 
   /// Parses a [AnimatedChatPhoto] from TDLib JSON.

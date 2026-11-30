@@ -16,7 +16,7 @@ final class ChangeWebBrowserSettings extends TdFunction<Ok> {
   /// Pass true if links must be opened in an external browser by default
   final bool openExternalBrowser;
 
-  /// Pass true if a close button must be shown in the in-app browser; for Android app only
+  /// Pass true if a close button must be shown in the in-app browser; for the Android app only
   final bool displayCloseButton;
 
   @override

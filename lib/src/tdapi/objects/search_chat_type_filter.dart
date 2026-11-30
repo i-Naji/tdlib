@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Represents a filter for type of the chats to search for
+/// Represents a filter for the type of the chats to search for
 ///
 /// One of: [SearchChatTypeFilterBot], [SearchChatTypeFilterChannel]; or [UndecodedSearchChatTypeFilter] for a type newer than this API.
 sealed class SearchChatTypeFilter extends TdObject {

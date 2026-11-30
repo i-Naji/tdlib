@@ -5,7 +5,7 @@ part of '../tdapi.dart';
 
 /// Describes type of link preview
 ///
-/// One of: [LinkPreviewTypeAlbum], [LinkPreviewTypeAnimation], [LinkPreviewTypeApp], [LinkPreviewTypeArticle], [LinkPreviewTypeAudio], [LinkPreviewTypeBackground], [LinkPreviewTypeChannelBoost], [LinkPreviewTypeChat], [LinkPreviewTypeDirectMessagesChat], [LinkPreviewTypeDocument], [LinkPreviewTypeEmbeddedAnimationPlayer], [LinkPreviewTypeEmbeddedAudioPlayer], [LinkPreviewTypeEmbeddedVideoPlayer], [LinkPreviewTypeExternalAudio], [LinkPreviewTypeExternalVideo], [LinkPreviewTypeGiftAuction], [LinkPreviewTypeGiftCollection], [LinkPreviewTypeGroupCall], [LinkPreviewTypeInvoice], [LinkPreviewTypeLiveStory], [LinkPreviewTypeMessage], [LinkPreviewTypePhoto], [LinkPreviewTypePremiumGiftCode], [LinkPreviewTypeRequestManagedBot], [LinkPreviewTypeShareableChatFolder], [LinkPreviewTypeSticker], [LinkPreviewTypeStickerSet], [LinkPreviewTypeStory], [LinkPreviewTypeStoryAlbum], [LinkPreviewTypeSupergroupBoost], [LinkPreviewTypeTextCompositionStyle], [LinkPreviewTypeTheme], [LinkPreviewTypeUnsupported], [LinkPreviewTypeUpgradedGift], [LinkPreviewTypeUser], [LinkPreviewTypeVideo], [LinkPreviewTypeVideoChat], [LinkPreviewTypeVideoNote], [LinkPreviewTypeVoiceNote], [LinkPreviewTypeWebApp]; or [UndecodedLinkPreviewType] for a type newer than this API.
+/// One of: [LinkPreviewTypeAlbum], [LinkPreviewTypeAnimation], [LinkPreviewTypeApp], [LinkPreviewTypeArticle], [LinkPreviewTypeAudio], [LinkPreviewTypeBackground], [LinkPreviewTypeBotInvite], [LinkPreviewTypeChannelBoost], [LinkPreviewTypeChat], [LinkPreviewTypeDirectMessagesChat], [LinkPreviewTypeDocument], [LinkPreviewTypeEmbeddedAnimationPlayer], [LinkPreviewTypeEmbeddedAudioPlayer], [LinkPreviewTypeEmbeddedVideoPlayer], [LinkPreviewTypeExternalAudio], [LinkPreviewTypeExternalVideo], [LinkPreviewTypeGiftAuction], [LinkPreviewTypeGiftCollection], [LinkPreviewTypeGroupCall], [LinkPreviewTypeInvoice], [LinkPreviewTypeLiveStory], [LinkPreviewTypeMessage], [LinkPreviewTypePhoto], [LinkPreviewTypePremiumGiftCode], [LinkPreviewTypeRequestManagedBot], [LinkPreviewTypeShareableChatFolder], [LinkPreviewTypeSticker], [LinkPreviewTypeStickerSet], [LinkPreviewTypeStory], [LinkPreviewTypeStoryAlbum], [LinkPreviewTypeSupergroupBoost], [LinkPreviewTypeTextCompositionStyle], [LinkPreviewTypeTheme], [LinkPreviewTypeUnsupported], [LinkPreviewTypeUpgradedGift], [LinkPreviewTypeUser], [LinkPreviewTypeVideo], [LinkPreviewTypeVideoChat], [LinkPreviewTypeVideoNote], [LinkPreviewTypeVoiceNote], [LinkPreviewTypeWebApp]; or [UndecodedLinkPreviewType] for a type newer than this API.
 sealed class LinkPreviewType extends TdObject {
   const LinkPreviewType();
 
@@ -121,9 +121,9 @@ final class LinkPreviewTypeAnimation extends LinkPreviewType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The link is a link to an app at App Store or Google Play
+/// The link is a link to an app in the App Store or on Google Play
 final class LinkPreviewTypeApp extends LinkPreviewType {
-  /// The link is a link to an app at App Store or Google Play
+  /// The link is a link to an app in the App Store or on Google Play
   const LinkPreviewTypeApp({required this.photo});
 
   /// Photo for the app
@@ -264,6 +264,30 @@ final class LinkPreviewTypeBackground extends LinkPreviewType {
   String getConstructor() => CONSTRUCTOR;
 }
 
+/// The link is a link to invite users to private chats with a bot
+final class LinkPreviewTypeBotInvite extends LinkPreviewType {
+  /// The link is a link to invite users to private chats with a bot
+  const LinkPreviewTypeBotInvite();
+
+  /// Parses a [LinkPreviewTypeBotInvite] from TDLib JSON.
+  factory LinkPreviewTypeBotInvite.fromJson(Map<String, dynamic> json) =>
+      const LinkPreviewTypeBotInvite();
+
+  @override
+  Map<String, dynamic> toJson() => {'@type': CONSTRUCTOR};
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  LinkPreviewTypeBotInvite copyWith() => const LinkPreviewTypeBotInvite();
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR = 'linkPreviewTypeBotInvite';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
 /// The link is a link to boost a channel chat
 final class LinkPreviewTypeChannelBoost extends LinkPreviewType {
   /// The link is a link to boost a channel chat
@@ -312,7 +336,7 @@ final class LinkPreviewTypeChat extends LinkPreviewType {
   /// Photo of the chat; may be null
   final ChatPhoto? photo;
 
-  /// True, if the link only creates join request
+  /// True, if the link only creates a join request
   final bool createsJoinRequest;
 
   /// Parses a [LinkPreviewTypeChat] from TDLib JSON.
@@ -792,7 +816,7 @@ final class LinkPreviewTypeGiftAuction extends LinkPreviewType {
   /// The gift
   final Gift gift;
 
-  /// Point in time (Unix timestamp) when the auction will be ended
+  /// Point in time (Unix timestamp) when the auction will end
   final int auctionEndDate;
 
   /// Parses a [LinkPreviewTypeGiftAuction] from TDLib JSON.
@@ -1033,9 +1057,9 @@ final class LinkPreviewTypePremiumGiftCode extends LinkPreviewType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The link is a link to a dialog for creating a managed bot
+/// The link is a link to create a managed bot
 final class LinkPreviewTypeRequestManagedBot extends LinkPreviewType {
-  /// The link is a link to a dialog for creating a managed bot
+  /// The link is a link to create a managed bot
   const LinkPreviewTypeRequestManagedBot();
 
   /// Parses a [LinkPreviewTypeRequestManagedBot] from TDLib JSON.
@@ -1090,7 +1114,7 @@ final class LinkPreviewTypeSticker extends LinkPreviewType {
   /// The link is a link to a sticker
   const LinkPreviewTypeSticker({required this.sticker});
 
-  /// The sticker. It can be an arbitrary WEBP image and can have dimensions bigger than 512
+  /// The sticker. It can be an arbitrary WEBP image and can have dimensions larger than 512
   final Sticker sticker;
 
   /// Parses a [LinkPreviewTypeSticker] from TDLib JSON.
@@ -1154,9 +1178,9 @@ final class LinkPreviewTypeStickerSet extends LinkPreviewType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The link is a link to a story. Link preview description is unavailable
+/// The link is a link to a story. The link preview description is unavailable
 final class LinkPreviewTypeStory extends LinkPreviewType {
-  /// The link is a link to a story. Link preview description is unavailable
+  /// The link is a link to a story. The link preview description is unavailable
   const LinkPreviewTypeStory({
     required this.storyPosterChatId,
     required this.storyId,
@@ -1317,7 +1341,7 @@ final class LinkPreviewTypeTheme extends LinkPreviewType {
   /// The link is a link to a cloud theme. TDLib has no theme support yet
   const LinkPreviewTypeTheme({required this.documents, this.settings});
 
-  /// The list of files with theme description
+  /// The list of files with the theme description
   final List<Document> documents;
 
   /// Settings for the cloud theme; may be null if unknown
@@ -1358,9 +1382,9 @@ final class LinkPreviewTypeTheme extends LinkPreviewType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The link preview type is unsupported yet
+/// The link preview type isn't supported yet
 final class LinkPreviewTypeUnsupported extends LinkPreviewType {
-  /// The link preview type is unsupported yet
+  /// The link preview type isn't supported yet
   const LinkPreviewTypeUnsupported();
 
   /// Parses a [LinkPreviewTypeUnsupported] from TDLib JSON.

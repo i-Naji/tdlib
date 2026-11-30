@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns chat members joined a chat via an invite link. Requires administrator privileges and can_invite_users right in the chat for own links and owner privileges for other links
+/// Returns chat members who joined a chat via an invite link. Requires administrator privileges and can_invite_users right in the chat for own links and owner privileges for other links
 ///
 /// Returns [ChatInviteLinkMembers].
 final class GetChatInviteLinkMembers extends TdFunction<ChatInviteLinkMembers> {
-  /// Returns chat members joined a chat via an invite link. Requires administrator privileges and can_invite_users right in the chat for own links and owner privileges for other links
+  /// Returns chat members who joined a chat via an invite link. Requires administrator privileges and can_invite_users right in the chat for own links and owner privileges for other links
   const GetChatInviteLinkMembers({
     required this.chatId,
     required this.inviteLink,
@@ -22,7 +22,7 @@ final class GetChatInviteLinkMembers extends TdFunction<ChatInviteLinkMembers> {
   /// Invite link for which to return chat members
   final String inviteLink;
 
-  /// Pass true if the link is a subscription link and only members with expired subscription must be returned
+  /// Pass true if the link is a subscription link and only members with an expired subscription must be returned
   final bool onlyWithExpiredSubscription;
 
   /// A chat member from which to return next chat members; pass null to get results from the beginning

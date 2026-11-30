@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns sparse positions of messages of the specified type in the chat to be used for Shared Media scroll implementation. Returns the results in reverse chronological order (i.e., in order of decreasing message_id). Cannot be used in secret chats or with searchMessagesFilterFailedToSend filter without an enabled message database
+/// Returns sparse positions of messages of the specified type in the chat to be used for Shared Media scroll implementation. Returns the results in reverse chronological order (i.e., in order of decreasing message_id). Cannot be used in secret chats or with the searchMessagesFilterFailedToSend filter without an enabled message database
 ///
 /// Returns [MessagePositions].
 final class GetChatSparseMessagePositions extends TdFunction<MessagePositions> {
-  /// Returns sparse positions of messages of the specified type in the chat to be used for Shared Media scroll implementation. Returns the results in reverse chronological order (i.e., in order of decreasing message_id). Cannot be used in secret chats or with searchMessagesFilterFailedToSend filter without an enabled message database
+  /// Returns sparse positions of messages of the specified type in the chat to be used for Shared Media scroll implementation. Returns the results in reverse chronological order (i.e., in order of decreasing message_id). Cannot be used in secret chats or with the searchMessagesFilterFailedToSend filter without an enabled message database
   const GetChatSparseMessagePositions({
     required this.chatId,
     required this.filter,
@@ -25,7 +25,7 @@ final class GetChatSparseMessagePositions extends TdFunction<MessagePositions> {
   /// The message identifier from which to return information about message positions
   final int fromMessageId;
 
-  /// The expected number of message positions to be returned; 50-2000. A smaller number of positions can be returned, if there are not enough appropriate messages
+  /// The expected number of message positions to be returned; 50-2000. A smaller number of positions can be returned if there are not enough appropriate messages
   final int limit;
 
   /// If not 0, only messages in the specified Saved Messages topic will be considered; pass 0 to consider all messages, or for chats other than Saved Messages

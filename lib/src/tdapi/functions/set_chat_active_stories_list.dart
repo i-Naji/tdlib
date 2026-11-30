@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes story list in which stories from the chat are shown
+/// Changes the story list in which stories from the chat are shown
 ///
 /// Returns [Ok].
 final class SetChatActiveStoriesList extends TdFunction<Ok> {
-  /// Changes story list in which stories from the chat are shown
+  /// Changes the story list in which stories from the chat are shown
   const SetChatActiveStoriesList({
     required this.chatId,
     required this.storyList,

@@ -139,7 +139,7 @@ final class UserTypeBot extends UserType {
   /// True, if the bot supports inline queries
   final bool isInline;
 
-  /// Placeholder for inline queries (displayed on the application input field)
+  /// Placeholder for inline queries (displayed in the application input field)
   final String inlineQueryPlaceholder;
 
   /// True, if the bot can be queried by username from any non-secret chat
@@ -154,7 +154,7 @@ final class UserTypeBot extends UserType {
   /// True, if the bot supports connection to user accounts for chat automation
   final bool canConnectToBusiness;
 
-  /// True, if the bot can be added to attachment or side menu
+  /// True, if the bot can be added to the attachment or side menu
   final bool canBeAddedToAttachmentMenu;
 
   /// The number of recently active users of the bot

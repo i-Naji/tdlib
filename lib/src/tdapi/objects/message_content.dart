@@ -5,7 +5,7 @@ part of '../tdapi.dart';
 
 /// Contains the content of a message
 ///
-/// One of: [MessageText], [MessageRichMessage], [MessageAnimation], [MessageAudio], [MessageDocument], [MessagePaidMedia], [MessagePhoto], [MessageSticker], [MessageVideo], [MessageVideoNote], [MessageVoiceNote], [MessageExpiredPhoto], [MessageExpiredVideo], [MessageExpiredVideoNote], [MessageExpiredVoiceNote], [MessageLiveLocation], [MessageLocation], [MessageVenue], [MessageContact], [MessageAnimatedEmoji], [MessageDice], [MessageGame], [MessagePoll], [MessageStakeDice], [MessageStory], [MessageWidget], [MessageChecklist], [MessageInvoice], [MessageCall], [MessageGroupCall], [MessageVideoChatScheduled], [MessageVideoChatStarted], [MessageVideoChatEnded], [MessageInviteVideoChatParticipants], [MessagePollOptionAdded], [MessagePollOptionDeleted], [MessageBasicGroupChatCreate], [MessageSupergroupChatCreate], [MessageChatChangeTitle], [MessageChatChangePhoto], [MessageChatDeletePhoto], [MessageChatOwnerLeft], [MessageChatOwnerChanged], [MessageChatHasProtectedContentToggled], [MessageChatHasProtectedContentDisableRequested], [MessageChatAddMembers], [MessageChatJoinByLink], [MessageChatJoinByRequest], [MessageChatJoinFromCommunity], [MessageChatDeleteMember], [MessageChatAddedToCommunity], [MessageChatRemovedFromCommunity], [MessageChatUpgradeTo], [MessageChatUpgradeFrom], [MessagePinMessage], [MessageScreenshotTaken], [MessageChatSetBackground], [MessageChatSetTheme], [MessageChatSetMessageAutoDeleteTime], [MessageChatBoost], [MessageForumTopicCreated], [MessageForumTopicEdited], [MessageForumTopicIsClosedToggled], [MessageForumTopicIsHiddenToggled], [MessageSuggestProfilePhoto], [MessageSuggestBirthdate], [MessageCustomServiceAction], [MessageGameScore], [MessageManagedBotCreated], [MessagePaymentSuccessful], [MessagePaymentSuccessfulBot], [MessagePaymentRefunded], [MessageGiftedPremium], [MessagePremiumGiftCode], [MessageGiveawayCreated], [MessageGiveaway], [MessageGiveawayCompleted], [MessageGiveawayWinners], [MessageGiftedStars], [MessageGiftedGrams], [MessageGiveawayPrizeStars], [MessageTonWalletTransfer], [MessageTonConnectRequest], [MessageGift], [MessageUpgradedGift], [MessageRefundedUpgradedGift], [MessageUpgradedGiftPurchaseOffer], [MessageUpgradedGiftPurchaseOfferRejected], [MessagePaidMessagesRefunded], [MessagePaidMessagePriceChanged], [MessageDirectMessagePriceChanged], [MessageUnpaidMessagesAllowedByLink], [MessageChecklistTasksDone], [MessageChecklistTasksAdded], [MessageSuggestedPostApprovalFailed], [MessageSuggestedPostApproved], [MessageSuggestedPostDeclined], [MessageSuggestedPostPaid], [MessageSuggestedPostRefunded], [MessageContactRegistered], [MessageUsersShared], [MessageChatShared], [MessageBotWriteAccessAllowed], [MessageWebAppDataSent], [MessageWebAppDataReceived], [MessagePassportDataSent], [MessagePassportDataReceived], [MessageProximityAlertTriggered], [MessageUnsupported]; or [UndecodedMessageContent] for a type newer than this API.
+/// One of: [MessageText], [MessageRichMessage], [MessageAnimation], [MessageAudio], [MessageDocument], [MessagePaidMedia], [MessagePhoto], [MessageSticker], [MessageVideo], [MessageVideoNote], [MessageVoiceNote], [MessageExpiredPhoto], [MessageExpiredVideo], [MessageExpiredVideoNote], [MessageExpiredVoiceNote], [MessageLiveLocation], [MessageLocation], [MessageVenue], [MessageContact], [MessageAnimatedEmoji], [MessageDice], [MessageGame], [MessagePoll], [MessageStakeDice], [MessageStory], [MessageWidget], [MessageChecklist], [MessageInvoice], [MessageCall], [MessageGroupCall], [MessageVideoChatScheduled], [MessageVideoChatStarted], [MessageVideoChatEnded], [MessageInviteVideoChatParticipants], [MessagePollOptionAdded], [MessagePollOptionDeleted], [MessageBasicGroupChatCreate], [MessageSupergroupChatCreate], [MessageChatChangeTitle], [MessageChatChangePhoto], [MessageChatDeletePhoto], [MessageChatOwnerLeft], [MessageChatOwnerChanged], [MessageChatHasProtectedContentToggled], [MessageChatHasProtectedContentDisableRequested], [MessageChatAddMembers], [MessageChatJoinByLink], [MessageChatJoinByRequest], [MessageChatJoinFromCommunity], [MessageChatDeleteMember], [MessageChatAddedToCommunity], [MessageChatRemovedFromCommunity], [MessageChatUpgradeTo], [MessageChatUpgradeFrom], [MessagePinMessage], [MessageScreenshotTaken], [MessageChatSetBackground], [MessageChatSetTheme], [MessageChatSetMessageAutoDeleteTime], [MessageChatBoost], [MessageForumTopicCreated], [MessageForumTopicEdited], [MessageForumTopicIsClosedToggled], [MessageForumTopicIsHiddenToggled], [MessageSuggestProfilePhoto], [MessageSuggestBirthdate], [MessageCustomServiceAction], [MessageGameScore], [MessageManagedBotCreated], [MessageBotInvite], [MessagePaymentSuccessful], [MessagePaymentSuccessfulBot], [MessagePaymentRefunded], [MessageGiftedPremium], [MessagePremiumGiftCode], [MessageGiveawayCreated], [MessageGiveaway], [MessageGiveawayCompleted], [MessageGiveawayWinners], [MessageGiftedStars], [MessageGiftedGrams], [MessageGiveawayPrizeStars], [MessageTonWalletTransfer], [MessageTonConnectRequest], [MessageGift], [MessageUpgradedGift], [MessageRefundedUpgradedGift], [MessageUpgradedGiftPurchaseOffer], [MessageUpgradedGiftPurchaseOfferRejected], [MessageUpgradedGiftOnChainPurchaseOffer], [MessagePaidMessagesRefunded], [MessagePaidMessagePriceChanged], [MessageDirectMessagePriceChanged], [MessageUnpaidMessagesAllowedByLink], [MessageChecklistTasksDone], [MessageChecklistTasksAdded], [MessageSuggestedPostApprovalFailed], [MessageSuggestedPostApproved], [MessageSuggestedPostDeclined], [MessageSuggestedPostPaid], [MessageSuggestedPostRefunded], [MessageContactRegistered], [MessageUsersShared], [MessageChatShared], [MessageBotWriteAccessAllowed], [MessageWebAppDataSent], [MessageWebAppDataReceived], [MessagePassportDataSent], [MessagePassportDataReceived], [MessageProximityAlertTriggered], [MessageUnsupported]; or [UndecodedMessageContent] for a type newer than this API.
 sealed class MessageContent extends TdObject {
   const MessageContent();
 
@@ -57,7 +57,7 @@ final class MessageText extends MessageContent {
   /// A link preview attached to the message; may be null
   final LinkPreview? linkPreview;
 
-  /// Options which were used for generation of the link preview; may be null if default options were used
+  /// Options that were used for generation of the link preview; may be null if default options were used
   final LinkPreviewOptions? linkPreviewOptions;
 
   /// Parses a [MessageText] from TDLib JSON.
@@ -133,9 +133,9 @@ final class MessageRichMessage extends MessageContent {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// An animation message (GIF-style).
+/// An animation message (GIF-style)
 final class MessageAnimation extends MessageContent {
-  /// An animation message (GIF-style).
+  /// An animation message (GIF-style)
   const MessageAnimation({
     required this.animation,
     required this.caption,
@@ -433,7 +433,7 @@ final class MessageSticker extends MessageContent {
   /// The sticker description
   final Sticker sticker;
 
-  /// True, if premium animation of the sticker must be played
+  /// True, if the premium animation of the sticker must be played
   final bool isPremium;
 
   /// Parses a [MessageSticker] from TDLib JSON.
@@ -784,7 +784,7 @@ final class MessageLiveLocation extends MessageContent {
   /// The current location
   final LiveLocation location;
 
-  /// Left time for which the location can be updated, in seconds. If 0, then the location can't be updated anymore. The update updateMessageContent is not sent when this field changes
+  /// Remaining time for which the location can be updated, in seconds. If 0, then the location can't be updated anymore. The update updateMessageContent is not sent when this field changes
   final int expiresIn;
 
   /// Parses a [MessageLiveLocation] from TDLib JSON.
@@ -972,19 +972,19 @@ final class MessageDice extends MessageContent {
     required this.successAnimationFrameNumber,
   });
 
-  /// The animated stickers with the initial dice animation; may be null if unknown. The update updateMessageContent will be sent when the sticker became known
+  /// The animated stickers with the initial dice animation; may be null if unknown. The update updateMessageContent will be sent when the sticker becomes known
   final DiceStickers? initialState;
 
-  /// The animated stickers with the final dice animation; may be null if unknown. The update updateMessageContent will be sent when the sticker became known
+  /// The animated stickers with the final dice animation; may be null if unknown. The update updateMessageContent will be sent when the sticker becomes known
   final DiceStickers? finalState;
 
   /// Emoji on which the dice throw animation is based
   final String emoji;
 
-  /// The dice value. If the value is 0, then the dice don't have final state yet
+  /// The dice value. If the value is 0, then the dice don't have a final state yet
   final int value;
 
-  /// Number of frame after which a success animation like a shower of confetti needs to be shown on updateMessageSendSucceeded
+  /// Number of the frame after which a success animation like a shower of confetti needs to be shown on updateMessageSendSucceeded
   final int successAnimationFrameNumber;
 
   /// Parses a [MessageDice] from TDLib JSON.
@@ -1079,7 +1079,7 @@ final class MessagePoll extends MessageContent {
   /// Description of the poll
   final FormattedText description;
 
-  /// Media attached to the poll; may be null if none. If present, currently, can be only of the types pollMediaAnimation, pollMediaAudio, pollMediaDocument, pollMediaLocation, pollMediaPhoto, pollMediaVenue, or pollMediaVideo
+  /// Media attached to the poll; may be null if none. If present, currently, can only be of the types pollMediaAnimation, pollMediaAudio, pollMediaDocument, pollMediaLocation, pollMediaPhoto, pollMediaVenue, or pollMediaVideo
   final PollMedia? media;
 
   /// True, if an option can be added to the poll using addPollOption
@@ -1135,19 +1135,19 @@ final class MessageStakeDice extends MessageContent {
     required this.prizeGramAmount,
   });
 
-  /// The animated stickers with the initial dice animation; may be null if unknown. The update updateMessageContent will be sent when the sticker became known
+  /// The animated stickers with the initial dice animation; may be null if unknown. The update updateMessageContent will be sent when the sticker becomes known
   final DiceStickers? initialState;
 
-  /// The animated stickers with the final dice animation; may be null if unknown. The update updateMessageContent will be sent when the sticker became known
+  /// The animated stickers with the final dice animation; may be null if unknown. The update updateMessageContent will be sent when the sticker becomes known
   final DiceStickers? finalState;
 
-  /// The dice value. If the value is 0, then the dice don't have final state yet
+  /// The dice value. If the value is 0, then the dice don't have a final state yet
   final int value;
 
-  /// The TON Gram amount that was staked; in the smallest units of the currency
+  /// The TON Gram amount that was staked, in the smallest units of the currency
   final int stakeGramAmount;
 
-  /// The TON Gram amount that was gained from the roll; in the smallest units of the currency; -1 if the dice don't have final state yet
+  /// The TON Gram amount that was gained from the roll, in the smallest units of the currency; -1 if the dice don't have a final state yet
   final int prizeGramAmount;
 
   /// Parses a [MessageStakeDice] from TDLib JSON.
@@ -1279,7 +1279,7 @@ final class MessageWidget extends MessageContent {
   /// Public data of the widget
   final String publicData;
 
-  /// Data of the widget, which is specific to the chat
+  /// Data of the widget that is specific to the chat
   final String chatData;
 
   /// Identifier of the shared widget; 0 if the widget isn't shared
@@ -1569,9 +1569,9 @@ final class MessageCall extends MessageContent {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A message with information about a group call not bound to a chat. If the message is incoming, the call isn't active, isn't missed, and has no duration, and getOption("can_accept_calls") is true, then incoming call screen must be shown to the user. Use getGroupCallParticipants to show current group call participants on the screen. Use joinGroupCall to accept the call or declineGroupCallInvitation to decline it. If the call becomes active or missed, then the call screen must be hidden
+/// A message with information about a group call not bound to a chat. If the message is incoming, the call isn't active, isn't missed, and has no duration, and getOption("can_accept_calls") is true, then the incoming call screen must be shown to the user. Use getGroupCallParticipants to show current group call participants on the screen. Use joinGroupCall to accept the call or declineGroupCallInvitation to decline it. If the call becomes active or missed, then the call screen must be hidden
 final class MessageGroupCall extends MessageContent {
-  /// A message with information about a group call not bound to a chat. If the message is incoming, the call isn't active, isn't missed, and has no duration, and getOption("can_accept_calls") is true, then incoming call screen must be shown to the user. Use getGroupCallParticipants to show current group call participants on the screen. Use joinGroupCall to accept the call or declineGroupCallInvitation to decline it. If the call becomes active or missed, then the call screen must be hidden
+  /// A message with information about a group call not bound to a chat. If the message is incoming, the call isn't active, isn't missed, and has no duration, and getOption("can_accept_calls") is true, then the incoming call screen must be shown to the user. Use getGroupCallParticipants to show current group call participants on the screen. Use joinGroupCall to accept the call or declineGroupCallInvitation to decline it. If the call becomes active or missed, then the call screen must be hidden
   const MessageGroupCall({
     required this.uniqueId,
     required this.isActive,
@@ -1584,7 +1584,7 @@ final class MessageGroupCall extends MessageContent {
   /// Persistent unique group call identifier
   final int uniqueId;
 
-  /// True, if the call is active, i.e. the called user joined the call
+  /// True, if the call is active, i.e., the called user joined the call
   final bool isActive;
 
   /// True, if the called user missed or declined the call
@@ -2134,9 +2134,9 @@ final class MessageChatOwnerChanged extends MessageContent {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Chat has_protected_content setting was changed or request to change it was rejected
+/// The chat has_protected_content setting was changed or a request to change it was rejected
 final class MessageChatHasProtectedContentToggled extends MessageContent {
-  /// Chat has_protected_content setting was changed or request to change it was rejected
+  /// The chat has_protected_content setting was changed or a request to change it was rejected
   const MessageChatHasProtectedContentToggled({
     required this.requestMessageId,
     required this.oldHasProtectedContent,
@@ -2191,10 +2191,10 @@ final class MessageChatHasProtectedContentToggled extends MessageContent {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Chat has_protected_content setting was requested to be disabled
+/// The chat has_protected_content setting was requested to be disabled
 final class MessageChatHasProtectedContentDisableRequested
     extends MessageContent {
-  /// Chat has_protected_content setting was requested to be disabled
+  /// The chat has_protected_content setting was requested to be disabled
   const MessageChatHasProtectedContentDisableRequested({
     required this.isExpired,
   });
@@ -2429,9 +2429,9 @@ final class MessageChatRemovedFromCommunity extends MessageContent {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A basic group was upgraded to a supergroup and was deactivated as the result
+/// A basic group was upgraded to a supergroup and was deactivated as a result
 final class MessageChatUpgradeTo extends MessageContent {
-  /// A basic group was upgraded to a supergroup and was deactivated as the result
+  /// A basic group was upgraded to a supergroup and was deactivated as a result
   const MessageChatUpgradeTo({required this.supergroupId});
 
   /// Identifier of the supergroup to which the basic group was upgraded
@@ -2509,7 +2509,7 @@ final class MessagePinMessage extends MessageContent {
   /// A message has been pinned
   const MessagePinMessage({required this.messageId});
 
-  /// Identifier of the pinned message, can be an identifier of a deleted message or 0
+  /// Identifier of the pinned message; can be an identifier of a deleted message or 0
   final int messageId;
 
   /// Parses a [MessagePinMessage] from TDLib JSON.
@@ -2619,7 +2619,7 @@ final class MessageChatSetTheme extends MessageContent {
   /// A theme in the chat has been changed
   const MessageChatSetTheme({this.theme});
 
-  /// New theme for the chat; may be null if chat theme was reset to the default one
+  /// New theme for the chat; may be null if the chat theme was reset to the default one
   final ChatTheme? theme;
 
   /// Parses a [MessageChatSetTheme] from TDLib JSON.
@@ -2655,10 +2655,10 @@ final class MessageChatSetMessageAutoDeleteTime extends MessageContent {
     required this.fromUserId,
   });
 
-  /// New value auto-delete or self-destruct time, in seconds; 0 if disabled
+  /// New value of the auto-delete or self-destruct time, in seconds; 0 if disabled
   final int messageAutoDeleteTime;
 
-  /// If not 0, a user identifier, which default setting was automatically applied
+  /// If not 0, the identifier of the user whose default setting was automatically applied
   final int fromUserId;
 
   /// Parses a [MessageChatSetMessageAutoDeleteTime] from TDLib JSON.
@@ -2865,9 +2865,9 @@ final class MessageForumTopicIsClosedToggled extends MessageContent {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A General forum topic has been hidden or unhidden
+/// The General forum topic has been hidden or unhidden
 final class MessageForumTopicIsHiddenToggled extends MessageContent {
-  /// A General forum topic has been hidden or unhidden
+  /// The General forum topic has been hidden or unhidden
   const MessageForumTopicIsHiddenToggled({required this.isHidden});
 
   /// True, if the topic was hidden; otherwise, the topic was unhidden
@@ -3000,7 +3000,7 @@ final class MessageGameScore extends MessageContent {
     required this.score,
   });
 
-  /// Identifier of the message with the game, can be an identifier of a deleted message
+  /// Identifier of the message with the game; can be an identifier of a deleted message
   final int gameMessageId;
 
   /// Identifier of the game; may be different from the games presented in the message with the game
@@ -3053,7 +3053,7 @@ final class MessageManagedBotCreated extends MessageContent {
   /// User identifier of the created bot
   final int botUserId;
 
-  /// Identifier of the bot which will manage the new bot
+  /// Identifier of the bot that will manage the new bot
   final int managerBotUserId;
 
   /// Parses a [MessageManagedBotCreated] from TDLib JSON.
@@ -3086,6 +3086,37 @@ final class MessageManagedBotCreated extends MessageContent {
   String getConstructor() => CONSTRUCTOR;
 }
 
+/// A user was invited to the private chat with a bot by the owner of the bot
+final class MessageBotInvite extends MessageContent {
+  /// A user was invited to the private chat with a bot by the owner of the bot
+  const MessageBotInvite({required this.inviterUserId});
+
+  /// Identifier of the user who sent the invitation
+  final int inviterUserId;
+
+  /// Parses a [MessageBotInvite] from TDLib JSON.
+  factory MessageBotInvite.fromJson(Map<String, dynamic> json) =>
+      MessageBotInvite(inviterUserId: _readInt(json['inviter_user_id']));
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'inviter_user_id': inviterUserId,
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  MessageBotInvite copyWith({int? inviterUserId}) =>
+      MessageBotInvite(inviterUserId: inviterUserId ?? this.inviterUserId);
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR = 'messageBotInvite';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
 /// A payment has been sent to a bot or a business account
 final class MessagePaymentSuccessful extends MessageContent {
   /// A payment has been sent to a bot or a business account
@@ -3100,7 +3131,7 @@ final class MessagePaymentSuccessful extends MessageContent {
     required this.invoiceName,
   });
 
-  /// Identifier of the chat, containing the corresponding invoice message
+  /// Identifier of the chat containing the corresponding invoice message
   final int invoiceChatId;
 
   /// Identifier of the message with the corresponding invoice; may be 0 or an identifier of a deleted message
@@ -3196,7 +3227,7 @@ final class MessagePaymentSuccessfulBot extends MessageContent {
     required this.providerPaymentChargeId,
   });
 
-  /// Currency for price of the product
+  /// Currency for the price of the product
   final String currency;
 
   /// Total price for the product, in the smallest units of the currency
@@ -3411,7 +3442,7 @@ final class MessageGiftedPremium extends MessageContent {
   /// The paid amount, in the smallest units of the cryptocurrency; 0 if none
   final int cryptocurrencyAmount;
 
-  /// Number of months the Telegram Premium subscription will be active after code activation; 0 if the number of months isn't integer
+  /// Number of months the Telegram Premium subscription will be active after code activation; 0 if the number of months isn't an integer
   final int monthCount;
 
   /// Number of days the Telegram Premium subscription will be active
@@ -3526,7 +3557,7 @@ final class MessagePremiumGiftCode extends MessageContent {
   /// The paid amount, in the smallest units of the cryptocurrency; 0 if unknown
   final int cryptocurrencyAmount;
 
-  /// Number of months the Telegram Premium subscription will be active after code activation; 0 if the number of months isn't integer
+  /// Number of months the Telegram Premium subscription will be active after code activation; 0 if the number of months isn't an integer
   final int monthCount;
 
   /// Number of days the Telegram Premium subscription will be active after code activation
@@ -3785,7 +3816,7 @@ final class MessageGiveawayWinners extends MessageContent {
     required this.unclaimedPrizeCount,
   });
 
-  /// Identifier of the supergroup or channel chat, which was automatically boosted by the winners of the giveaway
+  /// Identifier of the supergroup or channel chat that was automatically boosted by the winners of the giveaway
   final int boostedChatId;
 
   /// Identifier of the message with the giveaway in the boosted chat
@@ -3794,7 +3825,7 @@ final class MessageGiveawayWinners extends MessageContent {
   /// Number of other chats that participated in the giveaway
   final int additionalChatCount;
 
-  /// Point in time (Unix timestamp) when the winners were selected. May be bigger than winners selection date specified in parameters of the giveaway
+  /// Point in time (Unix timestamp) when the winners were selected. May be later than the winners selection date specified in the parameters of the giveaway
   final int actualWinnersSelectionDate;
 
   /// True, if only new members of the chats were eligible for the giveaway
@@ -3925,7 +3956,7 @@ final class MessageGiftedStars extends MessageContent {
   /// Number of Telegram Stars that were gifted
   final int starCount;
 
-  /// Identifier of the transaction for Telegram Stars purchase; for receiver only
+  /// Identifier of the transaction for Telegram Stars purchase; for the receiver only
   final String transactionId;
 
   /// A sticker to be shown in the message; may be null if unknown
@@ -4008,10 +4039,10 @@ final class MessageGiftedGrams extends MessageContent {
   /// The identifier of a user who received Grams; 0 if the gift is incoming
   final int receiverUserId;
 
-  /// The received Gram amount, in the smallest units of the cryptocurrency
+  /// The received amount, in the smallest units of TON Grams
   final int gramAmount;
 
-  /// Identifier of the transaction for Gram credit; for receiver only
+  /// Identifier of the transaction for Gram credit; for the receiver only
   final String transactionId;
 
   /// A sticker to be shown in the message; may be null if unknown
@@ -4079,7 +4110,7 @@ final class MessageGiveawayPrizeStars extends MessageContent {
   /// Identifier of the transaction for Telegram Stars credit
   final String transactionId;
 
-  /// Identifier of the supergroup or channel chat, which was automatically boosted by the winners of the giveaway
+  /// Identifier of the supergroup or channel chat that was automatically boosted by the winners of the giveaway
   final int boostedChatId;
 
   /// Identifier of the message with the giveaway in the boosted chat; may be 0 or an identifier of a deleted message
@@ -4149,6 +4180,7 @@ final class MessageTonWalletTransfer extends MessageContent {
     required this.amount,
     required this.comment,
     required this.isCommentEncrypted,
+    required this.onRampProviderName,
   });
 
   /// Sender of the transfer; 0 if unknown
@@ -4157,10 +4189,10 @@ final class MessageTonWalletTransfer extends MessageContent {
   /// Unique identifier of the transaction; may be empty if the transfer isn't sent yet. Use getTonWalletTransaction to get additional information about the transaction
   final String transactionId;
 
-  /// Address in the TON blockchain of the transaction peer
+  /// Address on the TON blockchain of the transaction peer
   final String peerAddress;
 
-  /// The amount of received cryptocurrency, in the smallest units of the cryptocurrency; negative for outgoing transactions
+  /// The received amount, in the smallest units of TON Grams; negative for outgoing transactions
   final int amount;
 
   /// Comment added to the transaction
@@ -4168,6 +4200,9 @@ final class MessageTonWalletTransfer extends MessageContent {
 
   /// True, if the comment is encrypted and must be decrypted using the receiver's or sender's private key
   final bool isCommentEncrypted;
+
+  /// Name of the on-ramp provider if the transfer is an on-ramp deposit; empty otherwise
+  final String onRampProviderName;
 
   /// Parses a [MessageTonWalletTransfer] from TDLib JSON.
   factory MessageTonWalletTransfer.fromJson(Map<String, dynamic> json) =>
@@ -4178,6 +4213,7 @@ final class MessageTonWalletTransfer extends MessageContent {
         amount: _readInt(json['amount']),
         comment: _readString(json['comment']),
         isCommentEncrypted: _readBool(json['is_comment_encrypted']),
+        onRampProviderName: _readString(json['on_ramp_provider_name']),
       );
 
   @override
@@ -4189,6 +4225,7 @@ final class MessageTonWalletTransfer extends MessageContent {
     'amount': amount.toString(),
     'comment': comment,
     'is_comment_encrypted': isCommentEncrypted,
+    'on_ramp_provider_name': onRampProviderName,
   };
 
   /// Returns a copy with the given fields replaced. For a nullable
@@ -4201,6 +4238,7 @@ final class MessageTonWalletTransfer extends MessageContent {
     int? amount,
     String? comment,
     bool? isCommentEncrypted,
+    String? onRampProviderName,
   }) => MessageTonWalletTransfer(
     senderUserId: senderUserId ?? this.senderUserId,
     transactionId: transactionId ?? this.transactionId,
@@ -4208,6 +4246,7 @@ final class MessageTonWalletTransfer extends MessageContent {
     amount: amount ?? this.amount,
     comment: comment ?? this.comment,
     isCommentEncrypted: isCommentEncrypted ?? this.isCommentEncrypted,
+    onRampProviderName: onRampProviderName ?? this.onRampProviderName,
   );
 
   /// TDLib type name.
@@ -4331,16 +4370,16 @@ final class MessageGift extends MessageContent {
   /// Unique number of the gift among gifts upgraded from the same gift after upgrade; 0 if yet unassigned
   final int uniqueGiftNumber;
 
-  /// Number of Telegram Stars that can be claimed by the receiver instead of the regular gift; 0 if the gift can't be sold by the receiver
+  /// Number of Telegram Stars that can be claimed by the receiver instead of the regular gift within getOption("gift_sell_period") seconds from its sending; 0 if the gift can't be sold by the receiver
   final int sellStarCount;
 
   /// Number of Telegram Stars that were paid by the sender for the ability to upgrade the gift
   final int prepaidUpgradeStarCount;
 
-  /// True, if the upgrade was bought after the gift was sent. In this case, prepaid upgrade cost must not be added to the gift cost
+  /// True, if the upgrade was bought after the gift was sent. In this case, the prepaid upgrade cost must not be added to the gift cost
   final bool isUpgradeSeparate;
 
-  /// True, if the message is a notification about a gift won on an auction
+  /// True, if the message is a notification about a gift won at an auction
   final bool isFromAuction;
 
   /// True, if the sender and gift text are shown only to the gift receiver; otherwise, everyone will be able to see them
@@ -4496,7 +4535,7 @@ final class MessageUpgradedGift extends MessageContent {
     required this.dropOriginalDetailsStarCount,
     required this.nextTransferDate,
     required this.nextResaleDate,
-    required this.exportDate,
+    required this.mintDate,
     required this.craftDate,
   });
 
@@ -4533,7 +4572,7 @@ final class MessageUpgradedGift extends MessageContent {
   /// Number of Telegram Stars that must be paid to transfer the upgraded gift; only for the receiver of the gift
   final int transferStarCount;
 
-  /// Number of Telegram Stars that must be paid to drop original details of the upgraded gift; 0 if not available; only for the receiver of the gift
+  /// Number of Telegram Stars that must be paid to drop the original details of the upgraded gift; 0 if not available; only for the receiver of the gift
   final int dropOriginalDetailsStarCount;
 
   /// Point in time (Unix timestamp) when the gift can be transferred to another owner; can be in the past; 0 if the gift can be transferred immediately or transfer isn't possible; only for the receiver of the gift
@@ -4542,8 +4581,8 @@ final class MessageUpgradedGift extends MessageContent {
   /// Point in time (Unix timestamp) when the gift can be resold to another user; can be in the past; 0 if the gift can't be resold; only for the receiver of the gift
   final int nextResaleDate;
 
-  /// Point in time (Unix timestamp) when the gift can be transferred to the TON blockchain as an NFT; can be in the past; 0 if NFT export isn't possible; only for the receiver of the gift
-  final int exportDate;
+  /// Point in time (Unix timestamp) when the gift can be minted as an NFT; can be in the past; 0 if the gift can't be minted; only for the receiver of the gift
+  final int mintDate;
 
   /// Point in time (Unix timestamp) when the gift can be used to craft another gift; can be in the past; only for the receiver of the gift
   final int craftDate;
@@ -4567,7 +4606,7 @@ final class MessageUpgradedGift extends MessageContent {
         ),
         nextTransferDate: _readInt(json['next_transfer_date']),
         nextResaleDate: _readInt(json['next_resale_date']),
-        exportDate: _readInt(json['export_date']),
+        mintDate: _readInt(json['mint_date']),
         craftDate: _readInt(json['craft_date']),
       );
 
@@ -4588,7 +4627,7 @@ final class MessageUpgradedGift extends MessageContent {
     'drop_original_details_star_count': dropOriginalDetailsStarCount,
     'next_transfer_date': nextTransferDate,
     'next_resale_date': nextResaleDate,
-    'export_date': exportDate,
+    'mint_date': mintDate,
     'craft_date': craftDate,
   };
 
@@ -4610,7 +4649,7 @@ final class MessageUpgradedGift extends MessageContent {
     int? dropOriginalDetailsStarCount,
     int? nextTransferDate,
     int? nextResaleDate,
-    int? exportDate,
+    int? mintDate,
     int? craftDate,
   }) => MessageUpgradedGift(
     gift: gift ?? this.gift,
@@ -4628,7 +4667,7 @@ final class MessageUpgradedGift extends MessageContent {
         dropOriginalDetailsStarCount ?? this.dropOriginalDetailsStarCount,
     nextTransferDate: nextTransferDate ?? this.nextTransferDate,
     nextResaleDate: nextResaleDate ?? this.nextResaleDate,
-    exportDate: exportDate ?? this.exportDate,
+    mintDate: mintDate ?? this.mintDate,
     craftDate: craftDate ?? this.craftDate,
   );
 
@@ -4639,9 +4678,9 @@ final class MessageUpgradedGift extends MessageContent {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A gift which purchase, upgrade, or transfer were refunded
+/// A gift whose purchase, upgrade, or transfer was refunded
 final class MessageRefundedUpgradedGift extends MessageContent {
-  /// A gift which purchase, upgrade, or transfer were refunded
+  /// A gift whose purchase, upgrade, or transfer was refunded
   const MessageRefundedUpgradedGift({
     required this.gift,
     required this.senderId,
@@ -4780,7 +4819,7 @@ final class MessageUpgradedGiftPurchaseOfferRejected extends MessageContent {
   /// The proposed price
   final GiftResalePrice price;
 
-  /// Identifier of the message with purchase offer which was rejected or expired; may be 0 or an identifier of a deleted message
+  /// Identifier of the message with the purchase offer that was rejected or expired; may be 0 or an identifier of a deleted message
   final int offerMessageId;
 
   /// True, if the offer has expired; otherwise, the offer was explicitly rejected
@@ -4822,6 +4861,101 @@ final class MessageUpgradedGiftPurchaseOfferRejected extends MessageContent {
 
   /// TDLib type name.
   static const String CONSTRUCTOR = 'messageUpgradedGiftPurchaseOfferRejected';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// An on-chain offer to purchase an upgraded gift was sent or received
+final class MessageUpgradedGiftOnChainPurchaseOffer extends MessageContent {
+  /// An on-chain offer to purchase an upgraded gift was sent or received
+  const MessageUpgradedGiftOnChainPurchaseOffer({
+    required this.gift,
+    required this.isBuyer,
+    required this.state,
+    required this.offerAddress,
+    required this.gramAmount,
+    required this.feeBasisPoints,
+    required this.expirationDate,
+    required this.offerMessageId,
+  });
+
+  /// The gift
+  final UpgradedGift gift;
+
+  /// True, if the offer was sent by the current user; otherwise, the offer was received by the current user as the owner of the gift
+  final bool isBuyer;
+
+  /// State of the offer
+  final GiftOnChainPurchaseOfferState state;
+
+  /// Address of the smart contract of the offer on the TON blockchain; can be used to match TON wallet transactions related to the offer
+  final String offerAddress;
+
+  /// The price offered for the gift, in the smallest units of TON Grams; the owner of the gift receives the full price if the offer is accepted
+  final int gramAmount;
+
+  /// The fee paid by the buyer in addition to the price, in basis points; 1 basis point is 0.01%
+  final int feeBasisPoints;
+
+  /// Point in time (Unix timestamp) when the offer will expire or has expired
+  final int expirationDate;
+
+  /// Identifier of the message with the offer if this message was received after the offer has ended; otherwise, 0. May be an identifier of a deleted message
+  final int offerMessageId;
+
+  /// Parses a [MessageUpgradedGiftOnChainPurchaseOffer] from TDLib JSON.
+  factory MessageUpgradedGiftOnChainPurchaseOffer.fromJson(
+    Map<String, dynamic> json,
+  ) => MessageUpgradedGiftOnChainPurchaseOffer(
+    gift: _readObject(json['gift'], UpgradedGift.fromJson),
+    isBuyer: _readBool(json['is_buyer']),
+    state: _readObject(json['state'], GiftOnChainPurchaseOfferState.fromJson),
+    offerAddress: _readString(json['offer_address']),
+    gramAmount: _readInt(json['gram_amount']),
+    feeBasisPoints: _readInt(json['fee_basis_points']),
+    expirationDate: _readInt(json['expiration_date']),
+    offerMessageId: _readInt(json['offer_message_id']),
+  );
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'gift': gift.toJson(),
+    'is_buyer': isBuyer,
+    'state': state.toJson(),
+    'offer_address': offerAddress,
+    'gram_amount': gramAmount.toString(),
+    'fee_basis_points': feeBasisPoints,
+    'expiration_date': expirationDate,
+    'offer_message_id': offerMessageId,
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  MessageUpgradedGiftOnChainPurchaseOffer copyWith({
+    UpgradedGift? gift,
+    bool? isBuyer,
+    GiftOnChainPurchaseOfferState? state,
+    String? offerAddress,
+    int? gramAmount,
+    int? feeBasisPoints,
+    int? expirationDate,
+    int? offerMessageId,
+  }) => MessageUpgradedGiftOnChainPurchaseOffer(
+    gift: gift ?? this.gift,
+    isBuyer: isBuyer ?? this.isBuyer,
+    state: state ?? this.state,
+    offerAddress: offerAddress ?? this.offerAddress,
+    gramAmount: gramAmount ?? this.gramAmount,
+    feeBasisPoints: feeBasisPoints ?? this.feeBasisPoints,
+    expirationDate: expirationDate ?? this.expirationDate,
+    offerMessageId: offerMessageId ?? this.offerMessageId,
+  );
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR = 'messageUpgradedGiftOnChainPurchaseOffer';
 
   @override
   String getConstructor() => CONSTRUCTOR;
@@ -4914,7 +5048,7 @@ final class MessageDirectMessagePriceChanged extends MessageContent {
     required this.paidMessageStarCount,
   });
 
-  /// True, if direct messages group was enabled for the channel; false otherwise
+  /// True, if the direct messages group was enabled for the channel; false otherwise
   final bool isEnabled;
 
   /// The new number of Telegram Stars that must be paid by non-administrator users of the channel chat for each message sent to the direct messages group; 0 if the direct messages group was disabled or the messages are free
@@ -4953,9 +5087,9 @@ final class MessageDirectMessagePriceChanged extends MessageContent {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The sender of the message used a link of the other user, which allows sending unpaid messages to the user
+/// The sender of the message used the other user's link that allows sending unpaid messages to them
 final class MessageUnpaidMessagesAllowedByLink extends MessageContent {
-  /// The sender of the message used a link of the other user, which allows sending unpaid messages to the user
+  /// The sender of the message used the other user's link that allows sending unpaid messages to them
   const MessageUnpaidMessagesAllowedByLink();
 
   /// Parses a [MessageUnpaidMessagesAllowedByLink] from TDLib JSON.
@@ -5089,9 +5223,9 @@ final class MessageChecklistTasksAdded extends MessageContent {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Approval of suggested post has failed, because the user who proposed the post didn't have enough funds
+/// Approval of the suggested post has failed because the user who proposed the post didn't have enough funds
 final class MessageSuggestedPostApprovalFailed extends MessageContent {
-  /// Approval of suggested post has failed, because the user who proposed the post didn't have enough funds
+  /// Approval of the suggested post has failed because the user who proposed the post didn't have enough funds
   const MessageSuggestedPostApprovalFailed({
     required this.suggestedPostMessageId,
     required this.price,
@@ -5203,7 +5337,7 @@ final class MessageSuggestedPostDeclined extends MessageContent {
   /// Identifier of the message with the suggested post; may be 0 or an identifier of a deleted message
   final int suggestedPostMessageId;
 
-  /// Comment added by administrator of the channel when the post was declined
+  /// Comment added by an administrator of the channel when the post was declined
   final String comment;
 
   /// Parses a [MessageSuggestedPostDeclined] from TDLib JSON.
@@ -5254,7 +5388,7 @@ final class MessageSuggestedPostPaid extends MessageContent {
   /// The amount of received Telegram Stars
   final StarAmount starAmount;
 
-  /// The amount of received TON Grams; in the smallest units of the cryptocurrency
+  /// The received amount, in the smallest units of TON Grams
   final int gramAmount;
 
   /// Parses a [MessageSuggestedPostPaid] from TDLib JSON.
@@ -5305,7 +5439,7 @@ final class MessageSuggestedPostRefunded extends MessageContent {
   /// Identifier of the message with the suggested post; may be 0 or an identifier of a deleted message
   final int suggestedPostMessageId;
 
-  /// Reason of the refund
+  /// Reason for the refund
   final SuggestedPostRefundReason reason;
 
   /// Parses a [MessageSuggestedPostRefunded] from TDLib JSON.
@@ -5409,9 +5543,9 @@ final class MessageUsersShared extends MessageContent {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The current user shared a chat, which was requested by the bot
+/// The current user shared a chat that was requested by the bot
 final class MessageChatShared extends MessageContent {
-  /// The current user shared a chat, which was requested by the bot
+  /// The current user shared a chat that was requested by the bot
   const MessageChatShared({required this.chat, required this.buttonId});
 
   /// The shared chat
@@ -5488,7 +5622,7 @@ final class MessageWebAppDataSent extends MessageContent {
   /// Data from a Web App has been sent to a bot
   const MessageWebAppDataSent({required this.buttonText});
 
-  /// Text of the keyboardButtonTypeWebApp button, which opened the Web App
+  /// Text of the keyboardButtonTypeWebApp button that opened the Web App
   final String buttonText;
 
   /// Parses a [MessageWebAppDataSent] from TDLib JSON.
@@ -5522,7 +5656,7 @@ final class MessageWebAppDataReceived extends MessageContent {
     required this.data,
   });
 
-  /// Text of the keyboardButtonTypeWebApp button, which opened the Web App
+  /// Text of the keyboardButtonTypeWebApp button that opened the Web App
   final String buttonText;
 
   /// The data
@@ -5646,9 +5780,9 @@ final class MessagePassportDataReceived extends MessageContent {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A user in the chat came within proximity alert range
+/// A user in the chat came within the proximity alert range
 final class MessageProximityAlertTriggered extends MessageContent {
-  /// A user in the chat came within proximity alert range
+  /// A user in the chat came within the proximity alert range
   const MessageProximityAlertTriggered({
     required this.travelerId,
     required this.watcherId,
@@ -5658,7 +5792,7 @@ final class MessageProximityAlertTriggered extends MessageContent {
   /// The identifier of a user or chat that triggered the proximity alert
   final MessageSender travelerId;
 
-  /// The identifier of a user or chat that subscribed for the proximity alert
+  /// The identifier of a user or chat that subscribed to the proximity alert
   final MessageSender watcherId;
 
   /// The distance between the users
@@ -5700,9 +5834,9 @@ final class MessageProximityAlertTriggered extends MessageContent {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A message content that is not supported in the current TDLib version
+/// Message content that is not supported in the current TDLib version
 final class MessageUnsupported extends MessageContent {
-  /// A message content that is not supported in the current TDLib version
+  /// Message content that is not supported in the current TDLib version
   const MessageUnsupported();
 
   /// Parses a [MessageUnsupported] from TDLib JSON.

@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes a chat member joined a chat via an invite link
+/// Describes a chat member who joined a chat via an invite link
 final class ChatInviteLinkMember extends TdObject {
-  /// Describes a chat member joined a chat via an invite link
+  /// Describes a chat member who joined a chat via an invite link
   const ChatInviteLinkMember({
     required this.userId,
     required this.joinedChatDate,
@@ -22,7 +22,7 @@ final class ChatInviteLinkMember extends TdObject {
   /// True, if the user has joined the chat using an invite link for a chat folder
   final bool viaChatFolderInviteLink;
 
-  /// User identifier of the chat administrator, approved user join request
+  /// User identifier of the chat administrator who approved the user join request
   final int approverUserId;
 
   /// Parses a [ChatInviteLinkMember] from TDLib JSON.

@@ -42,9 +42,9 @@ final class UndecodedStoryList extends StoryList {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// The list of stories, shown in the main chat list and folder chat lists
+/// The list of stories shown in the main chat list and folder chat lists
 final class StoryListMain extends StoryList {
-  /// The list of stories, shown in the main chat list and folder chat lists
+  /// The list of stories shown in the main chat list and folder chat lists
   const StoryListMain();
 
   /// Parses a [StoryListMain] from TDLib JSON.
@@ -66,9 +66,9 @@ final class StoryListMain extends StoryList {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The list of stories, shown in the Archive chat list
+/// The list of stories shown in the Archive chat list
 final class StoryListArchive extends StoryList {
-  /// The list of stories, shown in the Archive chat list
+  /// The list of stories shown in the Archive chat list
   const StoryListArchive();
 
   /// Parses a [StoryListArchive] from TDLib JSON.

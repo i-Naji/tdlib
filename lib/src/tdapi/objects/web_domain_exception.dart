@@ -13,7 +13,7 @@ final class WebDomainException extends TdObject {
     required this.faviconCustomEmojiId,
   });
 
-  /// URL for which the exception is done
+  /// URL for which the exception is made
   final String url;
 
   /// Domain of the URL. All URLs on the domain and subdomains of the domain are subject to the exception
@@ -22,7 +22,7 @@ final class WebDomainException extends TdObject {
   /// Title of the website
   final String title;
 
-  /// Identifier of the custom emoji with favicon of the website; may be 0 if unknown, in which case the first letter of the domain must be used
+  /// Identifier of the custom emoji with the favicon of the website; may be 0 if unknown, in which case the first letter of the domain must be used
   final int faviconCustomEmojiId;
 
   /// Parses a [WebDomainException] from TDLib JSON.

@@ -3,14 +3,14 @@
 
 part of '../tdapi.dart';
 
-/// Sends Firebase Authentication SMS to the phone number of the user. Works only when the current authorization state is authorizationStateWaitCode and the server returned code of the type authenticationCodeTypeFirebaseAndroid or authenticationCodeTypeFirebaseIos
+/// Sends a Firebase Authentication SMS to the phone number of the user. Works only when the current authorization state is authorizationStateWaitCode and the server returned a code of the type authenticationCodeTypeFirebaseAndroid or authenticationCodeTypeFirebaseIos
 ///
 /// Returns [Ok].
 final class SendAuthenticationFirebaseSms extends TdFunction<Ok> {
-  /// Sends Firebase Authentication SMS to the phone number of the user. Works only when the current authorization state is authorizationStateWaitCode and the server returned code of the type authenticationCodeTypeFirebaseAndroid or authenticationCodeTypeFirebaseIos
+  /// Sends a Firebase Authentication SMS to the phone number of the user. Works only when the current authorization state is authorizationStateWaitCode and the server returned a code of the type authenticationCodeTypeFirebaseAndroid or authenticationCodeTypeFirebaseIos
   const SendAuthenticationFirebaseSms({required this.token});
 
-  /// Play Integrity API or SafetyNet Attestation API token for the Android application, or secret from push notification for the iOS application
+  /// Play Integrity API or SafetyNet Attestation API token for the Android application, or secret from a push notification for the iOS application
   final String token;
 
   @override

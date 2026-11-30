@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Contains identifier of a story along with identifier of the chat that posted it
+/// Contains the identifier of a story along with the identifier of the chat that posted it
 final class StoryFullId extends TdObject {
-  /// Contains identifier of a story along with identifier of the chat that posted it
+  /// Contains the identifier of a story along with the identifier of the chat that posted it
   const StoryFullId({required this.posterChatId, required this.storyId});
 
   /// Identifier of the chat that posted the story

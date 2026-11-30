@@ -16,7 +16,7 @@ final class ReadAllForumTopicPollVotes extends TdFunction<Ok> {
   /// Chat identifier
   final int chatId;
 
-  /// Forum topic identifier in which poll votes are marked as read
+  /// Identifier of the forum topic in which poll votes are marked as read
   final int forumTopicId;
 
   @override

@@ -17,7 +17,7 @@ final class TonTransaction extends TdObject {
   /// Unique identifier of the transaction
   final String id;
 
-  /// The amount of added owned Grams, in the smallest units of the cryptocurrency; negative for outgoing transactions
+  /// The added amount, in the smallest units of TON Grams; negative for outgoing transactions
   final int gramAmount;
 
   /// True, if the transaction is a refund of a previous transaction

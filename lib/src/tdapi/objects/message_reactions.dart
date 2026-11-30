@@ -19,7 +19,7 @@ final class MessageReactions extends TdObject {
   /// True, if the reactions are tags and Telegram Premium users can filter messages by them
   final bool areTags;
 
-  /// Information about top users that added the paid reaction
+  /// Information about top users who added the paid reaction
   final List<PaidReactor> paidReactors;
 
   /// True, if the list of added reactions is available using getMessageAddedReactions

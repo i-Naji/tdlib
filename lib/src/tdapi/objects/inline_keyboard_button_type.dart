@@ -72,9 +72,9 @@ final class InlineKeyboardButtonTypeUrl extends InlineKeyboardButtonType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A button that opens a specified URL and automatically authorize the current user by calling getLoginUrlInfo; not supported in ephemeral messages
+/// A button that opens a specified URL and automatically authorizes the current user by calling getLoginUrlInfo; not supported in ephemeral messages
 final class InlineKeyboardButtonTypeLoginUrl extends InlineKeyboardButtonType {
-  /// A button that opens a specified URL and automatically authorize the current user by calling getLoginUrlInfo; not supported in ephemeral messages
+  /// A button that opens a specified URL and automatically authorizes the current user by calling getLoginUrlInfo; not supported in ephemeral messages
   const InlineKeyboardButtonTypeLoginUrl({
     required this.url,
     required this.id,
@@ -344,12 +344,12 @@ final class InlineKeyboardButtonTypeUser extends InlineKeyboardButtonType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A button that copies specified text to clipboard
+/// A button that copies the specified text to the clipboard
 final class InlineKeyboardButtonTypeCopyText extends InlineKeyboardButtonType {
-  /// A button that copies specified text to clipboard
+  /// A button that copies the specified text to the clipboard
   const InlineKeyboardButtonTypeCopyText({required this.text});
 
-  /// The text to copy to clipboard
+  /// The text to copy to the clipboard
   final String text;
 
   /// Parses a [InlineKeyboardButtonTypeCopyText] from TDLib JSON.

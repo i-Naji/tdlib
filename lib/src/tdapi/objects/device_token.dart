@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Represents a data needed to subscribe for push notifications through registerDevice method. To use specific push notification service, the correct application platform must be specified and a valid server authentication data must be uploaded at https://my.telegram.org
+/// Represents data needed to subscribe to push notifications through the registerDevice method. To use a specific push notification service, the correct application platform must be specified and valid server authentication data must be uploaded at https://my.telegram.org
 ///
 /// One of: [DeviceTokenFirebaseCloudMessaging], [DeviceTokenApplePush], [DeviceTokenApplePushVoIP], [DeviceTokenWindowsPush], [DeviceTokenMicrosoftPush], [DeviceTokenMicrosoftPushVoIP], [DeviceTokenWebPush], [DeviceTokenSimplePush], [DeviceTokenUbuntuPush], [DeviceTokenBlackBerryPush], [DeviceTokenTizenPush], [DeviceTokenHuaweiPush]; or [UndecodedDeviceToken] for a type newer than this API.
 sealed class DeviceToken extends TdObject {
@@ -87,9 +87,9 @@ final class DeviceTokenFirebaseCloudMessaging extends DeviceToken {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A token for Apple Push Notification service
+/// A token for the Apple Push Notification service
 final class DeviceTokenApplePush extends DeviceToken {
-  /// A token for Apple Push Notification service
+  /// A token for the Apple Push Notification service
   const DeviceTokenApplePush({
     required this.deviceToken,
     required this.isAppSandbox,
@@ -131,9 +131,9 @@ final class DeviceTokenApplePush extends DeviceToken {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A token for Apple Push Notification service VoIP notifications
+/// A token for the Apple Push Notification service VoIP notifications
 final class DeviceTokenApplePushVoIP extends DeviceToken {
-  /// A token for Apple Push Notification service VoIP notifications
+  /// A token for the Apple Push Notification service VoIP notifications
   const DeviceTokenApplePushVoIP({
     required this.deviceToken,
     required this.isAppSandbox,
@@ -280,9 +280,9 @@ final class DeviceTokenMicrosoftPushVoIP extends DeviceToken {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A token for web Push API
+/// A token for the web Push API
 final class DeviceTokenWebPush extends DeviceToken {
-  /// A token for web Push API
+  /// A token for the web Push API
   const DeviceTokenWebPush({
     required this.endpoint,
     required this.p256dhBase64url,
@@ -334,9 +334,9 @@ final class DeviceTokenWebPush extends DeviceToken {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A token for Simple Push API for Firefox OS
+/// A token for the Simple Push API for Firefox OS
 final class DeviceTokenSimplePush extends DeviceToken {
-  /// A token for Simple Push API for Firefox OS
+  /// A token for the Simple Push API for Firefox OS
   const DeviceTokenSimplePush({required this.endpoint});
 
   /// Absolute URL exposed by the push service where the application server can send push messages; may be empty to deregister a device
@@ -362,9 +362,9 @@ final class DeviceTokenSimplePush extends DeviceToken {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A token for Ubuntu Push Client service
+/// A token for the Ubuntu Push Client service
 final class DeviceTokenUbuntuPush extends DeviceToken {
-  /// A token for Ubuntu Push Client service
+  /// A token for the Ubuntu Push Client service
   const DeviceTokenUbuntuPush({required this.token});
 
   /// Token; may be empty to deregister a device

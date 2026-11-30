@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Searches for installed sticker sets by looking for specified query in their title and name
+/// Searches for installed sticker sets by looking for the specified query in their title and name
 ///
 /// Returns [StickerSets].
 final class SearchInstalledStickerSets extends TdFunction<StickerSets> {
-  /// Searches for installed sticker sets by looking for specified query in their title and name
+  /// Searches for installed sticker sets by looking for the specified query in their title and name
   const SearchInstalledStickerSets({
     required this.stickerType,
     required this.query,

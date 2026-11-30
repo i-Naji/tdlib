@@ -10,7 +10,7 @@ final class OpenGiftAuction extends TdFunction<Ok> {
   /// Informs TDLib that a gift auction was opened by the user
   const OpenGiftAuction({required this.giftId});
 
-  /// Identifier of the gift, which auction was opened
+  /// Identifier of the gift whose auction was opened
   final int giftId;
 
   @override

@@ -42,7 +42,7 @@ final class AutoDownloadSettings extends TdObject {
   /// True, if stories need to be preloaded
   final bool preloadStories;
 
-  /// True, if "use less data for calls" option needs to be enabled
+  /// True, if the "use less data for calls" option needs to be enabled
   final bool useLessDataForCalls;
 
   /// Parses a [AutoDownloadSettings] from TDLib JSON.

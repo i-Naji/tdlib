@@ -13,7 +13,7 @@ final class CancelDownloadFile extends TdFunction<Ok> {
   /// Identifier of a file to stop downloading
   final int fileId;
 
-  /// Pass true to stop downloading only if it hasn't been started, i.e. request hasn't been sent to server
+  /// Pass true to stop downloading only if it hasn't been started, i.e., the request hasn't been sent to the server
   final bool onlyIfPending;
 
   @override

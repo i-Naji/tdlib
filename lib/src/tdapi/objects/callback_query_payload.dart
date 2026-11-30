@@ -72,9 +72,9 @@ final class CallbackQueryPayloadData extends CallbackQueryPayload {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The payload for a callback button requiring password
+/// The payload for a callback button requiring a password
 final class CallbackQueryPayloadDataWithPassword extends CallbackQueryPayload {
-  /// The payload for a callback button requiring password
+  /// The payload for a callback button requiring a password
   const CallbackQueryPayloadDataWithPassword({
     required this.password,
     required this.data,

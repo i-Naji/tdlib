@@ -122,9 +122,9 @@ final class ReportSponsoredResultFailed extends ReportSponsoredResult {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The user must choose an option to report the message and repeat request with the chosen option
+/// The user must choose an option to report the message and repeat the request with the chosen option
 final class ReportSponsoredResultOptionRequired extends ReportSponsoredResult {
-  /// The user must choose an option to report the message and repeat request with the chosen option
+  /// The user must choose an option to report the message and repeat the request with the chosen option
   const ReportSponsoredResultOptionRequired({
     required this.title,
     required this.options,

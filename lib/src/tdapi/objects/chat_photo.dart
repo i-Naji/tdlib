@@ -19,7 +19,7 @@ final class ChatPhoto extends TdObject {
   /// Unique photo identifier
   final int id;
 
-  /// Point in time (Unix timestamp) when the photo has been added
+  /// Point in time (Unix timestamp) when the photo was added
   final int addedDate;
 
   /// Photo minithumbnail; may be null

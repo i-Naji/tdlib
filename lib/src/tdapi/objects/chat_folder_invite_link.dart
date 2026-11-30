@@ -20,7 +20,7 @@ final class ChatFolderInviteLink extends TdObject {
   /// Name of the link
   final String name;
 
-  /// Identifiers of chats, included in the link
+  /// Identifiers of chats included in the link
   final List<int> chatIds;
 
   /// "@extra" of the request this object answers.

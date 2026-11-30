@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns information about features, available to Premium users
+/// Returns information about features available to Premium users
 ///
 /// Returns [PremiumFeatures].
 final class GetPremiumFeatures extends TdFunction<PremiumFeatures> {
-  /// Returns information about features, available to Premium users
+  /// Returns information about features available to Premium users
   const GetPremiumFeatures({this.source});
 
   /// Source of the request; pass null if the method is called from some non-standard source

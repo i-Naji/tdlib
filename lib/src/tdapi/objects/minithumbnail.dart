@@ -3,19 +3,19 @@
 
 part of '../tdapi.dart';
 
-/// Thumbnail image of a very poor quality and low resolution
+/// Thumbnail image of very poor quality and low resolution
 final class Minithumbnail extends TdObject {
-  /// Thumbnail image of a very poor quality and low resolution
+  /// Thumbnail image of very poor quality and low resolution
   const Minithumbnail({
     required this.width,
     required this.height,
     required this.data,
   });
 
-  /// Thumbnail width, usually doesn't exceed 40
+  /// Thumbnail width; usually doesn't exceed 40
   final int width;
 
-  /// Thumbnail height, usually doesn't exceed 40
+  /// Thumbnail height; usually doesn't exceed 40
   final int height;
 
   /// The thumbnail in JPEG format

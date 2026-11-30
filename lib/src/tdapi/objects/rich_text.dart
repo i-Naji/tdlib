@@ -544,9 +544,9 @@ final class RichTextBankCardNumber extends RichText {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// An address in the TON blockchain
+/// An address on the TON blockchain
 final class RichTextTonAddress extends RichText {
-  /// An address in the TON blockchain
+  /// An address on the TON blockchain
   const RichTextTonAddress({required this.text, required this.address});
 
   /// Text
@@ -713,7 +713,7 @@ final class RichTextUrl extends RichText {
   /// URL
   final String url;
 
-  /// True, if the URL has cached instant view server-side; instant view only
+  /// True, if the URL has a cached instant view server-side; instant view only
   final bool isCached;
 
   /// Parses a [RichTextUrl] from TDLib JSON.
@@ -1158,7 +1158,7 @@ final class RichTextAnchorLink extends RichText {
   /// The link text
   final RichText text;
 
-  /// The anchor name. If the name is empty, the link must bring back to top
+  /// The anchor name. If the name is empty, the link must bring back to the top
   final String anchorName;
 
   /// An HTTP URL that opens the anchor

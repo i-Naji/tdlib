@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Saves application log event on the server. Can be called before authorization
+/// Saves an application log event on the server. Can be called before authorization
 ///
 /// Returns [Ok].
 final class SaveApplicationLogEvent extends TdFunction<Ok> {
-  /// Saves application log event on the server. Can be called before authorization
+  /// Saves an application log event on the server. Can be called before authorization
   const SaveApplicationLogEvent({
     required this.type,
     required this.chatId,
@@ -17,7 +17,7 @@ final class SaveApplicationLogEvent extends TdFunction<Ok> {
   /// Event type
   final String type;
 
-  /// Optional chat identifier, associated with the event
+  /// Optional chat identifier associated with the event
   final int chatId;
 
   /// The log event data

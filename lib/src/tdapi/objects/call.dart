@@ -15,10 +15,10 @@ final class Call extends TdObject {
     required this.state,
   });
 
-  /// Call identifier, not persistent
+  /// Call identifier; not persistent
   final int id;
 
-  /// Persistent unique call identifier; 0 if isn't assigned yet by the server
+  /// Persistent unique call identifier; 0 if it isn't assigned yet by the server
   final int uniqueId;
 
   /// User identifier of the other call participant

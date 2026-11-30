@@ -24,7 +24,7 @@ final class StartGroupCallRecording extends TdFunction<Ok> {
   /// Pass true to record a video file instead of an audio file
   final bool recordVideo;
 
-  /// Pass true to use portrait orientation for video instead of landscape one
+  /// Pass true to use portrait orientation for video instead of the landscape one
   final bool usePortraitOrientation;
 
   @override

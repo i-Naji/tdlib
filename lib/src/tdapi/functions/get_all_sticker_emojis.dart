@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns unique emoji that correspond to stickers to be found by the getStickers(sticker_type, query, 1000000, chat_id)
+/// Returns unique emoji that correspond to stickers to be found by getStickers(sticker_type, query, 1000000, chat_id)
 ///
 /// Returns [Emojis].
 final class GetAllStickerEmojis extends TdFunction<Emojis> {
-  /// Returns unique emoji that correspond to stickers to be found by the getStickers(sticker_type, query, 1000000, chat_id)
+  /// Returns unique emoji that correspond to stickers to be found by getStickers(sticker_type, query, 1000000, chat_id)
   const GetAllStickerEmojis({
     required this.stickerType,
     required this.query,
@@ -24,7 +24,7 @@ final class GetAllStickerEmojis extends TdFunction<Emojis> {
   /// Chat identifier for which to find stickers
   final int chatId;
 
-  /// Pass true if only main emoji for each found sticker must be included in the result
+  /// Pass true if only the main emoji for each found sticker must be included in the result
   final bool returnOnlyMainEmoji;
 
   @override

@@ -42,9 +42,9 @@ final class UndecodedMaskPoint extends MaskPoint {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// The mask is placed relatively to the forehead
+/// The mask is placed relative to the forehead
 final class MaskPointForehead extends MaskPoint {
-  /// The mask is placed relatively to the forehead
+  /// The mask is placed relative to the forehead
   const MaskPointForehead();
 
   /// Parses a [MaskPointForehead] from TDLib JSON.
@@ -66,9 +66,9 @@ final class MaskPointForehead extends MaskPoint {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The mask is placed relatively to the eyes
+/// The mask is placed relative to the eyes
 final class MaskPointEyes extends MaskPoint {
-  /// The mask is placed relatively to the eyes
+  /// The mask is placed relative to the eyes
   const MaskPointEyes();
 
   /// Parses a [MaskPointEyes] from TDLib JSON.
@@ -90,9 +90,9 @@ final class MaskPointEyes extends MaskPoint {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The mask is placed relatively to the mouth
+/// The mask is placed relative to the mouth
 final class MaskPointMouth extends MaskPoint {
-  /// The mask is placed relatively to the mouth
+  /// The mask is placed relative to the mouth
   const MaskPointMouth();
 
   /// Parses a [MaskPointMouth] from TDLib JSON.
@@ -114,9 +114,9 @@ final class MaskPointMouth extends MaskPoint {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The mask is placed relatively to the chin
+/// The mask is placed relative to the chin
 final class MaskPointChin extends MaskPoint {
-  /// The mask is placed relatively to the chin
+  /// The mask is placed relative to the chin
   const MaskPointChin();
 
   /// Parses a [MaskPointChin] from TDLib JSON.

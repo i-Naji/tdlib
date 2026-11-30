@@ -10,7 +10,7 @@ final class GetGiveawayInfo extends TdFunction<GiveawayInfo> {
   /// Returns information about a giveaway
   const GetGiveawayInfo({required this.chatId, required this.messageId});
 
-  /// Identifier of the channel chat which started the giveaway
+  /// Identifier of the channel chat that started the giveaway
   final int chatId;
 
   /// Identifier of the giveaway or a giveaway winners message in the chat

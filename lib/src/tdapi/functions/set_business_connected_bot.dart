@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Adds or changes business bot that is connected to the current user account
+/// Adds or changes the business bot that is connected to the current user account
 ///
 /// Returns [Ok].
 final class SetBusinessConnectedBot extends TdFunction<Ok> {
-  /// Adds or changes business bot that is connected to the current user account
+  /// Adds or changes the business bot that is connected to the current user account
   const SetBusinessConnectedBot({required this.bot});
 
   /// Connection settings for the bot

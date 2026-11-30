@@ -13,7 +13,7 @@ final class CurrentWeather extends TdObject {
     this.clientId,
   });
 
-  /// Temperature, in degree Celsius
+  /// Temperature, in degrees Celsius
   final double temperature;
 
   /// Emoji representing the weather

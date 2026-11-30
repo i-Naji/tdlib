@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Represents an attribute of an NFT in the TON blockchain
+/// Represents an attribute of an NFT on the TON blockchain
 final class TonNftAttribute extends TdObject {
-  /// Represents an attribute of an NFT in the TON blockchain
+  /// Represents an attribute of an NFT on the TON blockchain
   const TonNftAttribute({required this.traitType, required this.value});
 
   /// Trait type

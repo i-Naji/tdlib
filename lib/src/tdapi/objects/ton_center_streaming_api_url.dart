@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Contains an HTTP URL for TON Center Streaming API
+/// Contains an HTTP URL for the TON Center Streaming API
 final class TonCenterStreamingApiUrl extends TdObject {
-  /// Contains an HTTP URL for TON Center Streaming API
+  /// Contains an HTTP URL for the TON Center Streaming API
   const TonCenterStreamingApiUrl({
     required this.url,
     required this.expiresIn,

@@ -12,7 +12,7 @@ final class TonWalletSecretPhrase extends TdObject {
     this.clientId,
   });
 
-  /// The secret phrase as a space separated list of words
+  /// The secret phrase as a space-separated list of words
   final String secretPhrase;
 
   /// "@extra" of the request this object answers.

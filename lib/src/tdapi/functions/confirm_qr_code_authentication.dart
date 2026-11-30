@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Confirms QR code authentication on another device. Returns created session on success
+/// Confirms QR code authentication on another device. Returns the created session on success
 ///
 /// Returns [Session].
 final class ConfirmQrCodeAuthentication extends TdFunction<Session> {
-  /// Confirms QR code authentication on another device. Returns created session on success
+  /// Confirms QR code authentication on another device. Returns the created session on success
   const ConfirmQrCodeAuthentication({required this.link});
 
   /// A link from a QR code. The link must be scanned by the in-app camera

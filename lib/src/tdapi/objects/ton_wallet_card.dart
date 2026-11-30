@@ -18,7 +18,7 @@ final class TonWalletCard extends TdObject {
   /// Address of the wallet
   final String address;
 
-  /// Balance of the wallet, in the smallest units of the cryptocurrency; may be slightly outdated
+  /// Balance of the wallet, in the smallest units of TON Grams; may be slightly outdated
   final int gramAmount;
 
   /// Stickers placed on the card

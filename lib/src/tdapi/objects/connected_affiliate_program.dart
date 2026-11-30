@@ -33,7 +33,7 @@ final class ConnectedAffiliateProgram extends TdObject {
   /// True, if the program was canceled by the bot, or disconnected by the chat owner and isn't available anymore
   final bool isDisconnected;
 
-  /// The number of users that used the affiliate program
+  /// The number of users who used the affiliate program
   final int userCount;
 
   /// The number of Telegram Stars that were earned by the affiliate program

@@ -42,9 +42,9 @@ final class UndecodedReplyMarkup extends ReplyMarkup {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// Instructs application to remove the keyboard once this message has been received. This kind of keyboard can't be received in an incoming message; instead, updateChatReplyMarkup with reply_markup_message == null will be sent
+/// Instructs the application to remove the keyboard once this message has been received. This kind of keyboard can't be received in an incoming message; instead, updateChatReplyMarkup with reply_markup_message == null will be sent
 final class ReplyMarkupRemoveKeyboard extends ReplyMarkup {
-  /// Instructs application to remove the keyboard once this message has been received. This kind of keyboard can't be received in an incoming message; instead, updateChatReplyMarkup with reply_markup_message == null will be sent
+  /// Instructs the application to remove the keyboard once this message has been received. This kind of keyboard can't be received in an incoming message; instead, updateChatReplyMarkup with reply_markup_message == null will be sent
   const ReplyMarkupRemoveKeyboard({required this.isPersonal});
 
   /// True, if the keyboard is removed only for the mentioned users or the target user of a reply
@@ -73,9 +73,9 @@ final class ReplyMarkupRemoveKeyboard extends ReplyMarkup {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Instructs application to force a reply to this message
+/// Instructs the application to force a reply to this message
 final class ReplyMarkupForceReply extends ReplyMarkup {
-  /// Instructs application to force a reply to this message
+  /// Instructs the application to force a reply to this message
   const ReplyMarkupForceReply({
     required this.isPersonal,
     required this.inputFieldPlaceholder,
@@ -147,7 +147,7 @@ final class ReplyMarkupShowKeyboard extends ReplyMarkup {
   /// True, if the keyboard must automatically be shown to the current user. For outgoing messages, specify true to show the keyboard only for the mentioned users and for the target user of a reply
   final bool isPersonal;
 
-  /// True, if the keyboard must force reply to the message with the keyboard
+  /// True, if the keyboard must force a reply to the message with the keyboard
   final bool forceReply;
 
   /// If non-empty, the placeholder to be shown in the input field when the keyboard is active; 0-64 characters

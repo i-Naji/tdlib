@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Converts a JsonValue object to corresponding JSON-serialized string. Can be called synchronously
+/// Converts a JsonValue object to the corresponding JSON-serialized string. Can be called synchronously
 ///
 /// Returns [Text].
 final class GetJsonString extends TdFunction<Text> {
-  /// Converts a JsonValue object to corresponding JSON-serialized string. Can be called synchronously
+  /// Converts a JsonValue object to the corresponding JSON-serialized string. Can be called synchronously
   const GetJsonString({required this.jsonValue});
 
   /// The JsonValue object

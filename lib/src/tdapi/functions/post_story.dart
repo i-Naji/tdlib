@@ -22,13 +22,13 @@ final class PostStory extends TdFunction<Story> {
     required this.protectContent,
   });
 
-  /// Identifier of the chat that will post the story. Pass Saved Messages chat identifier when posting a story on behalf of the current user
+  /// Identifier of the chat that will post the story. Pass the Saved Messages chat identifier when posting a story on behalf of the current user
   final int chatId;
 
   /// Content of the story
   final InputStoryContent content;
 
-  /// Clickable rectangle areas to be shown on the story media; pass null if none
+  /// Clickable rectangular areas to be shown on the story media; pass null if none
   final InputStoryAreas? areas;
 
   /// Story caption; pass null to use an empty caption; 0-getOption("story_caption_length_max") characters; can have entities only if getOption("can_use_text_entities_in_story_caption")
@@ -43,10 +43,10 @@ final class PostStory extends TdFunction<Story> {
   /// Identifiers of story albums to which the story will be added upon posting. An album can have up to getOption("story_album_size_max") stories
   final List<int> albumIds;
 
-  /// Period after which the story is moved to archive, in seconds; must be one of 6 * 3600, 12 * 3600, 86400, or 2 * 86400 for Telegram Premium users, and 86400 otherwise
+  /// Period after which the story is moved to the archive, in seconds; must be one of 6 * 3600, 12 * 3600, 86400, or 2 * 86400 for Telegram Premium users, and 86400 otherwise
   final int activePeriod;
 
-  /// Full identifier of the original story, which content was used to create the story; pass null if the story isn't repost of another story
+  /// Full identifier of the original story whose content was used to create the story; pass null if the story isn't a repost of another story
   final StoryFullId? fromStoryFullId;
 
   /// Pass true to keep the story accessible after expiration

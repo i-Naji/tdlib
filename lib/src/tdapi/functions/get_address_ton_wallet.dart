@@ -10,7 +10,7 @@ final class GetAddressTonWallet extends TdFunction<UserTonWalletAddress> {
   /// Returns information about a TON wallet with the given address; can be used only if getOption("can_use_ton_wallet")
   const GetAddressTonWallet({required this.address});
 
-  /// Address in the TON blockchain
+  /// Address on the TON blockchain
   final String address;
 
   @override

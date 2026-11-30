@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Contains information about a suggested post. If the post can be approved or declined, then changes to the post can be also suggested. Use sendMessage with reply to the message and suggested post information to suggest message changes. Use addOffer to suggest price or time changes
+/// Contains information about a suggested post. If the post can be approved or declined, then changes to the post can also be suggested. Use sendMessage with a reply to the message and suggested post information to suggest message changes. Use addOffer to suggest price or time changes
 final class SuggestedPostInfo extends TdObject {
-  /// Contains information about a suggested post. If the post can be approved or declined, then changes to the post can be also suggested. Use sendMessage with reply to the message and suggested post information to suggest message changes. Use addOffer to suggest price or time changes
+  /// Contains information about a suggested post. If the post can be approved or declined, then changes to the post can also be suggested. Use sendMessage with a reply to the message and suggested post information to suggest message changes. Use addOffer to suggest price or time changes
   const SuggestedPostInfo({
     this.price,
     required this.sendDate,
@@ -23,10 +23,10 @@ final class SuggestedPostInfo extends TdObject {
   /// State of the post
   final SuggestedPostState state;
 
-  /// True, if the suggested post can be approved by the current user using approveSuggestedPost; updates aren't sent when value of this field changes
+  /// True, if the suggested post can be approved by the current user using approveSuggestedPost; updates aren't sent when the value of this field changes
   final bool canBeApproved;
 
-  /// True, if the suggested post can be declined by the current user using declineSuggestedPost; updates aren't sent when value of this field changes
+  /// True, if the suggested post can be declined by the current user using declineSuggestedPost; updates aren't sent when the value of this field changes
   final bool canBeDeclined;
 
   /// Parses a [SuggestedPostInfo] from TDLib JSON.

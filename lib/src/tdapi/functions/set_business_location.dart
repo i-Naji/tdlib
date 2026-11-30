@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes the business location of the current user. Requires Telegram Business subscription
+/// Changes the business location of the current user. Requires a Telegram Business subscription
 ///
 /// Returns [Ok].
 final class SetBusinessLocation extends TdFunction<Ok> {
-  /// Changes the business location of the current user. Requires Telegram Business subscription
+  /// Changes the business location of the current user. Requires a Telegram Business subscription
   const SetBusinessLocation({this.location});
 
   /// The new location of the business; pass null to remove the location

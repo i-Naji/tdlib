@@ -20,7 +20,7 @@ final class SetBotInfoDescription extends TdFunction<Ok> {
   /// A two-letter ISO 639-1 language code. If empty, the description will be shown to all users for whose languages there is no dedicated description
   final String languageCode;
 
-  /// New bot's description on the specified language
+  /// New bot's description in the specified language
   final String description;
 
   @override

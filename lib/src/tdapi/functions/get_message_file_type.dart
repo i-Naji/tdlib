@@ -10,7 +10,7 @@ final class GetMessageFileType extends TdFunction<MessageFileType> {
   /// Returns information about a file with messages exported from another application
   const GetMessageFileType({required this.messageFileHead});
 
-  /// Beginning of the message file; up to 100 first lines
+  /// Beginning of the message file; up to the first 100 lines
   final String messageFileHead;
 
   @override

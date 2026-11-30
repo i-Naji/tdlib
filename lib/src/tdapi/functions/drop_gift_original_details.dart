@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Drops original details for an upgraded gift
+/// Drops the original details for an upgraded gift
 ///
 /// Returns [Ok].
 final class DropGiftOriginalDetails extends TdFunction<Ok> {
-  /// Drops original details for an upgraded gift
+  /// Drops the original details for an upgraded gift
   const DropGiftOriginalDetails({
     required this.receivedGiftId,
     required this.starCount,
@@ -16,7 +16,7 @@ final class DropGiftOriginalDetails extends TdFunction<Ok> {
   /// Identifier of the gift
   final String receivedGiftId;
 
-  /// The Telegram Star amount required to pay for the operation
+  /// The Telegram Star amount that must be paid for the operation
   final int starCount;
 
   @override

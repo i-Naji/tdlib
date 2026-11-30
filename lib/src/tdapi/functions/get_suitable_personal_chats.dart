@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns a list of channel chats, which can be used as a personal chat
+/// Returns a list of channel chats that can be used as a personal chat
 ///
 /// Returns [Chats].
 final class GetSuitablePersonalChats extends TdFunction<Chats> {
-  /// Returns a list of channel chats, which can be used as a personal chat
+  /// Returns a list of channel chats that can be used as a personal chat
   const GetSuitablePersonalChats();
 
   @override

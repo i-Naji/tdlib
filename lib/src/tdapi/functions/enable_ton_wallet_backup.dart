@@ -13,7 +13,7 @@ final class EnableTonWalletBackup extends TdFunction<Ok> {
     required this.proof,
   });
 
-  /// The secret phrase of the user's TON wallet as a space separated list of words
+  /// The secret phrase of the user's TON wallet as a space-separated list of words
   final String secretPhrase;
 
   /// Proof of the TON wallet ownership; use getTonWalletOwnershipProofChallenge to get a challenge for the proof

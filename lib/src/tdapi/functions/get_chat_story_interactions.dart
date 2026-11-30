@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns interactions with a story posted in a chat. Can be used only if story is posted on behalf of a chat and the user is an administrator in the chat
+/// Returns interactions with a story posted in a chat. Can be used only if the story is posted on behalf of a chat and the user is an administrator in the chat
 ///
 /// Returns [StoryInteractions].
 final class GetChatStoryInteractions extends TdFunction<StoryInteractions> {
-  /// Returns interactions with a story posted in a chat. Can be used only if story is posted on behalf of a chat and the user is an administrator in the chat
+  /// Returns interactions with a story posted in a chat. Can be used only if the story is posted on behalf of a chat and the user is an administrator in the chat
   const GetChatStoryInteractions({
     required this.storyPosterChatId,
     required this.storyId,
@@ -29,7 +29,7 @@ final class GetChatStoryInteractions extends TdFunction<StoryInteractions> {
   /// Pass true to get forwards and reposts first, then reactions, then other views; pass false to get interactions sorted just by interaction date
   final bool preferForwards;
 
-  /// Offset of the first entry to return as received from the previous request; use empty string to get the first chunk of results
+  /// Offset of the first entry to return as received from the previous request; use an empty string to get the first chunk of results
   final String offset;
 
   /// The maximum number of story interactions to return

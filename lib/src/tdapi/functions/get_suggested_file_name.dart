@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns suggested name for saving a file in a given directory
+/// Returns a suggested name for saving a file in a given directory
 ///
 /// Returns [Text].
 final class GetSuggestedFileName extends TdFunction<Text> {
-  /// Returns suggested name for saving a file in a given directory
+  /// Returns a suggested name for saving a file in a given directory
   const GetSuggestedFileName({required this.fileId, required this.directory});
 
   /// Identifier of the file

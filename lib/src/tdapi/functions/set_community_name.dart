@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes name of the given community; requires can_change_info administrator right in the community
+/// Changes the name of the given community; requires can_change_info administrator right in the community
 ///
 /// Returns [Ok].
 final class SetCommunityName extends TdFunction<Ok> {
-  /// Changes name of the given community; requires can_change_info administrator right in the community
+  /// Changes the name of the given community; requires can_change_info administrator right in the community
   const SetCommunityName({required this.communityId, required this.name});
 
   /// Identifier of the community

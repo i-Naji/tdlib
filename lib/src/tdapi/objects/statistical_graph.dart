@@ -44,9 +44,9 @@ final class UndecodedStatisticalGraph extends StatisticalGraph {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// A graph data
+/// Graph data
 final class StatisticalGraphData extends StatisticalGraph {
-  /// A graph data
+  /// Graph data
   const StatisticalGraphData({
     required this.jsonData,
     required this.zoomToken,
@@ -57,7 +57,7 @@ final class StatisticalGraphData extends StatisticalGraph {
   /// Graph data in JSON format
   final String jsonData;
 
-  /// If non-empty, a token which can be used to receive a zoomed in graph
+  /// If non-empty, a token that can be used to receive a zoomed-in graph
   final String zoomToken;
 
   /// "@extra" of the request this object answers.

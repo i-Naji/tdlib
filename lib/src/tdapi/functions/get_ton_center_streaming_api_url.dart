@@ -3,12 +3,12 @@
 
 part of '../tdapi.dart';
 
-/// Returns a URL for TON Center Streaming API
+/// Returns a URL for the TON Center Streaming API
 ///
 /// Returns [TonCenterStreamingApiUrl].
 final class GetTonCenterStreamingApiUrl
     extends TdFunction<TonCenterStreamingApiUrl> {
-  /// Returns a URL for TON Center Streaming API
+  /// Returns a URL for the TON Center Streaming API
   const GetTonCenterStreamingApiUrl();
 
   @override

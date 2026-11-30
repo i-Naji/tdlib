@@ -13,7 +13,7 @@ final class SetChatEmojiStatus extends TdFunction<Ok> {
   /// Chat identifier
   final int chatId;
 
-  /// New emoji status; pass null to remove emoji status
+  /// New emoji status; pass null to remove the emoji status
   final EmojiStatus? emojiStatus;
 
   @override

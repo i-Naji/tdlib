@@ -42,9 +42,9 @@ final class UndecodedPublicChatType extends PublicChatType {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// The chat is public, because it has an active username
+/// The chat is public because it has an active username
 final class PublicChatTypeHasUsername extends PublicChatType {
-  /// The chat is public, because it has an active username
+  /// The chat is public because it has an active username
   const PublicChatTypeHasUsername();
 
   /// Parses a [PublicChatTypeHasUsername] from TDLib JSON.
@@ -66,9 +66,9 @@ final class PublicChatTypeHasUsername extends PublicChatType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The chat is public, because it is a location-based supergroup
+/// The chat is public because it is a location-based supergroup
 final class PublicChatTypeIsLocationBased extends PublicChatType {
-  /// The chat is public, because it is a location-based supergroup
+  /// The chat is public because it is a location-based supergroup
   const PublicChatTypeIsLocationBased();
 
   /// Parses a [PublicChatTypeIsLocationBased] from TDLib JSON.

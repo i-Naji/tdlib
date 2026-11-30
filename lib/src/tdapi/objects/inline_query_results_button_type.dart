@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Represents type of button in results of inline query
+/// Represents type of button in the results of an inline query
 ///
 /// One of: [InlineQueryResultsButtonTypeStartBot], [InlineQueryResultsButtonTypeWebApp]; or [UndecodedInlineQueryResultsButtonType] for a type newer than this API.
 sealed class InlineQueryResultsButtonType extends TdObject {

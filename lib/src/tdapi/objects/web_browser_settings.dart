@@ -16,13 +16,13 @@ final class WebBrowserSettings extends TdObject {
   /// True, if links are opened in an external browser by default
   final bool openExternalBrowser;
 
-  /// The list of websites which must always be opened in an external browser
+  /// The list of websites that must always be opened in an external browser
   final List<WebDomainException> externalExceptions;
 
-  /// The list of websites which must always be opened in the in-app browser
+  /// The list of websites that must always be opened in the in-app browser
   final List<WebDomainException> inAppExceptions;
 
-  /// True, if a close button must be shown in the in-app browser; for Android app only
+  /// True, if a close button must be shown in the in-app browser; for the Android app only
   final bool displayCloseButton;
 
   /// Parses a [WebBrowserSettings] from TDLib JSON.

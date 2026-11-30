@@ -83,9 +83,9 @@ final class ProxyTypeSocks5 extends ProxyType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A HTTP transparent proxy server
+/// An HTTP transparent proxy server
 final class ProxyTypeHttp extends ProxyType {
-  /// A HTTP transparent proxy server
+  /// An HTTP transparent proxy server
   const ProxyTypeHttp({
     required this.username,
     required this.password,
@@ -98,7 +98,7 @@ final class ProxyTypeHttp extends ProxyType {
   /// Password for logging in; may be empty
   final String password;
 
-  /// Pass true if the proxy supports only HTTP requests and doesn't support transparent TCP connections via HTTP CONNECT method
+  /// Pass true if the proxy supports only HTTP requests and doesn't support transparent TCP connections via the HTTP CONNECT method
   final bool httpOnly;
 
   /// Parses a [ProxyTypeHttp] from TDLib JSON.

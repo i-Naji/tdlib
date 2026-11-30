@@ -10,7 +10,7 @@ final class CloseGiftAuction extends TdFunction<Ok> {
   /// Informs TDLib that a gift auction was closed by the user
   const CloseGiftAuction({required this.giftId});
 
-  /// Identifier of the gift, which auction was closed
+  /// Identifier of the gift whose auction was closed
   final int giftId;
 
   @override

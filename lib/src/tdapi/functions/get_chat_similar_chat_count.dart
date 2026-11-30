@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns approximate number of chats similar to the given chat
+/// Returns the approximate number of chats similar to the given chat
 ///
 /// Returns [Count].
 final class GetChatSimilarChatCount extends TdFunction<Count> {
-  /// Returns approximate number of chats similar to the given chat
+  /// Returns the approximate number of chats similar to the given chat
   const GetChatSimilarChatCount({
     required this.chatId,
     required this.returnLocal,

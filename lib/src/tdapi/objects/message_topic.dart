@@ -143,9 +143,9 @@ final class MessageTopicDirectMessages extends MessageTopic {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A topic in Saved Messages chat
+/// A topic in the Saved Messages chat
 final class MessageTopicSavedMessages extends MessageTopic {
-  /// A topic in Saved Messages chat
+  /// A topic in the Saved Messages chat
   const MessageTopicSavedMessages({required this.savedMessagesTopicId});
 
   /// Unique identifier of the Saved Messages topic

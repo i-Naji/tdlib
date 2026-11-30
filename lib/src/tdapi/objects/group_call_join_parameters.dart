@@ -19,7 +19,7 @@ final class GroupCallJoinParameters extends TdObject {
   /// Group call join payload; received from tgcalls
   final String payload;
 
-  /// Pass true to join the call with muted microphone
+  /// Pass true to join the call with a muted microphone
   final bool isMuted;
 
   /// Pass true if the user's video is enabled

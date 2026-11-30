@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Converts a themeParameters object to corresponding JSON-serialized string. Can be called synchronously
+/// Converts a themeParameters object to the corresponding JSON-serialized string. Can be called synchronously
 ///
 /// Returns [Text].
 final class GetThemeParametersJsonString extends TdFunction<Text> {
-  /// Converts a themeParameters object to corresponding JSON-serialized string. Can be called synchronously
+  /// Converts a themeParameters object to the corresponding JSON-serialized string. Can be called synchronously
   const GetThemeParametersJsonString({required this.theme});
 
   /// Theme parameters to convert to JSON

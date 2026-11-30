@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Toggles whether the current user has sponsored messages enabled. The setting has no effect for users without Telegram Premium for which sponsored messages are always enabled
+/// Toggles whether the current user has sponsored messages enabled. The setting has no effect for users without Telegram Premium for whom sponsored messages are always enabled
 ///
 /// Returns [Ok].
 final class ToggleHasSponsoredMessagesEnabled extends TdFunction<Ok> {
-  /// Toggles whether the current user has sponsored messages enabled. The setting has no effect for users without Telegram Premium for which sponsored messages are always enabled
+  /// Toggles whether the current user has sponsored messages enabled. The setting has no effect for users without Telegram Premium for whom sponsored messages are always enabled
   const ToggleHasSponsoredMessagesEnabled({
     required this.hasSponsoredMessagesEnabled,
   });

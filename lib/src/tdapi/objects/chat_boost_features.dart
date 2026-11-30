@@ -30,25 +30,25 @@ final class ChatBoostFeatures extends TdObject {
   /// The minimum boost level required to set custom emoji for reply header and link preview background; for channel chats only
   final int minBackgroundCustomEmojiBoostLevel;
 
-  /// The minimum boost level required to set emoji status
+  /// The minimum boost level required to set an emoji status
   final int minEmojiStatusBoostLevel;
 
   /// The minimum boost level required to set a chat theme background as chat background
   final int minChatThemeBackgroundBoostLevel;
 
-  /// The minimum boost level required to set custom chat background
+  /// The minimum boost level required to set a custom chat background
   final int minCustomBackgroundBoostLevel;
 
-  /// The minimum boost level required to set custom emoji sticker set for the chat; for supergroup chats only
+  /// The minimum boost level required to set a custom emoji sticker set for the chat; for supergroup chats only
   final int minCustomEmojiStickerSetBoostLevel;
 
-  /// The minimum boost level allowing to enable automatic translation of messages for non-Premium users; for channel chats only
+  /// The minimum boost level required to enable automatic translation of messages for non-Premium users; for channel chats only
   final int minAutomaticTranslationBoostLevel;
 
-  /// The minimum boost level allowing to recognize speech in video note and voice note messages for non-Premium users; for supergroup chats only
+  /// The minimum boost level required to recognize speech in video note and voice note messages for non-Premium users; for supergroup chats only
   final int minSpeechRecognitionBoostLevel;
 
-  /// The minimum boost level allowing to disable sponsored messages in the chat; for channel chats only
+  /// The minimum boost level required to disable sponsored messages in the chat; for channel chats only
   final int minSponsoredMessageDisableBoostLevel;
 
   /// "@extra" of the request this object answers.

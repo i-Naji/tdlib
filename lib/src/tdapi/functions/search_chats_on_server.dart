@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Searches for the specified query in the title and username of already known chats via request to the server. Returns chats in the order seen in the main chat list
+/// Searches for the specified query in the title and username of already known chats via a request to the server. Returns chats in the order seen in the main chat list
 ///
 /// Returns [Chats].
 final class SearchChatsOnServer extends TdFunction<Chats> {
-  /// Searches for the specified query in the title and username of already known chats via request to the server. Returns chats in the order seen in the main chat list
+  /// Searches for the specified query in the title and username of already known chats via a request to the server. Returns chats in the order seen in the main chat list
   const SearchChatsOnServer({
     required this.query,
     this.typeFilter,
@@ -17,7 +17,7 @@ final class SearchChatsOnServer extends TdFunction<Chats> {
   /// Query to search for
   final String query;
 
-  /// Additional filter for type of the chats to be returned; pass null to search for chats of all types
+  /// Additional filter for the type of the chats to be returned; pass null to search for chats of all types
   final SearchChatTypeFilter? typeFilter;
 
   /// The maximum number of chats to be returned

@@ -3,17 +3,17 @@
 
 part of '../tdapi.dart';
 
-/// Refunds a previously done payment in Telegram Stars; for bots only
+/// Refunds a previously made payment in Telegram Stars; for bots only
 ///
 /// Returns [Ok].
 final class RefundStarPayment extends TdFunction<Ok> {
-  /// Refunds a previously done payment in Telegram Stars; for bots only
+  /// Refunds a previously made payment in Telegram Stars; for bots only
   const RefundStarPayment({
     required this.userId,
     required this.telegramPaymentChargeId,
   });
 
-  /// Identifier of the user who did the payment
+  /// Identifier of the user who made the payment
   final int userId;
 
   /// Telegram payment identifier

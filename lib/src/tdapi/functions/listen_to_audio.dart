@@ -3,17 +3,17 @@
 
 part of '../tdapi.dart';
 
-/// Informs TDLib that an audio was listened by the user
+/// Informs TDLib that an audio file was listened to by the user
 ///
 /// Returns [Ok].
 final class ListenToAudio extends TdFunction<Ok> {
-  /// Informs TDLib that an audio was listened by the user
+  /// Informs TDLib that an audio file was listened to by the user
   const ListenToAudio({required this.audioFileId, required this.duration});
 
-  /// Identifier of the file with an audio
+  /// Identifier of the file with the audio
   final int audioFileId;
 
-  /// Duration of the listening to the audio, in seconds
+  /// Duration of listening to the audio, in seconds
   final int duration;
 
   @override

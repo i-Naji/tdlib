@@ -11,7 +11,7 @@ final class GiftPurchaseLimits extends TdObject {
     required this.remainingCount,
   });
 
-  /// The maximum number of times the gifts can be purchased
+  /// The maximum number of times the gift can be purchased
   final int totalCount;
 
   /// Number of remaining times the gift can be purchased

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns information about a language pack. Returned language pack identifier may be different from a provided one. Can be called before authorization
+/// Returns information about a language pack. The returned language pack identifier may be different from the provided one. Can be called before authorization
 ///
 /// Returns [LanguagePackInfo].
 final class GetLanguagePackInfo extends TdFunction<LanguagePackInfo> {
-  /// Returns information about a language pack. Returned language pack identifier may be different from a provided one. Can be called before authorization
+  /// Returns information about a language pack. The returned language pack identifier may be different from the provided one. Can be called before authorization
   const GetLanguagePackInfo({required this.languagePackId});
 
   /// Language pack identifier

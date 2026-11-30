@@ -47,7 +47,7 @@ final class StoryOriginPublicStory extends StoryOrigin {
   /// The original story was a public story that was posted by a known chat
   const StoryOriginPublicStory({required this.chatId, required this.storyId});
 
-  /// Identifier of the chat that posted original story
+  /// Identifier of the chat that posted the original story
   final int chatId;
 
   /// Story identifier of the original story

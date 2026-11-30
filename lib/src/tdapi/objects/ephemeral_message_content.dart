@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes an ephemeral content of a regular message, which must be shown instead of the regular content
+/// Describes ephemeral content of a regular message, which must be shown instead of the regular content
 final class EphemeralMessageContent extends TdObject {
-  /// Describes an ephemeral content of a regular message, which must be shown instead of the regular content
+  /// Describes ephemeral content of a regular message, which must be shown instead of the regular content
   const EphemeralMessageContent({
     required this.canBeSaved,
     required this.hasTimestampedMedia,
@@ -13,10 +13,10 @@ final class EphemeralMessageContent extends TdObject {
     this.replyMarkup,
   });
 
-  /// True, if content of the message can be saved locally
+  /// True, if the content of the message can be saved locally
   final bool canBeSaved;
 
-  /// True, if media timestamp entities refers to a media in this message as opposed to a media in the replied message
+  /// True, if media timestamp entities refer to media in this message as opposed to media in the replied-to message
   final bool hasTimestampedMedia;
 
   /// Content of the message

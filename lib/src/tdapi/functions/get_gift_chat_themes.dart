@@ -3,14 +3,14 @@
 
 part of '../tdapi.dart';
 
-/// Returns available to the current user gift chat themes
+/// Returns gift chat themes available to the current user
 ///
 /// Returns [GiftChatThemes].
 final class GetGiftChatThemes extends TdFunction<GiftChatThemes> {
-  /// Returns available to the current user gift chat themes
+  /// Returns gift chat themes available to the current user
   const GetGiftChatThemes({required this.offset, required this.limit});
 
-  /// Offset of the first entry to return as received from the previous request; use empty string to get the first chunk of results
+  /// Offset of the first entry to return as received from the previous request; use an empty string to get the first chunk of results
   final String offset;
 
   /// The maximum number of chat themes to return

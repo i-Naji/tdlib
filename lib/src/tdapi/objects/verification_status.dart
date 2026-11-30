@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Contains information about verification status of a chat or a user
+/// Contains information about the verification status of a chat or a user
 final class VerificationStatus extends TdObject {
-  /// Contains information about verification status of a chat or a user
+  /// Contains information about the verification status of a chat or a user
   const VerificationStatus({
     required this.isVerified,
     required this.isScam,

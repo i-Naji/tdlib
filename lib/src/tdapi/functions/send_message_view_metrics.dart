@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Informs TDLib about details of a message view by the user from a chat, a message thread or a forum topic history. The method must be called if the message wasn't seen for more than 300 milliseconds, the viewport was destroyed, or the total view duration exceeded 5 minutes
+/// Informs TDLib about details of a message view by the user from a chat, a message thread, or a forum topic history. The method must be called if the message wasn't seen for more than 300 milliseconds, the viewport was destroyed, or the total view duration exceeded 5 minutes
 ///
 /// Returns [Ok].
 final class SendMessageViewMetrics extends TdFunction<Ok> {
-  /// Informs TDLib about details of a message view by the user from a chat, a message thread or a forum topic history. The method must be called if the message wasn't seen for more than 300 milliseconds, the viewport was destroyed, or the total view duration exceeded 5 minutes
+  /// Informs TDLib about details of a message view by the user from a chat, a message thread, or a forum topic history. The method must be called if the message wasn't seen for more than 300 milliseconds, the viewport was destroyed, or the total view duration exceeded 5 minutes
   const SendMessageViewMetrics({
     required this.chatId,
     required this.messageId,
@@ -23,10 +23,10 @@ final class SendMessageViewMetrics extends TdFunction<Ok> {
   /// The identifier of the message being viewed
   final int messageId;
 
-  /// The amount of time the message was seen by at least 1 pixel; in milliseconds
+  /// The amount of time the message was seen by at least 1 pixel, in milliseconds
   final int timeInViewMs;
 
-  /// The amount of time the message was seen by at least 1 pixel within 15 seconds after any action from the user; in milliseconds
+  /// The amount of time the message was seen by at least 1 pixel within 15 seconds after any action from the user, in milliseconds
   final int activeTimeInViewMs;
 
   /// The ratio of the post height to the viewport height in 1/1000 fractions

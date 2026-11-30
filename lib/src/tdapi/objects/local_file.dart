@@ -32,13 +32,13 @@ final class LocalFile extends TdObject {
   /// True, if the local copy is fully available
   final bool isDownloadingCompleted;
 
-  /// Download will be started from this offset. downloaded_prefix_size is calculated from this offset
+  /// The download will be started from this offset. downloaded_prefix_size is calculated from this offset
   final int downloadOffset;
 
   /// If is_downloading_completed is false, then only some prefix of the file starting from download_offset is ready to be read. downloaded_prefix_size is the size of that prefix in bytes
   final int downloadedPrefixSize;
 
-  /// Total downloaded file size, in bytes. Can be used only for calculating download progress. The actual file size may be bigger, and some parts of it may contain garbage
+  /// Total downloaded file size, in bytes. Can be used only for calculating download progress. The actual file size may be larger, and some parts of it may contain garbage
   final int downloadedSize;
 
   /// Parses a [LocalFile] from TDLib JSON.

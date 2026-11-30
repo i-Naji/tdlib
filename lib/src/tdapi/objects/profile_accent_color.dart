@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Contains information about supported accent color for user profile photo background
+/// Contains information about a supported accent color for user profile photo background
 final class ProfileAccentColor extends TdObject {
-  /// Contains information about supported accent color for user profile photo background
+  /// Contains information about a supported accent color for user profile photo background
   const ProfileAccentColor({
     required this.id,
     required this.lightThemeColors,

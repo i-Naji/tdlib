@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes order of gift collections. If the collections are owned by a channel chat, then requires can_post_messages administrator right in the channel chat
+/// Changes the order of gift collections. If the collections are owned by a channel chat, then requires can_post_messages administrator right in the channel chat
 ///
 /// Returns [Ok].
 final class ReorderGiftCollections extends TdFunction<Ok> {
-  /// Changes order of gift collections. If the collections are owned by a channel chat, then requires can_post_messages administrator right in the channel chat
+  /// Changes the order of gift collections. If the collections are owned by a channel chat, then requires can_post_messages administrator right in the channel chat
   const ReorderGiftCollections({
     required this.ownerId,
     required this.collectionIds,

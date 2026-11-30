@@ -84,7 +84,7 @@ final class DateTimeFormattingTypeAbsolute extends DateTimeFormattingType {
   /// The precision with which the date is shown
   final DateTimePartPrecision datePrecision;
 
-  /// True, if the day of week must be shown
+  /// True, if the day of the week must be shown
   final bool showDayOfWeek;
 
   /// Parses a [DateTimeFormattingTypeAbsolute] from TDLib JSON.

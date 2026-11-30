@@ -128,10 +128,10 @@ final class KeyboardButtonTypeRequestPoll extends KeyboardButtonType {
     required this.forceQuiz,
   });
 
-  /// If true, only regular polls must be allowed to create
+  /// If true, only regular polls must be allowed to be created
   final bool forceRegular;
 
-  /// If true, only polls in quiz mode must be allowed to create
+  /// If true, only polls in quiz mode must be allowed to be created
   final bool forceQuiz;
 
   /// Parses a [KeyboardButtonTypeRequestPoll] from TDLib JSON.
@@ -199,13 +199,13 @@ final class KeyboardButtonTypeRequestUsers extends KeyboardButtonType {
   /// The maximum number of users to share
   final int maxQuantity;
 
-  /// Pass true to request name of the users; bots only
+  /// Pass true to request the names of the users; bots only
   final bool requestName;
 
-  /// Pass true to request username of the users; bots only
+  /// Pass true to request the usernames of the users; bots only
   final bool requestUsername;
 
-  /// Pass true to request photo of the users; bots only
+  /// Pass true to request the photos of the users; bots only
   final bool requestPhoto;
 
   /// Parses a [KeyboardButtonTypeRequestUsers] from TDLib JSON.
@@ -317,13 +317,13 @@ final class KeyboardButtonTypeRequestChat extends KeyboardButtonType {
   /// True, if the bot must be a member of the chat; for basic group and supergroup chats only
   final bool botIsMember;
 
-  /// Pass true to request title of the chat; bots only
+  /// Pass true to request the title of the chat; bots only
   final bool requestTitle;
 
-  /// Pass true to request username of the chat; bots only
+  /// Pass true to request the username of the chat; bots only
   final bool requestUsername;
 
-  /// Pass true to request photo of the chat; bots only
+  /// Pass true to request the photo of the chat; bots only
   final bool requestPhoto;
 
   /// Parses a [KeyboardButtonTypeRequestChat] from TDLib JSON.

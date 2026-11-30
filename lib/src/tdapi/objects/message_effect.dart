@@ -22,10 +22,10 @@ final class MessageEffect extends TdObject {
   /// Static icon for the effect in WEBP format; may be null if none
   final Sticker? staticIcon;
 
-  /// Emoji corresponding to the effect that can be used if static icon isn't available
+  /// Emoji corresponding to the effect that can be used if the static icon isn't available
   final String emoji;
 
-  /// True, if Telegram Premium subscription is required to use the effect
+  /// True, if a Telegram Premium subscription is required to use the effect
   final bool isPremium;
 
   /// Type of the effect

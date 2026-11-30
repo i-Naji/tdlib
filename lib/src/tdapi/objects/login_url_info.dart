@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Contains information about an inline button of type inlineKeyboardButtonTypeLoginUrl or an external link
+/// Contains information about an inline button of the type inlineKeyboardButtonTypeLoginUrl or an external link
 ///
 /// One of: [LoginUrlInfoOpen], [LoginUrlInfoRequestConfirmation]; or [UndecodedLoginUrlInfo] for a type newer than this API.
 sealed class LoginUrlInfo extends TdObject {
@@ -42,9 +42,9 @@ final class UndecodedLoginUrlInfo extends LoginUrlInfo {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// An HTTP URL needs to be open
+/// An HTTP URL needs to be opened
 final class LoginUrlInfoOpen extends LoginUrlInfo {
-  /// An HTTP URL needs to be open
+  /// An HTTP URL needs to be opened
   const LoginUrlInfoOpen({
     required this.url,
     required this.skipConfirmation,
@@ -125,7 +125,7 @@ final class LoginUrlInfoRequestConfirmation extends LoginUrlInfo {
   /// User identifier of a bot linked with the website
   final int botUserId;
 
-  /// True, if the user must be asked for the permission to the bot to send them messages
+  /// True, if the user must be asked for the permission for the bot to send them messages
   final bool requestWriteAccess;
 
   /// "@extra" of the request this object answers.

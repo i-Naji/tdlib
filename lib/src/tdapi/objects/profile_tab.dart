@@ -42,9 +42,9 @@ final class UndecodedProfileTab extends ProfileTab {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// A tab with stories posted by the user or the channel chat and saved to profile
+/// A tab with stories posted by the user or the channel chat and saved to the profile
 final class ProfileTabPosts extends ProfileTab {
-  /// A tab with stories posted by the user or the channel chat and saved to profile
+  /// A tab with stories posted by the user or the channel chat and saved to the profile
   const ProfileTabPosts();
 
   /// Parses a [ProfileTabPosts] from TDLib JSON.

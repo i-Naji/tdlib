@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Extracts text or caption of the given message and translates it to the given language; must not be used in secret chats. If the current user is a Telegram Premium user, then text formatting is preserved
+/// Extracts the text or caption of the given message and translates it to the given language; must not be used in secret chats. If the current user is a Telegram Premium user, then text formatting is preserved
 ///
 /// Returns [FormattedText].
 final class TranslateMessageText extends TdFunction<FormattedText> {
-  /// Extracts text or caption of the given message and translates it to the given language; must not be used in secret chats. If the current user is a Telegram Premium user, then text formatting is preserved
+  /// Extracts the text or caption of the given message and translates it to the given language; must not be used in secret chats. If the current user is a Telegram Premium user, then text formatting is preserved
   const TranslateMessageText({
     required this.chatId,
     required this.messageId,

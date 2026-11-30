@@ -70,9 +70,9 @@ final class StarTransactionTypePremiumBotDeposit extends StarTransactionType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The transaction is a deposit of Telegram Stars from App Store; relevant for regular users only
+/// The transaction is a deposit of Telegram Stars from the App Store; relevant for regular users only
 final class StarTransactionTypeAppStoreDeposit extends StarTransactionType {
-  /// The transaction is a deposit of Telegram Stars from App Store; relevant for regular users only
+  /// The transaction is a deposit of Telegram Stars from the App Store; relevant for regular users only
   const StarTransactionTypeAppStoreDeposit();
 
   /// Parses a [StarTransactionTypeAppStoreDeposit] from TDLib JSON.
@@ -238,9 +238,9 @@ final class StarTransactionTypeGiveawayDeposit extends StarTransactionType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The transaction is a withdrawal of earned Telegram Stars to Fragment; relevant for regular users, bots, supergroup and channel chats only
+/// The transaction is a withdrawal of earned Telegram Stars to Fragment; relevant for regular users, bots, and supergroup and channel chats only
 final class StarTransactionTypeFragmentWithdrawal extends StarTransactionType {
-  /// The transaction is a withdrawal of earned Telegram Stars to Fragment; relevant for regular users, bots, supergroup and channel chats only
+  /// The transaction is a withdrawal of earned Telegram Stars to Fragment; relevant for regular users, bots, and supergroup and channel chats only
   const StarTransactionTypeFragmentWithdrawal({this.withdrawalState});
 
   /// State of the withdrawal; may be null for refunds from Fragment
@@ -280,10 +280,10 @@ final class StarTransactionTypeFragmentWithdrawal extends StarTransactionType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The transaction is a withdrawal of earned Telegram Stars to Telegram Ad platform; relevant for bots and channel chats only
+/// The transaction is a withdrawal of earned Telegram Stars to the Telegram Ad platform; relevant for bots and channel chats only
 final class StarTransactionTypeTelegramAdsWithdrawal
     extends StarTransactionType {
-  /// The transaction is a withdrawal of earned Telegram Stars to Telegram Ad platform; relevant for bots and channel chats only
+  /// The transaction is a withdrawal of earned Telegram Stars to the Telegram Ad platform; relevant for bots and channel chats only
   const StarTransactionTypeTelegramAdsWithdrawal();
 
   /// Parses a [StarTransactionTypeTelegramAdsWithdrawal] from TDLib JSON.
@@ -413,7 +413,7 @@ final class StarTransactionTypeBotPaidMediaSale extends StarTransactionType {
   /// Bot-provided payload
   final String payload;
 
-  /// Information about the affiliate which received commission from the transaction; may be null if none
+  /// Information about the affiliate that received commission from the transaction; may be null if none
   final AffiliateInfo? affiliate;
 
   /// Parses a [StarTransactionTypeBotPaidMediaSale] from TDLib JSON.
@@ -645,7 +645,7 @@ final class StarTransactionTypeBotInvoiceSale extends StarTransactionType {
   /// Invoice payload
   final String invoicePayload;
 
-  /// Information about the affiliate which received commission from the transaction; may be null if none
+  /// Information about the affiliate that received commission from the transaction; may be null if none
   final AffiliateInfo? affiliate;
 
   /// Parses a [StarTransactionTypeBotInvoiceSale] from TDLib JSON.
@@ -702,7 +702,7 @@ final class StarTransactionTypeBotSubscriptionPurchase
   /// Identifier of the bot or the business account user who created the subscription link
   final int userId;
 
-  /// The number of seconds between consecutive Telegram Star debitings
+  /// The number of seconds between consecutive Telegram Star debits
   final int subscriptionPeriod;
 
   /// Information about the bought subscription; may be null if no information about the subscription is available
@@ -760,7 +760,7 @@ final class StarTransactionTypeBotSubscriptionSale extends StarTransactionType {
   /// Identifier of the user who bought the subscription
   final int userId;
 
-  /// The number of seconds between consecutive Telegram Star debitings
+  /// The number of seconds between consecutive Telegram Star debits
   final int subscriptionPeriod;
 
   /// Information about the bought subscription; may be null if no information about the subscription is available
@@ -769,7 +769,7 @@ final class StarTransactionTypeBotSubscriptionSale extends StarTransactionType {
   /// Invoice payload
   final String invoicePayload;
 
-  /// Information about the affiliate which received commission from the transaction; may be null if none
+  /// Information about the affiliate that received commission from the transaction; may be null if none
   final AffiliateInfo? affiliate;
 
   /// Parses a [StarTransactionTypeBotSubscriptionSale] from TDLib JSON.
@@ -829,7 +829,7 @@ final class StarTransactionTypeChannelSubscriptionPurchase
   /// Identifier of the channel chat that created the subscription
   final int chatId;
 
-  /// The number of seconds between consecutive Telegram Star debitings
+  /// The number of seconds between consecutive Telegram Star debits
   final int subscriptionPeriod;
 
   /// Parses a [StarTransactionTypeChannelSubscriptionPurchase] from TDLib JSON.
@@ -878,7 +878,7 @@ final class StarTransactionTypeChannelSubscriptionSale
   /// Identifier of the user who bought the subscription
   final int userId;
 
-  /// The number of seconds between consecutive Telegram Star debitings
+  /// The number of seconds between consecutive Telegram Star debits
   final int subscriptionPeriod;
 
   /// Parses a [StarTransactionTypeChannelSubscriptionSale] from TDLib JSON.
@@ -1088,10 +1088,10 @@ final class StarTransactionTypeGiftTransfer extends StarTransactionType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The transaction is a drop of original details of an upgraded gift; relevant for regular users only
+/// The transaction is a drop of the original details of an upgraded gift; relevant for regular users only
 final class StarTransactionTypeGiftOriginalDetailsDrop
     extends StarTransactionType {
-  /// The transaction is a drop of original details of an upgraded gift; relevant for regular users only
+  /// The transaction is a drop of the original details of an upgraded gift; relevant for regular users only
   const StarTransactionTypeGiftOriginalDetailsDrop({
     required this.ownerId,
     required this.gift,
@@ -1334,7 +1334,7 @@ final class StarTransactionTypeUpgradedGiftSale extends StarTransactionType {
   /// The gift
   final UpgradedGift gift;
 
-  /// The number of Telegram Stars received by the Telegram for each 1000 Telegram Stars received by the seller of the gift
+  /// The number of Telegram Stars received by Telegram for each 1000 Telegram Stars received by the seller of the gift
   final int commissionPerMille;
 
   /// The Telegram Star amount that was received by Telegram; can be negative for refunds
@@ -1391,10 +1391,10 @@ final class StarTransactionTypeUpgradedGiftSale extends StarTransactionType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The transaction is a sending of a paid reaction to a message in a channel chat by the current user; relevant for regular users only
+/// The transaction is the sending of a paid reaction to a message in a channel chat by the current user; relevant for regular users only
 final class StarTransactionTypeChannelPaidReactionSend
     extends StarTransactionType {
-  /// The transaction is a sending of a paid reaction to a message in a channel chat by the current user; relevant for regular users only
+  /// The transaction is the sending of a paid reaction to a message in a channel chat by the current user; relevant for regular users only
   const StarTransactionTypeChannelPaidReactionSend({
     required this.chatId,
     required this.messageId,
@@ -1403,7 +1403,7 @@ final class StarTransactionTypeChannelPaidReactionSend
   /// Identifier of the channel chat
   final int chatId;
 
-  /// Identifier of the reacted message; may be 0 or an identifier of a deleted message
+  /// Identifier of the message that was reacted to; may be 0 or an identifier of a deleted message
   final int messageId;
 
   /// Parses a [StarTransactionTypeChannelPaidReactionSend] from TDLib JSON.
@@ -1440,10 +1440,10 @@ final class StarTransactionTypeChannelPaidReactionSend
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The transaction is a receiving of a paid reaction to a message by the channel chat; relevant for channel chats only
+/// The transaction is the receiving of a paid reaction to a message by the channel chat; relevant for channel chats only
 final class StarTransactionTypeChannelPaidReactionReceive
     extends StarTransactionType {
-  /// The transaction is a receiving of a paid reaction to a message by the channel chat; relevant for channel chats only
+  /// The transaction is the receiving of a paid reaction to a message by the channel chat; relevant for channel chats only
   const StarTransactionTypeChannelPaidReactionReceive({
     required this.userId,
     required this.messageId,
@@ -1452,7 +1452,7 @@ final class StarTransactionTypeChannelPaidReactionReceive
   /// Identifier of the user who added the paid reaction
   final int userId;
 
-  /// Identifier of the reacted message; may be 0 or an identifier of a deleted message
+  /// Identifier of the message that was reacted to; may be 0 or an identifier of a deleted message
   final int messageId;
 
   /// Parses a [StarTransactionTypeChannelPaidReactionReceive] from TDLib JSON.
@@ -1489,10 +1489,10 @@ final class StarTransactionTypeChannelPaidReactionReceive
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The transaction is a receiving of a commission from an affiliate program; relevant for regular users, bots and channel chats only
+/// The transaction is the receiving of a commission from an affiliate program; relevant for regular users, bots, and channel chats only
 final class StarTransactionTypeAffiliateProgramCommission
     extends StarTransactionType {
-  /// The transaction is a receiving of a commission from an affiliate program; relevant for regular users, bots and channel chats only
+  /// The transaction is the receiving of a commission from an affiliate program; relevant for regular users, bots, and channel chats only
   const StarTransactionTypeAffiliateProgramCommission({
     required this.chatId,
     required this.commissionPerMille,
@@ -1538,9 +1538,9 @@ final class StarTransactionTypeAffiliateProgramCommission
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The transaction is a sending of a paid message; relevant for regular users only
+/// The transaction is the sending of a paid message; relevant for regular users only
 final class StarTransactionTypePaidMessageSend extends StarTransactionType {
-  /// The transaction is a sending of a paid message; relevant for regular users only
+  /// The transaction is the sending of a paid message; relevant for regular users only
   const StarTransactionTypePaidMessageSend({
     required this.chatId,
     required this.messageCount,
@@ -1585,9 +1585,9 @@ final class StarTransactionTypePaidMessageSend extends StarTransactionType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The transaction is a receiving of a paid message; relevant for regular users, supergroup and channel chats only
+/// The transaction is the receiving of a paid message; relevant for regular users and supergroup and channel chats only
 final class StarTransactionTypePaidMessageReceive extends StarTransactionType {
-  /// The transaction is a receiving of a paid message; relevant for regular users, supergroup and channel chats only
+  /// The transaction is the receiving of a paid message; relevant for regular users and supergroup and channel chats only
   const StarTransactionTypePaidMessageReceive({
     required this.senderId,
     required this.messageCount,
@@ -1601,7 +1601,7 @@ final class StarTransactionTypePaidMessageReceive extends StarTransactionType {
   /// Number of received paid messages
   final int messageCount;
 
-  /// The number of Telegram Stars received by the Telegram for each 1000 Telegram Stars paid for message sending
+  /// The number of Telegram Stars received by Telegram for each 1000 Telegram Stars paid for message sending
   final int commissionPerMille;
 
   /// The Telegram Star amount that was received by Telegram; can be negative for refunds
@@ -1651,10 +1651,10 @@ final class StarTransactionTypePaidMessageReceive extends StarTransactionType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The transaction is a sending of a paid group call message; relevant for regular users only
+/// The transaction is the sending of a paid group call message; relevant for regular users only
 final class StarTransactionTypePaidGroupCallMessageSend
     extends StarTransactionType {
-  /// The transaction is a sending of a paid group call message; relevant for regular users only
+  /// The transaction is the sending of a paid group call message; relevant for regular users only
   const StarTransactionTypePaidGroupCallMessageSend({required this.chatId});
 
   /// Identifier of the chat that received the payment
@@ -1686,10 +1686,10 @@ final class StarTransactionTypePaidGroupCallMessageSend
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The transaction is a receiving of a paid group call message; relevant for regular users and channel chats only
+/// The transaction is the receiving of a paid group call message; relevant for regular users and channel chats only
 final class StarTransactionTypePaidGroupCallMessageReceive
     extends StarTransactionType {
-  /// The transaction is a receiving of a paid group call message; relevant for regular users and channel chats only
+  /// The transaction is the receiving of a paid group call message; relevant for regular users and channel chats only
   const StarTransactionTypePaidGroupCallMessageReceive({
     required this.senderId,
     required this.commissionPerMille,
@@ -1699,7 +1699,7 @@ final class StarTransactionTypePaidGroupCallMessageReceive
   /// Identifier of the sender of the message
   final MessageSender senderId;
 
-  /// The number of Telegram Stars received by the Telegram for each 1000 Telegram Stars paid for message sending
+  /// The number of Telegram Stars received by Telegram for each 1000 Telegram Stars paid for message sending
   final int commissionPerMille;
 
   /// The Telegram Star amount that was received by Telegram; can be negative for refunds
@@ -1746,10 +1746,10 @@ final class StarTransactionTypePaidGroupCallMessageReceive
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The transaction is a sending of a paid group call reaction; relevant for regular users only
+/// The transaction is the sending of a paid group call reaction; relevant for regular users only
 final class StarTransactionTypePaidGroupCallReactionSend
     extends StarTransactionType {
-  /// The transaction is a sending of a paid group call reaction; relevant for regular users only
+  /// The transaction is the sending of a paid group call reaction; relevant for regular users only
   const StarTransactionTypePaidGroupCallReactionSend({required this.chatId});
 
   /// Identifier of the chat that received the payment
@@ -1781,10 +1781,10 @@ final class StarTransactionTypePaidGroupCallReactionSend
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The transaction is a receiving of a paid group call reaction; relevant for regular users and channel chats only
+/// The transaction is the receiving of a paid group call reaction; relevant for regular users and channel chats only
 final class StarTransactionTypePaidGroupCallReactionReceive
     extends StarTransactionType {
-  /// The transaction is a receiving of a paid group call reaction; relevant for regular users and channel chats only
+  /// The transaction is the receiving of a paid group call reaction; relevant for regular users and channel chats only
   const StarTransactionTypePaidGroupCallReactionReceive({
     required this.senderId,
     required this.commissionPerMille,
@@ -1794,7 +1794,7 @@ final class StarTransactionTypePaidGroupCallReactionReceive
   /// Identifier of the sender of the reaction
   final MessageSender senderId;
 
-  /// The number of Telegram Stars received by the Telegram for each 1000 Telegram Stars paid for reaction sending
+  /// The number of Telegram Stars received by Telegram for each 1000 Telegram Stars paid for reaction sending
   final int commissionPerMille;
 
   /// The Telegram Star amount that was received by Telegram; can be negative for refunds
@@ -1876,10 +1876,10 @@ final class StarTransactionTypeSuggestedPostPaymentSend
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The transaction is a receiving of a payment for a suggested post by the channel chat; relevant for channel chats only
+/// The transaction is the receiving of a payment for a suggested post by the channel chat; relevant for channel chats only
 final class StarTransactionTypeSuggestedPostPaymentReceive
     extends StarTransactionType {
-  /// The transaction is a receiving of a payment for a suggested post by the channel chat; relevant for channel chats only
+  /// The transaction is the receiving of a payment for a suggested post by the channel chat; relevant for channel chats only
   const StarTransactionTypeSuggestedPostPaymentReceive({required this.userId});
 
   /// Identifier of the user who paid for the suggested post
@@ -1911,9 +1911,9 @@ final class StarTransactionTypeSuggestedPostPaymentReceive
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The transaction is a purchase of Telegram Premium subscription; relevant for regular users and bots only
+/// The transaction is a purchase of a Telegram Premium subscription; relevant for regular users and bots only
 final class StarTransactionTypePremiumPurchase extends StarTransactionType {
-  /// The transaction is a purchase of Telegram Premium subscription; relevant for regular users and bots only
+  /// The transaction is a purchase of a Telegram Premium subscription; relevant for regular users and bots only
   const StarTransactionTypePremiumPurchase({
     required this.userId,
     required this.monthCount,

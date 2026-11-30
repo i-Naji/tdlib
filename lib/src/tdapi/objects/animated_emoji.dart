@@ -17,7 +17,7 @@ final class AnimatedEmoji extends TdObject {
     this.clientId,
   });
 
-  /// Sticker for the emoji; may be null if yet unknown for a custom emoji. If the sticker is a custom emoji, then it can have arbitrary format
+  /// Sticker for the emoji; may be null if yet unknown for a custom emoji. If the sticker is a custom emoji, then it can have an arbitrary format
   final Sticker? sticker;
 
   /// Expected width of the sticker, which can be used if the sticker is null
@@ -26,10 +26,10 @@ final class AnimatedEmoji extends TdObject {
   /// Expected height of the sticker, which can be used if the sticker is null
   final int stickerHeight;
 
-  /// Emoji modifier fitzpatrick type; 0-6; 0 if none
+  /// Emoji modifier Fitzpatrick type; 0-6; 0 if none
   final int fitzpatrickType;
 
-  /// File containing the sound to be played when the sticker is clicked; may be null. The sound is encoded with the Opus codec, and stored inside an OGG container
+  /// File containing the sound to be played when the sticker is clicked; may be null. The sound is encoded with the Opus codec and stored inside an OGG container
   final File? sound;
 
   /// True, if the emoji is a regular emoji

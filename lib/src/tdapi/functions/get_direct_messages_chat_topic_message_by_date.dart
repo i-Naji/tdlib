@@ -18,7 +18,7 @@ final class GetDirectMessagesChatTopicMessageByDate
   /// Chat identifier of the channel direct messages chat
   final int chatId;
 
-  /// Identifier of the topic which messages will be fetched
+  /// Identifier of the topic whose messages will be fetched
   final int topicId;
 
   /// Point in time (Unix timestamp) relative to which to search for messages

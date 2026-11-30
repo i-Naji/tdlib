@@ -10,7 +10,7 @@ final class GetStarRevenueStatistics extends TdFunction<StarRevenueStatistics> {
   /// Returns detailed Telegram Star revenue statistics
   const GetStarRevenueStatistics({required this.ownerId, required this.isDark});
 
-  /// Identifier of the owner of the Telegram Stars; can be identifier of the current user, an owned bot, or a supergroup or a channel chat with supergroupFullInfo.can_get_star_revenue_statistics == true
+  /// Identifier of the owner of the Telegram Stars; can be an identifier of the current user, an owned bot, or a supergroup or a channel chat with supergroupFullInfo.can_get_star_revenue_statistics == true
   final MessageSender ownerId;
 
   /// Pass true if a dark theme is used by the application

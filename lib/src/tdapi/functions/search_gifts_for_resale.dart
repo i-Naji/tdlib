@@ -3,16 +3,18 @@
 
 part of '../tdapi.dart';
 
-/// Returns upgraded gifts that can be bought from other owners using sendResoldGift
+/// Returns upgraded gifts that can be bought from other owners using sendResoldGift or getGiftOnChainPurchaseTransaction
 ///
 /// Returns [GiftsForResale].
 final class SearchGiftsForResale extends TdFunction<GiftsForResale> {
-  /// Returns upgraded gifts that can be bought from other owners using sendResoldGift
+  /// Returns upgraded gifts that can be bought from other owners using sendResoldGift or getGiftOnChainPurchaseTransaction
   const SearchGiftsForResale({
     required this.giftId,
     required this.order,
     required this.forCrafting,
     required this.forStars,
+    required this.forGrams,
+    required this.forFragment,
     required this.attributes,
     required this.offset,
     required this.limit,
@@ -27,13 +29,19 @@ final class SearchGiftsForResale extends TdFunction<GiftsForResale> {
   /// Pass true to get only gifts suitable for crafting
   final bool forCrafting;
 
-  /// Pass true to get only gifts that can be bought using Telegram Stars
+  /// Pass true to get gifts that can be bought using Telegram Stars. If none of for_stars, for_grams, and for_fragment is true, then gifts that can be bought using Telegram Stars or TON Grams are returned, except gifts sold on-chain. The filter must be shown only if getOption("show_gift_resale_star_filter") is true and must be selected by default if getOption("select_gift_resale_star_filter_by_default") is true
   final bool forStars;
 
-  /// Attributes used to filter received gifts. If multiple attributes of the same type are specified, then all of them are allowed. If none attributes of specific type are specified, then all values for this attribute type are allowed
+  /// Pass true to get gifts that can be bought using TON Grams, including gifts sold on-chain using a fixed-price sale contract if getOption("can_buy_on_chain_fixed_price_gifts") is true. The filter must be shown only if getOption("show_gift_resale_gram_filter") is true and must be selected by default if getOption("select_gift_resale_gram_filter_by_default") is true
+  final bool forGrams;
+
+  /// Pass true to get gifts sold on-chain on Fragment; may be true only if getOption("can_buy_on_chain_gifts") is true. Must be false if for_crafting is true or if the gift will be bought for another user or a channel chat
+  final bool forFragment;
+
+  /// Attributes used to filter gifts. If multiple attributes of the same type are specified, then all of them are allowed. If no attributes of a specific type are specified, then all values for this attribute type are allowed
   final List<UpgradedGiftAttributeId> attributes;
 
-  /// Offset of the first entry to return as received from the previous request with the same order and attributes; use empty string to get the first chunk of results
+  /// Offset of the first entry to return as received from the previous request with the same order and attributes; use an empty string to get the first chunk of results
   final String offset;
 
   /// The maximum number of gifts to return
@@ -46,6 +54,8 @@ final class SearchGiftsForResale extends TdFunction<GiftsForResale> {
     'order': order.toJson(),
     'for_crafting': forCrafting,
     'for_stars': forStars,
+    'for_grams': forGrams,
+    'for_fragment': forFragment,
     'attributes': [for (final e in attributes) e.toJson()],
     'offset': offset,
     'limit': limit,
@@ -59,6 +69,8 @@ final class SearchGiftsForResale extends TdFunction<GiftsForResale> {
     GiftForResaleOrder? order,
     bool? forCrafting,
     bool? forStars,
+    bool? forGrams,
+    bool? forFragment,
     List<UpgradedGiftAttributeId>? attributes,
     String? offset,
     int? limit,
@@ -67,6 +79,8 @@ final class SearchGiftsForResale extends TdFunction<GiftsForResale> {
     order: order ?? this.order,
     forCrafting: forCrafting ?? this.forCrafting,
     forStars: forStars ?? this.forStars,
+    forGrams: forGrams ?? this.forGrams,
+    forFragment: forFragment ?? this.forFragment,
     attributes: attributes ?? this.attributes,
     offset: offset ?? this.offset,
     limit: limit ?? this.limit,

@@ -44,9 +44,9 @@ final class UndecodedNotificationType extends NotificationType {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// New message was received
+/// A new message was received
 final class NotificationTypeNewMessage extends NotificationType {
-  /// New message was received
+  /// A new message was received
   const NotificationTypeNewMessage({
     required this.message,
     required this.showPreview,
@@ -88,9 +88,9 @@ final class NotificationTypeNewMessage extends NotificationType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// New secret chat was created
+/// A new secret chat was created
 final class NotificationTypeNewSecretChat extends NotificationType {
-  /// New secret chat was created
+  /// A new secret chat was created
   const NotificationTypeNewSecretChat();
 
   /// Parses a [NotificationTypeNewSecretChat] from TDLib JSON.
@@ -113,9 +113,9 @@ final class NotificationTypeNewSecretChat extends NotificationType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// New call was received
+/// A new call was received
 final class NotificationTypeNewCall extends NotificationType {
-  /// New call was received
+  /// A new call was received
   const NotificationTypeNewCall({required this.callId});
 
   /// Call identifier
@@ -141,9 +141,9 @@ final class NotificationTypeNewCall extends NotificationType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// New message was received through a push notification
+/// A new message was received through a push notification
 final class NotificationTypeNewPushMessage extends NotificationType {
-  /// New message was received through a push notification
+  /// A new message was received through a push notification
   const NotificationTypeNewPushMessage({
     required this.messageId,
     required this.senderId,
@@ -152,10 +152,10 @@ final class NotificationTypeNewPushMessage extends NotificationType {
     required this.content,
   });
 
-  /// The message identifier. The message will not be available in the chat history, but the identifier can be used in viewMessages, or as a message to be replied in the same chat
+  /// The message identifier. The message will not be available in the chat history, but the identifier can be used in viewMessages, or as a message to be replied to in the same chat
   final int messageId;
 
-  /// Identifier of the sender of the message. Corresponding user or chat may be inaccessible
+  /// Identifier of the sender of the message. The corresponding user or chat may be inaccessible
   final MessageSender senderId;
 
   /// Name of the sender

@@ -13,13 +13,13 @@ final class GramRevenueStatus extends TdObject {
     required this.withdrawalEnabled,
   });
 
-  /// Total Gram amount earned; in the smallest units of the cryptocurrency
+  /// Total amount earned, in the smallest units of TON Grams
   final int totalAmount;
 
-  /// The Gram amount that isn't withdrawn yet; in the smallest units of the cryptocurrency
+  /// The amount that isn't withdrawn yet, in the smallest units of TON Grams
   final int balanceAmount;
 
-  /// The Gram amount that is available for withdrawal; in the smallest units of the cryptocurrency
+  /// The amount that is available for withdrawal, in the smallest units of TON Grams
   final int availableAmount;
 
   /// True, if Grams can be withdrawn

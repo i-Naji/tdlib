@@ -3,18 +3,18 @@
 
 part of '../tdapi.dart';
 
-/// Replaces the current TON wallet with another existing v6r2 wallet or changes private key of the current TON wallet; can be used only if getOption("can_use_ton_wallet")
+/// Replaces the current TON wallet with another existing v6r2 wallet or changes the private key of the current TON wallet; can be used only if getOption("can_use_ton_wallet")
 ///
 /// Returns [Ok].
 final class ReplaceTonWallet extends TdFunction<Ok> {
-  /// Replaces the current TON wallet with another existing v6r2 wallet or changes private key of the current TON wallet; can be used only if getOption("can_use_ton_wallet")
+  /// Replaces the current TON wallet with another existing v6r2 wallet or changes the private key of the current TON wallet; can be used only if getOption("can_use_ton_wallet")
   const ReplaceTonWallet({
     required this.password,
     required this.anchorPublicKey,
     required this.proof,
   });
 
-  /// Password of the current user; pass an empty string unless receive an error with a message "PASSWORD_MISSING" for a passwordless request
+  /// Password of the current user; pass an empty string unless an error with a message "PASSWORD_MISSING" was received for a passwordless request
   final String password;
 
   /// Original public key of the new TON wallet

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Cancels reset of 2-step verification password. The method can be called if passwordState.pending_reset_date &gt; 0
+/// Cancels the reset of the 2-step verification password. The method can be called if passwordState.pending_reset_date &gt; 0
 ///
 /// Returns [Ok].
 final class CancelPasswordReset extends TdFunction<Ok> {
-  /// Cancels reset of 2-step verification password. The method can be called if passwordState.pending_reset_date &gt; 0
+  /// Cancels the reset of the 2-step verification password. The method can be called if passwordState.pending_reset_date &gt; 0
   const CancelPasswordReset();
 
   @override

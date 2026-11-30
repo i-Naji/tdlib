@@ -14,7 +14,7 @@ final class SetBusinessAccountProfilePhoto extends TdFunction<Ok> {
     required this.isPublic,
   });
 
-  /// Unique identifier of business connection
+  /// Unique identifier of the business connection
   final String businessConnectionId;
 
   /// Profile photo to set; pass null to remove the photo

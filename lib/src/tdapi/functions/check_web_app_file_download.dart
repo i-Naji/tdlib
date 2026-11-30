@@ -3,18 +3,18 @@
 
 part of '../tdapi.dart';
 
-/// Checks whether a file can be downloaded and saved locally by Web App request
+/// Checks whether a file can be downloaded and saved locally by a Web App request
 ///
 /// Returns [Ok].
 final class CheckWebAppFileDownload extends TdFunction<Ok> {
-  /// Checks whether a file can be downloaded and saved locally by Web App request
+  /// Checks whether a file can be downloaded and saved locally by a Web App request
   const CheckWebAppFileDownload({
     required this.botUserId,
     required this.fileName,
     required this.url,
   });
 
-  /// Identifier of the bot, providing the Web App
+  /// Identifier of the bot providing the Web App
   final int botUserId;
 
   /// Name of the file

@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Represents a list of gifts that were acquired by the current user on an auction
+/// Represents a list of gifts that were acquired by the current user at an auction
 final class GiftAuctionAcquiredGifts extends TdObject {
-  /// Represents a list of gifts that were acquired by the current user on an auction
+  /// Represents a list of gifts that were acquired by the current user at an auction
   const GiftAuctionAcquiredGifts({
     required this.gifts,
     this.extra,

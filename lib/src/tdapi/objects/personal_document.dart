@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// A personal document, containing some information about a user
+/// A personal document containing some information about a user
 final class PersonalDocument extends TdObject {
-  /// A personal document, containing some information about a user
+  /// A personal document containing some information about a user
   const PersonalDocument({required this.files, required this.translation});
 
   /// List of files containing the pages of the document

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes the fact-check of a message. Can be only used if messageProperties.can_set_fact_check == true
+/// Changes the fact-check of a message. Can only be used if messageProperties.can_set_fact_check == true
 ///
 /// Returns [Ok].
 final class SetMessageFactCheck extends TdFunction<Ok> {
-  /// Changes the fact-check of a message. Can be only used if messageProperties.can_set_fact_check == true
+  /// Changes the fact-check of a message. Can only be used if messageProperties.can_set_fact_check == true
   const SetMessageFactCheck({
     required this.chatId,
     required this.messageId,

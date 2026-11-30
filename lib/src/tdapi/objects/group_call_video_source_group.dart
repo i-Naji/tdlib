@@ -11,7 +11,7 @@ final class GroupCallVideoSourceGroup extends TdObject {
     required this.sourceIds,
   });
 
-  /// The semantics of sources, one of "SIM" or "FID"
+  /// The semantics of sources; one of "SIM" or "FID"
   final String semantics;
 
   /// The list of synchronization source identifiers

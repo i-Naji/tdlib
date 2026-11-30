@@ -13,7 +13,7 @@ final class CreateInvoiceLink extends TdFunction<HttpUrl> {
     required this.invoice,
   });
 
-  /// Unique identifier of business connection on behalf of which to send the request
+  /// Unique identifier of the business connection on behalf of which to send the request
   final String businessConnectionId;
 
   /// Information about the invoice of the type inputMessageInvoice
