@@ -4,8 +4,8 @@ import 'package:tdlib/src/tdclient/platform_interfaces/td_native_plugin.dart';
 ///
 /// On Android, iOS, macOS, Windows and Linux this is [TdNativePlugin], backed
 /// by the library the package's build hook bundles. On the web it is the
-/// tdweb-based plugin. Most apps should use `package:tdlib/td_runtime.dart`
-/// instead, which adds a receive isolate, typed requests and lifecycle.
+/// tdweb-based plugin. Apps should use `Tdlib` from
+/// `package:tdlib/tdlib.dart`, which works on every platform.
 abstract class TdPlugin {
   /// Constructor.
   const TdPlugin();

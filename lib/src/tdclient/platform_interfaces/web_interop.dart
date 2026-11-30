@@ -24,4 +24,12 @@ extension type TdWebPlatform._(JSObject _) implements JSObject {
   /// Seconds until TDLib next needs `td_receive`; may be fractional.
   @JS('td_get_timeout')
   external double tdGetTimeout();
+
+  /// tdweb's persistent directory (IndexedDB), for `database_directory`.
+  @JS('database_directory')
+  external String? get databaseDirectory;
+
+  /// tdweb's directory for downloaded files, for `files_directory`.
+  @JS('files_directory')
+  external String? get filesDirectory;
 }

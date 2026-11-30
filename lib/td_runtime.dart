@@ -1,10 +1,6 @@
-/// TDLib runtime for Android, iOS, macOS, Windows and Linux: one background
-/// receive isolate, typed requests and per-client update streams.
-///
-/// Not available on the web (it needs `dart:ffi` and `dart:isolate`); use the
-/// low-level functions in `package:tdlib/td_client.dart` there.
+/// Replaced by `package:tdlib/tdlib.dart`, where `Tdlib` takes the place of
+/// `TdRuntime`.
+@Deprecated('Import package:tdlib/tdlib.dart')
 library;
 
-export 'package:tdlib/src/runtime/td_exceptions.dart';
-export 'package:tdlib/src/runtime/td_runtime.dart';
-export 'package:tdlib/src/tdapi/tdapi.dart';
+export 'tdlib.dart';

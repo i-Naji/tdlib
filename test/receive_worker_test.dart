@@ -1,9 +1,11 @@
-// Tests for the receive worker's pure helpers. No native TDLib needed.
+// Tests for the receive worker's helpers and the event demand rules. No
+// native TDLib needed.
 import 'dart:convert';
 import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tdlib/src/runtime/td_receive_worker.dart';
+import 'package:tdlib/src/engine/td_receive_worker.dart';
+import 'package:tdlib/tdlib.dart';
 
 void main() {
   Uint8List bytes(Object json) => utf8.encode(jsonEncode(json));
@@ -17,21 +19,55 @@ void main() {
     expect(peekType(Uint8List(0)), isNull);
   });
 
-  test('coalesceKey merges only full-state updates of the same object', () {
-    final a = coalesceKey('updateFile', {
-      '@client_id': 1,
-      'file': {'id': 9},
+  group('TdEvent.fromJson', () {
+    const typed = TdEventDemand(
+      decoder: convertMapToObject,
+      typedUpdates: true,
+    );
+
+    test('drops an update nobody wants', () {
+      expect(
+        TdEvent.fromJson({'@type': 'updateNewChat'}, const TdEventDemand()),
+        isNull,
+      );
     });
-    final b = coalesceKey('updateFile', {
-      '@client_id': 1,
-      'file': {'id': 9, 'size': 2},
+
+    test('keeps a raw reply as JSON and decodes a typed one', () {
+      final raw = TdEvent.fromJson({
+        '@type': 'ok',
+        '@extra': 3,
+        '@client_id': 1,
+      }, typed)!;
+      expect(raw.json, isNotNull);
+      expect(raw.object, isNull);
+      expect(raw.extra, 3);
+      expect(raw.clientId, 1);
+
+      final decoded = TdEvent.fromJson({'@type': 'ok', '@extra': 4}, typed)!;
+      expect(decoded.object, isA<Ok>());
+      expect(decoded.json, isNull);
     });
-    final other = coalesceKey('updateFile', {
-      '@client_id': 1,
-      'file': {'id': 10},
+
+    test('always keeps authorization updates as JSON', () {
+      final event = TdEvent.fromJson({
+        '@type': 'updateAuthorizationState',
+        'authorization_state': {'@type': 'authorizationStateReady'},
+      }, const TdEventDemand())!;
+      expect(event.authorizationState, 'authorizationStateReady');
+      expect(event.json, isNotNull);
     });
-    expect(a, b);
-    expect(a, isNot(other));
-    expect(coalesceKey('updateNewMessage', {}), isNull);
+
+    test('the update filter drops other types but never authorization', () {
+      const filtered = TdEventDemand(
+        rawUpdates: true,
+        updateTypes: {'updateFile'},
+      );
+      expect(TdEvent.fromJson({'@type': 'updateNewChat'}, filtered), isNull);
+      expect(TdEvent.fromJson({'@type': 'updateFile'}, filtered), isNotNull);
+      expect(
+        TdEvent.fromJson({'@type': 'updateAuthorizationState'}, filtered),
+        isNotNull,
+      );
+    });
   });
 }

@@ -4,8 +4,7 @@ part of 'td_client.dart';
 // own receive call. Still supported by TDLib; [tdCreate], [tdSend] and
 // [tdReceive] serve every client from one receive loop instead.
 
-const _useClientId =
-    'Use tdCreate, tdSend and tdReceive (or package:tdlib/td_runtime.dart).';
+const _useClientId = 'Use Tdlib and TdClient from package:tdlib/tdlib.dart.';
 
 /// Creates a new instance of TDLib and returns its handle.
 @Deprecated(_useClientId)
