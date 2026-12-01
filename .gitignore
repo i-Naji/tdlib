@@ -27,3 +27,6 @@
 build/
 .metadata
 .pub/
+
+# fvm (keep .fvmrc tracked)
+.fvm/
