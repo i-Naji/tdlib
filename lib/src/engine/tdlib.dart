@@ -166,6 +166,12 @@ final class Tdlib {
   // ones, so a transport knows which to decode (see TdEventDemand).
   int _newExtra({required bool typed}) => ++_lastRequest * 2 + (typed ? 0 : 1);
 
+  void _useDecoder(TdObject Function(TdJson json) decoder) {
+    if (_decoder != null) return;
+    _decoder = decoder;
+    transport.updateDemand(_demand());
+  }
+
   void _wantRawUpdates() {
     if (_rawUpdates) return;
     _rawUpdates = true;

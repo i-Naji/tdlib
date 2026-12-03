@@ -16,6 +16,7 @@ export 'src/engine/engine.dart'
         TdClient,
         TdClientClosedException,
         TdClientRaw,
+        TdCoalesce,
         TdEvent,
         TdEventDemand,
         TdJson,
