@@ -1,3 +1,18 @@
+## 1.8.71+1
+A new engine API, on TDLib 1.8.71.
+* `Tdlib` replaces `TdRuntime`. `Tdlib` and `TdClient` work the same on every platform, the web included, through `TdFfiTransport`, `TdwebTransport` or your own `TdTransport`.
+* `client.api` has every TDLib function as a method: `await client.api.getMe()`.
+* Request parameters TDLib fills in when left out are optional: every `bool` and list, and fields TDLib documents as allowed to be empty, zero or null.
+* `client.raw` sends and receives TDLib JSON. `package:tdlib/td_raw.dart` leaves the generated classes out.
+* `Tdlib.start(onEvent: ...)` sees every event of every client, in order.
+* Typed objects are built in the receive isolate, so the UI isolate only routes events.
+* A reply that arrives after its request stopped waiting no longer shows up in `updates`.
+* No default timeout: use `.timeout(...)` on the future. `send` keeps nothing. Merging updates is opt-in with `stream.coalesce(...)`.
+* `client.updates` is a `Stream<Update>`, and `on<U>()` takes `Update` types.
+* `tdlib.execute` replaces the static `TdRuntime.execute`.
+* Deprecated: `package:tdlib/td_runtime.dart`, and `tdCreate`, `tdSend`, `tdReceive`, `tdExecute`.
+* Web: `tdReceive` returned an empty string when nothing was waiting; it returns null now.
+
 ## 1.8.71
 * Update tdlib to **1.8.71** (`1b9efe84d`), objects +51/−0/~11, functions +17/−2/~2.
 * Update the web package to TDLib 1.8.71.

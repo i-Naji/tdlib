@@ -1,5 +1,6 @@
-// Minimal TDLib example: starts the runtime, creates a client, sends the
-// TDLib parameters when asked, and shows the authorization state.
+// Minimal TDLib example: starts TDLib, creates a client, sends the TDLib
+// parameters when asked, and shows the authorization state. Runs on every
+// platform, the web included.
 //
 // Run with your API credentials from https://my.telegram.org:
 //   flutter run --dart-define=API_ID=12345 --dart-define=API_HASH=abcdef...
@@ -9,16 +10,16 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:tdlib/td_lifecycle.dart';
-import 'package:tdlib/td_runtime.dart' as td;
+import 'package:tdlib/tdlib.dart' as td;
 
 const apiId = int.fromEnvironment('API_ID');
 const apiHash = String.fromEnvironment('API_HASH');
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  final runtime = await td.TdRuntime.start();
-  TdLifecycle(runtime);
-  final client = runtime.createClient();
+  final tdlib = await td.Tdlib.start();
+  TdLifecycle(tdlib);
+  final client = tdlib.createClient();
   runApp(MyApp(client: client));
 }
 
@@ -59,25 +60,29 @@ class _StatusPageState extends State<StatusPage> {
   Future<void> _onState(td.AuthorizationState state) async {
     setState(() => _state = state.getConstructor());
     if (state is td.AuthorizationStateWaitTdlibParameters) {
-      final dir = await getApplicationSupportDirectory();
+      // tdweb keeps its database in IndexedDB, under its own directories.
+      final (database, files) = switch (widget.client.tdlib.transport) {
+        final td.TdwebTransport web => (
+          web.databaseDirectory,
+          web.filesDirectory,
+        ),
+        _ => await getApplicationSupportDirectory().then(
+          (dir) => ('${dir.path}/tdlib', '${dir.path}/tdlib_files'),
+        ),
+      };
       try {
-        await widget.client.invoke(
-          td.SetTdlibParameters(
-            useTestDc: false,
-            databaseDirectory: '${dir.path}/tdlib',
-            filesDirectory: '${dir.path}/tdlib_files',
-            databaseEncryptionKey: '',
-            useFileDatabase: true,
-            useChatInfoDatabase: true,
-            useMessageDatabase: true,
-            useSecretChats: false,
-            apiId: apiId,
-            apiHash: apiHash,
-            systemLanguageCode: 'en',
-            deviceModel: 'Flutter',
-            systemVersion: '',
-            applicationVersion: '1.0',
-          ),
+        await widget.client.api.setTdlibParameters(
+          databaseDirectory: database,
+          filesDirectory: files,
+          databaseEncryptionKey: '',
+          useFileDatabase: true,
+          useChatInfoDatabase: true,
+          useMessageDatabase: true,
+          apiId: apiId,
+          apiHash: apiHash,
+          systemLanguageCode: 'en',
+          deviceModel: 'Flutter',
+          applicationVersion: '1.0',
         );
       } on td.TdException catch (e) {
         setState(() => _state = 'setTdlibParameters failed: ${e.message}');
