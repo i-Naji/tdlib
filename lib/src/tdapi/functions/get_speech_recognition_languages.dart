@@ -3,12 +3,12 @@
 
 part of '../tdapi.dart';
 
-/// Returns 1-3 most probable languages of speech in voice notes
+/// Returns the 1-3 most probable languages of speech in voice notes
 ///
 /// Returns [SpeechRecognitionLanguages].
 final class GetSpeechRecognitionLanguages
     extends TdFunction<SpeechRecognitionLanguages> {
-  /// Returns 1-3 most probable languages of speech in voice notes
+  /// Returns the 1-3 most probable languages of speech in voice notes
   const GetSpeechRecognitionLanguages({required this.chatId});
 
   /// Identifier of the chat; pass 0 if none

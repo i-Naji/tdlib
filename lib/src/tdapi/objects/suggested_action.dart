@@ -42,10 +42,10 @@ final class UndecodedSuggestedAction extends SuggestedAction {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// Suggests the user to enable archive_and_mute_new_chats_from_unknown_users setting in archiveChatListSettings
+/// Suggests that the user enable the archive_and_mute_new_chats_from_unknown_users setting in archiveChatListSettings
 final class SuggestedActionEnableArchiveAndMuteNewChats
     extends SuggestedAction {
-  /// Suggests the user to enable archive_and_mute_new_chats_from_unknown_users setting in archiveChatListSettings
+  /// Suggests that the user enable the archive_and_mute_new_chats_from_unknown_users setting in archiveChatListSettings
   const SuggestedActionEnableArchiveAndMuteNewChats();
 
   /// Parses a [SuggestedActionEnableArchiveAndMuteNewChats] from TDLib JSON.
@@ -70,9 +70,9 @@ final class SuggestedActionEnableArchiveAndMuteNewChats
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Suggests the user to check whether they still remember their 2-step verification password
+/// Suggests that the user check whether they still remember their 2-step verification password
 final class SuggestedActionCheckPassword extends SuggestedAction {
-  /// Suggests the user to check whether they still remember their 2-step verification password
+  /// Suggests that the user check whether they still remember their 2-step verification password
   const SuggestedActionCheckPassword();
 
   /// Parses a [SuggestedActionCheckPassword] from TDLib JSON.
@@ -95,9 +95,9 @@ final class SuggestedActionCheckPassword extends SuggestedAction {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Suggests the user to check whether authorization phone number is correct and change the phone number if it is inaccessible
+/// Suggests that the user check whether the authorization phone number is correct and change the phone number if it is inaccessible
 final class SuggestedActionCheckPhoneNumber extends SuggestedAction {
-  /// Suggests the user to check whether authorization phone number is correct and change the phone number if it is inaccessible
+  /// Suggests that the user check whether the authorization phone number is correct and change the phone number if it is inaccessible
   const SuggestedActionCheckPhoneNumber();
 
   /// Parses a [SuggestedActionCheckPhoneNumber] from TDLib JSON.
@@ -120,9 +120,9 @@ final class SuggestedActionCheckPhoneNumber extends SuggestedAction {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Suggests the user to view a hint about the meaning of one and two check marks on sent messages
+/// Suggests that the user view a hint about the meaning of one and two check marks on sent messages
 final class SuggestedActionViewChecksHint extends SuggestedAction {
-  /// Suggests the user to view a hint about the meaning of one and two check marks on sent messages
+  /// Suggests that the user view a hint about the meaning of one and two check marks on sent messages
   const SuggestedActionViewChecksHint();
 
   /// Parses a [SuggestedActionViewChecksHint] from TDLib JSON.
@@ -145,10 +145,10 @@ final class SuggestedActionViewChecksHint extends SuggestedAction {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Suggests the user to view a hint about receiving of the first TON wallet transfer
+/// Suggests that the user view a hint about receiving the first TON wallet transfer
 final class SuggestedActionViewFirstTonWalletTransferHint
     extends SuggestedAction {
-  /// Suggests the user to view a hint about receiving of the first TON wallet transfer
+  /// Suggests that the user view a hint about receiving the first TON wallet transfer
   const SuggestedActionViewFirstTonWalletTransferHint();
 
   /// Parses a [SuggestedActionViewFirstTonWalletTransferHint] from TDLib JSON.
@@ -173,9 +173,9 @@ final class SuggestedActionViewFirstTonWalletTransferHint
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Suggests the user to convert specified supergroup to a broadcast group
+/// Suggests that the user convert the specified supergroup to a broadcast group
 final class SuggestedActionConvertToBroadcastGroup extends SuggestedAction {
-  /// Suggests the user to convert specified supergroup to a broadcast group
+  /// Suggests that the user convert the specified supergroup to a broadcast group
   const SuggestedActionConvertToBroadcastGroup({required this.supergroupId});
 
   /// Supergroup identifier
@@ -209,12 +209,12 @@ final class SuggestedActionConvertToBroadcastGroup extends SuggestedAction {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Suggests the user to set a 2-step verification password to be able to log in again
+/// Suggests that the user set a 2-step verification password to be able to log in again
 final class SuggestedActionSetPassword extends SuggestedAction {
-  /// Suggests the user to set a 2-step verification password to be able to log in again
+  /// Suggests that the user set a 2-step verification password to be able to log in again
   const SuggestedActionSetPassword({required this.authorizationDelay});
 
-  /// The number of days to pass between consecutive authorizations if the user declines to set password; if 0, then the user is advised to set the password for security reasons
+  /// The number of days to pass between consecutive authorizations if the user declines to set a password; if 0, then the user is advised to set the password for security reasons
   final int authorizationDelay;
 
   /// Parses a [SuggestedActionSetPassword] from TDLib JSON.
@@ -244,9 +244,9 @@ final class SuggestedActionSetPassword extends SuggestedAction {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Suggests the user to upgrade the Premium subscription from monthly payments to annual payments
+/// Suggests that the user upgrade the Premium subscription from monthly payments to annual payments
 final class SuggestedActionUpgradePremium extends SuggestedAction {
-  /// Suggests the user to upgrade the Premium subscription from monthly payments to annual payments
+  /// Suggests that the user upgrade the Premium subscription from monthly payments to annual payments
   const SuggestedActionUpgradePremium();
 
   /// Parses a [SuggestedActionUpgradePremium] from TDLib JSON.
@@ -269,9 +269,9 @@ final class SuggestedActionUpgradePremium extends SuggestedAction {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Suggests the user to restore a recently expired Premium subscription
+/// Suggests that the user restore a recently expired Premium subscription
 final class SuggestedActionRestorePremium extends SuggestedAction {
-  /// Suggests the user to restore a recently expired Premium subscription
+  /// Suggests that the user restore a recently expired Premium subscription
   const SuggestedActionRestorePremium();
 
   /// Parses a [SuggestedActionRestorePremium] from TDLib JSON.
@@ -294,9 +294,9 @@ final class SuggestedActionRestorePremium extends SuggestedAction {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Suggests the user to subscribe to the Premium subscription with annual payments
+/// Suggests that the user subscribe to the Premium subscription with annual payments
 final class SuggestedActionSubscribeToAnnualPremium extends SuggestedAction {
-  /// Suggests the user to subscribe to the Premium subscription with annual payments
+  /// Suggests that the user subscribe to the Premium subscription with annual payments
   const SuggestedActionSubscribeToAnnualPremium();
 
   /// Parses a [SuggestedActionSubscribeToAnnualPremium] from TDLib JSON.
@@ -320,9 +320,9 @@ final class SuggestedActionSubscribeToAnnualPremium extends SuggestedAction {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Suggests the user to gift Telegram Premium to friends for Christmas
+/// Suggests that the user gift Telegram Premium to friends for Christmas
 final class SuggestedActionGiftPremiumForChristmas extends SuggestedAction {
-  /// Suggests the user to gift Telegram Premium to friends for Christmas
+  /// Suggests that the user gift Telegram Premium to friends for Christmas
   const SuggestedActionGiftPremiumForChristmas();
 
   /// Parses a [SuggestedActionGiftPremiumForChristmas] from TDLib JSON.
@@ -346,9 +346,9 @@ final class SuggestedActionGiftPremiumForChristmas extends SuggestedAction {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Suggests the user to set birthdate
+/// Suggests that the user set their birthdate
 final class SuggestedActionSetBirthdate extends SuggestedAction {
-  /// Suggests the user to set birthdate
+  /// Suggests that the user set their birthdate
   const SuggestedActionSetBirthdate();
 
   /// Parses a [SuggestedActionSetBirthdate] from TDLib JSON.
@@ -370,9 +370,9 @@ final class SuggestedActionSetBirthdate extends SuggestedAction {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Suggests the user to set profile photo
+/// Suggests that the user set a profile photo
 final class SuggestedActionSetProfilePhoto extends SuggestedAction {
-  /// Suggests the user to set profile photo
+  /// Suggests that the user set a profile photo
   const SuggestedActionSetProfilePhoto();
 
   /// Parses a [SuggestedActionSetProfilePhoto] from TDLib JSON.
@@ -395,14 +395,14 @@ final class SuggestedActionSetProfilePhoto extends SuggestedAction {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Suggests the user to extend their expiring Telegram Premium subscription
+/// Suggests that the user extend their expiring Telegram Premium subscription
 final class SuggestedActionExtendPremium extends SuggestedAction {
-  /// Suggests the user to extend their expiring Telegram Premium subscription
+  /// Suggests that the user extend their expiring Telegram Premium subscription
   const SuggestedActionExtendPremium({
     required this.managePremiumSubscriptionUrl,
   });
 
-  /// A URL for managing Telegram Premium subscription
+  /// A URL for managing the Telegram Premium subscription
   final String managePremiumSubscriptionUrl;
 
   /// Parses a [SuggestedActionExtendPremium] from TDLib JSON.
@@ -436,9 +436,9 @@ final class SuggestedActionExtendPremium extends SuggestedAction {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Suggests the user to extend their expiring Telegram Star subscriptions. Call getStarSubscriptions with only_expiring == true to get the number of expiring subscriptions and the number of required to buy Telegram Stars
+/// Suggests that the user extend their expiring Telegram Star subscriptions. Call getStarSubscriptions with only_expiring == true to get the number of expiring subscriptions and the number of Telegram Stars that must be bought
 final class SuggestedActionExtendStarSubscriptions extends SuggestedAction {
-  /// Suggests the user to extend their expiring Telegram Star subscriptions. Call getStarSubscriptions with only_expiring == true to get the number of expiring subscriptions and the number of required to buy Telegram Stars
+  /// Suggests that the user extend their expiring Telegram Star subscriptions. Call getStarSubscriptions with only_expiring == true to get the number of expiring subscriptions and the number of Telegram Stars that must be bought
   const SuggestedActionExtendStarSubscriptions();
 
   /// Parses a [SuggestedActionExtendStarSubscriptions] from TDLib JSON.
@@ -524,9 +524,9 @@ final class SuggestedActionCustom extends SuggestedAction {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Suggests the user to add login email address. Call isLoginEmailAddressRequired, and then setLoginEmailAddress or checkLoginEmailAddressCode to change the login email address
+/// Suggests that the user add a login email address. Call isLoginEmailAddressRequired, and then setLoginEmailAddress or checkLoginEmailAddressCode to change the login email address
 final class SuggestedActionSetLoginEmailAddress extends SuggestedAction {
-  /// Suggests the user to add login email address. Call isLoginEmailAddressRequired, and then setLoginEmailAddress or checkLoginEmailAddressCode to change the login email address
+  /// Suggests that the user add a login email address. Call isLoginEmailAddressRequired, and then setLoginEmailAddress or checkLoginEmailAddressCode to change the login email address
   const SuggestedActionSetLoginEmailAddress({required this.canBeHidden});
 
   /// True, if the suggested action can be hidden using hideSuggestedAction. Otherwise, the user must not be able to use the application without setting up the email address
@@ -560,9 +560,9 @@ final class SuggestedActionSetLoginEmailAddress extends SuggestedAction {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Suggests the user to add a passkey for login using addLoginPasskey
+/// Suggests that the user add a passkey for login using addLoginPasskey
 final class SuggestedActionAddLoginPasskey extends SuggestedAction {
-  /// Suggests the user to add a passkey for login using addLoginPasskey
+  /// Suggests that the user add a passkey for login using addLoginPasskey
   const SuggestedActionAddLoginPasskey();
 
   /// Parses a [SuggestedActionAddLoginPasskey] from TDLib JSON.

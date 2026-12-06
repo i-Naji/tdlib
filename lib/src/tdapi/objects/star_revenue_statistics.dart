@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// A detailed statistics about Telegram Stars earned by a user or a chat
+/// Detailed statistics about Telegram Stars earned by a user or a chat
 final class StarRevenueStatistics extends TdObject {
-  /// A detailed statistics about Telegram Stars earned by a user or a chat
+  /// Detailed statistics about Telegram Stars earned by a user or a chat
   const StarRevenueStatistics({
     required this.revenueByDayGraph,
     required this.status,
@@ -14,7 +14,7 @@ final class StarRevenueStatistics extends TdObject {
     this.clientId,
   });
 
-  /// A graph containing amount of revenue in a given day
+  /// A graph containing the amount of revenue on a given day
   final StatisticalGraph revenueByDayGraph;
 
   /// Telegram Star revenue status

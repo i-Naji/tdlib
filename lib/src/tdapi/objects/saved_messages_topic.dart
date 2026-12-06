@@ -24,7 +24,7 @@ final class SavedMessagesTopic extends TdObject {
   /// True, if the topic is pinned
   final bool isPinned;
 
-  /// A parameter used to determine order of the topic in the topic list. Topics must be sorted by the order in descending order
+  /// A parameter used to determine the order of the topic in the topic list. Topics must be sorted by the order in descending order
   final int order;
 
   /// Last message in the topic; may be null if none or unknown

@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes settings for greeting messages that are automatically sent by a Telegram Business account as response to incoming messages in an inactive private chat
+/// Describes settings for greeting messages that are automatically sent by a Telegram Business account as a response to incoming messages in an inactive private chat
 final class BusinessGreetingMessageSettings extends TdObject {
-  /// Describes settings for greeting messages that are automatically sent by a Telegram Business account as response to incoming messages in an inactive private chat
+  /// Describes settings for greeting messages that are automatically sent by a Telegram Business account as a response to incoming messages in an inactive private chat
   const BusinessGreetingMessageSettings({
     required this.shortcutId,
     required this.recipients,

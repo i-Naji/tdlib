@@ -128,7 +128,7 @@ final class TelegramPaymentPurposePremiumGiftCodes
     required this.text,
   });
 
-  /// Identifier of the supergroup or channel chat, which will be automatically boosted by the users for duration of the Premium subscription and which is administered by the user
+  /// Identifier of the supergroup or channel chat that will be automatically boosted by the users for the duration of the Premium subscription and that is administered by the user
   final int boostedChatId;
 
   /// ISO 4217 currency code of the payment currency
@@ -339,7 +339,7 @@ final class TelegramPaymentPurposeGiftedStars extends TelegramPaymentPurpose {
     required this.starCount,
   });
 
-  /// Identifier of the user to which Telegram Stars are gifted
+  /// Identifier of the user to whom Telegram Stars are gifted
   final int userId;
 
   /// ISO 4217 currency code of the payment currency

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes content and caption of a story. Can be called only if story.can_be_edited == true
+/// Changes the content and caption of a story. Can be called only if story.can_be_edited == true
 ///
 /// Returns [Ok].
 final class EditStory extends TdFunction<Ok> {
-  /// Changes content and caption of a story. Can be called only if story.can_be_edited == true
+  /// Changes the content and caption of a story. Can be called only if story.can_be_edited == true
   const EditStory({
     required this.storyPosterChatId,
     required this.storyId,
@@ -25,7 +25,7 @@ final class EditStory extends TdFunction<Ok> {
   /// New content of the story; pass null to keep the current content
   final InputStoryContent? content;
 
-  /// New clickable rectangle areas to be shown on the story media; pass null to keep the current areas. Areas can't be edited if story content isn't changed
+  /// New clickable rectangular areas to be shown on the story media; pass null to keep the current areas. Areas can't be edited if the story content isn't changed
   final InputStoryAreas? areas;
 
   /// New story caption; pass null to keep the current caption

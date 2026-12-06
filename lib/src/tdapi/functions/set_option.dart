@@ -13,7 +13,7 @@ final class SetOption extends TdFunction<Ok> {
   /// The name of the option
   final String name;
 
-  /// The new value of the option; pass null to reset option value to a default value
+  /// The new value of the option; pass null to reset the option value to the default value
   final OptionValue? value;
 
   @override

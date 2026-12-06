@@ -15,13 +15,13 @@ final class ToggleSupergroupJoinByRequest extends TdFunction<Ok> {
     required this.applyToInviteLinks,
   });
 
-  /// Identifier of the supergroup that isn't a broadcast group and isn't a channel direct message group
+  /// Identifier of the supergroup that isn't a broadcast group and isn't a channel direct messages group
   final int supergroupId;
 
   /// New value of join_by_request
   final bool joinByRequest;
 
-  /// Identifier of the bot which will be the guard bot in the group; pass 0 if none; ignored if join_by_request == false. The bot must have administrator privileges and can_invite_users right in the supergroup chat, and must have userTypeBot.is_guard == true
+  /// Identifier of the bot that will be the guard bot in the group; pass 0 if none; ignored if join_by_request == false. The bot must have administrator privileges and can_invite_users right in the supergroup chat, and must have userTypeBot.is_guard == true
   final int guardBotUserId;
 
   /// Pass true to apply the change to the existing invite links, including primary links

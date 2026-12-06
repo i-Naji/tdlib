@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes volume level of a participant of an active group call; not supported for live stories. If the current user can manage the group call or is the owner of the group call, then the participant's volume level will be changed for all users with the default volume level
+/// Changes the volume level of a participant of an active group call; not supported for live stories. If the current user can manage the group call or is the owner of the group call, then the participant's volume level will be changed for all users with the default volume level
 ///
 /// Returns [Ok].
 final class SetGroupCallParticipantVolumeLevel extends TdFunction<Ok> {
-  /// Changes volume level of a participant of an active group call; not supported for live stories. If the current user can manage the group call or is the owner of the group call, then the participant's volume level will be changed for all users with the default volume level
+  /// Changes the volume level of a participant of an active group call; not supported for live stories. If the current user can manage the group call or is the owner of the group call, then the participant's volume level will be changed for all users with the default volume level
   const SetGroupCallParticipantVolumeLevel({
     required this.groupCallId,
     required this.participantId,
@@ -20,7 +20,7 @@ final class SetGroupCallParticipantVolumeLevel extends TdFunction<Ok> {
   /// Participant identifier
   final MessageSender participantId;
 
-  /// New participant's volume level; 1-20000 in hundreds of percents
+  /// New participant's volume level; 1-20000 in hundredths of a percent
   final int volumeLevel;
 
   @override

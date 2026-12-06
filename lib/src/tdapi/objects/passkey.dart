@@ -25,7 +25,7 @@ final class Passkey extends TdObject {
   /// Point in time (Unix timestamp) when the passkey was added
   final int additionDate;
 
-  /// Point in time (Unix timestamp) when the passkey was used last time; 0 if never
+  /// Point in time (Unix timestamp) when the passkey was last used; 0 if never
   final int lastUsageDate;
 
   /// Identifier of the custom emoji that is used as the icon of the software that created the passkey; 0 if unknown

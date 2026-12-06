@@ -16,7 +16,7 @@ final class ReadAllForumTopicReactions extends TdFunction<Ok> {
   /// Chat identifier
   final int chatId;
 
-  /// Forum topic identifier in which reactions are marked as read
+  /// Identifier of the forum topic in which reactions are marked as read
   final int forumTopicId;
 
   @override

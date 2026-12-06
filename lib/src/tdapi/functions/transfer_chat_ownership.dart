@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes the owner of a chat; for basic groups, supergroups and channel chats only; requires owner privileges in the chat. Use the method canTransferOwnership to check whether the ownership can be transferred from the current session
+/// Changes the owner of a chat; for basic groups, supergroups, and channel chats only; requires owner privileges in the chat. Use the method canTransferOwnership to check whether the ownership can be transferred from the current session
 ///
 /// Returns [Ok].
 final class TransferChatOwnership extends TdFunction<Ok> {
-  /// Changes the owner of a chat; for basic groups, supergroups and channel chats only; requires owner privileges in the chat. Use the method canTransferOwnership to check whether the ownership can be transferred from the current session
+  /// Changes the owner of a chat; for basic groups, supergroups, and channel chats only; requires owner privileges in the chat. Use the method canTransferOwnership to check whether the ownership can be transferred from the current session
   const TransferChatOwnership({
     required this.chatId,
     required this.userId,
@@ -17,7 +17,7 @@ final class TransferChatOwnership extends TdFunction<Ok> {
   /// Chat identifier
   final int chatId;
 
-  /// Identifier of the user to which transfer the ownership. The ownership can't be transferred to a bot or to a deleted user
+  /// Identifier of the user to whom to transfer the ownership. The ownership can't be transferred to a bot or to a deleted user
   final int userId;
 
   /// The 2-step verification password of the current user

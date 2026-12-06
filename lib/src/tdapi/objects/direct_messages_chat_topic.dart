@@ -32,7 +32,7 @@ final class DirectMessagesChatTopic extends TdObject {
   /// Identifier of the user or chat that sends the messages to the topic
   final MessageSender senderId;
 
-  /// A parameter used to determine order of the topic in the topic list. Topics must be sorted by the order in descending order
+  /// A parameter used to determine the order of the topic in the topic list. Topics must be sorted by the order in descending order
   final int order;
 
   /// True, if the other party can send unpaid messages even if the chat has paid messages enabled

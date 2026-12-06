@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Describes type of clickable area on a story media
+/// Describes type of clickable area on story media
 ///
 /// One of: [StoryAreaTypeLocation], [StoryAreaTypeVenue], [StoryAreaTypeSuggestedReaction], [StoryAreaTypeMessage], [StoryAreaTypeLink], [StoryAreaTypeWeather], [StoryAreaTypeUpgradedGift]; or [UndecodedStoryAreaType] for a type newer than this API.
 sealed class StoryAreaType extends TdObject {
@@ -116,9 +116,9 @@ final class StoryAreaTypeVenue extends StoryAreaType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// An area pointing to a suggested reaction. App needs to show a clickable reaction on the area and call setStoryReaction when the area is clicked
+/// An area pointing to a suggested reaction. The app needs to show a clickable reaction on the area and call setStoryReaction when the area is clicked
 final class StoryAreaTypeSuggestedReaction extends StoryAreaType {
-  /// An area pointing to a suggested reaction. App needs to show a clickable reaction on the area and call setStoryReaction when the area is clicked
+  /// An area pointing to a suggested reaction. The app needs to show a clickable reaction on the area and call setStoryReaction when the area is clicked
   const StoryAreaTypeSuggestedReaction({
     required this.reactionType,
     required this.totalCount,
@@ -132,10 +132,10 @@ final class StoryAreaTypeSuggestedReaction extends StoryAreaType {
   /// Number of times the reaction was added
   final int totalCount;
 
-  /// True, if reaction has a dark background
+  /// True, if the reaction has a dark background
   final bool isDark;
 
-  /// True, if reaction corner is flipped
+  /// True, if the reaction corner is flipped
   final bool isFlipped;
 
   /// Parses a [StoryAreaTypeSuggestedReaction] from TDLib JSON.
@@ -256,7 +256,7 @@ final class StoryAreaTypeWeather extends StoryAreaType {
     required this.backgroundColor,
   });
 
-  /// Temperature, in degree Celsius
+  /// Temperature, in degrees Celsius
   final double temperature;
 
   /// Emoji representing the weather

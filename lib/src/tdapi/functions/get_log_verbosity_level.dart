@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns current verbosity level of the internal logging of TDLib. Can be called synchronously
+/// Returns the current verbosity level of the internal logging of TDLib. Can be called synchronously
 ///
 /// Returns [LogVerbosityLevel].
 final class GetLogVerbosityLevel extends TdFunction<LogVerbosityLevel> {
-  /// Returns current verbosity level of the internal logging of TDLib. Can be called synchronously
+  /// Returns the current verbosity level of the internal logging of TDLib. Can be called synchronously
   const GetLogVerbosityLevel();
 
   @override

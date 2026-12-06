@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns invite links for a chat created by specified administrator. Requires administrator privileges and can_invite_users right in the chat to get own links and owner privileges to get other links
+/// Returns invite links for a chat created by the specified administrator. Requires administrator privileges and can_invite_users right in the chat to get own links and owner privileges to get other links
 ///
 /// Returns [ChatInviteLinks].
 final class GetChatInviteLinks extends TdFunction<ChatInviteLinks> {
-  /// Returns invite links for a chat created by specified administrator. Requires administrator privileges and can_invite_users right in the chat to get own links and owner privileges to get other links
+  /// Returns invite links for a chat created by the specified administrator. Requires administrator privileges and can_invite_users right in the chat to get own links and owner privileges to get other links
   const GetChatInviteLinks({
     required this.chatId,
     required this.creatorUserId,
@@ -20,7 +20,7 @@ final class GetChatInviteLinks extends TdFunction<ChatInviteLinks> {
   /// Chat identifier
   final int chatId;
 
-  /// User identifier of a chat administrator. Must be an identifier of the current user for non-owner
+  /// User identifier of a chat administrator. Must be an identifier of the current user for non-owners
   final int creatorUserId;
 
   /// Pass true if revoked links need to be returned instead of active or expired
@@ -29,7 +29,7 @@ final class GetChatInviteLinks extends TdFunction<ChatInviteLinks> {
   /// Creation date of an invite link starting after which to return invite links; use 0 to get results from the beginning
   final int offsetDate;
 
-  /// Invite link starting after which to return invite links; use empty string to get results from the beginning
+  /// Invite link starting after which to return invite links; use an empty string to get results from the beginning
   final String offsetInviteLink;
 
   /// The maximum number of invite links to return; up to 100

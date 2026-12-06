@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes position of a rectangle area on a story media or a TON wallet card
+/// Describes position of a rectangular area on story media or a TON wallet card
 final class AreaPosition extends TdObject {
-  /// Describes position of a rectangle area on a story media or a TON wallet card
+  /// Describes position of a rectangular area on story media or a TON wallet card
   const AreaPosition({
     required this.xPercentage,
     required this.yPercentage,

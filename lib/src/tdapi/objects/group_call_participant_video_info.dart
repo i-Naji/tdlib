@@ -18,7 +18,7 @@ final class GroupCallParticipantVideoInfo extends TdObject {
   /// Video channel endpoint identifier
   final String endpointId;
 
-  /// True, if the video is paused. This flag needs to be ignored, if new video frames are received
+  /// True, if the video is paused. This flag needs to be ignored if new video frames are received
   final bool isPaused;
 
   /// Parses a [GroupCallParticipantVideoInfo] from TDLib JSON.

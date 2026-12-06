@@ -10,7 +10,7 @@ final class GetBusinessAccountStarAmount extends TdFunction<StarAmount> {
   /// Returns the Telegram Star amount owned by a business account; for bots only
   const GetBusinessAccountStarAmount({required this.businessConnectionId});
 
-  /// Unique identifier of business connection
+  /// Unique identifier of the business connection
   final String businessConnectionId;
 
   @override

@@ -10,7 +10,7 @@ final class CreateGroupCall extends TdFunction<GroupCallInfo> {
   /// Creates a new group call that isn't bound to a chat
   const CreateGroupCall({this.joinParameters});
 
-  /// Parameters to join the call; pass null to only create call link without joining the call
+  /// Parameters to join the call; pass null to only create a call link without joining the call
   final GroupCallJoinParameters? joinParameters;
 
   @override

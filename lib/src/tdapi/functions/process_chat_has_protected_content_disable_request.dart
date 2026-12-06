@@ -3,12 +3,12 @@
 
 part of '../tdapi.dart';
 
-/// Processes request to disable has_protected_content in a chat
+/// Processes a request to disable has_protected_content in a chat
 ///
 /// Returns [Ok].
 final class ProcessChatHasProtectedContentDisableRequest
     extends TdFunction<Ok> {
-  /// Processes request to disable has_protected_content in a chat
+  /// Processes a request to disable has_protected_content in a chat
   const ProcessChatHasProtectedContentDisableRequest({
     required this.chatId,
     required this.requestMessageId,

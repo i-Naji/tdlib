@@ -10,7 +10,7 @@ final class CloseWebApp extends TdFunction<Ok> {
   /// Informs TDLib that a previously opened Web App was closed
   const CloseWebApp({required this.webAppLaunchId});
 
-  /// Identifier of Web App launch, received from openWebApp
+  /// Identifier of the Web App launch, received from openWebApp
   final int webAppLaunchId;
 
   @override

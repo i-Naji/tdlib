@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Contains statistics about number of new members invited by a user
+/// Contains statistics about the number of new members invited by a user
 final class ChatStatisticsInviterInfo extends TdObject {
-  /// Contains statistics about number of new members invited by a user
+  /// Contains statistics about the number of new members invited by a user
   const ChatStatisticsInviterInfo({
     required this.userId,
     required this.addedMemberCount,

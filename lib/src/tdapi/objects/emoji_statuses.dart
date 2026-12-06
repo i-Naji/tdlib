@@ -8,7 +8,7 @@ final class EmojiStatuses extends TdObject {
   /// Contains a list of emoji statuses
   const EmojiStatuses({required this.emojiStatuses, this.extra, this.clientId});
 
-  /// The list of emoji statuses identifiers
+  /// The list of emoji status identifiers
   final List<EmojiStatus> emojiStatuses;
 
   /// "@extra" of the request this object answers.

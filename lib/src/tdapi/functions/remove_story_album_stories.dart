@@ -20,7 +20,7 @@ final class RemoveStoryAlbumStories extends TdFunction<StoryAlbum> {
   /// Identifier of the story album
   final int storyAlbumId;
 
-  /// Identifier of the stories to remove from the album
+  /// Identifiers of the stories to remove from the album
   final List<int> storyIds;
 
   @override

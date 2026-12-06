@@ -20,7 +20,7 @@ final class RemoveGiftCollectionGifts extends TdFunction<GiftCollection> {
   /// Identifier of the gift collection
   final int collectionId;
 
-  /// Identifier of the gifts to remove from the collection
+  /// Identifiers of the gifts to remove from the collection
   final List<String> receivedGiftIds;
 
   @override

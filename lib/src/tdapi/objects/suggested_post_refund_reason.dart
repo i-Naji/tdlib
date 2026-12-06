@@ -45,10 +45,10 @@ final class UndecodedSuggestedPostRefundReason
   String getConstructor() => _readString(json['@type']);
 }
 
-/// The post was refunded, because it was deleted by channel administrators in less than getOption("suggested_post_lifetime_min") seconds
+/// The post was refunded because it was deleted by channel administrators in less than getOption("suggested_post_lifetime_min") seconds
 final class SuggestedPostRefundReasonPostDeleted
     extends SuggestedPostRefundReason {
-  /// The post was refunded, because it was deleted by channel administrators in less than getOption("suggested_post_lifetime_min") seconds
+  /// The post was refunded because it was deleted by channel administrators in less than getOption("suggested_post_lifetime_min") seconds
   const SuggestedPostRefundReasonPostDeleted();
 
   /// Parses a [SuggestedPostRefundReasonPostDeleted] from TDLib JSON.
@@ -72,10 +72,10 @@ final class SuggestedPostRefundReasonPostDeleted
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The post was refunded, because the payment for the post was refunded
+/// The post was refunded because the payment for the post was refunded
 final class SuggestedPostRefundReasonPaymentRefunded
     extends SuggestedPostRefundReason {
-  /// The post was refunded, because the payment for the post was refunded
+  /// The post was refunded because the payment for the post was refunded
   const SuggestedPostRefundReasonPaymentRefunded();
 
   /// Parses a [SuggestedPostRefundReasonPaymentRefunded] from TDLib JSON.

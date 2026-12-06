@@ -25,7 +25,7 @@ final class SendGift extends TdFunction<Ok> {
   /// Text to show along with the gift; 0-getOption("gift_text_length_max") characters. Only Bold, Italic, Underline, Strikethrough, Spoiler, CustomEmoji, and DateTime entities are allowed. Must be empty if the receiver enabled paid messages
   final FormattedText text;
 
-  /// Pass true to show gift text and sender only to the gift receiver; otherwise, everyone will be able to see them
+  /// Pass true to show the gift text and sender only to the gift receiver; otherwise, everyone will be able to see them
   final bool isPrivate;
 
   /// Pass true to additionally pay for the gift upgrade and allow the receiver to upgrade it for free

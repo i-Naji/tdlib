@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns information about balance of the current user in the bot https://t.me/walt; can be used only if getOption("can_use_ton_wallet")
+/// Returns information about the balance of the current user in the bot https://t.me/walt; can be used only if getOption("can_use_ton_wallet")
 ///
 /// Returns [WalletBotBalance].
 final class CheckWalletBotBalance extends TdFunction<WalletBotBalance> {
-  /// Returns information about balance of the current user in the bot https://t.me/walt; can be used only if getOption("can_use_ton_wallet")
+  /// Returns information about the balance of the current user in the bot https://t.me/walt; can be used only if getOption("can_use_ton_wallet")
   const CheckWalletBotBalance();
 
   @override

@@ -13,7 +13,7 @@ final class DeleteBusinessStory extends TdFunction<Ok> {
     required this.storyId,
   });
 
-  /// Unique identifier of business connection
+  /// Unique identifier of the business connection
   final String businessConnectionId;
 
   /// Identifier of the story to delete

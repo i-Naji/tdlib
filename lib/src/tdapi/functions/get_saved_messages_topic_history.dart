@@ -15,7 +15,7 @@ final class GetSavedMessagesTopicHistory extends TdFunction<Messages> {
     required this.limit,
   });
 
-  /// Identifier of Saved Messages topic which messages will be fetched
+  /// Identifier of the Saved Messages topic whose messages will be fetched
   final int savedMessagesTopicId;
 
   /// Identifier of the message starting from which messages must be fetched; use 0 to get results from the last message

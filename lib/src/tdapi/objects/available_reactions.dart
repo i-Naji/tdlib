@@ -32,7 +32,7 @@ final class AvailableReactions extends TdObject {
   /// True, if the reactions will be tags and the message can be found by them
   final bool areTags;
 
-  /// The reason why the current user can't add reactions to the message, despite some other users can; may be null if none
+  /// The reason why the current user can't add reactions to the message, even though some other users can; may be null if none
   final ReactionUnavailabilityReason? unavailabilityReason;
 
   /// "@extra" of the request this object answers.

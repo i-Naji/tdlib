@@ -16,7 +16,7 @@ final class BusinessMessage extends TdObject {
   /// The message
   final Message message;
 
-  /// Message that is replied by the message in the same chat; may be null if none
+  /// Message that is replied to by the message in the same chat; may be null if none
   final Message? replyToMessage;
 
   /// "@extra" of the request this object answers.

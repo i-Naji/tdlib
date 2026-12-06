@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Clears all imported contacts, contact list remains unchanged
+/// Clears all imported contacts; the contact list remains unchanged
 ///
 /// Returns [Ok].
 final class ClearImportedContacts extends TdFunction<Ok> {
-  /// Clears all imported contacts, contact list remains unchanged
+  /// Clears all imported contacts; the contact list remains unchanged
   const ClearImportedContacts();
 
   @override

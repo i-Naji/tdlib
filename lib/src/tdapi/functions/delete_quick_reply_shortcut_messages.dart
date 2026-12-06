@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Deletes specified quick reply messages
+/// Deletes the specified quick reply messages
 ///
 /// Returns [Ok].
 final class DeleteQuickReplyShortcutMessages extends TdFunction<Ok> {
-  /// Deletes specified quick reply messages
+  /// Deletes the specified quick reply messages
   const DeleteQuickReplyShortcutMessages({
     required this.shortcutId,
     required this.messageIds,

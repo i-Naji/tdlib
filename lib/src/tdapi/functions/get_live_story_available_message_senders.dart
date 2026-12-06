@@ -3,12 +3,12 @@
 
 part of '../tdapi.dart';
 
-/// Returns the list of message sender identifiers, on whose behalf messages can be sent to a live story
+/// Returns the list of message sender identifiers on whose behalf messages can be sent to a live story
 ///
 /// Returns [ChatMessageSenders].
 final class GetLiveStoryAvailableMessageSenders
     extends TdFunction<ChatMessageSenders> {
-  /// Returns the list of message sender identifiers, on whose behalf messages can be sent to a live story
+  /// Returns the list of message sender identifiers on whose behalf messages can be sent to a live story
   const GetLiveStoryAvailableMessageSenders({required this.groupCallId});
 
   /// Group call identifier

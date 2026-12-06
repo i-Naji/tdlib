@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes the tag or custom title of a chat member; requires can_manage_tags administrator right to change tag of other users; for basic groups and supergroups only
+/// Changes the tag or custom title of a chat member; requires can_manage_tags administrator right to change the tag of other users; for basic groups and supergroups only
 ///
 /// Returns [Ok].
 final class SetChatMemberTag extends TdFunction<Ok> {
-  /// Changes the tag or custom title of a chat member; requires can_manage_tags administrator right to change tag of other users; for basic groups and supergroups only
+  /// Changes the tag or custom title of a chat member; requires can_manage_tags administrator right to change the tag of other users; for basic groups and supergroups only
   const SetChatMemberTag({
     required this.chatId,
     required this.userId,

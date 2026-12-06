@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes the business greeting message settings of the current user. Requires Telegram Business subscription
+/// Changes the business greeting message settings of the current user. Requires a Telegram Business subscription
 ///
 /// Returns [Ok].
 final class SetBusinessGreetingMessageSettings extends TdFunction<Ok> {
-  /// Changes the business greeting message settings of the current user. Requires Telegram Business subscription
+  /// Changes the business greeting message settings of the current user. Requires a Telegram Business subscription
   const SetBusinessGreetingMessageSettings({this.greetingMessageSettings});
 
   /// The new settings for the greeting message of the business; pass null to disable the greeting message

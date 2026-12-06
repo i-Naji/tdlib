@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes music attached to a story. Can be called only if story.can_be_edited == true and the story isn't being edited now
+/// Changes the music attached to a story. Can be called only if story.can_be_edited == true and the story isn't being edited now
 ///
 /// Returns [Ok].
 final class EditStoryMusic extends TdFunction<Ok> {
-  /// Changes music attached to a story. Can be called only if story.can_be_edited == true and the story isn't being edited now
+  /// Changes the music attached to a story. Can be called only if story.can_be_edited == true and the story isn't being edited now
   const EditStoryMusic({
     required this.storyPosterChatId,
     required this.storyId,

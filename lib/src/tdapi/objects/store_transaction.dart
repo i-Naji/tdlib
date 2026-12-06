@@ -44,9 +44,9 @@ final class UndecodedStoreTransaction extends StoreTransaction {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// A purchase through App Store
+/// A purchase through the App Store
 final class StoreTransactionAppStore extends StoreTransaction {
-  /// A purchase through App Store
+  /// A purchase through the App Store
   const StoreTransactionAppStore({required this.receipt});
 
   /// App Store receipt

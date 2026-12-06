@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Resets list of installed backgrounds to its default value
+/// Resets the list of installed backgrounds to its default value
 ///
 /// Returns [Ok].
 final class ResetInstalledBackgrounds extends TdFunction<Ok> {
-  /// Resets list of installed backgrounds to its default value
+  /// Resets the list of installed backgrounds to its default value
   const ResetInstalledBackgrounds();
 
   @override

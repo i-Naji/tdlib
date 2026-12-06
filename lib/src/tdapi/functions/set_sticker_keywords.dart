@@ -13,7 +13,7 @@ final class SetStickerKeywords extends TdFunction<Ok> {
   /// Sticker
   final InputFile sticker;
 
-  /// List of up to 20 keywords with total length up to 64 characters, which can be used to find the sticker
+  /// List of up to 20 keywords with a total length of up to 64 characters, which can be used to find the sticker
   final List<String> keywords;
 
   @override

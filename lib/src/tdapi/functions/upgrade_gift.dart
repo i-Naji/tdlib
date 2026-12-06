@@ -15,16 +15,16 @@ final class UpgradeGift extends TdFunction<UpgradeGiftResult> {
     required this.starCount,
   });
 
-  /// Unique identifier of business connection on behalf of which to send the request; for bots only
+  /// Unique identifier of the business connection on behalf of which to send the request; for bots only
   final String businessConnectionId;
 
   /// Identifier of the gift
   final String receivedGiftId;
 
-  /// Pass true to keep the original gift text, sender and receiver in the upgraded gift
+  /// Pass true to keep the original gift text, sender, and receiver in the upgraded gift
   final bool keepOriginalDetails;
 
-  /// The Telegram Star amount required to pay for the upgrade. If the gift has prepaid_upgrade_star_count &gt; 0, then pass 0, otherwise, pass gift.upgrade_star_count
+  /// The Telegram Star amount that must be paid for the upgrade. If the gift has prepaid_upgrade_star_count &gt; 0, then pass 0; otherwise, pass gift.upgrade_star_count
   final int starCount;
 
   @override

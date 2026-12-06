@@ -13,6 +13,7 @@ final class TonWalletTransaction extends TdObject {
     required this.peerDomain,
     required this.date,
     required this.feeAmount,
+    required this.isSuspectedSpam,
     required this.state,
     required this.type,
     this.extra,
@@ -22,7 +23,7 @@ final class TonWalletTransaction extends TdObject {
   /// Unique identifier of the transaction
   final String id;
 
-  /// Address in the TON blockchain of the transaction peer; may be empty if the transaction isn't a wallet transfer
+  /// Address on the TON blockchain of the transaction peer; may be empty if the transaction isn't a wallet transfer
   final String peerAddress;
 
   /// Identifier of the other user who participated in the transaction; 0 if unknown
@@ -34,8 +35,11 @@ final class TonWalletTransaction extends TdObject {
   /// Point in time (Unix timestamp) when the transaction was completed
   final int date;
 
-  /// The fee amount paid for the transaction in TON Grams, in the smallest units of the cryptocurrency
+  /// The fee amount paid for the transaction, in the smallest units of TON Grams
   final int feeAmount;
+
+  /// True, if the transaction is suspected to be spam
+  final bool isSuspectedSpam;
 
   /// State of the transaction
   final TonWalletTransactionState state;
@@ -60,6 +64,7 @@ final class TonWalletTransaction extends TdObject {
         peerDomain: _readString(json['peer_domain']),
         date: _readInt(json['date']),
         feeAmount: _readInt(json['fee_amount']),
+        isSuspectedSpam: _readBool(json['is_suspected_spam']),
         state: _readObject(json['state'], TonWalletTransactionState.fromJson),
         type: _readObject(json['type'], TonWalletTransactionType.fromJson),
         extra: json['@extra'],
@@ -75,6 +80,7 @@ final class TonWalletTransaction extends TdObject {
     'peer_domain': peerDomain,
     'date': date,
     'fee_amount': feeAmount.toString(),
+    'is_suspected_spam': isSuspectedSpam,
     'state': state.toJson(),
     'type': type.toJson(),
   };
@@ -88,6 +94,7 @@ final class TonWalletTransaction extends TdObject {
     String? peerDomain,
     int? date,
     int? feeAmount,
+    bool? isSuspectedSpam,
     TonWalletTransactionState? state,
     TonWalletTransactionType? type,
     dynamic extra,
@@ -99,6 +106,7 @@ final class TonWalletTransaction extends TdObject {
     peerDomain: peerDomain ?? this.peerDomain,
     date: date ?? this.date,
     feeAmount: feeAmount ?? this.feeAmount,
+    isSuspectedSpam: isSuspectedSpam ?? this.isSuspectedSpam,
     state: state ?? this.state,
     type: type ?? this.type,
     extra: extra ?? this.extra,

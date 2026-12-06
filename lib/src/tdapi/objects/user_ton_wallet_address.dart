@@ -17,7 +17,7 @@ final class UserTonWalletAddress extends TdObject {
   /// Identifier of the user; 0 if unknown
   final int userId;
 
-  /// Address of the user's wallet in the TON blockchain
+  /// Address of the user's wallet on the TON blockchain
   final String walletAddress;
 
   /// Public key of the user

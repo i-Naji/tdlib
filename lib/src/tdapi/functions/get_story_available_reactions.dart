@@ -3,14 +3,14 @@
 
 part of '../tdapi.dart';
 
-/// Returns reactions, which can be chosen for a story
+/// Returns reactions that can be chosen for a story
 ///
 /// Returns [AvailableReactions].
 final class GetStoryAvailableReactions extends TdFunction<AvailableReactions> {
-  /// Returns reactions, which can be chosen for a story
+  /// Returns reactions that can be chosen for a story
   const GetStoryAvailableReactions({required this.rowSize});
 
-  /// Number of reactions per row, 5-25
+  /// Number of reactions per row; 5-25
   final int rowSize;
 
   @override

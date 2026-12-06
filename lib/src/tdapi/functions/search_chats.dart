@@ -17,7 +17,7 @@ final class SearchChats extends TdFunction<Chats> {
   /// Query to search for. If the query is empty, returns up to 50 recently found chats
   final String query;
 
-  /// Additional filter for type of the chats to be returned; pass null to search for chats of all types
+  /// Additional filter for the type of the chats to be returned; pass null to search for chats of all types
   final SearchChatTypeFilter? typeFilter;
 
   /// The maximum number of chats to be returned

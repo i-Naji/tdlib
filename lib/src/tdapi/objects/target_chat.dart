@@ -99,9 +99,9 @@ final class TargetChatChosen extends TargetChat {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The chat needs to be open with the provided internal link
+/// The chat needs to be opened with the provided internal link
 final class TargetChatInternalLink extends TargetChat {
-  /// The chat needs to be open with the provided internal link
+  /// The chat needs to be opened with the provided internal link
   const TargetChatInternalLink({required this.link});
 
   /// An internal link pointing to the chat

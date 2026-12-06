@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Cancels or re-enables Telegram Star subscription
+/// Cancels or re-enables a Telegram Star subscription
 ///
 /// Returns [Ok].
 final class EditStarSubscription extends TdFunction<Ok> {
-  /// Cancels or re-enables Telegram Star subscription
+  /// Cancels or re-enables a Telegram Star subscription
   const EditStarSubscription({
     required this.subscriptionId,
     required this.isCanceled,

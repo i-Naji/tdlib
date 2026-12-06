@@ -13,7 +13,7 @@ final class GetGroupCallParticipants extends TdFunction<GroupCallParticipants> {
     required this.limit,
   });
 
-  /// The group call which participants will be returned
+  /// The group call whose participants will be returned
   final InputGroupCall inputGroupCall;
 
   /// The maximum number of participants to return; must be positive

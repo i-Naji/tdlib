@@ -3,12 +3,12 @@
 
 part of '../tdapi.dart';
 
-/// Returns default list of custom emoji stickers for reply background
+/// Returns the default list of custom emoji stickers for reply background
 ///
 /// Returns [Stickers].
 final class GetDefaultBackgroundCustomEmojiStickers
     extends TdFunction<Stickers> {
-  /// Returns default list of custom emoji stickers for reply background
+  /// Returns the default list of custom emoji stickers for reply background
   const GetDefaultBackgroundCustomEmojiStickers();
 
   @override

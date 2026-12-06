@@ -26,7 +26,7 @@ final class StarRevenueStatus extends TdObject {
   /// True, if Telegram Stars can be withdrawn now or later
   final bool withdrawalEnabled;
 
-  /// Time left before the next withdrawal can be started, in seconds; 0 if withdrawal can be started now
+  /// Time left before the next withdrawal can be started, in seconds; 0 if a withdrawal can be started now
   final int nextWithdrawalIn;
 
   /// Parses a [StarRevenueStatus] from TDLib JSON.

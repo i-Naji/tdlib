@@ -47,7 +47,7 @@ final class TextParseModeMarkdown extends TextParseMode {
   /// The text uses Markdown-style formatting
   const TextParseModeMarkdown({required this.version});
 
-  /// Version of the parser: 0 or 1 - Telegram Bot API "Markdown" parse mode, 2 - Telegram Bot API "MarkdownV2" parse mode
+  /// Version of the parser: 0 or 1 for the Telegram Bot API "Markdown" parse mode; 2 for the Telegram Bot API "MarkdownV2" parse mode
   final int version;
 
   /// Parses a [TextParseModeMarkdown] from TDLib JSON.
@@ -70,9 +70,9 @@ final class TextParseModeMarkdown extends TextParseMode {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The text uses HTML-style formatting. The same as Telegram Bot API "HTML" parse mode
+/// The text uses HTML-style formatting. The same as the Telegram Bot API "HTML" parse mode
 final class TextParseModeHTML extends TextParseMode {
-  /// The text uses HTML-style formatting. The same as Telegram Bot API "HTML" parse mode
+  /// The text uses HTML-style formatting. The same as the Telegram Bot API "HTML" parse mode
   const TextParseModeHTML();
 
   /// Parses a [TextParseModeHTML] from TDLib JSON.

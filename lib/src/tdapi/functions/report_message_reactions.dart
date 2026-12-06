@@ -20,7 +20,7 @@ final class ReportMessageReactions extends TdFunction<Ok> {
   /// Message identifier
   final int messageId;
 
-  /// Identifier of the sender, which added the reaction
+  /// Identifier of the sender who added the reaction
   final MessageSender senderId;
 
   @override

@@ -66,7 +66,7 @@ final class StickerSetInfo extends TdObject {
   /// Total number of stickers in the set
   final int size;
 
-  /// Up to the first 5 stickers from the set, depending on the context. If the application needs more stickers the full sticker set needs to be requested
+  /// Up to the first 5 stickers from the set, depending on the context. If the application needs more stickers, the full sticker set needs to be requested
   final List<Sticker> covers;
 
   /// Parses a [StickerSetInfo] from TDLib JSON.

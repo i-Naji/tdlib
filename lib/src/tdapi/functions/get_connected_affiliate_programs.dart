@@ -18,7 +18,7 @@ final class GetConnectedAffiliatePrograms
   /// The affiliate to which the affiliate programs were connected
   final AffiliateType affiliate;
 
-  /// Offset of the first affiliate program to return as received from the previous request; use empty string to get the first chunk of results
+  /// Offset of the first affiliate program to return as received from the previous request; use an empty string to get the first chunk of results
   final String offset;
 
   /// The maximum number of affiliate programs to return

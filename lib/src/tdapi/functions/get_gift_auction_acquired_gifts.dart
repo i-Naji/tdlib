@@ -3,12 +3,12 @@
 
 part of '../tdapi.dart';
 
-/// Returns the gifts that were acquired by the current user on a gift auction
+/// Returns the gifts that were acquired by the current user at a gift auction
 ///
 /// Returns [GiftAuctionAcquiredGifts].
 final class GetGiftAuctionAcquiredGifts
     extends TdFunction<GiftAuctionAcquiredGifts> {
-  /// Returns the gifts that were acquired by the current user on a gift auction
+  /// Returns the gifts that were acquired by the current user at a gift auction
   const GetGiftAuctionAcquiredGifts({required this.giftId});
 
   /// Identifier of the auctioned gift

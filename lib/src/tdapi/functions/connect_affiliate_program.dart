@@ -17,7 +17,7 @@ final class ConnectAffiliateProgram
   /// The affiliate to which the affiliate program will be connected
   final AffiliateType affiliate;
 
-  /// Identifier of the bot, which affiliate program is connected
+  /// Identifier of the bot whose affiliate program is connected
   final int botUserId;
 
   @override

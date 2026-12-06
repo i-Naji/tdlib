@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Edits the time when a scheduled message will be sent. Scheduling state of all messages in the same album or forwarded together with the message will be also changed
+/// Edits the time when a scheduled message will be sent. The scheduling state of all messages in the same album or forwarded together with the message will also be changed
 ///
 /// Returns [Ok].
 final class EditMessageSchedulingState extends TdFunction<Ok> {
-  /// Edits the time when a scheduled message will be sent. Scheduling state of all messages in the same album or forwarded together with the message will be also changed
+  /// Edits the time when a scheduled message will be sent. The scheduling state of all messages in the same album or forwarded together with the message will also be changed
   const EditMessageSchedulingState({
     required this.chatId,
     required this.messageId,

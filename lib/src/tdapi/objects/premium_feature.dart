@@ -242,9 +242,9 @@ final class PremiumFeatureCustomEmoji extends PremiumFeature {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Ability to change position of the main chat list, archive and mute all new chats from non-contacts, and completely disable notifications about the user's contacts joined Telegram
+/// Ability to change the position of the main chat list, archive and mute all new chats from non-contacts, and completely disable notifications about the user's contacts joining Telegram
 final class PremiumFeatureAdvancedChatManagement extends PremiumFeature {
-  /// Ability to change position of the main chat list, archive and mute all new chats from non-contacts, and completely disable notifications about the user's contacts joined Telegram
+  /// Ability to change the position of the main chat list, archive and mute all new chats from non-contacts, and completely disable notifications about the user's contacts joining Telegram
   const PremiumFeatureAdvancedChatManagement();
 
   /// Parses a [PremiumFeatureAdvancedChatManagement] from TDLib JSON.
@@ -391,9 +391,9 @@ final class PremiumFeatureAppIcons extends PremiumFeature {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Allowed to translate chat messages real-time
+/// Allowed to translate chat messages in real time
 final class PremiumFeatureRealTimeChatTranslation extends PremiumFeature {
-  /// Allowed to translate chat messages real-time
+  /// Allowed to translate chat messages in real time
   const PremiumFeatureRealTimeChatTranslation();
 
   /// Parses a [PremiumFeatureRealTimeChatTranslation] from TDLib JSON.
@@ -466,9 +466,9 @@ final class PremiumFeatureChatBoost extends PremiumFeature {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The ability to choose accent color for replies and user profile
+/// The ability to choose an accent color for replies and the user profile
 final class PremiumFeatureAccentColor extends PremiumFeature {
-  /// The ability to choose accent color for replies and user profile
+  /// The ability to choose an accent color for replies and the user profile
   const PremiumFeatureAccentColor();
 
   /// Parses a [PremiumFeatureAccentColor] from TDLib JSON.
@@ -490,9 +490,9 @@ final class PremiumFeatureAccentColor extends PremiumFeature {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The ability to set private chat background for both users
+/// The ability to set a private chat background for both users
 final class PremiumFeatureBackgroundForBoth extends PremiumFeature {
-  /// The ability to set private chat background for both users
+  /// The ability to set a private chat background for both users
   const PremiumFeatureBackgroundForBoth();
 
   /// Parses a [PremiumFeatureBackgroundForBoth] from TDLib JSON.

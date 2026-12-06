@@ -17,7 +17,7 @@ final class SetCommands extends TdFunction<Ok> {
   /// The scope to which the commands are relevant; pass null to change commands in the default bot command scope
   final BotCommandScope? scope;
 
-  /// A two-letter ISO 639-1 language code. If empty, the commands will be applied to all users from the given scope, for which language there are no dedicated commands
+  /// A two-letter ISO 639-1 language code. If empty, the commands will be applied to all users from the given scope for whose language there are no dedicated commands
   final String languageCode;
 
   /// List of the bot's commands

@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Contains information about the availability of a temporary password, which can be used for payments and withdrawal of upgraded gifts
+/// Contains information about the availability of a temporary password
 final class TemporaryPasswordState extends TdObject {
-  /// Contains information about the availability of a temporary password, which can be used for payments and withdrawal of upgraded gifts
+  /// Contains information about the availability of a temporary password
   const TemporaryPasswordState({
     required this.hasPassword,
     required this.validFor,

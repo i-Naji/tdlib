@@ -3,16 +3,16 @@
 
 part of '../tdapi.dart';
 
-/// Represents a list of users that has failed to be added to a chat
+/// Represents a list of users who have failed to be added to a chat
 final class FailedToAddMembers extends TdObject {
-  /// Represents a list of users that has failed to be added to a chat
+  /// Represents a list of users who have failed to be added to a chat
   const FailedToAddMembers({
     required this.failedToAddMembers,
     this.extra,
     this.clientId,
   });
 
-  /// Information about users that weren't added to the chat
+  /// Information about users who weren't added to the chat
   final List<FailedToAddMember> failedToAddMembers;
 
   /// "@extra" of the request this object answers.

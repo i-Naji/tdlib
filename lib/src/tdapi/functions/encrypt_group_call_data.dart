@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Encrypts group call data before sending them over network using tgcalls
+/// Encrypts group call data before sending it over the network using tgcalls
 ///
 /// Returns [Data].
 final class EncryptGroupCallData extends TdFunction<Data> {
-  /// Encrypts group call data before sending them over network using tgcalls
+  /// Encrypts group call data before sending it over the network using tgcalls
   const EncryptGroupCallData({
     required this.groupCallId,
     required this.dataChannel,
@@ -24,7 +24,7 @@ final class EncryptGroupCallData extends TdFunction<Data> {
   /// Data to encrypt
   final String data;
 
-  /// Size of data prefix that must be kept unencrypted
+  /// Size of the data prefix that must be kept unencrypted
   final int unencryptedPrefixSize;
 
   @override

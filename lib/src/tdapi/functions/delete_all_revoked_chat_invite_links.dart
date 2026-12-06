@@ -16,7 +16,7 @@ final class DeleteAllRevokedChatInviteLinks extends TdFunction<Ok> {
   /// Chat identifier
   final int chatId;
 
-  /// User identifier of a chat administrator, which links will be deleted. Must be an identifier of the current user for non-owner
+  /// User identifier of a chat administrator whose links will be deleted. Must be an identifier of the current user for non-owners
   final int creatorUserId;
 
   @override

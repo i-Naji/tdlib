@@ -3,15 +3,15 @@
 
 part of '../tdapi.dart';
 
-/// Information about the sticker, which was used to create the chat photo. The sticker is shown at the center of the photo and occupies at most 67% of it
+/// Information about the sticker that was used to create the chat photo. The sticker is shown at the center of the photo and occupies at most 67% of it
 final class ChatPhotoSticker extends TdObject {
-  /// Information about the sticker, which was used to create the chat photo. The sticker is shown at the center of the photo and occupies at most 67% of it
+  /// Information about the sticker that was used to create the chat photo. The sticker is shown at the center of the photo and occupies at most 67% of it
   const ChatPhotoSticker({required this.type, required this.backgroundFill});
 
   /// Type of the sticker
   final ChatPhotoStickerType type;
 
-  /// The fill to be used as background for the sticker; rotation angle in backgroundFillGradient isn't supported
+  /// The fill to be used as the background for the sticker; rotation angle in backgroundFillGradient isn't supported
   final BackgroundFill backgroundFill;
 
   /// Parses a [ChatPhotoSticker] from TDLib JSON.

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns information about currently used log stream for internal logging of TDLib. Can be called synchronously
+/// Returns information about the currently used log stream for internal logging of TDLib. Can be called synchronously
 ///
 /// Returns [LogStream].
 final class GetLogStream extends TdFunction<LogStream> {
-  /// Returns information about currently used log stream for internal logging of TDLib. Can be called synchronously
+  /// Returns information about the currently used log stream for internal logging of TDLib. Can be called synchronously
   const GetLogStream();
 
   @override

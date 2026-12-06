@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Creates a new temporary password for processing payments and withdrawal of upgraded gifts
+/// Creates a new temporary password
 ///
 /// Returns [TemporaryPasswordState].
 final class CreateTemporaryPassword extends TdFunction<TemporaryPasswordState> {
-  /// Creates a new temporary password for processing payments and withdrawal of upgraded gifts
+  /// Creates a new temporary password
   const CreateTemporaryPassword({
     required this.password,
     required this.validFor,

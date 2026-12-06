@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Sends messages from a quick reply shortcut. Requires Telegram Business subscription. Can't be used to send paid messages
+/// Sends messages from a quick reply shortcut. Requires a Telegram Business subscription. Can't be used to send paid messages
 ///
 /// Returns [Messages].
 final class SendQuickReplyShortcutMessages extends TdFunction<Messages> {
-  /// Sends messages from a quick reply shortcut. Requires Telegram Business subscription. Can't be used to send paid messages
+  /// Sends messages from a quick reply shortcut. Requires a Telegram Business subscription. Can't be used to send paid messages
   const SendQuickReplyShortcutMessages({
     required this.chatId,
     required this.shortcutId,
@@ -20,7 +20,7 @@ final class SendQuickReplyShortcutMessages extends TdFunction<Messages> {
   /// Unique identifier of the quick reply shortcut
   final int shortcutId;
 
-  /// Non-persistent identifier, which will be returned back in messageSendingStatePending object and can be used to match sent messages and corresponding updateNewMessage updates
+  /// Non-persistent identifier, which will be returned in the messageSendingStatePending object and can be used to match sent messages and corresponding updateNewMessage updates
   final int sendingId;
 
   @override

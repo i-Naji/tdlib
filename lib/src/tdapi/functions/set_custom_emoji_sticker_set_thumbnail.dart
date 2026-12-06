@@ -16,7 +16,7 @@ final class SetCustomEmojiStickerSetThumbnail extends TdFunction<Ok> {
   /// Sticker set name. The sticker set must be owned by the current user
   final String name;
 
-  /// Identifier of the custom emoji from the sticker set, which will be set as sticker set thumbnail; pass 0 to remove the sticker set thumbnail
+  /// Identifier of the custom emoji from the sticker set that will be set as sticker set thumbnail; pass 0 to remove the sticker set thumbnail
   final int customEmojiId;
 
   @override

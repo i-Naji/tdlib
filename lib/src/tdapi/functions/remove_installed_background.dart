@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Removes background from the list of installed backgrounds
+/// Removes a background from the list of installed backgrounds
 ///
 /// Returns [Ok].
 final class RemoveInstalledBackground extends TdFunction<Ok> {
-  /// Removes background from the list of installed backgrounds
+  /// Removes a background from the list of installed backgrounds
   const RemoveInstalledBackground({required this.backgroundId});
 
   /// The background identifier

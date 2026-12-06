@@ -16,7 +16,7 @@ final class UnpinAllForumTopicMessages extends TdFunction<Ok> {
   /// Identifier of the chat
   final int chatId;
 
-  /// Forum topic identifier in which messages will be unpinned
+  /// Identifier of the forum topic in which messages will be unpinned
   final int forumTopicId;
 
   @override

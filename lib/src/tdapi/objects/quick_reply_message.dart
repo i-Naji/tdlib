@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes a message that can be used for quick reply
+/// Describes a message that can be used for a quick reply
 final class QuickReplyMessage extends TdObject {
-  /// Describes a message that can be used for quick reply
+  /// Describes a message that can be used for a quick reply
   const QuickReplyMessage({
     required this.id,
     this.sendingState,

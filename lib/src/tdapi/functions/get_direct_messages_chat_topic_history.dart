@@ -19,7 +19,7 @@ final class GetDirectMessagesChatTopicHistory extends TdFunction<Messages> {
   /// Chat identifier of the channel direct messages chat
   final int chatId;
 
-  /// Identifier of the topic which messages will be fetched
+  /// Identifier of the topic whose messages will be fetched
   final int topicId;
 
   /// Identifier of the message starting from which messages must be fetched; use 0 to get results from the last message

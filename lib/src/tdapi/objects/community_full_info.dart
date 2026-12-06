@@ -32,7 +32,7 @@ final class CommunityFullInfo extends TdObject {
   /// Number of pending requests for addition of chats to the community; 0 if the current user isn't an administrator of the community
   final int addChatRequestCount;
 
-  /// Notification settings for the community. Default notification settings are chosen based on the type of a chat in the community
+  /// Notification settings for the community. Default notification settings are chosen based on the type of chat in the community
   final ChatNotificationSettings notificationSettings;
 
   /// "@extra" of the request this object answers.

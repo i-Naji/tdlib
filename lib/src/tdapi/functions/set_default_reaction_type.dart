@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes type of default reaction for the current user
+/// Changes the type of the default reaction for the current user
 ///
 /// Returns [Ok].
 final class SetDefaultReactionType extends TdFunction<Ok> {
-  /// Changes type of default reaction for the current user
+  /// Changes the type of the default reaction for the current user
   const SetDefaultReactionType({required this.reactionType});
 
   /// New type of the default reaction. The paid reaction can't be set as default

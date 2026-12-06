@@ -14,7 +14,7 @@ final class DeleteSavedMessagesTopicMessagesByDate extends TdFunction<Ok> {
     required this.maxDate,
   });
 
-  /// Identifier of Saved Messages topic which messages will be deleted
+  /// Identifier of the Saved Messages topic whose messages will be deleted
   final int savedMessagesTopicId;
 
   /// The minimum date of the messages to delete

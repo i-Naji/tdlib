@@ -17,7 +17,7 @@ final class GetTonTransactions extends TdFunction<TonTransactions> {
   /// Direction of the transactions to receive; pass null to get all transactions
   final TransactionDirection? direction;
 
-  /// Offset of the first transaction to return as received from the previous request; use empty string to get the first chunk of results
+  /// Offset of the first transaction to return as received from the previous request; use an empty string to get the first chunk of results
   final String offset;
 
   /// The maximum number of transactions to return

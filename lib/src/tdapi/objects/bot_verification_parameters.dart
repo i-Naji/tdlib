@@ -22,7 +22,7 @@ final class BotVerificationParameters extends TdObject {
   /// Default custom description of verification reason to be used as placeholder in setMessageSenderBotVerification; may be null if none
   final FormattedText? defaultCustomDescription;
 
-  /// True, if the bot is allowed to provide custom description for verified entities
+  /// True, if the bot is allowed to provide a custom description for verified entities
   final bool canSetCustomDescription;
 
   /// Parses a [BotVerificationParameters] from TDLib JSON.

@@ -22,7 +22,7 @@ final class GetChatJoinRequests extends TdFunction<ChatJoinRequests> {
   /// Invite link for which to return join requests. If empty, all join requests will be returned. Requires administrator privileges and can_invite_users right in the chat for own links and owner privileges for other links
   final String inviteLink;
 
-  /// A query to search for in the first names, last names and usernames of the users to return
+  /// A query to search for in the first names, last names, and usernames of the users to return
   final String query;
 
   /// A chat join request from which to return next requests; pass null to get results from the beginning

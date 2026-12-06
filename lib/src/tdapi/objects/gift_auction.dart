@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes an auction on which a gift can be purchased
+/// Describes an auction at which a gift can be purchased
 final class GiftAuction extends TdObject {
-  /// Describes an auction on which a gift can be purchased
+  /// Describes an auction at which a gift can be purchased
   const GiftAuction({
     required this.id,
     required this.giftsPerRound,

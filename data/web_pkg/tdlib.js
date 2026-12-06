@@ -3309,7 +3309,7 @@ module.exports = AsyncIterator, module.exports.__esModule = true, module.exports
 /* 11 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__.p + "096b6bdb309817c108cc9642588a98da.wasm";
+module.exports = __webpack_require__.p + "1e5d88ad78242540dcd03f0f63e02dd4.wasm";
 
 /***/ }),
 /* 12 */
@@ -4741,7 +4741,9 @@ var td_TdFileSystem = /*#__PURE__*/function () {
           dbFileSystem,
           _FS,
           _args12 = arguments,
-          _t7;
+          _t7,
+          _t8,
+          _t9;
         return regenerator_default.a.wrap(function (_context12) {
           while (1) switch (_context12.prev = _context12.next) {
             case 0:
@@ -4763,19 +4765,21 @@ var td_TdFileSystem = /*#__PURE__*/function () {
 
               //WORKERFS. Temporary stores Blobs for outbound files
               tdfs.outboundFileSystem = new td_OutboundFileSystem(prefix + '/outboundfs', tdfs.FS);
+              _t7 = tdfs;
               _context12.next = 3;
               return inboundFileSystem;
             case 3:
-              tdfs.inboundFileSystem = _context12.sent;
+              _t7.inboundFileSystem = _context12.sent;
+              _t8 = tdfs;
               _context12.next = 4;
               return dbFileSystem;
             case 4:
-              tdfs.dbFileSystem = _context12.sent;
+              _t8.dbFileSystem = _context12.sent;
               return _context12.abrupt("return", tdfs);
             case 5:
               _context12.prev = 5;
-              _t7 = _context12["catch"](1);
-              logger.error('Failed to init TdFileSystem: ', _t7);
+              _t9 = _context12["catch"](1);
+              logger.error('Failed to init TdFileSystem: ', _t9);
             case 6:
             case "end":
               return _context12.stop();
@@ -4802,7 +4806,7 @@ var td_TdClient = /*#__PURE__*/function () {
     key: "testLocalForage",
     value: function () {
       var _testLocalForage = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee13() {
-        var DRIVERS, _i, _DRIVERS, driverName, x, _t8;
+        var DRIVERS, _i, _DRIVERS, driverName, x, _t0;
         return regenerator_default.a.wrap(function (_context13) {
           while (1) switch (_context13.prev = _context13.next) {
             case 0:
@@ -4840,8 +4844,8 @@ var td_TdClient = /*#__PURE__*/function () {
               break;
             case 8:
               _context13.prev = 8;
-              _t8 = _context13["catch"](3);
-              console.log('Error', _t8);
+              _t0 = _context13["catch"](3);
+              console.log('Error', _t0);
             case 9:
               _i++;
               _context13.next = 2;
@@ -5243,7 +5247,7 @@ var td_TdClient = /*#__PURE__*/function () {
     key: "destroy",
     value: function () {
       var _destroy3 = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee16(result) {
-        var _t9;
+        var _t1;
         return regenerator_default.a.wrap(function (_context16) {
           while (1) switch (_context16.prev = _context16.next) {
             case 0:
@@ -5257,8 +5261,8 @@ var td_TdClient = /*#__PURE__*/function () {
               break;
             case 2:
               _context16.prev = 2;
-              _t9 = _context16["catch"](0);
-              logger.error('Failed destroy', _t9);
+              _t1 = _context16["catch"](0);
+              logger.error('Failed destroy', _t1);
             case 3:
               this.callback(result);
               this.callback({

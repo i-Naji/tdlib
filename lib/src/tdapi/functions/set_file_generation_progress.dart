@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Informs TDLib on a file generation progress
+/// Informs TDLib about file generation progress
 ///
 /// Returns [Ok].
 final class SetFileGenerationProgress extends TdFunction<Ok> {
-  /// Informs TDLib on a file generation progress
+  /// Informs TDLib about file generation progress
   const SetFileGenerationProgress({
     required this.generationId,
     required this.expectedSize,

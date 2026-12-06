@@ -26,7 +26,7 @@ final class AcceptedGiftTypes extends TdObject {
   /// True, if gifts from channels are accepted subject to other restrictions
   final bool giftsFromChannels;
 
-  /// True, if Telegram Premium subscription is accepted
+  /// True, if a Telegram Premium subscription is accepted
   final bool premiumSubscription;
 
   /// Parses a [AcceptedGiftTypes] from TDLib JSON.

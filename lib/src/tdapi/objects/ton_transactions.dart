@@ -14,7 +14,7 @@ final class TonTransactions extends TdObject {
     this.clientId,
   });
 
-  /// The total amount of owned Grams, in the smallest units of the cryptocurrency
+  /// The total owned amount, in the smallest units of TON Grams
   final int gramAmount;
 
   /// List of Gram transactions

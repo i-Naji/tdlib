@@ -16,7 +16,7 @@ final class DeleteDirectMessagesChatTopicHistory extends TdFunction<Ok> {
   /// Chat identifier of the channel direct messages chat
   final int chatId;
 
-  /// Identifier of the topic which messages will be deleted
+  /// Identifier of the topic whose messages will be deleted
   final int topicId;
 
   @override

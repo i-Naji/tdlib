@@ -297,7 +297,7 @@ final class PushMessageContentGame extends PushMessageContent {
   /// A message with a game
   const PushMessageContentGame({required this.title, required this.isPinned});
 
-  /// Game title, empty for pinned game message
+  /// Game title; empty for a pinned game message
   final String title;
 
   /// True, if the message is a pinned message with the specified content
@@ -342,10 +342,10 @@ final class PushMessageContentGameScore extends PushMessageContent {
     required this.isPinned,
   });
 
-  /// Game title, empty for pinned message
+  /// Game title; empty for a pinned message
   final String title;
 
-  /// New score, 0 for pinned message
+  /// New score; 0 for a pinned message
   final int score;
 
   /// True, if the message is a pinned message with the specified content
@@ -483,7 +483,7 @@ final class PushMessageContentPaidMedia extends PushMessageContent {
     required this.isPinned,
   });
 
-  /// Number of Telegram Stars needed to buy access to the media in the message; 0 for pinned message
+  /// Number of Telegram Stars needed to buy access to the media in the message; 0 for a pinned message
   final int starCount;
 
   /// True, if the message is a pinned message with the specified content
@@ -680,10 +680,10 @@ final class PushMessageContentGiveaway extends PushMessageContent {
     required this.isPinned,
   });
 
-  /// Number of users who will receive giveaway prizes; 0 for pinned message
+  /// Number of users who will receive giveaway prizes; 0 for a pinned message
   final int winnerCount;
 
-  /// Prize of the giveaway; may be null for pinned message
+  /// Prize of the giveaway; may be null for a pinned message
   final GiveawayPrize? prize;
 
   /// True, if the message is a pinned message with the specified content
@@ -822,10 +822,10 @@ final class PushMessageContentGift extends PushMessageContent {
     required this.isPrepaidUpgrade,
   });
 
-  /// Number of Telegram Stars that sender paid for the gift
+  /// Number of Telegram Stars that the sender paid for the gift
   final int starCount;
 
-  /// True, if the message is about prepaid upgrade of the gift by another user instead of actual receiving of a new gift
+  /// True, if the message is about a prepaid upgrade of the gift by another user instead of the actual receipt of a new gift
   final bool isPrepaidUpgrade;
 
   /// Parses a [PushMessageContentGift] from TDLib JSON.
@@ -866,10 +866,10 @@ final class PushMessageContentUpgradedGift extends PushMessageContent {
     required this.isPrepaidUpgrade,
   });
 
-  /// True, if the gift was obtained by upgrading of a previously received gift; otherwise, if is_prepaid_upgrade == false, then this is a transferred or resold gift
+  /// True, if the gift was obtained by upgrading a previously received gift; otherwise, if is_prepaid_upgrade == false, then this is a transferred or resold gift
   final bool isUpgrade;
 
-  /// True, if the message is about completion of prepaid upgrade of the gift instead of actual receiving of a new gift
+  /// True, if the message is about the completion of a prepaid upgrade of the gift instead of the actual receipt of a new gift
   final bool isPrepaidUpgrade;
 
   /// Parses a [PushMessageContentUpgradedGift] from TDLib JSON.
@@ -1735,10 +1735,10 @@ final class PushMessageContentSuggestBirthdate extends PushMessageContent {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A user in the chat came within proximity alert range from the current user
+/// A user in the chat came within the proximity alert range from the current user
 final class PushMessageContentProximityAlertTriggered
     extends PushMessageContent {
-  /// A user in the chat came within proximity alert range from the current user
+  /// A user in the chat came within the proximity alert range from the current user
   const PushMessageContentProximityAlertTriggered({required this.distance});
 
   /// The distance to the user

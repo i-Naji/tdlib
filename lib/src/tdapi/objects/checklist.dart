@@ -21,16 +21,16 @@ final class Checklist extends TdObject {
   /// List of tasks in the checklist
   final List<ChecklistTask> tasks;
 
-  /// True, if users other than creator of the list can add tasks to the list
+  /// True, if users other than the creator of the list can add tasks to the list
   final bool othersCanAddTasks;
 
-  /// True, if the current user can add tasks to the list if they have Telegram Premium subscription
+  /// True, if the current user can add tasks to the list if they have a Telegram Premium subscription
   final bool canAddTasks;
 
-  /// True, if users other than creator of the list can mark tasks as done or not done. If true, then the checklist is called "group checklist"
+  /// True, if users other than the creator of the list can mark tasks as done or not done. If true, then the checklist is called "group checklist"
   final bool othersCanMarkTasksAsDone;
 
-  /// True, if the current user can mark tasks as done or not done if they have Telegram Premium subscription
+  /// True, if the current user can mark tasks as done or not done if they have a Telegram Premium subscription
   final bool canMarkTasksAsDone;
 
   /// Parses a [Checklist] from TDLib JSON.

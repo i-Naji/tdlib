@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// A detailed statistics about revenue earned from sponsored messages in a chat
+/// Detailed statistics about revenue earned from sponsored messages in a chat
 final class ChatRevenueStatistics extends TdObject {
-  /// A detailed statistics about revenue earned from sponsored messages in a chat
+  /// Detailed statistics about revenue earned from sponsored messages in a chat
   const ChatRevenueStatistics({
     required this.revenueByHourGraph,
     required this.revenueGraph,
@@ -15,10 +15,10 @@ final class ChatRevenueStatistics extends TdObject {
     this.clientId,
   });
 
-  /// A graph containing amount of revenue in a given hour
+  /// A graph containing the amount of revenue in a given hour
   final StatisticalGraph revenueByHourGraph;
 
-  /// A graph containing amount of revenue
+  /// A graph containing the amount of revenue
   final StatisticalGraph revenueGraph;
 
   /// Amount of earned revenue

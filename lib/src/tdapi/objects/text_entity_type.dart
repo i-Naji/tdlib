@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Represents a part of the text which must be formatted differently
+/// Represents a part of the text that must be formatted differently
 ///
 /// One of: [TextEntityTypeMention], [TextEntityTypeHashtag], [TextEntityTypeCashtag], [TextEntityTypeBotCommand], [TextEntityTypeUrl], [TextEntityTypeEmailAddress], [TextEntityTypePhoneNumber], [TextEntityTypeBankCardNumber], [TextEntityTypeTonAddress], [TextEntityTypeBold], [TextEntityTypeItalic], [TextEntityTypeUnderline], [TextEntityTypeStrikethrough], [TextEntityTypeSpoiler], [TextEntityTypeCode], [TextEntityTypePre], [TextEntityTypePreCode], [TextEntityTypeBlockQuote], [TextEntityTypeExpandableBlockQuote], [TextEntityTypeTextUrl], [TextEntityTypeMentionName], [TextEntityTypeCustomEmoji], [TextEntityTypeMediaTimestamp], [TextEntityTypeDateTime]; or [UndecodedTextEntityType] for a type newer than this API.
 sealed class TextEntityType extends TdObject {
@@ -235,9 +235,9 @@ final class TextEntityTypeBankCardNumber extends TextEntityType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// An address in the TON blockchain
+/// An address on the TON blockchain
 final class TextEntityTypeTonAddress extends TextEntityType {
-  /// An address in the TON blockchain
+  /// An address on the TON blockchain
   const TextEntityTypeTonAddress();
 
   /// Parses a [TextEntityTypeTonAddress] from TDLib JSON.
@@ -427,9 +427,9 @@ final class TextEntityTypePre extends TextEntityType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Text that must be formatted as if inside pre, and code HTML tags
+/// Text that must be formatted as if inside pre and code HTML tags
 final class TextEntityTypePreCode extends TextEntityType {
-  /// Text that must be formatted as if inside pre, and code HTML tags
+  /// Text that must be formatted as if inside pre and code HTML tags
   const TextEntityTypePreCode({required this.language});
 
   /// Programming language of the code; as defined by the sender
@@ -479,9 +479,9 @@ final class TextEntityTypeBlockQuote extends TextEntityType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Text that must be formatted as if inside a blockquote HTML tag and collapsed by default to 3 lines with the ability to show full text; not supported in secret chats
+/// Text that must be formatted as if inside a blockquote HTML tag and collapsed by default to 3 lines with the ability to show the full text; not supported in secret chats
 final class TextEntityTypeExpandableBlockQuote extends TextEntityType {
-  /// Text that must be formatted as if inside a blockquote HTML tag and collapsed by default to 3 lines with the ability to show full text; not supported in secret chats
+  /// Text that must be formatted as if inside a blockquote HTML tag and collapsed by default to 3 lines with the ability to show the full text; not supported in secret chats
   const TextEntityTypeExpandableBlockQuote();
 
   /// Parses a [TextEntityTypeExpandableBlockQuote] from TDLib JSON.
@@ -601,7 +601,7 @@ final class TextEntityTypeMediaTimestamp extends TextEntityType {
   /// A media timestamp
   const TextEntityTypeMediaTimestamp({required this.mediaTimestamp});
 
-  /// Timestamp from which a video/audio/video note/voice note/story playing must start, in seconds. The media can be in the content or the link preview of the current message, or in the same places in the replied message
+  /// Timestamp from which a video/audio/video note/voice note/story playing must start, in seconds. The media can be in the content or the link preview of the current message, or in the same places in the replied-to message
   final int mediaTimestamp;
 
   /// Parses a [TextEntityTypeMediaTimestamp] from TDLib JSON.

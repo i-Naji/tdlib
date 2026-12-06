@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Represents result of cryptocurrency transfer from the current user's TON wallet
+/// Represents result of sending a transaction from the current user's TON wallet
 final class TonWalletTransferResult extends TdObject {
-  /// Represents result of cryptocurrency transfer from the current user's TON wallet
+  /// Represents result of sending a transaction from the current user's TON wallet
   const TonWalletTransferResult({
     required this.isGasless,
     required this.msgHash,

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Checks whether the specified bot can send messages to the user. Returns a 404 error if can't and the access can be granted by call to allowBotToSendMessages
+/// Checks whether the specified bot can send messages to the user. Returns a 404 error if it can't and the access can be granted by a call to allowBotToSendMessages
 ///
 /// Returns [Ok].
 final class CanBotSendMessages extends TdFunction<Ok> {
-  /// Checks whether the specified bot can send messages to the user. Returns a 404 error if can't and the access can be granted by call to allowBotToSendMessages
+  /// Checks whether the specified bot can send messages to the user. Returns a 404 error if it can't and the access can be granted by a call to allowBotToSendMessages
   const CanBotSendMessages({required this.botUserId});
 
   /// Identifier of the target bot

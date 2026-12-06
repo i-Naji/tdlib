@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Describes state of the wallet of the current user in the TON blockchain
+/// Describes state of the wallet of the current user on the TON blockchain
 final class TonWalletState extends TdObject {
-  /// Describes state of the wallet of the current user in the TON blockchain
+  /// Describes state of the wallet of the current user on the TON blockchain
   const TonWalletState({
     required this.address,
     required this.publicKey,
@@ -22,7 +22,7 @@ final class TonWalletState extends TdObject {
   /// Public key of the wallet; may be empty if none
   final String publicKey;
 
-  /// The total amount of owned TON Grams, in the smallest units of the cryptocurrency
+  /// The total owned amount, in the smallest units of TON Grams
   final int gramAmount;
 
   /// True, if the wallet is being created

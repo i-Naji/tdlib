@@ -13,10 +13,10 @@ final class DeleteBusinessMessages extends TdFunction<Ok> {
     required this.messageIds,
   });
 
-  /// Unique identifier of business connection through which the messages were received
+  /// Unique identifier of the business connection through which the messages were received
   final String businessConnectionId;
 
-  /// Identifier of the messages
+  /// Identifiers of the messages
   final List<int> messageIds;
 
   @override

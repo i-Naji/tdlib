@@ -16,7 +16,7 @@ final class ProcessChatFolderNewChats extends TdFunction<Ok> {
   /// Chat folder identifier
   final int chatFolderId;
 
-  /// Identifiers of the new chats, which are added to the chat folder. The chats are automatically joined if they aren't joined yet
+  /// Identifiers of the new chats that are added to the chat folder. The chats are automatically joined if they aren't joined yet
   final List<int> addedChatIds;
 
   @override

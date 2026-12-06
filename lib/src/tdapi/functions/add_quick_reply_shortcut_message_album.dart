@@ -3,12 +3,12 @@
 
 part of '../tdapi.dart';
 
-/// Adds 2-10 messages grouped together into an album to a quick reply shortcut. Currently, only audio, document, photo and video messages can be grouped into an album. Documents and audio files can be only grouped in an album with messages of the same type. Returns sent messages
+/// Adds 2-10 messages grouped together into an album to a quick reply shortcut. Currently, only audio, document, photo, and video messages can be grouped into an album. Documents and audio files can only be grouped in an album with messages of the same type. Returns the sent messages
 ///
 /// Returns [QuickReplyMessages].
 final class AddQuickReplyShortcutMessageAlbum
     extends TdFunction<QuickReplyMessages> {
-  /// Adds 2-10 messages grouped together into an album to a quick reply shortcut. Currently, only audio, document, photo and video messages can be grouped into an album. Documents and audio files can be only grouped in an album with messages of the same type. Returns sent messages
+  /// Adds 2-10 messages grouped together into an album to a quick reply shortcut. Currently, only audio, document, photo, and video messages can be grouped into an album. Documents and audio files can only be grouped in an album with messages of the same type. Returns the sent messages
   const AddQuickReplyShortcutMessageAlbum({
     required this.shortcutName,
     required this.replyToMessageId,
@@ -18,7 +18,7 @@ final class AddQuickReplyShortcutMessageAlbum
   /// Name of the target shortcut
   final String shortcutName;
 
-  /// Identifier of a quick reply message in the same shortcut to be replied; pass 0 if none
+  /// Identifier of a quick reply message in the same shortcut to be replied to; pass 0 if none
   final int replyToMessageId;
 
   /// Contents of messages to be sent. At most 10 messages can be added to an album. All messages must have the same value of show_caption_above_media

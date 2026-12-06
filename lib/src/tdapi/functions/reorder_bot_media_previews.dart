@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes order of media previews in the list of media previews of a bot
+/// Changes the order of media previews in the list of media previews of a bot
 ///
 /// Returns [Ok].
 final class ReorderBotMediaPreviews extends TdFunction<Ok> {
-  /// Changes order of media previews in the list of media previews of a bot
+  /// Changes the order of media previews in the list of media previews of a bot
   const ReorderBotMediaPreviews({
     required this.botUserId,
     required this.languageCode,

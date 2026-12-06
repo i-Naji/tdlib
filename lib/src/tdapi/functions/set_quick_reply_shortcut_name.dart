@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes name of a quick reply shortcut
+/// Changes the name of a quick reply shortcut
 ///
 /// Returns [Ok].
 final class SetQuickReplyShortcutName extends TdFunction<Ok> {
-  /// Changes name of a quick reply shortcut
+  /// Changes the name of a quick reply shortcut
   const SetQuickReplyShortcutName({
     required this.shortcutId,
     required this.name,
@@ -16,7 +16,7 @@ final class SetQuickReplyShortcutName extends TdFunction<Ok> {
   /// Unique identifier of the quick reply shortcut
   final int shortcutId;
 
-  /// New name for the shortcut. Use checkQuickReplyShortcutName to check its validness
+  /// New name for the shortcut. Use checkQuickReplyShortcutName to check its validity
   final String name;
 
   @override

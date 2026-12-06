@@ -15,10 +15,10 @@ final class AgeVerificationParameters extends TdObject {
   /// The minimum age required to view restricted content
   final int minAge;
 
-  /// Username of the bot which main Web App may be used to verify age of the user
+  /// Username of the bot whose main Web App may be used to verify the age of the user
   final String verificationBotUsername;
 
-  /// Unique name for the country or region, which legislation required age verification. May be used to get the corresponding localization key
+  /// Unique name for the country or region whose legislation required age verification. May be used to get the corresponding localization key
   final String country;
 
   /// Parses a [AgeVerificationParameters] from TDLib JSON.

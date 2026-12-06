@@ -16,7 +16,7 @@ final class SendPassportAuthorizationForm extends TdFunction<Ok> {
   /// Authorization form identifier
   final int authorizationFormId;
 
-  /// Types of Telegram Passport elements chosen by user to complete the authorization form
+  /// Types of Telegram Passport elements chosen by the user to complete the authorization form
   final List<PassportElementType> types;
 
   @override

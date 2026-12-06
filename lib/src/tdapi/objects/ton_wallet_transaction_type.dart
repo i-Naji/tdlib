@@ -5,7 +5,7 @@ part of '../tdapi.dart';
 
 /// Describes type of transaction with a TON wallet
 ///
-/// One of: [TonWalletTransactionTypeOnRampDeposit], [TonWalletTransactionTypeTransfer], [TonWalletTransactionTypeNftTransfer], [TonWalletTransactionTypeTelegramGiftTransfer], [TonWalletTransactionTypeKeyChange]; or [UndecodedTonWalletTransactionType] for a type newer than this API.
+/// One of: [TonWalletTransactionTypeOnRampDeposit], [TonWalletTransactionTypeTransfer], [TonWalletTransactionTypeNftTransfer], [TonWalletTransactionTypeTelegramGiftTransfer], [TonWalletTransactionTypeTelegramGiftPurchase], [TonWalletTransactionTypeTelegramGiftSale], [TonWalletTransactionTypeTelegramGiftListing], [TonWalletTransactionTypeTelegramGiftDelisting], [TonWalletTransactionTypeTelegramGiftOfferCreation], [TonWalletTransactionTypeTelegramGiftOfferAcceptance], [TonWalletTransactionTypeTelegramGiftOfferCancellation], [TonWalletTransactionTypeTelegramGiftOfferDecline], [TonWalletTransactionTypeTelegramGiftOfferExpiration], [TonWalletTransactionTypeKeyChange]; or [UndecodedTonWalletTransactionType] for a type newer than this API.
 sealed class TonWalletTransactionType extends TdObject {
   const TonWalletTransactionType();
 
@@ -53,7 +53,7 @@ final class TonWalletTransactionTypeOnRampDeposit
     required this.providerName,
   });
 
-  /// The amount of received cryptocurrency, in the smallest units of the cryptocurrency
+  /// The received amount, in the smallest units of TON Grams
   final int amount;
 
   /// Name of the on-ramp provider
@@ -102,7 +102,7 @@ final class TonWalletTransactionTypeTransfer extends TonWalletTransactionType {
     required this.isCommentEncrypted,
   });
 
-  /// The amount of received cryptocurrency, in the smallest units of the cryptocurrency; negative for outgoing transactions
+  /// The received amount, in the smallest units of TON Grams; negative for outgoing transactions
   final int amount;
 
   /// True, if the fee was paid by Telegram
@@ -219,10 +219,10 @@ final class TonWalletTransactionTypeNftTransfer
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// A Telegram gift was minted as a TON NFT or was transferred from Telegram to the wallet or back; peer details aren't available for the transaction
+/// A Telegram gift was minted as a TON NFT directly to the wallet, or a minted gift was linked to or unlinked from a Telegram account. Information about the other user isn't available
 final class TonWalletTransactionTypeTelegramGiftTransfer
     extends TonWalletTransactionType {
-  /// A Telegram gift was minted as a TON NFT or was transferred from Telegram to the wallet or back; peer details aren't available for the transaction
+  /// A Telegram gift was minted as a TON NFT directly to the wallet, or a minted gift was linked to or unlinked from a Telegram account. Information about the other user isn't available
   const TonWalletTransactionTypeTelegramGiftTransfer({
     required this.nft,
     required this.isOutgoing,
@@ -271,6 +271,614 @@ final class TonWalletTransactionTypeTelegramGiftTransfer
   /// TDLib type name.
   static const String CONSTRUCTOR =
       'tonWalletTransactionTypeTelegramGiftTransfer';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// A Telegram gift was bought on the TON blockchain
+final class TonWalletTransactionTypeTelegramGiftPurchase
+    extends TonWalletTransactionType {
+  /// A Telegram gift was bought on the TON blockchain
+  const TonWalletTransactionTypeTelegramGiftPurchase({
+    this.nft,
+    required this.amount,
+  });
+
+  /// The bought NFT; may be null if unknown
+  final TonNft? nft;
+
+  /// The amount paid for the gift, in the smallest units of TON Grams; always negative
+  final int amount;
+
+  /// Parses a [TonWalletTransactionTypeTelegramGiftPurchase] from TDLib JSON.
+  factory TonWalletTransactionTypeTelegramGiftPurchase.fromJson(
+    Map<String, dynamic> json,
+  ) => TonWalletTransactionTypeTelegramGiftPurchase(
+    nft: _readOptional(json['nft'], TonNft.fromJson),
+    amount: _readInt(json['amount']),
+  );
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'nft': nft?.toJson(),
+    'amount': amount.toString(),
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  TonWalletTransactionTypeTelegramGiftPurchase copyWith({
+    TonNft? Function()? nft,
+    int? amount,
+  }) => TonWalletTransactionTypeTelegramGiftPurchase(
+    nft: nft != null ? nft() : this.nft,
+    amount: amount ?? this.amount,
+  );
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR =
+      'tonWalletTransactionTypeTelegramGiftPurchase';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// A Telegram gift was sold on the TON blockchain
+final class TonWalletTransactionTypeTelegramGiftSale
+    extends TonWalletTransactionType {
+  /// A Telegram gift was sold on the TON blockchain
+  const TonWalletTransactionTypeTelegramGiftSale({
+    this.nft,
+    required this.amount,
+  });
+
+  /// The sold NFT; may be null if unknown
+  final TonNft? nft;
+
+  /// The amount received for the gift, in the smallest units of TON Grams
+  final int amount;
+
+  /// Parses a [TonWalletTransactionTypeTelegramGiftSale] from TDLib JSON.
+  factory TonWalletTransactionTypeTelegramGiftSale.fromJson(
+    Map<String, dynamic> json,
+  ) => TonWalletTransactionTypeTelegramGiftSale(
+    nft: _readOptional(json['nft'], TonNft.fromJson),
+    amount: _readInt(json['amount']),
+  );
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'nft': nft?.toJson(),
+    'amount': amount.toString(),
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  TonWalletTransactionTypeTelegramGiftSale copyWith({
+    TonNft? Function()? nft,
+    int? amount,
+  }) => TonWalletTransactionTypeTelegramGiftSale(
+    nft: nft != null ? nft() : this.nft,
+    amount: amount ?? this.amount,
+  );
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR = 'tonWalletTransactionTypeTelegramGiftSale';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// A Telegram gift was put up for sale on the TON blockchain or its price was changed
+final class TonWalletTransactionTypeTelegramGiftListing
+    extends TonWalletTransactionType {
+  /// A Telegram gift was put up for sale on the TON blockchain or its price was changed
+  const TonWalletTransactionTypeTelegramGiftListing({
+    this.nft,
+    required this.oldPrice,
+    required this.price,
+    required this.amount,
+  });
+
+  /// The NFT put up for sale; may be null if unknown
+  final TonNft? nft;
+
+  /// The previous price of the gift, in the smallest units of TON Grams; 0 if the gift wasn't on sale before
+  final int oldPrice;
+
+  /// The new price of the gift, in the smallest units of TON Grams
+  final int price;
+
+  /// The cost of the action including refunds, in the smallest units of TON Grams; negative for outgoing transactions
+  final int amount;
+
+  /// Parses a [TonWalletTransactionTypeTelegramGiftListing] from TDLib JSON.
+  factory TonWalletTransactionTypeTelegramGiftListing.fromJson(
+    Map<String, dynamic> json,
+  ) => TonWalletTransactionTypeTelegramGiftListing(
+    nft: _readOptional(json['nft'], TonNft.fromJson),
+    oldPrice: _readInt(json['old_price']),
+    price: _readInt(json['price']),
+    amount: _readInt(json['amount']),
+  );
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'nft': nft?.toJson(),
+    'old_price': oldPrice.toString(),
+    'price': price.toString(),
+    'amount': amount.toString(),
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  TonWalletTransactionTypeTelegramGiftListing copyWith({
+    TonNft? Function()? nft,
+    int? oldPrice,
+    int? price,
+    int? amount,
+  }) => TonWalletTransactionTypeTelegramGiftListing(
+    nft: nft != null ? nft() : this.nft,
+    oldPrice: oldPrice ?? this.oldPrice,
+    price: price ?? this.price,
+    amount: amount ?? this.amount,
+  );
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR =
+      'tonWalletTransactionTypeTelegramGiftListing';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// A Telegram gift was removed from sale on the TON blockchain
+final class TonWalletTransactionTypeTelegramGiftDelisting
+    extends TonWalletTransactionType {
+  /// A Telegram gift was removed from sale on the TON blockchain
+  const TonWalletTransactionTypeTelegramGiftDelisting({
+    this.nft,
+    required this.amount,
+  });
+
+  /// The NFT removed from sale; may be null if unknown
+  final TonNft? nft;
+
+  /// The cost of the action including refunds, in the smallest units of TON Grams; negative for outgoing transactions
+  final int amount;
+
+  /// Parses a [TonWalletTransactionTypeTelegramGiftDelisting] from TDLib JSON.
+  factory TonWalletTransactionTypeTelegramGiftDelisting.fromJson(
+    Map<String, dynamic> json,
+  ) => TonWalletTransactionTypeTelegramGiftDelisting(
+    nft: _readOptional(json['nft'], TonNft.fromJson),
+    amount: _readInt(json['amount']),
+  );
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'nft': nft?.toJson(),
+    'amount': amount.toString(),
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  TonWalletTransactionTypeTelegramGiftDelisting copyWith({
+    TonNft? Function()? nft,
+    int? amount,
+  }) => TonWalletTransactionTypeTelegramGiftDelisting(
+    nft: nft != null ? nft() : this.nft,
+    amount: amount ?? this.amount,
+  );
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR =
+      'tonWalletTransactionTypeTelegramGiftDelisting';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// An offer to buy a Telegram gift was created on the TON blockchain and the funds were placed in escrow
+final class TonWalletTransactionTypeTelegramGiftOfferCreation
+    extends TonWalletTransactionType {
+  /// An offer to buy a Telegram gift was created on the TON blockchain and the funds were placed in escrow
+  const TonWalletTransactionTypeTelegramGiftOfferCreation({
+    this.nft,
+    required this.offerAddress,
+    required this.counterpartyAddress,
+    required this.price,
+    required this.amount,
+    required this.serviceFeeAmount,
+    required this.expirationDate,
+  });
+
+  /// The NFT for which the offer was created; may be null if unknown
+  final TonNft? nft;
+
+  /// Address of the smart contract of the offer on the TON blockchain; the same for all transactions related to the offer
+  final String offerAddress;
+
+  /// Address of the seller on the TON blockchain; may be empty if unknown
+  final String counterpartyAddress;
+
+  /// The offered price for the NFT without the service fee and blockchain fees, in the smallest units of TON Grams
+  final int price;
+
+  /// The total amount placed in escrow, including the price, the service fee, and the rent and execution fees, in the smallest units of TON Grams
+  final int amount;
+
+  /// The service fee for the offer, in the smallest units of TON Grams; included in amount
+  final int serviceFeeAmount;
+
+  /// Point in time (Unix timestamp) when the offer expires; 0 if unknown
+  final int expirationDate;
+
+  /// Parses a [TonWalletTransactionTypeTelegramGiftOfferCreation] from TDLib JSON.
+  factory TonWalletTransactionTypeTelegramGiftOfferCreation.fromJson(
+    Map<String, dynamic> json,
+  ) => TonWalletTransactionTypeTelegramGiftOfferCreation(
+    nft: _readOptional(json['nft'], TonNft.fromJson),
+    offerAddress: _readString(json['offer_address']),
+    counterpartyAddress: _readString(json['counterparty_address']),
+    price: _readInt(json['price']),
+    amount: _readInt(json['amount']),
+    serviceFeeAmount: _readInt(json['service_fee_amount']),
+    expirationDate: _readInt(json['expiration_date']),
+  );
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'nft': nft?.toJson(),
+    'offer_address': offerAddress,
+    'counterparty_address': counterpartyAddress,
+    'price': price.toString(),
+    'amount': amount.toString(),
+    'service_fee_amount': serviceFeeAmount.toString(),
+    'expiration_date': expirationDate,
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  TonWalletTransactionTypeTelegramGiftOfferCreation copyWith({
+    TonNft? Function()? nft,
+    String? offerAddress,
+    String? counterpartyAddress,
+    int? price,
+    int? amount,
+    int? serviceFeeAmount,
+    int? expirationDate,
+  }) => TonWalletTransactionTypeTelegramGiftOfferCreation(
+    nft: nft != null ? nft() : this.nft,
+    offerAddress: offerAddress ?? this.offerAddress,
+    counterpartyAddress: counterpartyAddress ?? this.counterpartyAddress,
+    price: price ?? this.price,
+    amount: amount ?? this.amount,
+    serviceFeeAmount: serviceFeeAmount ?? this.serviceFeeAmount,
+    expirationDate: expirationDate ?? this.expirationDate,
+  );
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR =
+      'tonWalletTransactionTypeTelegramGiftOfferCreation';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// An offer to buy a Telegram gift was accepted on the TON blockchain. The buyer received the NFT and the seller received the price
+final class TonWalletTransactionTypeTelegramGiftOfferAcceptance
+    extends TonWalletTransactionType {
+  /// An offer to buy a Telegram gift was accepted on the TON blockchain. The buyer received the NFT and the seller received the price
+  const TonWalletTransactionTypeTelegramGiftOfferAcceptance({
+    this.nft,
+    required this.isBuyer,
+    required this.offerAddress,
+    required this.counterpartyAddress,
+    required this.price,
+    required this.serviceFeeAmount,
+  });
+
+  /// The NFT for which the offer was created; may be null if unknown
+  final TonNft? nft;
+
+  /// True, if the current user is the buyer of the NFT; otherwise, the current user is the seller of the NFT
+  final bool isBuyer;
+
+  /// Address of the smart contract of the offer on the TON blockchain; the same for all transactions related to the offer
+  final String offerAddress;
+
+  /// Address of the other party on the TON blockchain: the seller for the buyer and the buyer for the seller
+  final String counterpartyAddress;
+
+  /// The price of the NFT without the service fee and blockchain fees, in the smallest units of TON Grams
+  final int price;
+
+  /// The service fee for the offer, in the smallest units of TON Grams
+  final int serviceFeeAmount;
+
+  /// Parses a [TonWalletTransactionTypeTelegramGiftOfferAcceptance] from TDLib JSON.
+  factory TonWalletTransactionTypeTelegramGiftOfferAcceptance.fromJson(
+    Map<String, dynamic> json,
+  ) => TonWalletTransactionTypeTelegramGiftOfferAcceptance(
+    nft: _readOptional(json['nft'], TonNft.fromJson),
+    isBuyer: _readBool(json['is_buyer']),
+    offerAddress: _readString(json['offer_address']),
+    counterpartyAddress: _readString(json['counterparty_address']),
+    price: _readInt(json['price']),
+    serviceFeeAmount: _readInt(json['service_fee_amount']),
+  );
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'nft': nft?.toJson(),
+    'is_buyer': isBuyer,
+    'offer_address': offerAddress,
+    'counterparty_address': counterpartyAddress,
+    'price': price.toString(),
+    'service_fee_amount': serviceFeeAmount.toString(),
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  TonWalletTransactionTypeTelegramGiftOfferAcceptance copyWith({
+    TonNft? Function()? nft,
+    bool? isBuyer,
+    String? offerAddress,
+    String? counterpartyAddress,
+    int? price,
+    int? serviceFeeAmount,
+  }) => TonWalletTransactionTypeTelegramGiftOfferAcceptance(
+    nft: nft != null ? nft() : this.nft,
+    isBuyer: isBuyer ?? this.isBuyer,
+    offerAddress: offerAddress ?? this.offerAddress,
+    counterpartyAddress: counterpartyAddress ?? this.counterpartyAddress,
+    price: price ?? this.price,
+    serviceFeeAmount: serviceFeeAmount ?? this.serviceFeeAmount,
+  );
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR =
+      'tonWalletTransactionTypeTelegramGiftOfferAcceptance';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// An offer to buy a Telegram gift was canceled by the buyer on the TON blockchain
+final class TonWalletTransactionTypeTelegramGiftOfferCancellation
+    extends TonWalletTransactionType {
+  /// An offer to buy a Telegram gift was canceled by the buyer on the TON blockchain
+  const TonWalletTransactionTypeTelegramGiftOfferCancellation({
+    this.nft,
+    required this.offerAddress,
+    required this.counterpartyAddress,
+    required this.price,
+    required this.refundAmount,
+    required this.fineAmount,
+  });
+
+  /// The NFT for which the offer was created; may be null if unknown
+  final TonNft? nft;
+
+  /// Address of the smart contract of the offer on the TON blockchain; the same for all transactions related to the offer
+  final String offerAddress;
+
+  /// Address of the seller on the TON blockchain; may be empty if unknown
+  final String counterpartyAddress;
+
+  /// The offered price for the NFT without the service fee and blockchain fees, in the smallest units of TON Grams; 0 if unknown
+  final int price;
+
+  /// The amount returned to the buyer, in the smallest units of TON Grams
+  final int refundAmount;
+
+  /// The fine for the cancellation of the offer, in the smallest units of TON Grams; -1 if unknown
+  final int fineAmount;
+
+  /// Parses a [TonWalletTransactionTypeTelegramGiftOfferCancellation] from TDLib JSON.
+  factory TonWalletTransactionTypeTelegramGiftOfferCancellation.fromJson(
+    Map<String, dynamic> json,
+  ) => TonWalletTransactionTypeTelegramGiftOfferCancellation(
+    nft: _readOptional(json['nft'], TonNft.fromJson),
+    offerAddress: _readString(json['offer_address']),
+    counterpartyAddress: _readString(json['counterparty_address']),
+    price: _readInt(json['price']),
+    refundAmount: _readInt(json['refund_amount']),
+    fineAmount: _readInt(json['fine_amount']),
+  );
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'nft': nft?.toJson(),
+    'offer_address': offerAddress,
+    'counterparty_address': counterpartyAddress,
+    'price': price.toString(),
+    'refund_amount': refundAmount.toString(),
+    'fine_amount': fineAmount.toString(),
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  TonWalletTransactionTypeTelegramGiftOfferCancellation copyWith({
+    TonNft? Function()? nft,
+    String? offerAddress,
+    String? counterpartyAddress,
+    int? price,
+    int? refundAmount,
+    int? fineAmount,
+  }) => TonWalletTransactionTypeTelegramGiftOfferCancellation(
+    nft: nft != null ? nft() : this.nft,
+    offerAddress: offerAddress ?? this.offerAddress,
+    counterpartyAddress: counterpartyAddress ?? this.counterpartyAddress,
+    price: price ?? this.price,
+    refundAmount: refundAmount ?? this.refundAmount,
+    fineAmount: fineAmount ?? this.fineAmount,
+  );
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR =
+      'tonWalletTransactionTypeTelegramGiftOfferCancellation';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// An offer to buy a Telegram gift was declined by the owner of the NFT or canceled by Telegram on the TON blockchain
+final class TonWalletTransactionTypeTelegramGiftOfferDecline
+    extends TonWalletTransactionType {
+  /// An offer to buy a Telegram gift was declined by the owner of the NFT or canceled by Telegram on the TON blockchain
+  const TonWalletTransactionTypeTelegramGiftOfferDecline({
+    this.nft,
+    required this.offerAddress,
+    required this.counterpartyAddress,
+    required this.price,
+    required this.refundAmount,
+  });
+
+  /// The NFT for which the offer was created; may be null if unknown
+  final TonNft? nft;
+
+  /// Address of the smart contract of the offer on the TON blockchain; the same for all transactions related to the offer
+  final String offerAddress;
+
+  /// Address of the seller on the TON blockchain; may be empty if unknown
+  final String counterpartyAddress;
+
+  /// The offered price for the NFT without the service fee and blockchain fees, in the smallest units of TON Grams; 0 if unknown
+  final int price;
+
+  /// The amount returned to the buyer, in the smallest units of TON Grams
+  final int refundAmount;
+
+  /// Parses a [TonWalletTransactionTypeTelegramGiftOfferDecline] from TDLib JSON.
+  factory TonWalletTransactionTypeTelegramGiftOfferDecline.fromJson(
+    Map<String, dynamic> json,
+  ) => TonWalletTransactionTypeTelegramGiftOfferDecline(
+    nft: _readOptional(json['nft'], TonNft.fromJson),
+    offerAddress: _readString(json['offer_address']),
+    counterpartyAddress: _readString(json['counterparty_address']),
+    price: _readInt(json['price']),
+    refundAmount: _readInt(json['refund_amount']),
+  );
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'nft': nft?.toJson(),
+    'offer_address': offerAddress,
+    'counterparty_address': counterpartyAddress,
+    'price': price.toString(),
+    'refund_amount': refundAmount.toString(),
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  TonWalletTransactionTypeTelegramGiftOfferDecline copyWith({
+    TonNft? Function()? nft,
+    String? offerAddress,
+    String? counterpartyAddress,
+    int? price,
+    int? refundAmount,
+  }) => TonWalletTransactionTypeTelegramGiftOfferDecline(
+    nft: nft != null ? nft() : this.nft,
+    offerAddress: offerAddress ?? this.offerAddress,
+    counterpartyAddress: counterpartyAddress ?? this.counterpartyAddress,
+    price: price ?? this.price,
+    refundAmount: refundAmount ?? this.refundAmount,
+  );
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR =
+      'tonWalletTransactionTypeTelegramGiftOfferDecline';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// An offer to buy a Telegram gift has expired on the TON blockchain
+final class TonWalletTransactionTypeTelegramGiftOfferExpiration
+    extends TonWalletTransactionType {
+  /// An offer to buy a Telegram gift has expired on the TON blockchain
+  const TonWalletTransactionTypeTelegramGiftOfferExpiration({
+    this.nft,
+    required this.offerAddress,
+    required this.counterpartyAddress,
+    required this.price,
+    required this.refundAmount,
+  });
+
+  /// The NFT for which the offer was created; may be null if unknown
+  final TonNft? nft;
+
+  /// Address of the smart contract of the offer on the TON blockchain; the same for all transactions related to the offer
+  final String offerAddress;
+
+  /// Address of the seller on the TON blockchain; may be empty if unknown
+  final String counterpartyAddress;
+
+  /// The offered price for the NFT without the service fee and blockchain fees, in the smallest units of TON Grams; 0 if unknown
+  final int price;
+
+  /// The amount returned to the buyer, in the smallest units of TON Grams
+  final int refundAmount;
+
+  /// Parses a [TonWalletTransactionTypeTelegramGiftOfferExpiration] from TDLib JSON.
+  factory TonWalletTransactionTypeTelegramGiftOfferExpiration.fromJson(
+    Map<String, dynamic> json,
+  ) => TonWalletTransactionTypeTelegramGiftOfferExpiration(
+    nft: _readOptional(json['nft'], TonNft.fromJson),
+    offerAddress: _readString(json['offer_address']),
+    counterpartyAddress: _readString(json['counterparty_address']),
+    price: _readInt(json['price']),
+    refundAmount: _readInt(json['refund_amount']),
+  );
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'nft': nft?.toJson(),
+    'offer_address': offerAddress,
+    'counterparty_address': counterpartyAddress,
+    'price': price.toString(),
+    'refund_amount': refundAmount.toString(),
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  TonWalletTransactionTypeTelegramGiftOfferExpiration copyWith({
+    TonNft? Function()? nft,
+    String? offerAddress,
+    String? counterpartyAddress,
+    int? price,
+    int? refundAmount,
+  }) => TonWalletTransactionTypeTelegramGiftOfferExpiration(
+    nft: nft != null ? nft() : this.nft,
+    offerAddress: offerAddress ?? this.offerAddress,
+    counterpartyAddress: counterpartyAddress ?? this.counterpartyAddress,
+    price: price ?? this.price,
+    refundAmount: refundAmount ?? this.refundAmount,
+  );
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR =
+      'tonWalletTransactionTypeTelegramGiftOfferExpiration';
 
   @override
   String getConstructor() => CONSTRUCTOR;

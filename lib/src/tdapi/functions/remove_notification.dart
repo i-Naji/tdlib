@@ -3,20 +3,20 @@
 
 part of '../tdapi.dart';
 
-/// Removes an active notification from notification list. Needs to be called only if the notification is removed by the current user
+/// Removes an active notification from the notification list. Needs to be called only if the notification is removed by the current user
 ///
 /// Returns [Ok].
 final class RemoveNotification extends TdFunction<Ok> {
-  /// Removes an active notification from notification list. Needs to be called only if the notification is removed by the current user
+  /// Removes an active notification from the notification list. Needs to be called only if the notification is removed by the current user
   const RemoveNotification({
     required this.notificationGroupId,
     required this.notificationId,
   });
 
-  /// Identifier of notification group to which the notification belongs
+  /// Identifier of the notification group to which the notification belongs
   final int notificationGroupId;
 
-  /// Identifier of removed notification
+  /// Identifier of the removed notification
   final int notificationId;
 
   @override

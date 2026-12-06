@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Adds a secondary username to a bot. Can be called only if userTypeBot.can_be_edited, the bot has no secondary username and the current user has Telegram Premium subscription. May return an error with a message "OWNER_USERNAMES_LIMIT_EXCEEDED" if the current user already owns at least getOption("secondary_bot_username_count_max") bots with a secondary username
+/// Adds a secondary username to a bot. Can be called only if userTypeBot.can_be_edited, the bot has no secondary username, and the current user has a Telegram Premium subscription. May return an error with a message "OWNER_USERNAMES_LIMIT_EXCEEDED" if the current user already owns at least getOption("secondary_bot_username_count_max") bots with a secondary username
 ///
 /// Returns [Ok].
 final class AddBotSecondaryUsername extends TdFunction<Ok> {
-  /// Adds a secondary username to a bot. Can be called only if userTypeBot.can_be_edited, the bot has no secondary username and the current user has Telegram Premium subscription. May return an error with a message "OWNER_USERNAMES_LIMIT_EXCEEDED" if the current user already owns at least getOption("secondary_bot_username_count_max") bots with a secondary username
+  /// Adds a secondary username to a bot. Can be called only if userTypeBot.can_be_edited, the bot has no secondary username, and the current user has a Telegram Premium subscription. May return an error with a message "OWNER_USERNAMES_LIMIT_EXCEEDED" if the current user already owns at least getOption("secondary_bot_username_count_max") bots with a secondary username
   const AddBotSecondaryUsername({
     required this.botUserId,
     required this.username,
@@ -16,7 +16,7 @@ final class AddBotSecondaryUsername extends TdFunction<Ok> {
   /// Identifier of the target bot
   final int botUserId;
 
-  /// The new secondary username; must be non-empty. Use checkBotUsername to check username validness
+  /// The new secondary username; must be non-empty. Use checkBotUsername to check username validity
   final String username;
 
   @override

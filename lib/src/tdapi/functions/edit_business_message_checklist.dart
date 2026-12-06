@@ -16,7 +16,7 @@ final class EditBusinessMessageChecklist extends TdFunction<BusinessMessage> {
     required this.checklist,
   });
 
-  /// Unique identifier of business connection on behalf of which the message was sent
+  /// Unique identifier of the business connection on behalf of which the message was sent
   final String businessConnectionId;
 
   /// The chat the message belongs to

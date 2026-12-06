@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Contains autosave settings for a chat, which overrides default settings for the corresponding scope
+/// Contains autosave settings for a chat, which override default settings for the corresponding scope
 final class AutosaveSettingsException extends TdObject {
-  /// Contains autosave settings for a chat, which overrides default settings for the corresponding scope
+  /// Contains autosave settings for a chat, which override default settings for the corresponding scope
   const AutosaveSettingsException({
     required this.chatId,
     required this.settings,

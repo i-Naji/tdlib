@@ -83,9 +83,9 @@ final class ReportChatResultOk extends ReportChatResult {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The user must choose an option to report the chat and repeat request with the chosen option
+/// The user must choose an option to report the chat and repeat the request with the chosen option
 final class ReportChatResultOptionRequired extends ReportChatResult {
-  /// The user must choose an option to report the chat and repeat request with the chosen option
+  /// The user must choose an option to report the chat and repeat the request with the chosen option
   const ReportChatResultOptionRequired({
     required this.title,
     required this.options,

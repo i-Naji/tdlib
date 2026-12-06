@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Contains animated stickers which must be used for dice animation rendering
+/// Contains animated stickers that must be used for dice animation rendering
 ///
 /// One of: [DiceStickersRegular], [DiceStickersSlotMachine]; or [UndecodedDiceStickers] for a type newer than this API.
 sealed class DiceStickers extends TdObject {

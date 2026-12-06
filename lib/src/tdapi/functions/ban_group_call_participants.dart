@@ -16,7 +16,7 @@ final class BanGroupCallParticipants extends TdFunction<Ok> {
   /// Group call identifier
   final int groupCallId;
 
-  /// Identifiers of group call participants to ban; identifiers of unknown users from the update updateGroupCallParticipants can be also passed to the method
+  /// Identifiers of group call participants to ban; identifiers of unknown users from the update updateGroupCallParticipants can also be passed to the method
   final List<int> userIds;
 
   @override

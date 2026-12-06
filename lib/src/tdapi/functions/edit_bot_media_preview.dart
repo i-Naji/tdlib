@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Replaces media preview in the list of media previews of a bot. Returns the new preview after edit is completed server-side
+/// Replaces a media preview in the list of media previews of a bot. Returns the new preview after the edit is completed server-side
 ///
 /// Returns [BotMediaPreview].
 final class EditBotMediaPreview extends TdFunction<BotMediaPreview> {
-  /// Replaces media preview in the list of media previews of a bot. Returns the new preview after edit is completed server-side
+  /// Replaces a media preview in the list of media previews of a bot. Returns the new preview after the edit is completed server-side
   const EditBotMediaPreview({
     required this.botUserId,
     required this.languageCode,

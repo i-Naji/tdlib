@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes resale price of a unique gift owned by the current user
+/// Changes the resale price of a unique gift owned by the current user; can be used only for gifts for which upgradedGift.uses_on_chain_resale is false
 ///
 /// Returns [Ok].
 final class SetGiftResalePrice extends TdFunction<Ok> {
-  /// Changes resale price of a unique gift owned by the current user
+  /// Changes the resale price of a unique gift owned by the current user; can be used only for gifts for which upgradedGift.uses_on_chain_resale is false
   const SetGiftResalePrice({required this.receivedGiftId, this.price});
 
   /// Identifier of the unique gift

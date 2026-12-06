@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns approximate 1-based position of a message among messages, which can be found by the specified filter in the chat and topic. Cannot be used in secret chats
+/// Returns the approximate 1-based position of a message among messages that can be found by the specified filter in the chat and topic. Cannot be used in secret chats
 ///
 /// Returns [Count].
 final class GetChatMessagePosition extends TdFunction<Count> {
-  /// Returns approximate 1-based position of a message among messages, which can be found by the specified filter in the chat and topic. Cannot be used in secret chats
+  /// Returns the approximate 1-based position of a message among messages that can be found by the specified filter in the chat and topic. Cannot be used in secret chats
   const GetChatMessagePosition({
     required this.chatId,
     this.topicId,
@@ -15,10 +15,10 @@ final class GetChatMessagePosition extends TdFunction<Count> {
     required this.messageId,
   });
 
-  /// Identifier of the chat in which to find message position
+  /// Identifier of the chat in which to find the message position
   final int chatId;
 
-  /// Pass topic identifier to get position among messages only in specific topic; pass null to get position among all chat messages; message threads aren't supported
+  /// Pass a topic identifier to get the position among messages only in a specific topic; pass null to get the position among all chat messages; message threads aren't supported
   final MessageTopic? topicId;
 
   /// Filter for message content; searchMessagesFilterEmpty, searchMessagesFilterUnreadMention, searchMessagesFilterUnreadReaction, searchMessagesFilterUnreadPollVote, and searchMessagesFilterFailedToSend are unsupported in this function

@@ -19,13 +19,13 @@ final class SendBusinessMessage extends TdFunction<BusinessMessage> {
     required this.inputMessageContent,
   });
 
-  /// Unique identifier of business connection on behalf of which to send the request
+  /// Unique identifier of the business connection on behalf of which to send the request
   final String businessConnectionId;
 
   /// Target chat
   final int chatId;
 
-  /// Information about the message to be replied; pass null if none
+  /// Information about the message to be replied to; pass null if none
   final InputMessageReplyTo? replyTo;
 
   /// Pass true to disable notification for the message

@@ -205,10 +205,10 @@ final class ChatRevenueTransactionTypeFragmentWithdrawal
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Describes a refund for failed withdrawal of earnings through Fragment
+/// Describes a refund for a failed withdrawal of earnings through Fragment
 final class ChatRevenueTransactionTypeFragmentRefund
     extends ChatRevenueTransactionType {
-  /// Describes a refund for failed withdrawal of earnings through Fragment
+  /// Describes a refund for a failed withdrawal of earnings through Fragment
   const ChatRevenueTransactionTypeFragmentRefund({required this.refundDate});
 
   /// Point in time (Unix timestamp) when the transaction was refunded

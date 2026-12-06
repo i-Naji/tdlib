@@ -186,10 +186,10 @@ final class InviteGroupCallParticipantResultUserWasBanned
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The user was invited and a service message of the type messageGroupCall was sent which can be used in declineGroupCallInvitation to cancel the invitation
+/// The user was invited and a service message of the type messageGroupCall was sent; the message can be used in declineGroupCallInvitation to cancel the invitation
 final class InviteGroupCallParticipantResultSuccess
     extends InviteGroupCallParticipantResult {
-  /// The user was invited and a service message of the type messageGroupCall was sent which can be used in declineGroupCallInvitation to cancel the invitation
+  /// The user was invited and a service message of the type messageGroupCall was sent; the message can be used in declineGroupCallInvitation to cancel the invitation
   const InviteGroupCallParticipantResultSuccess({
     required this.chatId,
     required this.messageId,

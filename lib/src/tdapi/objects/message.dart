@@ -62,7 +62,7 @@ final class Message extends TdObject {
   /// Identifier of the sender of the message
   final MessageSender senderId;
 
-  /// Identifier of the user or the chat which received the ephemeral message; may be null. Always null for non-ephemeral messages
+  /// Identifier of the user or the chat that received the ephemeral message; may be null. Always null for non-ephemeral messages
   final MessageSender? receiverId;
 
   /// Chat identifier
@@ -80,22 +80,22 @@ final class Message extends TdObject {
   /// True, if the message is pinned
   final bool isPinned;
 
-  /// True, if the message was sent because of a scheduled action by the message sender, for example, as away, or greeting service message
+  /// True, if the message was sent because of a scheduled action by the message sender, for example, as an away or greeting service message
   final bool isFromOffline;
 
-  /// True, if content of the message can be saved locally
+  /// True, if the content of the message can be saved locally
   final bool canBeSaved;
 
-  /// True, if media timestamp entities refers to a media in this message as opposed to a media in the replied message
+  /// True, if media timestamp entities refer to media in this message as opposed to media in the replied-to message
   final bool hasTimestampedMedia;
 
-  /// True, if the message is a channel post. All messages to channels are channel posts, all other messages are not channel posts
+  /// True, if the message is a channel post. All messages to channels are channel posts; all other messages are not channel posts
   final bool isChannelPost;
 
-  /// True, if the message is a suggested channel post which was paid in Telegram Stars; a warning must be shown if the message is deleted in less than getOption("suggested_post_lifetime_min") seconds after sending
+  /// True, if the message is a suggested channel post that was paid for in Telegram Stars; a warning must be shown if the message is deleted in less than getOption("suggested_post_lifetime_min") seconds after sending
   final bool isPaidStarSuggestedPost;
 
-  /// True, if the message is a suggested channel post which was paid in TON Grams; a warning must be shown if the message is deleted in less than getOption("suggested_post_lifetime_min") seconds after sending
+  /// True, if the message is a suggested channel post that was paid for in TON Grams; a warning must be shown if the message is deleted in less than getOption("suggested_post_lifetime_min") seconds after sending
   final bool isPaidGramSuggestedPost;
 
   /// True, if the message contains an unread mention for the current user
@@ -122,7 +122,7 @@ final class Message extends TdObject {
   /// Information about unread reactions added to the message
   final List<UnreadReaction> unreadReactions;
 
-  /// Information about fact-check added to the message; may be null if none
+  /// Information about the fact-check added to the message; may be null if none
   final FactCheck? factCheck;
 
   /// Information about the suggested post; may be null if the message isn't a suggested post
@@ -140,13 +140,13 @@ final class Message extends TdObject {
   /// Time left before the message self-destruct timer expires, in seconds; 0 if self-destruction isn't scheduled yet
   final double selfDestructIn;
 
-  /// Time left before the message will be automatically deleted by message_auto_delete_time setting of the chat, in seconds; 0 if never
+  /// Time left before the message will be automatically deleted by the message_auto_delete_time setting of the chat, in seconds; 0 if never
   final double autoDeleteIn;
 
   /// If non-zero, the user identifier of the inline bot through which this message was sent
   final int viaBotUserId;
 
-  /// The identifier of the user or chat which used a guest bot to send the message; may be null if none
+  /// The identifier of the user or chat that used a guest bot to send the message; may be null if none
   final MessageSender? guestBotCallerId;
 
   /// If non-zero, the user identifier of the business bot that sent this message
@@ -173,7 +173,7 @@ final class Message extends TdObject {
   /// Information about the restrictions that must be applied to the message content; may be null if none
   final RestrictionInfo? restrictionInfo;
 
-  /// IETF language tag of the message language on which it can be summarized; empty if summary isn't available for the message
+  /// IETF language tag of the message language in which it can be summarized; empty if a summary isn't available for the message
   final String summaryLanguageCode;
 
   /// Content of the message

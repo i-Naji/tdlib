@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes accent color and background custom emoji for the current user; for Telegram Premium users only
+/// Changes the accent color and background custom emoji for the current user; for Telegram Premium users only
 ///
 /// Returns [Ok].
 final class SetAccentColor extends TdFunction<Ok> {
-  /// Changes accent color and background custom emoji for the current user; for Telegram Premium users only
+  /// Changes the accent color and background custom emoji for the current user; for Telegram Premium users only
   const SetAccentColor({
     required this.accentColorId,
     required this.backgroundCustomEmojiId,

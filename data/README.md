@@ -1,1 +1,1 @@
-[TDLib](https://github.com/tdlib/td) 1.8.70 API schema, commit [c8828d50f](https://github.com/tdlib/td/blob/c8828d50f5eac2fc7089ce1089d7ce9095c61b5e/td/generate/scheme/td_api.tl).
+[TDLib](https://github.com/tdlib/td) 1.8.71 API schema, commit [1b9efe84d](https://github.com/tdlib/td/blob/1b9efe84d6e9a2e2f6eadeeea32b0726d2b8c25d/td/generate/scheme/td_api.tl).

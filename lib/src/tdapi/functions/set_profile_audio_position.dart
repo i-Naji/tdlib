@@ -3,17 +3,17 @@
 
 part of '../tdapi.dart';
 
-/// Changes position of an audio file in the profile audio files of the current user
+/// Changes the position of an audio file in the profile audio files of the current user
 ///
 /// Returns [Ok].
 final class SetProfileAudioPosition extends TdFunction<Ok> {
-  /// Changes position of an audio file in the profile audio files of the current user
+  /// Changes the position of an audio file in the profile audio files of the current user
   const SetProfileAudioPosition({
     required this.fileId,
     required this.afterFileId,
   });
 
-  /// Identifier of the file from profile audio files, which position will be changed
+  /// Identifier of the file from profile audio files whose position will be changed
   final int fileId;
 
   /// Identifier of the file from profile audio files after which the file will be positioned; pass 0 to move the file to the beginning of the list

@@ -59,7 +59,7 @@ final class InputMessageText extends InputMessageContent {
   /// Options to be used for generation of a link preview; may be null if none; pass null to use default link preview options
   final LinkPreviewOptions? linkPreviewOptions;
 
-  /// Pass true to delete message draft in the chat
+  /// Pass true to delete the message draft in the chat
   final bool clearDraft;
 
   /// Parses a [InputMessageText] from TDLib JSON.
@@ -114,7 +114,7 @@ final class InputMessageRichMessage extends InputMessageContent {
   /// The rich message to send
   final InputRichMessage message;
 
-  /// Pass true to delete message draft in the chat
+  /// Pass true to delete the message draft in the chat
   final bool clearDraft;
 
   /// Parses a [InputMessageRichMessage] from TDLib JSON.
@@ -673,7 +673,7 @@ final class InputMessageLiveLocation extends InputMessageContent {
   /// A message with a live location
   const InputMessageLiveLocation({required this.location});
 
-  /// Initial state of the live location to be sent. Live period must be equal to 0x7FFFFFFF for permanent live locations, or between 60 and 86400
+  /// Initial state of the live location to be sent. The live period must be equal to 0x7FFFFFFF for permanent live locations, or between 60 and 86400
   final LiveLocation location;
 
   /// Parses a [InputMessageLiveLocation] from TDLib JSON.
@@ -806,7 +806,7 @@ final class InputMessageDice extends InputMessageContent {
   /// Emoji on which the dice throw animation is based
   final String emoji;
 
-  /// Pass true to delete message draft in the chat
+  /// Pass true to delete the message draft in the chat
   final bool clearDraft;
 
   /// Parses a [InputMessageDice] from TDLib JSON.
@@ -1064,10 +1064,10 @@ final class InputMessagePoll extends InputMessageContent {
   /// True, if the poll can be answered multiple times
   final bool allowsRevoting;
 
-  /// True, if only the users that are members of the chat for more than a day will be able to vote; for channel chats only
+  /// True, if only the users who have been members of the chat for more than a day will be able to vote; for channel chats only
   final bool membersOnly;
 
-  /// The list of two-letter ISO 3166-1 alpha-2 codes of countries, users from which will be able to vote; for channel chats only. If empty, then all users can participate in the poll. There can be up to getOption("poll_country_count_max") chosen countries
+  /// The list of two-letter ISO 3166-1 alpha-2 codes of countries whose users will be able to vote; for channel chats only. If empty, then all users can participate in the poll. There can be up to getOption("poll_country_count_max") chosen countries
   final List<String> countryCodes;
 
   /// True, if poll options must be shown in a fixed random order
@@ -1188,10 +1188,10 @@ final class InputMessageStakeDice extends InputMessageContent {
   /// Hash of the stake dice state. The state hash can be used only if it was received recently enough. Otherwise, a new state must be requested using getStakeDiceState
   final String stateHash;
 
-  /// The TON Gram amount that will be staked; in the smallest units of the currency. Must be in the range getOption("stake_dice_stake_amount_min")-getOption("stake_dice_stake_amount_max")
+  /// The TON Gram amount that will be staked, in the smallest units of the currency. Must be in the range getOption("stake_dice_stake_amount_min")-getOption("stake_dice_stake_amount_max")
   final int stakeGramAmount;
 
-  /// Pass true to delete message draft in the chat
+  /// Pass true to delete the message draft in the chat
   final bool clearDraft;
 
   /// Parses a [InputMessageStakeDice] from TDLib JSON.
@@ -1334,7 +1334,7 @@ final class InputMessageWidget extends InputMessageContent {
   /// Public data of the widget, which will be available in copies and forwards of the message
   final String publicData;
 
-  /// Data of the widget, which is specific to the chat
+  /// Data of the widget that is specific to the chat
   final String chatData;
 
   /// Widget caption; pass null to use an empty caption; 0-getOption("message_caption_length_max") characters
@@ -1422,7 +1422,7 @@ final class InputMessageSharedWidget extends InputMessageContent {
   /// Identifier of the shared widget
   final int widgetId;
 
-  /// Data of the widget, which is specific to the chat
+  /// Data of the widget that is specific to the chat
   final String chatData;
 
   /// Widget caption; pass null to use an empty caption; 0-getOption("message_caption_length_max") characters
@@ -1492,13 +1492,13 @@ final class InputMessageForwarded extends InputMessageContent {
   /// Pass true if a game message is being shared from a launched game; applies only to game messages
   final bool inGameShare;
 
-  /// Pass true to replace video start timestamp in the forwarded message
+  /// Pass true to replace the video start timestamp in the forwarded message
   final bool replaceVideoStartTimestamp;
 
   /// The new video start timestamp; ignored if replace_video_start_timestamp == false
   final int newVideoStartTimestamp;
 
-  /// Options to be used to copy content of the message without reference to the original sender; pass null to forward the message as usual
+  /// Options to be used to copy the content of the message without reference to the original sender; pass null to forward the message as usual
   final MessageCopyOptions? copyOptions;
 
   /// Parses a [InputMessageForwarded] from TDLib JSON.

@@ -83,9 +83,9 @@ final class ReportStoryResultOk extends ReportStoryResult {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The user must choose an option to report the story and repeat request with the chosen option
+/// The user must choose an option to report the story and repeat the request with the chosen option
 final class ReportStoryResultOptionRequired extends ReportStoryResult {
-  /// The user must choose an option to report the story and repeat request with the chosen option
+  /// The user must choose an option to report the story and repeat the request with the chosen option
   const ReportStoryResultOptionRequired({
     required this.title,
     required this.options,

@@ -19,7 +19,7 @@ final class ChatEvent extends TdObject {
   /// Point in time (Unix timestamp) when the event happened
   final int date;
 
-  /// Identifier of the user or chat who performed the action
+  /// Identifier of the user or chat that performed the action
   final MessageSender memberId;
 
   /// The action

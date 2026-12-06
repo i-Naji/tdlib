@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Describes type of sticker, which was used to create a chat photo
+/// Describes type of sticker that was used to create a chat photo
 ///
 /// One of: [ChatPhotoStickerTypeRegularOrMask], [ChatPhotoStickerTypeCustomEmoji]; or [UndecodedChatPhotoStickerType] for a type newer than this API.
 sealed class ChatPhotoStickerType extends TdObject {
@@ -44,9 +44,9 @@ final class UndecodedChatPhotoStickerType extends ChatPhotoStickerType {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// Information about the sticker, which was used to create the chat photo
+/// Information about the sticker that was used to create the chat photo
 final class ChatPhotoStickerTypeRegularOrMask extends ChatPhotoStickerType {
-  /// Information about the sticker, which was used to create the chat photo
+  /// Information about the sticker that was used to create the chat photo
   const ChatPhotoStickerTypeRegularOrMask({
     required this.stickerSetId,
     required this.stickerId,
@@ -91,9 +91,9 @@ final class ChatPhotoStickerTypeRegularOrMask extends ChatPhotoStickerType {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Information about the custom emoji, which was used to create the chat photo
+/// Information about the custom emoji that was used to create the chat photo
 final class ChatPhotoStickerTypeCustomEmoji extends ChatPhotoStickerType {
-  /// Information about the custom emoji, which was used to create the chat photo
+  /// Information about the custom emoji that was used to create the chat photo
   const ChatPhotoStickerTypeCustomEmoji({required this.customEmojiId});
 
   /// Identifier of the custom emoji

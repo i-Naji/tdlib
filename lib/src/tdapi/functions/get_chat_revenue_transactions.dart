@@ -18,7 +18,7 @@ final class GetChatRevenueTransactions
   /// Chat identifier
   final int chatId;
 
-  /// Offset of the first transaction to return as received from the previous request; use empty string to get the first chunk of results
+  /// Offset of the first transaction to return as received from the previous request; use an empty string to get the first chunk of results
   final String offset;
 
   /// The maximum number of transactions to be returned; up to 100

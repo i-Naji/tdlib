@@ -112,7 +112,7 @@ final class SpeechRecognitionResultError extends SpeechRecognitionResult {
   /// The speech recognition failed
   const SpeechRecognitionResultError({required this.error});
 
-  /// Recognition error. An error with a message "MSG_VOICE_TOO_LONG" is returned when media duration is too big to be recognized
+  /// Recognition error. An error with a message "MSG_VOICE_TOO_LONG" is returned when the media duration is too long to be recognized
   final TdError error;
 
   /// Parses a [SpeechRecognitionResultError] from TDLib JSON.

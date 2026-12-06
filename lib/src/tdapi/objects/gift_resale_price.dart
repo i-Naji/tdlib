@@ -47,7 +47,7 @@ final class GiftResalePriceStar extends GiftResalePrice {
   /// Describes price of a resold gift in Telegram Stars
   const GiftResalePriceStar({required this.starCount});
 
-  /// The Telegram Star amount expected to be paid for the gift. Must be in the range getOption("gift_resale_star_count_min")-getOption("gift_resale_star_count_max") for gifts put for resale
+  /// The Telegram Star amount expected to be paid for the gift. Must be in the range getOption("gift_resale_star_count_min")-getOption("gift_resale_star_count_max") for gifts put up for resale
   final int starCount;
 
   /// Parses a [GiftResalePriceStar] from TDLib JSON.
@@ -78,7 +78,7 @@ final class GiftResalePriceGram extends GiftResalePrice {
   /// Describes price of a resold gift in TON Grams
   const GiftResalePriceGram({required this.gramCentCount});
 
-  /// The amount of 1/100 of Gram expected to be paid for the gift. Must be in the range getOption("gift_resale_gram_cent_count_min")-getOption("gift_resale_gram_cent_count_max")
+  /// The amount of 1/100 of a Gram expected to be paid for the gift. Must be in the range getOption("gift_resale_gram_cent_count_min")-getOption("gift_resale_gram_cent_count_max")
   final int gramCentCount;
 
   /// Parses a [GiftResalePriceGram] from TDLib JSON.

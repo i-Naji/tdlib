@@ -18,7 +18,7 @@ final class SavedMessagesTag extends TdObject {
   /// Label of the tag; 0-12 characters. Always empty if the tag is returned for a Saved Messages topic
   final String label;
 
-  /// Number of times the tag was used; may be 0 if the tag has non-empty label
+  /// Number of times the tag was used; may be 0 if the tag has a non-empty label
   final int count;
 
   /// Parses a [SavedMessagesTag] from TDLib JSON.

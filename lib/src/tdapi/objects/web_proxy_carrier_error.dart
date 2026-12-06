@@ -44,9 +44,9 @@ final class UndecodedWebProxyCarrierError extends WebProxyCarrierError {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// The application can't open the carrier, because the platform can't create hidden web views or define the bridge object; TDLib will not retry until the proxy is enabled again
+/// The application can't open the carrier because the platform can't create hidden web views or define the bridge object; TDLib will not retry until the proxy is enabled again
 final class WebProxyCarrierErrorUnsupported extends WebProxyCarrierError {
-  /// The application can't open the carrier, because the platform can't create hidden web views or define the bridge object; TDLib will not retry until the proxy is enabled again
+  /// The application can't open the carrier because the platform can't create hidden web views or define the bridge object; TDLib will not retry until the proxy is enabled again
   const WebProxyCarrierErrorUnsupported();
 
   /// Parses a [WebProxyCarrierErrorUnsupported] from TDLib JSON.

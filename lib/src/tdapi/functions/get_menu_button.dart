@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns menu button set by the bot for the given user; for bots only
+/// Returns the menu button set by the bot for the given user; for bots only
 ///
 /// Returns [BotMenuButton].
 final class GetMenuButton extends TdFunction<BotMenuButton> {
-  /// Returns menu button set by the bot for the given user; for bots only
+  /// Returns the menu button set by the bot for the given user; for bots only
   const GetMenuButton({required this.userId});
 
   /// Identifier of the user or 0 to get the default menu button

@@ -164,9 +164,9 @@ final class CommunityMemberStatusLeft extends CommunityMemberStatus {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The user or the chat was banned in the community; implies ban in all chats in the community
+/// The user or the chat was banned in the community; implies a ban in all chats in the community
 final class CommunityMemberStatusBanned extends CommunityMemberStatus {
-  /// The user or the chat was banned in the community; implies ban in all chats in the community
+  /// The user or the chat was banned in the community; implies a ban in all chats in the community
   const CommunityMemberStatusBanned();
 
   /// Parses a [CommunityMemberStatusBanned] from TDLib JSON.

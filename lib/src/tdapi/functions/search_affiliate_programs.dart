@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Searches affiliate programs that can be connected to the given affiliate
+/// Searches for affiliate programs that can be connected to the given affiliate
 ///
 /// Returns [FoundAffiliatePrograms].
 final class SearchAffiliatePrograms extends TdFunction<FoundAffiliatePrograms> {
-  /// Searches affiliate programs that can be connected to the given affiliate
+  /// Searches for affiliate programs that can be connected to the given affiliate
   const SearchAffiliatePrograms({
     required this.affiliate,
     required this.sortOrder,
@@ -15,13 +15,13 @@ final class SearchAffiliatePrograms extends TdFunction<FoundAffiliatePrograms> {
     required this.limit,
   });
 
-  /// The affiliate for which affiliate programs are searched for
+  /// The affiliate for which affiliate programs are searched
   final AffiliateType affiliate;
 
   /// Sort order for the results
   final AffiliateProgramSortOrder sortOrder;
 
-  /// Offset of the first affiliate program to return as received from the previous request; use empty string to get the first chunk of results
+  /// Offset of the first affiliate program to return as received from the previous request; use an empty string to get the first chunk of results
   final String offset;
 
   /// The maximum number of affiliate programs to return

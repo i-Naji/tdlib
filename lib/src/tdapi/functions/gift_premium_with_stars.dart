@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Allows to buy a Telegram Premium subscription for another user with payment in Telegram Stars; for bots only
+/// Allows buying a Telegram Premium subscription for another user with payment in Telegram Stars; for bots only
 ///
 /// Returns [Ok].
 final class GiftPremiumWithStars extends TdFunction<Ok> {
-  /// Allows to buy a Telegram Premium subscription for another user with payment in Telegram Stars; for bots only
+  /// Allows buying a Telegram Premium subscription for another user with payment in Telegram Stars; for bots only
   const GiftPremiumWithStars({
     required this.userId,
     required this.starCount,
@@ -18,7 +18,7 @@ final class GiftPremiumWithStars extends TdFunction<Ok> {
   /// Identifier of the user who will receive Telegram Premium
   final int userId;
 
-  /// The number of Telegram Stars to pay for subscription
+  /// The number of Telegram Stars to pay for a subscription
   final int starCount;
 
   /// Number of months the Telegram Premium subscription will be active for the user

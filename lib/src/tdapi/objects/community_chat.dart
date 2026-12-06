@@ -15,7 +15,7 @@ final class CommunityChat extends TdObject {
   /// Identifier of the chat in the community
   final int chatId;
 
-  /// True, if message history of the chat can be viewed
+  /// True, if the message history of the chat can be viewed
   final bool canViewHistory;
 
   /// True, if the chat is hidden in the list of community chats; for community administrators only

@@ -13,7 +13,7 @@ final class SetBusinessAccountBio extends TdFunction<Ok> {
     required this.bio,
   });
 
-  /// Unique identifier of business connection
+  /// Unique identifier of the business connection
   final String businessConnectionId;
 
   /// The new value of the bio; 0-getOption("bio_length_max") characters without line feeds

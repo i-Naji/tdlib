@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Contains information about one website the current user is logged in with Telegram
+/// Contains information about one website the current user is logged in to with Telegram
 final class ConnectedWebsite extends TdObject {
-  /// Contains information about one website the current user is logged in with Telegram
+  /// Contains information about one website the current user is logged in to with Telegram
   const ConnectedWebsite({
     required this.id,
     required this.domainName,
@@ -36,7 +36,7 @@ final class ConnectedWebsite extends TdObject {
   /// Point in time (Unix timestamp) when the user was logged in
   final int logInDate;
 
-  /// Point in time (Unix timestamp) when obtained authorization was last used
+  /// Point in time (Unix timestamp) when the obtained authorization was last used
   final int lastActiveDate;
 
   /// IP address from which the user was logged in, in human-readable format

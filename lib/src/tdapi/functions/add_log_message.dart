@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Adds a message to TDLib internal log. Can be called synchronously
+/// Adds a message to the TDLib internal log. Can be called synchronously
 ///
 /// Returns [Ok].
 final class AddLogMessage extends TdFunction<Ok> {
-  /// Adds a message to TDLib internal log. Can be called synchronously
+  /// Adds a message to the TDLib internal log. Can be called synchronously
   const AddLogMessage({required this.verbosityLevel, required this.text});
 
   /// The minimum verbosity level needed for the message to be logged; 0-1023

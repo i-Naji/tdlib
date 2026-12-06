@@ -3,12 +3,12 @@
 
 part of '../tdapi.dart';
 
-/// Returns settings for automatic moving of chats to and from the Archive chat lists
+/// Returns settings for automatic moving of chats to and from the Archive chat list
 ///
 /// Returns [ArchiveChatListSettings].
 final class GetArchiveChatListSettings
     extends TdFunction<ArchiveChatListSettings> {
-  /// Returns settings for automatic moving of chats to and from the Archive chat lists
+  /// Returns settings for automatic moving of chats to and from the Archive chat list
   const GetArchiveChatListSettings();
 
   @override

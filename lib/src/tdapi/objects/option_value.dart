@@ -86,9 +86,9 @@ final class OptionValueBoolean extends OptionValue {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Represents an unknown option or an option which has a default value
+/// Represents an unknown option or an option that has a default value
 final class OptionValueEmpty extends OptionValue {
-  /// Represents an unknown option or an option which has a default value
+  /// Represents an unknown option or an option that has a default value
   const OptionValueEmpty({this.extra, this.clientId});
 
   /// "@extra" of the request this object answers.

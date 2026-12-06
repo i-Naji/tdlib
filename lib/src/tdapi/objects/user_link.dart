@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// Contains an HTTPS URL, which can be used to get information about a user
+/// Contains an HTTPS URL that can be used to get information about a user
 final class UserLink extends TdObject {
-  /// Contains an HTTPS URL, which can be used to get information about a user
+  /// Contains an HTTPS URL that can be used to get information about a user
   const UserLink({
     required this.url,
     required this.expiresIn,
@@ -17,7 +17,7 @@ final class UserLink extends TdObject {
   /// The URL
   final String url;
 
-  /// Left time for which the link is valid, in seconds; 0 if the link is permanent
+  /// Remaining time for which the link is valid, in seconds; 0 if the link is permanent
   final int expiresIn;
 
   /// True, if a permanent link to the current user can be received; false if all links to the current user expire

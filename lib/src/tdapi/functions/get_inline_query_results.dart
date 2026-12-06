@@ -22,13 +22,13 @@ final class GetInlineQueryResults extends TdFunction<InlineQueryResults> {
   /// Identifier of the chat where the query was sent
   final int chatId;
 
-  /// Location of the user; pass null if unknown or the bot doesn't need user's location
+  /// Location of the user; pass null if unknown or the bot doesn't need the user's location
   final Location? userLocation;
 
   /// Text of the query
   final String query;
 
-  /// Offset of the first entry to return; use empty string to get the first chunk of results
+  /// Offset of the first entry to return; use an empty string to get the first chunk of results
   final String offset;
 
   @override

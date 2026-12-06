@@ -16,7 +16,7 @@ final class CreatedBasicGroupChat extends TdObject {
   /// Chat identifier
   final int chatId;
 
-  /// Information about failed to add members
+  /// Information about members who failed to be added
   final FailedToAddMembers failedToAddMembers;
 
   /// "@extra" of the request this object answers.

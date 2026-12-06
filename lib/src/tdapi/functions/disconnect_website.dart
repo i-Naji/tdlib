@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Disconnects website from the current user's Telegram account
+/// Disconnects a website from the current user's Telegram account
 ///
 /// Returns [Ok].
 final class DisconnectWebsite extends TdFunction<Ok> {
-  /// Disconnects website from the current user's Telegram account
+  /// Disconnects a website from the current user's Telegram account
   const DisconnectWebsite({required this.websiteId});
 
   /// Website identifier

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns default icon name for a folder. Can be called synchronously
+/// Returns the default icon name for a folder. Can be called synchronously
 ///
 /// Returns [ChatFolderIcon].
 final class GetChatFolderDefaultIconName extends TdFunction<ChatFolderIcon> {
-  /// Returns default icon name for a folder. Can be called synchronously
+  /// Returns the default icon name for a folder. Can be called synchronously
   const GetChatFolderDefaultIconName({required this.folder});
 
   /// Chat folder

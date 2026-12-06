@@ -16,7 +16,7 @@ final class SetStickerPositionInSet extends TdFunction<Ok> {
   /// Sticker
   final InputFile sticker;
 
-  /// New position of the sticker in the set, 0-based
+  /// New position of the sticker in the set; 0-based
   final int position;
 
   @override

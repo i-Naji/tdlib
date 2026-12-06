@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Sends a simple network request to the Telegram servers via proxy; for testing only. Can be called before authorization
+/// Sends a simple network request to the Telegram servers via a proxy; for testing only. Can be called before authorization
 ///
 /// Returns [Ok].
 final class TestProxy extends TdFunction<Ok> {
-  /// Sends a simple network request to the Telegram servers via proxy; for testing only. Can be called before authorization
+  /// Sends a simple network request to the Telegram servers via a proxy; for testing only. Can be called before authorization
   const TestProxy({
     required this.proxy,
     required this.dcId,
@@ -17,7 +17,7 @@ final class TestProxy extends TdFunction<Ok> {
   /// The proxy to test
   final Proxy proxy;
 
-  /// Identifier of a datacenter with which to test connection
+  /// Identifier of a datacenter with which to test the connection
   final int dcId;
 
   /// The maximum overall timeout for the request

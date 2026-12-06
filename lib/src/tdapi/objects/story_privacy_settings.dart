@@ -49,7 +49,7 @@ final class StoryPrivacySettingsEveryone extends StoryPrivacySettings {
   /// The story can be viewed by everyone
   const StoryPrivacySettingsEveryone({required this.exceptUserIds});
 
-  /// Identifiers of the users that can't see the story; always unknown and empty for non-owned stories
+  /// Identifiers of the users who can't see the story; always unknown and empty for non-owned stories
   final List<int> exceptUserIds;
 
   /// Parses a [StoryPrivacySettingsEveryone] from TDLib JSON.
@@ -84,7 +84,7 @@ final class StoryPrivacySettingsContacts extends StoryPrivacySettings {
   /// The story can be viewed by all contacts except chosen users
   const StoryPrivacySettingsContacts({required this.exceptUserIds});
 
-  /// User identifiers of the contacts that can't see the story; always unknown and empty for non-owned stories
+  /// User identifiers of the contacts who can't see the story; always unknown and empty for non-owned stories
   final List<int> exceptUserIds;
 
   /// Parses a [StoryPrivacySettingsContacts] from TDLib JSON.

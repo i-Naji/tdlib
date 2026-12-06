@@ -101,10 +101,10 @@ final class PaymentProviderStripe extends PaymentProvider {
   /// Stripe API publishable key
   final String publishableKey;
 
-  /// True, if the user country must be provided
+  /// True, if the user's country must be provided
   final bool needCountry;
 
-  /// True, if the user ZIP/postal code must be provided
+  /// True, if the user's ZIP/postal code must be provided
   final bool needPostalCode;
 
   /// True, if the cardholder name must be provided

@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Describes a paid media
+/// Describes paid media
 ///
 /// One of: [PaidMediaPreview], [PaidMediaPhoto], [PaidMediaVideo], [PaidMediaUnsupported]; or [UndecodedPaidMedia] for a type newer than this API.
 sealed class PaidMedia extends TdObject {

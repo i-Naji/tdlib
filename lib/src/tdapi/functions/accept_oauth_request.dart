@@ -22,10 +22,10 @@ final class AcceptOauthRequest extends TdFunction<HttpUrl> {
   /// The matching code chosen by the user
   final String matchCode;
 
-  /// Pass true if the current user allowed the bot that was returned in getOauthLinkInfo, to send them messages
+  /// Pass true if the current user allowed the bot that was returned in getOauthLinkInfo to send them messages
   final bool allowWriteAccess;
 
-  /// Pass true if the current user allowed the bot that was returned in getOauthLinkInfo, to access their phone number
+  /// Pass true if the current user allowed the bot that was returned in getOauthLinkInfo to access their phone number
   final bool allowPhoneNumberAccess;
 
   /// Pass data required to access the user's TON wallet via TON Connect if the current user allowed this; pass null if the access wasn't requested or the user declined access

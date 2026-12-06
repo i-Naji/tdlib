@@ -49,7 +49,7 @@ final class TonConnectConnectItemAddress extends TonConnectConnectItem {
   /// Address of the wallet
   const TonConnectConnectItemAddress({required this.network});
 
-  /// Stringified TON network global_id (e.g. "-239" for mainnet); may be empty
+  /// Stringified TON network global_id (e.g., "-239" for mainnet); may be empty
   final String network;
 
   /// Parses a [TonConnectConnectItemAddress] from TDLib JSON.
@@ -77,7 +77,7 @@ final class TonConnectConnectItemProof extends TonConnectConnectItem {
   /// Proof of the wallet ownership
   const TonConnectConnectItemProof({required this.payload});
 
-  /// Payload to be used for the proof (e.g. nonce + expiration timestamp)
+  /// Payload to be used for the proof (e.g., nonce + expiration timestamp)
   final String payload;
 
   /// Parses a [TonConnectConnectItemProof] from TDLib JSON.

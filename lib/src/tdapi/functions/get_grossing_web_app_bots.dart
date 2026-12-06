@@ -3,14 +3,14 @@
 
 part of '../tdapi.dart';
 
-/// Returns the most grossing Web App bots
+/// Returns the highest-grossing Web App bots
 ///
 /// Returns [FoundUsers].
 final class GetGrossingWebAppBots extends TdFunction<FoundUsers> {
-  /// Returns the most grossing Web App bots
+  /// Returns the highest-grossing Web App bots
   const GetGrossingWebAppBots({required this.offset, required this.limit});
 
-  /// Offset of the first entry to return as received from the previous request; use empty string to get the first chunk of results
+  /// Offset of the first entry to return as received from the previous request; use an empty string to get the first chunk of results
   final String offset;
 
   /// The maximum number of bots to be returned; up to 100

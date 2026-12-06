@@ -20,7 +20,7 @@ final class AnswerShippingQuery extends TdFunction<Ok> {
   /// Available shipping options
   final List<ShippingOption> shippingOptions;
 
-  /// An error message, empty on success
+  /// An error message; empty on success
   final String errorMessage;
 
   @override

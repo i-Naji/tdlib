@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Creates a new community for the given chat. Returns identifier of the created community
+/// Creates a new community for the given chat. Returns the identifier of the created community
 ///
 /// Returns [CommunityId].
 final class CreateCommunity extends TdFunction<CommunityId> {
-  /// Creates a new community for the given chat. Returns identifier of the created community
+  /// Creates a new community for the given chat. Returns the identifier of the created community
   const CreateCommunity({
     required this.name,
     required this.chatId,
@@ -17,7 +17,7 @@ final class CreateCommunity extends TdFunction<CommunityId> {
   /// Name of the new community
   final String name;
 
-  /// Identifier of the chat in the community; only chats with owned bots and owned basic group, supergroup and channel chats are allowed; basic group chats will be automatically upgraded to supergroup chats
+  /// Identifier of the chat in the community; only chats with owned bots and owned basic group, supergroup, and channel chats are allowed; basic group chats will be automatically upgraded to supergroup chats
   final int chatId;
 
   /// Pass true if the chat will be visible only to administrators of the community

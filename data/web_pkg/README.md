@@ -1,1 +1,1 @@
-tdweb for package:tdlib: TDLib 1.8.70, commit c8828d50f5eac2fc7089ce1089d7ce9095c61b5e, built by tool/build_tdweb.sh.
+tdweb for package:tdlib: TDLib 1.8.71, commit 1b9efe84d6e9a2e2f6eadeeea32b0726d2b8c25d, built by tool/build_tdweb.sh.

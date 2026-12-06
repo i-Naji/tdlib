@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns messages in a message thread of a message. Can be used only if messageProperties.can_get_message_thread == true. Message thread of a channel message is in the channel's linked supergroup. The messages are returned in reverse chronological order (i.e., in order of decreasing message.id). For optimal performance, the number of returned messages is chosen by TDLib
+/// Returns messages in a message thread of a message. Can be used only if messageProperties.can_get_message_thread == true. The message thread of a channel message is in the channel's linked supergroup. The messages are returned in reverse chronological order (i.e., in order of decreasing message.id). For optimal performance, the number of returned messages is chosen by TDLib
 ///
 /// Returns [Messages].
 final class GetMessageThreadHistory extends TdFunction<Messages> {
-  /// Returns messages in a message thread of a message. Can be used only if messageProperties.can_get_message_thread == true. Message thread of a channel message is in the channel's linked supergroup. The messages are returned in reverse chronological order (i.e., in order of decreasing message.id). For optimal performance, the number of returned messages is chosen by TDLib
+  /// Returns messages in a message thread of a message. Can be used only if messageProperties.can_get_message_thread == true. The message thread of a channel message is in the channel's linked supergroup. The messages are returned in reverse chronological order (i.e., in order of decreasing message.id). For optimal performance, the number of returned messages is chosen by TDLib
   const GetMessageThreadHistory({
     required this.chatId,
     required this.messageId,
@@ -19,7 +19,7 @@ final class GetMessageThreadHistory extends TdFunction<Messages> {
   /// Chat identifier
   final int chatId;
 
-  /// Message identifier, which thread history needs to be returned
+  /// Identifier of the message whose thread history needs to be returned
   final int messageId;
 
   /// Identifier of the message starting from which history must be fetched; use 0 to get results from the last message

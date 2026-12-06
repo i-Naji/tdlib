@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Sets access settings of a managed bot; for bots only
+/// Sets the access settings of a managed bot; for bots only
 ///
 /// Returns [Ok].
 final class SetManagedBotAccessSettings extends TdFunction<Ok> {
-  /// Sets access settings of a managed bot; for bots only
+  /// Sets the access settings of a managed bot; for bots only
   const SetManagedBotAccessSettings({
     required this.botUserId,
     required this.settings,

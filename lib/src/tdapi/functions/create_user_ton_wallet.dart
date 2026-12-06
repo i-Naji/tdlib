@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Creates a TON wallet for the specified regular user; can be used only if getOption("can_use_ton_wallet"). The current user must have positive TON wallet balance
+/// Creates a TON wallet for the specified regular user; can be used only if getOption("can_use_ton_wallet"). The current user must have a positive TON wallet balance
 ///
 /// Returns [UserTonWalletAddress].
 final class CreateUserTonWallet extends TdFunction<UserTonWalletAddress> {
-  /// Creates a TON wallet for the specified regular user; can be used only if getOption("can_use_ton_wallet"). The current user must have positive TON wallet balance
+  /// Creates a TON wallet for the specified regular user; can be used only if getOption("can_use_ton_wallet"). The current user must have a positive TON wallet balance
   const CreateUserTonWallet({required this.userId});
 
   /// Identifier of the user

@@ -20,7 +20,7 @@ final class RegisterUser extends TdFunction<Ok> {
   /// The last name of the user; 0-64 characters
   final String lastName;
 
-  /// Pass true to disable notification about the current user joining Telegram for other users that added them to contact list
+  /// Pass true to disable notification about the current user joining Telegram for other users who added them to the contact list
   final bool disableNotification;
 
   @override

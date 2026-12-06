@@ -42,9 +42,9 @@ final class UndecodedMessageReplyTo extends MessageReplyTo {
   String getConstructor() => _readString(json['@type']);
 }
 
-/// Describes a message replied by a given message
+/// Describes a message replied to by a given message
 final class MessageReplyToMessage extends MessageReplyTo {
-  /// Describes a message replied by a given message
+  /// Describes a message replied to by a given message
   const MessageReplyToMessage({
     required this.chatId,
     required this.messageId,
@@ -56,28 +56,28 @@ final class MessageReplyToMessage extends MessageReplyTo {
     this.content,
   });
 
-  /// The identifier of the chat to which the message belongs; may be 0 if the replied message is in unknown chat
+  /// The identifier of the chat to which the message belongs; may be 0 if the replied-to message is in an unknown chat
   final int chatId;
 
-  /// The identifier of the message; may be 0 if the replied message is in unknown chat
+  /// The identifier of the message; may be 0 if the replied-to message is in an unknown chat
   final int messageId;
 
-  /// Chosen quote from the replied message; may be null if none
+  /// Chosen quote from the replied-to message; may be null if none
   final TextQuote? quote;
 
-  /// Identifier of the checklist task in the original message that was replied; 0 if none
+  /// Identifier of the checklist task in the original message that was replied to; 0 if none
   final int checklistTaskId;
 
-  /// Identifier of the poll option in the original message that was replied; empty if none
+  /// Identifier of the poll option in the original message that was replied to; empty if none
   final String pollOptionId;
 
-  /// Information about origin of the message if the message was from another chat or topic; may be null for messages from the same chat
+  /// Information about the origin of the message if the message was from another chat or topic; may be null for messages from the same chat
   final MessageOrigin? origin;
 
   /// Point in time (Unix timestamp) when the message was sent if the message was from another chat or topic; 0 for messages from the same chat
   final int originSendDate;
 
-  /// Media content of the message if the message was from another chat or topic; may be null for messages from the same chat and messages without media. Can be only one of the following types: messageAnimation, messageAudio, messageChecklist, messageContact, messageDice, messageDocument, messageGame, messageGiveaway, messageGiveawayWinners, messageInvoice, messageLocation, messagePaidMedia, messagePhoto, messagePoll, messageStakeDice, messageSticker, messageStory, messageText (for link preview), messageVenue, messageVideo, messageVideoNote, messageVoiceNote, or messageWidget
+  /// Media content of the message if the message was from another chat or topic; may be null for messages from the same chat and messages without media. Can only be one of the following types: messageAnimation, messageAudio, messageChecklist, messageContact, messageDice, messageDocument, messageGame, messageGiveaway, messageGiveawayWinners, messageInvoice, messageLocation, messagePaidMedia, messagePhoto, messagePoll, messageStakeDice, messageSticker, messageStory, messageText (for link preview), messageVenue, messageVideo, messageVideoNote, messageVoiceNote, or messageWidget
   final MessageContent? content;
 
   /// Parses a [MessageReplyToMessage] from TDLib JSON.
@@ -136,9 +136,9 @@ final class MessageReplyToMessage extends MessageReplyTo {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// Describes a story replied by a given message
+/// Describes a story replied to by a given message
 final class MessageReplyToStory extends MessageReplyTo {
-  /// Describes a story replied by a given message
+  /// Describes a story replied to by a given message
   const MessageReplyToStory({
     required this.storyPosterChatId,
     required this.storyId,

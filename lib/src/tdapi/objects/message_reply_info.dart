@@ -14,7 +14,7 @@ final class MessageReplyInfo extends TdObject {
     required this.lastMessageId,
   });
 
-  /// Number of times the message was directly or indirectly replied
+  /// Number of times the message was directly or indirectly replied to
   final int replyCount;
 
   /// Identifiers of at most 3 recent repliers to the message; available in channels with a discussion supergroup. The users and chats are expected to be inaccessible: only their photo and name will be available

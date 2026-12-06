@@ -25,7 +25,7 @@ final class SetTdlibParameters extends TdFunction<Ok> {
     required this.applicationVersion,
   });
 
-  /// Pass true to use Telegram test environment instead of the production environment
+  /// Pass true to use the Telegram test environment instead of the production environment
   final bool useTestDc;
 
   /// The path to the directory for the persistent database; if empty, the current working directory will be used
@@ -40,7 +40,7 @@ final class SetTdlibParameters extends TdFunction<Ok> {
   /// Pass true to keep information about downloaded and uploaded files between application restarts
   final bool useFileDatabase;
 
-  /// Pass true to keep cache of users, basic groups, supergroups, channels and secret chats between restarts. Implies use_file_database
+  /// Pass true to keep cache of users, basic groups, supergroups, channels, and secret chats between restarts. Implies use_file_database
   final bool useChatInfoDatabase;
 
   /// Pass true to keep cache of chats and messages between restarts. Implies use_chat_info_database

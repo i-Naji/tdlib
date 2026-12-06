@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Sends an upgraded gift that is available for resale to another user or channel chat; gifts already owned by the current user must be transferred using transferGift and can't be passed to the method
+/// Sends an upgraded gift that is available for resale to another user or channel chat; gifts already owned by the current user must be transferred using transferGift and can't be passed to the method. Gifts for which upgradedGift.uses_on_chain_resale is true must be bought using getGiftOnChainPurchaseTransaction
 ///
 /// Returns [GiftResaleResult].
 final class SendResoldGift extends TdFunction<GiftResaleResult> {
-  /// Sends an upgraded gift that is available for resale to another user or channel chat; gifts already owned by the current user must be transferred using transferGift and can't be passed to the method
+  /// Sends an upgraded gift that is available for resale to another user or channel chat; gifts already owned by the current user must be transferred using transferGift and can't be passed to the method. Gifts for which upgradedGift.uses_on_chain_resale is true must be bought using getGiftOnChainPurchaseTransaction
   const SendResoldGift({
     required this.giftName,
     required this.ownerId,
@@ -28,7 +28,7 @@ final class SendResoldGift extends TdFunction<GiftResaleResult> {
   /// Text to show along with the gift; 0-getOption("gift_text_length_max") characters. Only Bold, Italic, Underline, Strikethrough, Spoiler, CustomEmoji, and DateTime entities are allowed. Must be empty if the receiver enabled paid messages and the price of the gift is less than the price of a paid message to the user
   final FormattedText text;
 
-  /// Pass true to show gift text and sender only to the gift receiver; otherwise, everyone will be able to see them
+  /// Pass true to show the gift text and sender only to the gift receiver; otherwise, everyone will be able to see them
   final bool isPrivate;
 
   @override

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns chats in a community, which were joined by a member of the community; requires can_ban_members administrator right in the community. Can be used to show chats that will be affected by the member ban
+/// Returns chats in a community that were joined by a member of the community; requires can_ban_members administrator right in the community. Can be used to show chats that will be affected by the member ban
 ///
 /// Returns [CommunityMemberChats].
 final class GetCommunityMemberChats extends TdFunction<CommunityMemberChats> {
-  /// Returns chats in a community, which were joined by a member of the community; requires can_ban_members administrator right in the community. Can be used to show chats that will be affected by the member ban
+  /// Returns chats in a community that were joined by a member of the community; requires can_ban_members administrator right in the community. Can be used to show chats that will be affected by the member ban
   const GetCommunityMemberChats({
     required this.communityId,
     required this.memberId,

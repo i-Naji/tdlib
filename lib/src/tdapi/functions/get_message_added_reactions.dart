@@ -25,7 +25,7 @@ final class GetMessageAddedReactions extends TdFunction<AddedReactions> {
   /// Type of the reactions to return; pass null to return all added reactions; reactionTypePaid isn't supported
   final ReactionType? reactionType;
 
-  /// Offset of the first entry to return as received from the previous request; use empty string to get the first chunk of results
+  /// Offset of the first entry to return as received from the previous request; use an empty string to get the first chunk of results
   final String offset;
 
   /// The maximum number of reactions to be returned; must be positive and can't be greater than 100

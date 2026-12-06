@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Returns approximate number of bots similar to the given bot
+/// Returns the approximate number of bots similar to the given bot
 ///
 /// Returns [Count].
 final class GetBotSimilarBotCount extends TdFunction<Count> {
-  /// Returns approximate number of bots similar to the given bot
+  /// Returns the approximate number of bots similar to the given bot
   const GetBotSimilarBotCount({
     required this.botUserId,
     required this.returnLocal,

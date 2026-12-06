@@ -144,10 +144,10 @@ final class CanSendMessageToUserResultUserHasPaidMessages
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The user can't be messaged, because they are deleted or unknown
+/// The user can't be messaged because they are deleted or unknown
 final class CanSendMessageToUserResultUserIsDeleted
     extends CanSendMessageToUserResult {
-  /// The user can't be messaged, because they are deleted or unknown
+  /// The user can't be messaged because they are deleted or unknown
   const CanSendMessageToUserResultUserIsDeleted({this.extra, this.clientId});
 
   /// "@extra" of the request this object answers.
@@ -187,10 +187,10 @@ final class CanSendMessageToUserResultUserIsDeleted
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The user can't be messaged, because they restrict new chats with non-contacts
+/// The user can't be messaged because they restrict new chats with non-contacts
 final class CanSendMessageToUserResultUserRestrictsNewChats
     extends CanSendMessageToUserResult {
-  /// The user can't be messaged, because they restrict new chats with non-contacts
+  /// The user can't be messaged because they restrict new chats with non-contacts
   const CanSendMessageToUserResultUserRestrictsNewChats({
     this.extra,
     this.clientId,

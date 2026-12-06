@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Informs TDLib that the user clicked Premium subscription button on the Premium features screen
+/// Informs TDLib that the user clicked the Premium subscription button on the Premium features screen
 ///
 /// Returns [Ok].
 final class ClickPremiumSubscriptionButton extends TdFunction<Ok> {
-  /// Informs TDLib that the user clicked Premium subscription button on the Premium features screen
+  /// Informs TDLib that the user clicked the Premium subscription button on the Premium features screen
   const ClickPremiumSubscriptionButton();
 
   @override

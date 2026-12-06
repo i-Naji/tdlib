@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Sets title of a video chat; requires groupCall.can_be_managed right
+/// Sets the title of a video chat; requires groupCall.can_be_managed right
 ///
 /// Returns [Ok].
 final class SetVideoChatTitle extends TdFunction<Ok> {
-  /// Sets title of a video chat; requires groupCall.can_be_managed right
+  /// Sets the title of a video chat; requires groupCall.can_be_managed right
   const SetVideoChatTitle({required this.groupCallId, required this.title});
 
   /// Group call identifier

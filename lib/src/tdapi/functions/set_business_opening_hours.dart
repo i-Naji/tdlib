@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes the business opening hours of the current user. Requires Telegram Business subscription
+/// Changes the business opening hours of the current user. Requires a Telegram Business subscription
 ///
 /// Returns [Ok].
 final class SetBusinessOpeningHours extends TdFunction<Ok> {
-  /// Changes the business opening hours of the current user. Requires Telegram Business subscription
+  /// Changes the business opening hours of the current user. Requires a Telegram Business subscription
   const SetBusinessOpeningHours({this.openingHours});
 
   /// The new opening hours of the business; pass null to remove the opening hours; up to 28 time intervals can be specified

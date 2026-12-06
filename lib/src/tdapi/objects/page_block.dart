@@ -219,7 +219,7 @@ final class PageBlockSectionHeading extends PageBlock {
   /// Text of the section heading
   final RichText text;
 
-  /// Relative size of the text font; 1-6, 1 is the largest, 6 is the smallest
+  /// Relative size of the text font; 1-6; 1 is the largest, 6 is the smallest
   final int size;
 
   /// Parses a [PageBlockSectionHeading] from TDLib JSON.
@@ -585,10 +585,10 @@ final class PageBlockBlockQuote extends PageBlock {
 /// An expandable block quote
 final class PageBlockExpandableBlockQuote extends PageBlock {
   /// An expandable block quote
-  const PageBlockExpandableBlockQuote({required this.text, this.credit});
+  const PageBlockExpandableBlockQuote({required this.blocks, this.credit});
 
-  /// Text of the quote
-  final RichText text;
+  /// Quote blocks
+  final List<PageBlock> blocks;
 
   /// Quote credit; may be null if none
   final RichText? credit;
@@ -596,14 +596,17 @@ final class PageBlockExpandableBlockQuote extends PageBlock {
   /// Parses a [PageBlockExpandableBlockQuote] from TDLib JSON.
   factory PageBlockExpandableBlockQuote.fromJson(Map<String, dynamic> json) =>
       PageBlockExpandableBlockQuote(
-        text: _readObject(json['text'], RichText.fromJson),
+        blocks: _readList<PageBlock>(
+          json['blocks'],
+          (e) => _readObject(e, PageBlock.fromJson),
+        ),
         credit: _readOptional(json['credit'], RichText.fromJson),
       );
 
   @override
   Map<String, dynamic> toJson() => {
     '@type': CONSTRUCTOR,
-    'text': text.toJson(),
+    'blocks': [for (final e in blocks) e.toJson()],
     'credit': credit?.toJson(),
   };
 
@@ -611,10 +614,10 @@ final class PageBlockExpandableBlockQuote extends PageBlock {
   /// field pass a function, e.g. `field: () => null` to clear it.
   @override
   PageBlockExpandableBlockQuote copyWith({
-    RichText? text,
+    List<PageBlock>? blocks,
     RichText? Function()? credit,
   }) => PageBlockExpandableBlockQuote(
-    text: text ?? this.text,
+    blocks: blocks ?? this.blocks,
     credit: credit != null ? credit() : this.credit,
   );
 
@@ -1034,7 +1037,7 @@ final class PageBlockEmbedded extends PageBlock {
   /// URL of the embedded page, if available
   final String url;
 
-  /// HTML-markup of the embedded page
+  /// HTML markup of the embedded page
   final String html;
 
   /// Poster photo, if available; may be null

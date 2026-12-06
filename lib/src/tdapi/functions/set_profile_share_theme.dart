@@ -10,7 +10,7 @@ final class SetProfileShareTheme extends TdFunction<Ok> {
   /// Changes the theme of the screen for sharing a link to the current user or a chat. The chat must have a username. Requires can_change_info administrator right in supergroups and channels
   const SetProfileShareTheme({required this.chatId, this.theme});
 
-  /// Identifier of the chat with the current user, or identifier of a supergroup or a channel chat
+  /// Identifier of the chat with the current user, or an identifier of a supergroup or a channel chat
   final int chatId;
 
   /// The new theme; pass null to use the default theme

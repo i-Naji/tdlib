@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Changes type of paid message reaction of the current user on a message. The message must have paid reaction added by the current user
+/// Changes the type of the paid message reaction of the current user on a message. The message must have a paid reaction added by the current user
 ///
 /// Returns [Ok].
 final class SetPaidMessageReactionType extends TdFunction<Ok> {
-  /// Changes type of paid message reaction of the current user on a message. The message must have paid reaction added by the current user
+  /// Changes the type of the paid message reaction of the current user on a message. The message must have a paid reaction added by the current user
   const SetPaidMessageReactionType({
     required this.chatId,
     required this.messageId,

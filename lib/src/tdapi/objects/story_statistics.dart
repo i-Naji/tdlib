@@ -3,9 +3,9 @@
 
 part of '../tdapi.dart';
 
-/// A detailed statistics about a story
+/// Detailed statistics about a story
 final class StoryStatistics extends TdObject {
-  /// A detailed statistics about a story
+  /// Detailed statistics about a story
   const StoryStatistics({
     required this.storyInteractionGraph,
     required this.storyReactionGraph,
@@ -13,10 +13,10 @@ final class StoryStatistics extends TdObject {
     this.clientId,
   });
 
-  /// A graph containing number of story views and shares
+  /// A graph containing the number of story views and shares
   final StatisticalGraph storyInteractionGraph;
 
-  /// A graph containing number of story reactions
+  /// A graph containing the number of story reactions
   final StatisticalGraph storyReactionGraph;
 
   /// "@extra" of the request this object answers.

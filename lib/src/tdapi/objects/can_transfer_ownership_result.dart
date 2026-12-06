@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Represents result of checking whether the current session can be used to transfer a chat ownership to another user
+/// Represents result of checking whether the current session can be used to transfer chat ownership to another user
 ///
 /// One of: [CanTransferOwnershipResultOk], [CanTransferOwnershipResultPasswordNeeded], [CanTransferOwnershipResultPasswordTooFresh], [CanTransferOwnershipResultSessionTooFresh]; or [UndecodedCanTransferOwnershipResult] for a type newer than this API.
 sealed class CanTransferOwnershipResult extends TdObject {
@@ -127,10 +127,10 @@ final class CanTransferOwnershipResultPasswordNeeded
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The 2-step verification was enabled recently, user needs to wait
+/// The 2-step verification was enabled recently; the user needs to wait
 final class CanTransferOwnershipResultPasswordTooFresh
     extends CanTransferOwnershipResult {
-  /// The 2-step verification was enabled recently, user needs to wait
+  /// The 2-step verification was enabled recently; the user needs to wait
   const CanTransferOwnershipResultPasswordTooFresh({
     required this.retryAfter,
     this.extra,
@@ -184,10 +184,10 @@ final class CanTransferOwnershipResultPasswordTooFresh
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// The session was created recently, user needs to wait
+/// The session was created recently; the user needs to wait
 final class CanTransferOwnershipResultSessionTooFresh
     extends CanTransferOwnershipResult {
-  /// The session was created recently, user needs to wait
+  /// The session was created recently; the user needs to wait
   const CanTransferOwnershipResultSessionTooFresh({
     required this.retryAfter,
     this.extra,

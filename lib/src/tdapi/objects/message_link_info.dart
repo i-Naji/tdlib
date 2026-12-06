@@ -22,7 +22,7 @@ final class MessageLinkInfo extends TdObject {
   /// True, if the link is a public link for a message or a forum topic in a chat
   final bool isPublic;
 
-  /// If found, identifier of the chat to which the link points, 0 otherwise
+  /// If found, the identifier of the chat to which the link points; 0 otherwise
   final int chatId;
 
   /// Identifier of the specific topic in which the message must be opened, or a topic to open if the message is missing; may be null if none

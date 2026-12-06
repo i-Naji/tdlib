@@ -13,10 +13,10 @@ final class RemoveMessageSenderBotVerification extends TdFunction<Ok> {
     required this.verifiedId,
   });
 
-  /// Identifier of the owned bot, which verified the user or the chat
+  /// Identifier of the owned bot that verified the user or the chat
   final int botUserId;
 
-  /// Identifier of the user or the supergroup or channel chat, which verification is removed
+  /// Identifier of the user or the supergroup or channel chat whose verification is removed
   final MessageSender verifiedId;
 
   @override
