@@ -45,7 +45,7 @@ final class UndecodedWidgetQueryType extends WidgetQueryType {
 /// The query contains data for the bot
 final class WidgetQueryTypeData extends WidgetQueryType {
   /// The query contains data for the bot
-  const WidgetQueryTypeData({required this.withWallet});
+  const WidgetQueryTypeData({this.withWallet = false});
 
   /// True, if the TON wallet card of the user who sends the query is sent to the bot along with the query
   final bool withWallet;

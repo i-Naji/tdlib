@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a list of time zones
 final class TimeZones extends TdObject {
   /// Contains a list of time zones
-  const TimeZones({required this.timeZones, this.extra, this.clientId});
+  const TimeZones({this.timeZones = const [], this.extra, this.clientId});
 
   /// A list of time zones
   final List<TimeZone> timeZones;

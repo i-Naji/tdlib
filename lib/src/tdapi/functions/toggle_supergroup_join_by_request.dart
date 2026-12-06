@@ -10,9 +10,9 @@ final class ToggleSupergroupJoinByRequest extends TdFunction<Ok> {
   /// Toggles whether all users directly joining the supergroup need to be approved by supergroup administrators; requires can_restrict_members administrator right
   const ToggleSupergroupJoinByRequest({
     required this.supergroupId,
-    required this.joinByRequest,
-    required this.guardBotUserId,
-    required this.applyToInviteLinks,
+    this.joinByRequest = false,
+    this.guardBotUserId = 0,
+    this.applyToInviteLinks = false,
   });
 
   /// Identifier of the supergroup that isn't a broadcast group and isn't a channel direct messages group

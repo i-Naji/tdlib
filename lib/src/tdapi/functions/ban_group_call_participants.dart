@@ -10,7 +10,7 @@ final class BanGroupCallParticipants extends TdFunction<Ok> {
   /// Bans users from a group call not bound to a chat; requires groupCall.is_owned. Only the owner of the group call can invite the banned users back
   const BanGroupCallParticipants({
     required this.groupCallId,
-    required this.userIds,
+    this.userIds = const [],
   });
 
   /// Group call identifier

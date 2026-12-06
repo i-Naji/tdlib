@@ -13,7 +13,7 @@ final class PlaceGiftAuctionBid extends TdFunction<Ok> {
     required this.starCount,
     required this.userId,
     required this.text,
-    required this.isPrivate,
+    this.isPrivate = false,
   });
 
   /// Identifier of the gift to place the bid on

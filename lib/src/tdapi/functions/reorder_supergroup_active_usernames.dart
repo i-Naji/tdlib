@@ -10,7 +10,7 @@ final class ReorderSupergroupActiveUsernames extends TdFunction<Ok> {
   /// Changes the order of active usernames of a supergroup or channel; requires owner privileges in the supergroup or channel
   const ReorderSupergroupActiveUsernames({
     required this.supergroupId,
-    required this.usernames,
+    this.usernames = const [],
   });
 
   /// Identifier of the supergroup or channel

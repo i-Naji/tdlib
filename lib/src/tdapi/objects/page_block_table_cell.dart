@@ -8,7 +8,7 @@ final class PageBlockTableCell extends TdObject {
   /// Represents a cell of a table
   const PageBlockTableCell({
     this.text,
-    required this.isHeader,
+    this.isHeader = false,
     required this.colspan,
     required this.rowspan,
     required this.align,

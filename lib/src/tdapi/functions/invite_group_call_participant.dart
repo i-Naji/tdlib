@@ -12,7 +12,7 @@ final class InviteGroupCallParticipant
   const InviteGroupCallParticipant({
     required this.groupCallId,
     required this.userId,
-    required this.isVideo,
+    this.isVideo = false,
   });
 
   /// Group call identifier

@@ -8,10 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class ToggleUsernameIsActive extends TdFunction<Ok> {
   /// Changes the active state for a username of the current user. The editable username can't be disabled. May return an error with a message "USERNAMES_ACTIVE_TOO_MUCH" if the maximum number of active usernames has been reached
-  const ToggleUsernameIsActive({
-    required this.username,
-    required this.isActive,
-  });
+  const ToggleUsernameIsActive({required this.username, this.isActive = false});
 
   /// The username to change
   final String username;

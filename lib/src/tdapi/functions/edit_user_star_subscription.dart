@@ -11,7 +11,7 @@ final class EditUserStarSubscription extends TdFunction<Ok> {
   const EditUserStarSubscription({
     required this.userId,
     required this.telegramPaymentChargeId,
-    required this.isCanceled,
+    this.isCanceled = false,
   });
 
   /// User identifier

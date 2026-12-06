@@ -123,7 +123,7 @@ final class TelegramPaymentPurposePremiumGiftCodes
     required this.boostedChatId,
     required this.currency,
     required this.amount,
-    required this.userIds,
+    this.userIds = const [],
     required this.monthCount,
     required this.text,
   });
@@ -274,7 +274,7 @@ final class TelegramPaymentPurposeStars extends TelegramPaymentPurpose {
     required this.currency,
     required this.amount,
     required this.starCount,
-    required this.chatId,
+    this.chatId = 0,
   });
 
   /// ISO 4217 currency code of the payment currency

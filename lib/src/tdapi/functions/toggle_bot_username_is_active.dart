@@ -11,7 +11,7 @@ final class ToggleBotUsernameIsActive extends TdFunction<Ok> {
   const ToggleBotUsernameIsActive({
     required this.botUserId,
     required this.username,
-    required this.isActive,
+    this.isActive = false,
   });
 
   /// Identifier of the target bot

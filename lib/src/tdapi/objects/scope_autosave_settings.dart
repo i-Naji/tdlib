@@ -7,8 +7,8 @@ part of '../tdapi.dart';
 final class ScopeAutosaveSettings extends TdObject {
   /// Contains autosave settings for an autosave settings scope
   const ScopeAutosaveSettings({
-    required this.autosavePhotos,
-    required this.autosaveVideos,
+    this.autosavePhotos = false,
+    this.autosaveVideos = false,
     required this.maxVideoFileSize,
   });
 

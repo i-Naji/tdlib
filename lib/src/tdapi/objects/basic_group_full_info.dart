@@ -9,12 +9,12 @@ final class BasicGroupFullInfo extends TdObject {
   const BasicGroupFullInfo({
     this.photo,
     required this.description,
-    required this.creatorUserId,
-    required this.members,
-    required this.canHideMembers,
-    required this.canToggleAggressiveAntiSpam,
+    this.creatorUserId = 0,
+    this.members = const [],
+    this.canHideMembers = false,
+    this.canToggleAggressiveAntiSpam = false,
     this.inviteLink,
-    required this.botCommands,
+    this.botCommands = const [],
     this.extra,
     this.clientId,
   });

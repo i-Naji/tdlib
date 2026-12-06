@@ -10,9 +10,9 @@ final class CreateVideoChat extends TdFunction<GroupCallId> {
   /// Creates a video chat (a group call bound to a chat); for basic groups, supergroups, and channels only; requires can_manage_video_chats administrator right
   const CreateVideoChat({
     required this.chatId,
-    required this.title,
+    this.title = '',
     required this.startDate,
-    required this.isRtmpStream,
+    this.isRtmpStream = false,
   });
 
   /// Identifier of a chat in which the video chat will be created

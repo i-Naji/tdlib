@@ -10,7 +10,7 @@ final class ToggleVideoChatMuteNewParticipants extends TdFunction<Ok> {
   /// Toggles whether new participants of a video chat can be unmuted only by administrators of the video chat. Requires groupCall.can_toggle_mute_new_participants right
   const ToggleVideoChatMuteNewParticipants({
     required this.groupCallId,
-    required this.muteNewParticipants,
+    this.muteNewParticipants = false,
   });
 
   /// Group call identifier

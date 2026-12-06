@@ -7,8 +7,8 @@ part of '../tdapi.dart';
 final class RestrictionInfo extends TdObject {
   /// Contains information about restrictions that must be applied to a chat or a message
   const RestrictionInfo({
-    required this.restrictionReason,
-    required this.hasSensitiveContent,
+    this.restrictionReason = '',
+    this.hasSensitiveContent = false,
   });
 
   /// A human-readable description of the reason why access to the content must be restricted. If empty, then the content can be accessed, but may be hidden with an 18+ spoiler anyway

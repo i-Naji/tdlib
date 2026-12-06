@@ -10,7 +10,7 @@ final class GetChatJoinRequests extends TdFunction<ChatJoinRequests> {
   /// Returns pending join requests in a chat
   const GetChatJoinRequests({
     required this.chatId,
-    required this.inviteLink,
+    this.inviteLink = '',
     required this.query,
     this.offsetRequest,
     required this.limit,

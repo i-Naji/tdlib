@@ -11,7 +11,7 @@ final class GetForumTopicHistory extends TdFunction<Messages> {
   const GetForumTopicHistory({
     required this.chatId,
     required this.forumTopicId,
-    required this.fromMessageId,
+    this.fromMessageId = 0,
     required this.offset,
     required this.limit,
   });

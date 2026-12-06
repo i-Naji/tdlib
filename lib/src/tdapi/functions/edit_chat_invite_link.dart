@@ -12,9 +12,9 @@ final class EditChatInviteLink extends TdFunction<ChatInviteLink> {
     required this.chatId,
     required this.inviteLink,
     required this.name,
-    required this.expirationDate,
-    required this.memberLimit,
-    required this.createsJoinRequest,
+    this.expirationDate = 0,
+    this.memberLimit = 0,
+    this.createsJoinRequest = false,
   });
 
   /// Chat identifier

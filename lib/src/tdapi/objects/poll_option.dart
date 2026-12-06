@@ -7,16 +7,16 @@ part of '../tdapi.dart';
 final class PollOption extends TdObject {
   /// Describes one answer option of a poll
   const PollOption({
-    required this.id,
+    this.id = '',
     required this.text,
     this.media,
     required this.voterCount,
     required this.votePercentage,
-    required this.recentVoterIds,
-    required this.isChosen,
-    required this.isBeingChosen,
+    this.recentVoterIds = const [],
+    this.isChosen = false,
+    this.isBeingChosen = false,
     this.author,
-    required this.additionDate,
+    this.additionDate = 0,
   });
 
   /// Unique identifier of the option in the poll; may be empty if yet unassigned

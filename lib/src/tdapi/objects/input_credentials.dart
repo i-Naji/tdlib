@@ -82,7 +82,7 @@ final class InputCredentialsSaved extends InputCredentials {
 /// Applies if a user enters new credentials on a payment provider website
 final class InputCredentialsNew extends InputCredentials {
   /// Applies if a user enters new credentials on a payment provider website
-  const InputCredentialsNew({required this.data, required this.allowSave});
+  const InputCredentialsNew({required this.data, this.allowSave = false});
 
   /// JSON-encoded data with the credential identifier from the payment provider
   final String data;

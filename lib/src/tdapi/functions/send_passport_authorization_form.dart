@@ -10,7 +10,7 @@ final class SendPassportAuthorizationForm extends TdFunction<Ok> {
   /// Sends a Telegram Passport authorization form, effectively sharing data with the service. This method must be called after getPassportAuthorizationFormAvailableElements if some previously available elements are going to be reused
   const SendPassportAuthorizationForm({
     required this.authorizationFormId,
-    required this.types,
+    this.types = const [],
   });
 
   /// Authorization form identifier

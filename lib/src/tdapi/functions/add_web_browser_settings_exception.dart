@@ -9,7 +9,7 @@ part of '../tdapi.dart';
 final class AddWebBrowserSettingsException extends TdFunction<Ok> {
   /// Adds special handling for the opening of the specified URL
   const AddWebBrowserSettingsException({
-    required this.openExternalBrowser,
+    this.openExternalBrowser = false,
     required this.url,
   });
 

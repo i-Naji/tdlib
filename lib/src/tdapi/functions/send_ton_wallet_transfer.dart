@@ -9,14 +9,14 @@ part of '../tdapi.dart';
 final class SendTonWalletTransfer extends TdFunction<TonWalletTransferResult> {
   /// Sends TON Grams from the user's TON wallet; can be used only if getOption("can_use_ton_wallet")
   const SendTonWalletTransfer({
-    required this.userId,
+    this.userId = 0,
     required this.address,
     required this.amount,
     required this.comment,
-    required this.isCommentEncrypted,
+    this.isCommentEncrypted = false,
     required this.sendingId,
     required this.regularTransferData,
-    required this.gaslessTransferData,
+    this.gaslessTransferData = '',
   });
 
   /// Identifier of the user who will receive the transfer; pass 0 if unknown

@@ -9,7 +9,7 @@ final class ChatMember extends TdObject {
   const ChatMember({
     required this.memberId,
     required this.tag,
-    required this.inviterUserId,
+    this.inviterUserId = 0,
     required this.joinedChatDate,
     required this.status,
     this.extra,

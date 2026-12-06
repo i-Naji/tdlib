@@ -10,7 +10,7 @@ final class UpgradedGiftModel extends TdObject {
     required this.name,
     required this.sticker,
     required this.rarity,
-    required this.isCrafted,
+    this.isCrafted = false,
   });
 
   /// Name of the model

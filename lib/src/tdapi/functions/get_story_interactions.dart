@@ -10,10 +10,10 @@ final class GetStoryInteractions extends TdFunction<StoryInteractions> {
   /// Returns interactions with a story. The method can be called only for stories posted on behalf of the current user
   const GetStoryInteractions({
     required this.storyId,
-    required this.query,
-    required this.onlyContacts,
-    required this.preferForwards,
-    required this.preferWithReaction,
+    this.query = '',
+    this.onlyContacts = false,
+    this.preferForwards = false,
+    this.preferWithReaction = false,
     required this.offset,
     required this.limit,
   });

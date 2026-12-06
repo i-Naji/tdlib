@@ -8,7 +8,7 @@ final class InlineKeyboardButton extends TdObject {
   /// Represents a single button in an inline keyboard
   const InlineKeyboardButton({
     required this.text,
-    required this.iconCustomEmojiId,
+    this.iconCustomEmojiId = 0,
     required this.style,
     required this.type,
   });

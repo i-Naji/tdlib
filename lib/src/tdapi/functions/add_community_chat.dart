@@ -11,7 +11,7 @@ final class AddCommunityChat extends TdFunction<Ok> {
   const AddCommunityChat({
     required this.communityId,
     required this.chatId,
-    required this.isHidden,
+    this.isHidden = false,
   });
 
   /// Identifier of the community

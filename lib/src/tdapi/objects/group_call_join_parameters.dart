@@ -9,8 +9,8 @@ final class GroupCallJoinParameters extends TdObject {
   const GroupCallJoinParameters({
     required this.audioSourceId,
     required this.payload,
-    required this.isMuted,
-    required this.isMyVideoEnabled,
+    this.isMuted = false,
+    this.isMyVideoEnabled = false,
   });
 
   /// Audio channel synchronization source identifier; received from tgcalls

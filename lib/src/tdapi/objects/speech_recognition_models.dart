@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class SpeechRecognitionModels extends TdObject {
   /// Contains models for on-device speech recognition
   const SpeechRecognitionModels({
-    required this.models,
+    this.models = const [],
     this.languageDetectionModel,
     this.voiceActivityDetectionModel,
     this.extra,

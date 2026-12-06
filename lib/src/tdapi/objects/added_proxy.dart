@@ -8,8 +8,8 @@ final class AddedProxy extends TdObject {
   /// Contains information about a proxy server added to the list of proxies
   const AddedProxy({
     required this.id,
-    required this.lastUsedDate,
-    required this.isEnabled,
+    this.lastUsedDate = 0,
+    this.isEnabled = false,
     required this.comment,
     required this.proxy,
     this.extra,

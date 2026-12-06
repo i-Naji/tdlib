@@ -319,8 +319,8 @@ final class PollMediaVideo extends PollMedia {
   /// A video
   const PollMediaVideo({
     required this.video,
-    required this.alternativeVideos,
-    required this.storyboards,
+    this.alternativeVideos = const [],
+    this.storyboards = const [],
     this.cover,
     required this.startTimestamp,
   });

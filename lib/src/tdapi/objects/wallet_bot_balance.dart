@@ -7,8 +7,8 @@ part of '../tdapi.dart';
 final class WalletBotBalance extends TdObject {
   /// Describes balance of the current user in the bot https://t.me/walt
   const WalletBotBalance({
-    required this.hasBalance,
-    required this.url,
+    this.hasBalance = false,
+    this.url = '',
     this.extra,
     this.clientId,
   });

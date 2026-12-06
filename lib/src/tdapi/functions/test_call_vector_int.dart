@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [TestVectorInt].
 final class TestCallVectorInt extends TdFunction<TestVectorInt> {
   /// Returns the received vector of numbers; for testing only. This is an offline method. Can be called before authorization
-  const TestCallVectorInt({required this.x});
+  const TestCallVectorInt({this.x = const []});
 
   /// Vector of numbers to return
   final List<int> x;

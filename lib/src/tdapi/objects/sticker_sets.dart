@@ -8,7 +8,7 @@ final class StickerSets extends TdObject {
   /// Represents a list of sticker sets
   const StickerSets({
     required this.totalCount,
-    required this.sets,
+    this.sets = const [],
     this.extra,
     this.clientId,
   });

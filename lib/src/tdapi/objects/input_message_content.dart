@@ -50,7 +50,7 @@ final class InputMessageText extends InputMessageContent {
   const InputMessageText({
     required this.text,
     this.linkPreviewOptions,
-    required this.clearDraft,
+    this.clearDraft = false,
   });
 
   /// Formatted text to be sent; 0-getOption("message_text_length_max") characters. Only Bold, Italic, Underline, Strikethrough, Spoiler, CustomEmoji, BlockQuote, ExpandableBlockQuote, Code, Pre, PreCode, TextUrl, MentionName, and DateTime entities are allowed to be specified manually
@@ -108,7 +108,7 @@ final class InputMessageRichMessage extends InputMessageContent {
   /// A rich message
   const InputMessageRichMessage({
     required this.message,
-    required this.clearDraft,
+    this.clearDraft = false,
   });
 
   /// The rich message to send
@@ -155,8 +155,8 @@ final class InputMessageAnimation extends InputMessageContent {
   const InputMessageAnimation({
     required this.animation,
     this.caption,
-    required this.showCaptionAboveMedia,
-    required this.hasSpoiler,
+    this.showCaptionAboveMedia = false,
+    this.hasSpoiler = false,
   });
 
   /// The animation to be sent
@@ -302,9 +302,9 @@ final class InputMessagePaidMedia extends InputMessageContent {
   /// A message with paid media; can be used only in channel chats with supergroupFullInfo.has_paid_media_allowed
   const InputMessagePaidMedia({
     required this.starCount,
-    required this.paidMedia,
+    this.paidMedia = const [],
     this.caption,
-    required this.showCaptionAboveMedia,
+    this.showCaptionAboveMedia = false,
     required this.payload,
   });
 
@@ -376,9 +376,9 @@ final class InputMessagePhoto extends InputMessageContent {
   const InputMessagePhoto({
     required this.photo,
     this.caption,
-    required this.showCaptionAboveMedia,
+    this.showCaptionAboveMedia = false,
     this.selfDestructType,
-    required this.hasSpoiler,
+    this.hasSpoiler = false,
   });
 
   /// Photo to be sent
@@ -492,9 +492,9 @@ final class InputMessageVideo extends InputMessageContent {
   const InputMessageVideo({
     required this.video,
     this.caption,
-    required this.showCaptionAboveMedia,
+    this.showCaptionAboveMedia = false,
     this.selfDestructType,
-    required this.hasSpoiler,
+    this.hasSpoiler = false,
   });
 
   /// Video to be sent
@@ -801,7 +801,7 @@ final class InputMessageContact extends InputMessageContent {
 /// A dice message
 final class InputMessageDice extends InputMessageContent {
   /// A dice message
-  const InputMessageDice({required this.emoji, required this.clearDraft});
+  const InputMessageDice({required this.emoji, this.clearDraft = false});
 
   /// Emoji on which the dice throw animation is based
   final String emoji;
@@ -895,9 +895,9 @@ final class InputMessageInvoice extends InputMessageContent {
     required this.photoWidth,
     required this.photoHeight,
     required this.payload,
-    required this.providerToken,
+    this.providerToken = '',
     required this.providerData,
-    required this.startParameter,
+    this.startParameter = '',
     this.paidMedia,
     this.paidMediaCaption,
   });
@@ -1027,20 +1027,20 @@ final class InputMessagePoll extends InputMessageContent {
   /// A message with a poll. Polls can't be sent to secret chats and channel direct messages chats. Polls can be sent to a private chat only if the chat is a chat with a bot or the Saved Messages chat
   const InputMessagePoll({
     required this.question,
-    required this.options,
+    this.options = const [],
     this.description,
     this.media,
-    required this.isAnonymous,
-    required this.allowsMultipleAnswers,
-    required this.allowsRevoting,
-    required this.membersOnly,
-    required this.countryCodes,
-    required this.shuffleOptions,
-    required this.hideResultsUntilCloses,
+    this.isAnonymous = false,
+    this.allowsMultipleAnswers = false,
+    this.allowsRevoting = false,
+    this.membersOnly = false,
+    this.countryCodes = const [],
+    this.shuffleOptions = false,
+    this.hideResultsUntilCloses = false,
     required this.type,
-    required this.openPeriod,
-    required this.closeDate,
-    required this.isClosed,
+    this.openPeriod = 0,
+    this.closeDate = 0,
+    this.isClosed = false,
   });
 
   /// Poll question; 1-255 characters (up to 300 characters for bots). Only custom emoji entities are allowed to be added and only by Premium users
@@ -1182,7 +1182,7 @@ final class InputMessageStakeDice extends InputMessageContent {
   const InputMessageStakeDice({
     required this.stateHash,
     required this.stakeGramAmount,
-    required this.clearDraft,
+    this.clearDraft = false,
   });
 
   /// Hash of the stake dice state. The state hash can be used only if it was received recently enough. Otherwise, a new state must be requested using getStakeDiceState
@@ -1311,15 +1311,15 @@ final class InputMessageChecklist extends InputMessageContent {
 final class InputMessageWidget extends InputMessageContent {
   /// A message with an HTML widget; for bots only
   const InputMessageWidget({
-    required this.width,
-    required this.height,
+    this.width = 0,
+    this.height = 0,
     required this.html,
     required this.publicData,
     required this.chatData,
     this.caption,
-    required this.showCaptionAboveMedia,
-    required this.allowQueries,
-    required this.isShared,
+    this.showCaptionAboveMedia = false,
+    this.allowQueries = false,
+    this.isShared = false,
   });
 
   /// Width of the widget; 0 if the widget must occupy the whole width of the message bubble
@@ -1416,7 +1416,7 @@ final class InputMessageSharedWidget extends InputMessageContent {
     required this.widgetId,
     required this.chatData,
     this.caption,
-    required this.showCaptionAboveMedia,
+    this.showCaptionAboveMedia = false,
   });
 
   /// Identifier of the shared widget
@@ -1477,8 +1477,8 @@ final class InputMessageForwarded extends InputMessageContent {
   const InputMessageForwarded({
     required this.fromChatId,
     required this.messageId,
-    required this.inGameShare,
-    required this.replaceVideoStartTimestamp,
+    this.inGameShare = false,
+    this.replaceVideoStartTimestamp = false,
     required this.newVideoStartTimestamp,
     this.copyOptions,
   });

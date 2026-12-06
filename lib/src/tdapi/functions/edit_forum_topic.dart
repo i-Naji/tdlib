@@ -11,9 +11,9 @@ final class EditForumTopic extends TdFunction<Ok> {
   const EditForumTopic({
     required this.chatId,
     required this.forumTopicId,
-    required this.name,
-    required this.editIconCustomEmoji,
-    required this.iconCustomEmojiId,
+    this.name = '',
+    this.editIconCustomEmoji = false,
+    this.iconCustomEmojiId = 0,
   });
 
   /// Identifier of the chat

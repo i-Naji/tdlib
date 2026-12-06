@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class ReorderQuickReplyShortcuts extends TdFunction<Ok> {
   /// Changes the order of quick reply shortcuts
-  const ReorderQuickReplyShortcuts({required this.shortcutIds});
+  const ReorderQuickReplyShortcuts({this.shortcutIds = const []});
 
   /// The new order of quick reply shortcuts
   final List<int> shortcutIds;

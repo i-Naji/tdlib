@@ -10,7 +10,7 @@ final class GetBotSimilarBotCount extends TdFunction<Count> {
   /// Returns the approximate number of bots similar to the given bot
   const GetBotSimilarBotCount({
     required this.botUserId,
-    required this.returnLocal,
+    this.returnLocal = false,
   });
 
   /// User identifier of the target bot

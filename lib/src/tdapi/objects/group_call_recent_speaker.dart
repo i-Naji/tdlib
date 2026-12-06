@@ -8,7 +8,7 @@ final class GroupCallRecentSpeaker extends TdObject {
   /// Describes a recently speaking participant in a group call
   const GroupCallRecentSpeaker({
     required this.participantId,
-    required this.isSpeaking,
+    this.isSpeaking = false,
   });
 
   /// Group call participant identifier

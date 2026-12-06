@@ -12,7 +12,7 @@ final class Animation extends TdObject {
     required this.height,
     required this.fileName,
     required this.mimeType,
-    required this.hasStickers,
+    this.hasStickers = false,
     this.minithumbnail,
     this.thumbnail,
     required this.animation,

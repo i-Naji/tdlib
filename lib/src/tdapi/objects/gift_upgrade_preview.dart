@@ -7,11 +7,11 @@ part of '../tdapi.dart';
 final class GiftUpgradePreview extends TdObject {
   /// Contains examples of possible upgraded gifts for the given regular gift
   const GiftUpgradePreview({
-    required this.models,
-    required this.symbols,
-    required this.backdrops,
-    required this.prices,
-    required this.nextPrices,
+    this.models = const [],
+    this.symbols = const [],
+    this.backdrops = const [],
+    this.prices = const [],
+    this.nextPrices = const [],
     this.extra,
     this.clientId,
   });

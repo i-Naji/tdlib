@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class TestVectorStringObject extends TdObject {
   /// A simple object containing a vector of objects that hold a string; for testing only
   const TestVectorStringObject({
-    required this.value,
+    this.value = const [],
     this.extra,
     this.clientId,
   });

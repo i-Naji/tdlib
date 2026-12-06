@@ -9,7 +9,7 @@ final class ChatInviteLinkMember extends TdObject {
   const ChatInviteLinkMember({
     required this.userId,
     required this.joinedChatDate,
-    required this.viaChatFolderInviteLink,
+    this.viaChatFolderInviteLink = false,
     required this.approverUserId,
   });
 

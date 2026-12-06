@@ -7,8 +7,8 @@ part of '../tdapi.dart';
 final class TonNfts extends TdObject {
   /// Represents a list of TON NFTs
   const TonNfts({
-    required this.nfts,
-    required this.nextOffset,
+    this.nfts = const [],
+    this.nextOffset = '',
     this.extra,
     this.clientId,
   });

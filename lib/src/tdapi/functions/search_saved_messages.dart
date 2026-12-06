@@ -9,10 +9,10 @@ part of '../tdapi.dart';
 final class SearchSavedMessages extends TdFunction<FoundChatMessages> {
   /// Searches for messages tagged by the given reaction and with the given words in the Saved Messages chat; for Telegram Premium users only. Returns the results in reverse chronological order, i.e., in order of decreasing message.id. For optimal performance, the number of returned messages is chosen by TDLib and can be smaller than the specified limit
   const SearchSavedMessages({
-    required this.savedMessagesTopicId,
+    this.savedMessagesTopicId = 0,
     this.tag,
     required this.query,
-    required this.fromMessageId,
+    this.fromMessageId = 0,
     required this.offset,
     required this.limit,
   });

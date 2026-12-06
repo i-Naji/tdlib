@@ -11,7 +11,7 @@ final class AddContact extends TdFunction<Ok> {
   const AddContact({
     required this.userId,
     required this.contact,
-    required this.sharePhoneNumber,
+    this.sharePhoneNumber = false,
   });
 
   /// Identifier of the user

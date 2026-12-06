@@ -8,8 +8,8 @@ final class TonWalletTransactions extends TdObject {
   /// Represents a list of TON Gram transactions
   const TonWalletTransactions({
     required this.gramAmount,
-    required this.transactions,
-    required this.nextOffset,
+    this.transactions = const [],
+    this.nextOffset = '',
     this.extra,
     this.clientId,
   });

@@ -8,8 +8,8 @@ final class PublicForwards extends TdObject {
   /// Represents a list of public forwards and reposts as a story of a message or a story
   const PublicForwards({
     required this.totalCount,
-    required this.forwards,
-    required this.nextOffset,
+    this.forwards = const [],
+    this.nextOffset = '',
     this.extra,
     this.clientId,
   });

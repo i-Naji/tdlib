@@ -11,7 +11,7 @@ final class ToggleSupergroupHasAggressiveAntiSpamEnabled
   /// Toggles whether aggressive anti-spam checks are enabled in the supergroup. Can be called only if supergroupFullInfo.can_toggle_aggressive_anti_spam == true
   const ToggleSupergroupHasAggressiveAntiSpamEnabled({
     required this.supergroupId,
-    required this.hasAggressiveAntiSpamEnabled,
+    this.hasAggressiveAntiSpamEnabled = false,
   });
 
   /// The identifier of the supergroup, which isn't a broadcast group

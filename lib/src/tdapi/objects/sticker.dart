@@ -7,11 +7,11 @@ part of '../tdapi.dart';
 final class Sticker extends TdObject {
   /// Describes a sticker
   const Sticker({
-    required this.id,
-    required this.setId,
+    this.id = 0,
+    this.setId = 0,
     required this.width,
     required this.height,
-    required this.emoji,
+    this.emoji = '',
     required this.format,
     required this.fullType,
     this.thumbnail,

@@ -9,7 +9,7 @@ final class ChatFolderInviteLink extends TdObject {
   const ChatFolderInviteLink({
     required this.inviteLink,
     required this.name,
-    required this.chatIds,
+    this.chatIds = const [],
     this.extra,
     this.clientId,
   });

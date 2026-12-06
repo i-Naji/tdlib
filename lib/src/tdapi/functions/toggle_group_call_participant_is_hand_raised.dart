@@ -11,7 +11,7 @@ final class ToggleGroupCallParticipantIsHandRaised extends TdFunction<Ok> {
   const ToggleGroupCallParticipantIsHandRaised({
     required this.groupCallId,
     required this.participantId,
-    required this.isHandRaised,
+    this.isHandRaised = false,
   });
 
   /// Group call identifier

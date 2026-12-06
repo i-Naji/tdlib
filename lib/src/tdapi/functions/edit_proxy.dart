@@ -11,7 +11,7 @@ final class EditProxy extends TdFunction<AddedProxy> {
   const EditProxy({
     required this.proxyId,
     required this.proxy,
-    required this.enable,
+    this.enable = false,
     required this.comment,
   });
 

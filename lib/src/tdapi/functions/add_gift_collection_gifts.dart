@@ -11,7 +11,7 @@ final class AddGiftCollectionGifts extends TdFunction<GiftCollection> {
   const AddGiftCollectionGifts({
     required this.ownerId,
     required this.collectionId,
-    required this.receivedGiftIds,
+    this.receivedGiftIds = const [],
   });
 
   /// Identifier of the user or the channel chat that owns the collection

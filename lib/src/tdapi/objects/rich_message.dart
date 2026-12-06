@@ -7,9 +7,9 @@ part of '../tdapi.dart';
 final class RichMessage extends TdObject {
   /// Describes a message with rich formatting
   const RichMessage({
-    required this.blocks,
-    required this.isRtl,
-    required this.isFull,
+    this.blocks = const [],
+    this.isRtl = false,
+    this.isFull = false,
     this.extra,
     this.clientId,
   });

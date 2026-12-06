@@ -10,8 +10,8 @@ final class ToggleBotIsAddedToAttachmentMenu extends TdFunction<Ok> {
   /// Adds a bot to or removes it from the attachment and side menus. The bot can be added to the menus only if userTypeBot.can_be_added_to_attachment_menu == true
   const ToggleBotIsAddedToAttachmentMenu({
     required this.botUserId,
-    required this.isAdded,
-    required this.allowWriteAccess,
+    this.isAdded = false,
+    this.allowWriteAccess = false,
   });
 
   /// Bot's user identifier

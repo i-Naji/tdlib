@@ -10,11 +10,11 @@ final class AnswerInlineQuery extends TdFunction<Ok> {
   /// Sets the result of an inline query; for bots only
   const AnswerInlineQuery({
     required this.inlineQueryId,
-    required this.isPersonal,
+    this.isPersonal = false,
     this.button,
-    required this.results,
+    this.results = const [],
     required this.cacheTime,
-    required this.nextOffset,
+    this.nextOffset = '',
   });
 
   /// Identifier of the inline query

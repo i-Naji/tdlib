@@ -45,7 +45,7 @@ final class UndecodedBotSetting extends BotSetting {
 /// A setting for managing whether the bot supports inline queries
 final class BotSettingIsInline extends BotSetting {
   /// A setting for managing whether the bot supports inline queries
-  const BotSettingIsInline({required this.isInline});
+  const BotSettingIsInline({this.isInline = false});
 
   /// True, if the bot supports inline queries
   final bool isInline;
@@ -76,7 +76,7 @@ final class BotSettingIsInline extends BotSetting {
 /// A setting for managing the placeholder for inline queries to the bot
 final class BotSettingInlineQueryPlaceholder extends BotSetting {
   /// A setting for managing the placeholder for inline queries to the bot
-  const BotSettingInlineQueryPlaceholder({required this.placeholder});
+  const BotSettingInlineQueryPlaceholder({this.placeholder = ''});
 
   /// Placeholder for inline queries (displayed in the application input field); pass an empty string to use the default placeholder
   final String placeholder;
@@ -112,7 +112,7 @@ final class BotSettingInlineQueryPlaceholder extends BotSetting {
 /// A setting for managing whether the location of the user is expected to be sent with every inline query to the bot
 final class BotSettingNeedLocation extends BotSetting {
   /// A setting for managing whether the location of the user is expected to be sent with every inline query to the bot
-  const BotSettingNeedLocation({required this.needLocation});
+  const BotSettingNeedLocation({this.needLocation = false});
 
   /// True, if the location of the user is expected to be sent with every inline query to the bot
   final bool needLocation;
@@ -143,7 +143,7 @@ final class BotSettingNeedLocation extends BotSetting {
 /// A setting for managing the share of chosen inline query results that are received by the bot in updateNewChosenInlineResult
 final class BotSettingInlineFeedback extends BotSetting {
   /// A setting for managing the share of chosen inline query results that are received by the bot in updateNewChosenInlineResult
-  const BotSettingInlineFeedback({required this.shareDenominator});
+  const BotSettingInlineFeedback({this.shareDenominator = 0});
 
   /// Denominator of the share of chosen inline query results that are received by the bot; the bot receives 1 out of share_denominator chosen results. Must be one of 1, 10, 100, or 1000; pass 0 to stop receiving chosen inline query results
   final int shareDenominator;
@@ -178,7 +178,7 @@ final class BotSettingInlineFeedback extends BotSetting {
 /// A setting for managing whether the bot can be invited to basic group and supergroup chats
 final class BotSettingCanJoinGroups extends BotSetting {
   /// A setting for managing whether the bot can be invited to basic group and supergroup chats
-  const BotSettingCanJoinGroups({required this.canJoinGroups});
+  const BotSettingCanJoinGroups({this.canJoinGroups = false});
 
   /// True, if the bot can be invited to basic group and supergroup chats
   final bool canJoinGroups;
@@ -214,7 +214,7 @@ final class BotSettingCanJoinGroups extends BotSetting {
 final class BotSettingCanReadAllGroupMessages extends BotSetting {
   /// A setting for managing whether the bot can read all messages in basic group or supergroup chats and not just those addressed to the bot
   const BotSettingCanReadAllGroupMessages({
-    required this.canReadAllGroupMessages,
+    this.canReadAllGroupMessages = false,
   });
 
   /// True, if the bot can read all messages in basic group or supergroup chats and not just those addressed to the bot
@@ -252,7 +252,7 @@ final class BotSettingCanReadAllGroupMessages extends BotSetting {
 /// A setting for managing whether the bot supports connection to user accounts for chat automation
 final class BotSettingCanConnectToBusiness extends BotSetting {
   /// A setting for managing whether the bot supports connection to user accounts for chat automation
-  const BotSettingCanConnectToBusiness({required this.canConnectToBusiness});
+  const BotSettingCanConnectToBusiness({this.canConnectToBusiness = false});
 
   /// True, if the bot supports connection to user accounts for chat automation
   final bool canConnectToBusiness;
@@ -287,7 +287,7 @@ final class BotSettingCanConnectToBusiness extends BotSetting {
 /// A setting for managing whether the bot can manage other bots
 final class BotSettingCanManageBots extends BotSetting {
   /// A setting for managing whether the bot can manage other bots
-  const BotSettingCanManageBots({required this.canManageBots});
+  const BotSettingCanManageBots({this.canManageBots = false});
 
   /// True, if the bot can manage other bots
   final bool canManageBots;
@@ -322,7 +322,7 @@ final class BotSettingCanManageBots extends BotSetting {
 /// A setting for managing whether the bot can be queried by username from any non-secret chat
 final class BotSettingSupportsGuestQueries extends BotSetting {
   /// A setting for managing whether the bot can be queried by username from any non-secret chat
-  const BotSettingSupportsGuestQueries({required this.supportsGuestQueries});
+  const BotSettingSupportsGuestQueries({this.supportsGuestQueries = false});
 
   /// True, if the bot can be queried by username from any non-secret chat
   final bool supportsGuestQueries;
@@ -357,7 +357,7 @@ final class BotSettingSupportsGuestQueries extends BotSetting {
 /// A setting for managing whether the bot can be set as a guard bot in supergroup chats
 final class BotSettingIsGuard extends BotSetting {
   /// A setting for managing whether the bot can be set as a guard bot in supergroup chats
-  const BotSettingIsGuard({required this.isGuard});
+  const BotSettingIsGuard({this.isGuard = false});
 
   /// True, if the bot can be set as a guard bot in supergroup chats
   final bool isGuard;
@@ -385,7 +385,7 @@ final class BotSettingIsGuard extends BotSetting {
 /// A setting for managing whether the bot has topics
 final class BotSettingHasTopics extends BotSetting {
   /// A setting for managing whether the bot has topics
-  const BotSettingHasTopics({required this.hasTopics});
+  const BotSettingHasTopics({this.hasTopics = false});
 
   /// True, if the bot has topics
   final bool hasTopics;
@@ -417,7 +417,7 @@ final class BotSettingHasTopics extends BotSetting {
 final class BotSettingAllowsUsersToCreateTopics extends BotSetting {
   /// A setting for managing whether users can create and delete topics in the chat with the bot
   const BotSettingAllowsUsersToCreateTopics({
-    required this.allowsUsersToCreateTopics,
+    this.allowsUsersToCreateTopics = false,
   });
 
   /// True, if users can create and delete topics in the chat with the bot
@@ -456,7 +456,7 @@ final class BotSettingAllowsUsersToCreateTopics extends BotSetting {
 /// A setting for managing whether topics of the bot are shown in a sidebar
 final class BotSettingHasTopicSidebar extends BotSetting {
   /// A setting for managing whether topics of the bot are shown in a sidebar
-  const BotSettingHasTopicSidebar({required this.hasTopicSidebar});
+  const BotSettingHasTopicSidebar({this.hasTopicSidebar = false});
 
   /// True, if the bot has topics, which are shown in a sidebar
   final bool hasTopicSidebar;
@@ -491,9 +491,7 @@ final class BotSettingHasTopicSidebar extends BotSetting {
 /// A setting for managing whether the bot can communicate with other bots in groups, private chats, and through business accounts
 final class BotSettingCanCommunicateWithBots extends BotSetting {
   /// A setting for managing whether the bot can communicate with other bots in groups, private chats, and through business accounts
-  const BotSettingCanCommunicateWithBots({
-    required this.canCommunicateWithBots,
-  });
+  const BotSettingCanCommunicateWithBots({this.canCommunicateWithBots = false});
 
   /// True, if the bot can communicate with other bots in groups, private chats, and through business accounts
   final bool canCommunicateWithBots;

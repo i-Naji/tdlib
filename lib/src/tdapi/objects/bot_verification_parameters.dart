@@ -10,7 +10,7 @@ final class BotVerificationParameters extends TdObject {
     required this.iconCustomEmojiId,
     required this.organizationName,
     this.defaultCustomDescription,
-    required this.canSetCustomDescription,
+    this.canSetCustomDescription = false,
   });
 
   /// Identifier of the custom emoji that is used as the verification sign

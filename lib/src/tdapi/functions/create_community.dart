@@ -11,7 +11,7 @@ final class CreateCommunity extends TdFunction<CommunityId> {
   const CreateCommunity({
     required this.name,
     required this.chatId,
-    required this.isChatHidden,
+    this.isChatHidden = false,
   });
 
   /// Name of the new community

@@ -10,7 +10,7 @@ final class DeleteBusinessMessages extends TdFunction<Ok> {
   /// Deletes messages on behalf of a business account; for bots only
   const DeleteBusinessMessages({
     required this.businessConnectionId,
-    required this.messageIds,
+    this.messageIds = const [],
   });
 
   /// Unique identifier of the business connection through which the messages were received

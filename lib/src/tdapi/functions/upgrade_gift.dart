@@ -11,8 +11,8 @@ final class UpgradeGift extends TdFunction<UpgradeGiftResult> {
   const UpgradeGift({
     required this.businessConnectionId,
     required this.receivedGiftId,
-    required this.keepOriginalDetails,
-    required this.starCount,
+    this.keepOriginalDetails = false,
+    this.starCount = 0,
   });
 
   /// Unique identifier of the business connection on behalf of which to send the request; for bots only

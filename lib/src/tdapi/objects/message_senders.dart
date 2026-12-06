@@ -8,7 +8,7 @@ final class MessageSenders extends TdObject {
   /// Represents a list of message senders
   const MessageSenders({
     required this.totalCount,
-    required this.senders,
+    this.senders = const [],
     this.extra,
     this.clientId,
   });

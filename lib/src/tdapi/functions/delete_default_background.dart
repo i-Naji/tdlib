@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class DeleteDefaultBackground extends TdFunction<Ok> {
   /// Deletes the default background for chats
-  const DeleteDefaultBackground({required this.forDarkTheme});
+  const DeleteDefaultBackground({this.forDarkTheme = false});
 
   /// Pass true if the background is deleted for a dark theme
   final bool forDarkTheme;

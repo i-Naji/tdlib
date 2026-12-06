@@ -8,7 +8,7 @@ final class MessageReplyInfo extends TdObject {
   /// Contains information about replies to a message
   const MessageReplyInfo({
     required this.replyCount,
-    required this.recentReplierIds,
+    this.recentReplierIds = const [],
     required this.lastReadInboxMessageId,
     required this.lastReadOutboxMessageId,
     required this.lastMessageId,

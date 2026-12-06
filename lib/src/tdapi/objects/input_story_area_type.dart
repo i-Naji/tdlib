@@ -138,8 +138,8 @@ final class InputStoryAreaTypeSuggestedReaction extends InputStoryAreaType {
   /// An area pointing to a suggested reaction
   const InputStoryAreaTypeSuggestedReaction({
     required this.reactionType,
-    required this.isDark,
-    required this.isFlipped,
+    this.isDark = false,
+    this.isFlipped = false,
   });
 
   /// Type of the reaction

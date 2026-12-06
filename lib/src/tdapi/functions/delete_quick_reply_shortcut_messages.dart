@@ -10,7 +10,7 @@ final class DeleteQuickReplyShortcutMessages extends TdFunction<Ok> {
   /// Deletes the specified quick reply messages
   const DeleteQuickReplyShortcutMessages({
     required this.shortcutId,
-    required this.messageIds,
+    this.messageIds = const [],
   });
 
   /// Unique identifier of the quick reply shortcut to which the messages belong

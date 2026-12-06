@@ -59,9 +59,9 @@ final class ChatStatisticsSupergroup extends ChatStatistics {
     required this.actionGraph,
     required this.dayGraph,
     required this.weekGraph,
-    required this.topSenders,
-    required this.topAdministrators,
-    required this.topInviters,
+    this.topSenders = const [],
+    this.topAdministrators = const [],
+    this.topInviters = const [],
     this.extra,
     this.clientId,
   });
@@ -263,7 +263,7 @@ final class ChatStatisticsChannel extends ChatStatistics {
     required this.storyInteractionGraph,
     required this.storyReactionGraph,
     required this.instantViewInteractionGraph,
-    required this.recentInteractions,
+    this.recentInteractions = const [],
     this.extra,
     this.clientId,
   });

@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a list of passkeys
 final class Passkeys extends TdObject {
   /// Contains a list of passkeys
-  const Passkeys({required this.passkeys, this.extra, this.clientId});
+  const Passkeys({this.passkeys = const [], this.extra, this.clientId});
 
   /// List of passkeys
   final List<Passkey> passkeys;

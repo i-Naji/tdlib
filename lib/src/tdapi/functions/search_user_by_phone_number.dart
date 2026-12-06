@@ -10,7 +10,7 @@ final class SearchUserByPhoneNumber extends TdFunction<User> {
   /// Searches for a user by their phone number. Returns a 404 error if the user can't be found
   const SearchUserByPhoneNumber({
     required this.phoneNumber,
-    required this.onlyLocal,
+    this.onlyLocal = false,
   });
 
   /// Phone number to search for

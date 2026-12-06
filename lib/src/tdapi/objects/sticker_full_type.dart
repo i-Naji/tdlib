@@ -125,7 +125,7 @@ final class StickerFullTypeCustomEmoji extends StickerFullType {
   /// The sticker is a custom emoji to be used inside message text and caption. Currently, only Telegram Premium users can use custom emoji
   const StickerFullTypeCustomEmoji({
     required this.customEmojiId,
-    required this.needsRepainting,
+    this.needsRepainting = false,
   });
 
   /// Identifier of the custom emoji

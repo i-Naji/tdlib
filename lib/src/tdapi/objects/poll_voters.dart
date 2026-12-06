@@ -8,7 +8,7 @@ final class PollVoters extends TdObject {
   /// Represents a list of poll voters
   const PollVoters({
     required this.totalCount,
-    required this.voters,
+    this.voters = const [],
     this.extra,
     this.clientId,
   });

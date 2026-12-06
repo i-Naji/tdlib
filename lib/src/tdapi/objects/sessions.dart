@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class Sessions extends TdObject {
   /// Contains a list of sessions
   const Sessions({
-    required this.sessions,
+    this.sessions = const [],
     required this.inactiveSessionTtlDays,
     this.extra,
     this.clientId,

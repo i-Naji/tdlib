@@ -12,7 +12,7 @@ final class CreateChatFolderInviteLink
   const CreateChatFolderInviteLink({
     required this.chatFolderId,
     required this.name,
-    required this.chatIds,
+    this.chatIds = const [],
   });
 
   /// Chat folder identifier

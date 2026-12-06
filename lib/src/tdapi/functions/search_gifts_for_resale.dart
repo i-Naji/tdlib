@@ -11,11 +11,11 @@ final class SearchGiftsForResale extends TdFunction<GiftsForResale> {
   const SearchGiftsForResale({
     required this.giftId,
     required this.order,
-    required this.forCrafting,
-    required this.forStars,
-    required this.forGrams,
-    required this.forFragment,
-    required this.attributes,
+    this.forCrafting = false,
+    this.forStars = false,
+    this.forGrams = false,
+    this.forFragment = false,
+    this.attributes = const [],
     required this.offset,
     required this.limit,
   });

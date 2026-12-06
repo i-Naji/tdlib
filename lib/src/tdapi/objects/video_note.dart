@@ -8,7 +8,7 @@ final class VideoNote extends TdObject {
   /// Describes a video note. The video must be equal in width and height, cropped to a circle, and stored in MPEG4 format
   const VideoNote({
     required this.duration,
-    required this.waveform,
+    this.waveform = '',
     required this.length,
     this.minithumbnail,
     this.thumbnail,

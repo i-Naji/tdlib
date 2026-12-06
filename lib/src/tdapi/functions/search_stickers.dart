@@ -11,8 +11,8 @@ final class SearchStickers extends TdFunction<Stickers> {
   const SearchStickers({
     required this.stickerType,
     required this.emojis,
-    required this.query,
-    required this.inputLanguageCodes,
+    this.query = '',
+    this.inputLanguageCodes = const [],
     required this.offset,
     required this.limit,
   });

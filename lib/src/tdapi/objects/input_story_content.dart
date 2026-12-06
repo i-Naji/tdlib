@@ -49,7 +49,7 @@ final class InputStoryContentPhoto extends InputStoryContent {
   /// A photo story
   const InputStoryContentPhoto({
     required this.photo,
-    required this.addedStickerFileIds,
+    this.addedStickerFileIds = const [],
   });
 
   /// Photo to send. The photo must be at most 10 MB in size. The photo size must be 1080x1920
@@ -98,10 +98,10 @@ final class InputStoryContentVideo extends InputStoryContent {
   /// A video story
   const InputStoryContentVideo({
     required this.video,
-    required this.addedStickerFileIds,
+    this.addedStickerFileIds = const [],
     required this.duration,
     required this.coverFrameTimestamp,
-    required this.isAnimation,
+    this.isAnimation = false,
   });
 
   /// Video to be sent. The video size must be 720x1280. The video must be streamable and stored in MPEG4 format, after encoding with H.265 codec and key frames added each second

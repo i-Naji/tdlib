@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a list of hashtags
 final class Hashtags extends TdObject {
   /// Contains a list of hashtags
-  const Hashtags({required this.hashtags, this.extra, this.clientId});
+  const Hashtags({this.hashtags = const [], this.extra, this.clientId});
 
   /// A list of hashtags
   final List<String> hashtags;

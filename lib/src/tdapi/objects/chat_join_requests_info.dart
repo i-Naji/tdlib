@@ -6,7 +6,10 @@ part of '../tdapi.dart';
 /// Contains information about pending join requests for a chat
 final class ChatJoinRequestsInfo extends TdObject {
   /// Contains information about pending join requests for a chat
-  const ChatJoinRequestsInfo({required this.totalCount, required this.userIds});
+  const ChatJoinRequestsInfo({
+    required this.totalCount,
+    this.userIds = const [],
+  });
 
   /// Total number of pending join requests
   final int totalCount;

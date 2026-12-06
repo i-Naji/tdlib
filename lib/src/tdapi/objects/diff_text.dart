@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// A text with some changes highlighted
 final class DiffText extends TdObject {
   /// A text with some changes highlighted
-  const DiffText({required this.text, required this.entities});
+  const DiffText({required this.text, this.entities = const []});
 
   /// The text
   final String text;

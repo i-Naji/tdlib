@@ -8,10 +8,10 @@ final class SuggestedPostInfo extends TdObject {
   /// Contains information about a suggested post. If the post can be approved or declined, then changes to the post can also be suggested. Use sendMessage with a reply to the message and suggested post information to suggest message changes. Use addOffer to suggest price or time changes
   const SuggestedPostInfo({
     this.price,
-    required this.sendDate,
+    this.sendDate = 0,
     required this.state,
-    required this.canBeApproved,
-    required this.canBeDeclined,
+    this.canBeApproved = false,
+    this.canBeDeclined = false,
   });
 
   /// Price of the suggested post; may be null if the post is non-paid

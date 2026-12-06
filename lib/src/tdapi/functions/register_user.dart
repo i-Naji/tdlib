@@ -11,7 +11,7 @@ final class RegisterUser extends TdFunction<Ok> {
   const RegisterUser({
     required this.firstName,
     required this.lastName,
-    required this.disableNotification,
+    this.disableNotification = false,
   });
 
   /// The first name of the user; 1-64 characters

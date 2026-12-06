@@ -10,7 +10,7 @@ final class GetBotMediaPreviewInfo extends TdFunction<BotMediaPreviewInfo> {
   /// Returns the list of media previews for the given language and the list of languages for which the bot has dedicated previews
   const GetBotMediaPreviewInfo({
     required this.botUserId,
-    required this.languageCode,
+    this.languageCode = '',
   });
 
   /// Identifier of the target bot. The bot must be owned and must have the main Web App

@@ -10,8 +10,8 @@ final class StarSubscription extends TdObject {
     required this.id,
     required this.chatId,
     required this.expirationDate,
-    required this.isCanceled,
-    required this.isExpiring,
+    this.isCanceled = false,
+    this.isExpiring = false,
     required this.pricing,
     required this.type,
   });

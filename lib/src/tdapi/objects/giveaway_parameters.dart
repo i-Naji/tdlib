@@ -8,11 +8,11 @@ final class GiveawayParameters extends TdObject {
   /// Describes parameters of a giveaway
   const GiveawayParameters({
     required this.boostedChatId,
-    required this.additionalChatIds,
+    this.additionalChatIds = const [],
     required this.winnersSelectionDate,
-    required this.onlyNewMembers,
-    required this.hasPublicWinners,
-    required this.countryCodes,
+    this.onlyNewMembers = false,
+    this.hasPublicWinners = false,
+    this.countryCodes = const [],
     required this.prizeDescription,
   });
 

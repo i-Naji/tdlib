@@ -11,8 +11,8 @@ final class BanChatMember extends TdFunction<Ok> {
   const BanChatMember({
     required this.chatId,
     required this.memberId,
-    required this.bannedUntilDate,
-    required this.revokeMessages,
+    this.bannedUntilDate = 0,
+    this.revokeMessages = false,
   });
 
   /// Chat identifier

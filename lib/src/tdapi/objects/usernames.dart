@@ -7,10 +7,10 @@ part of '../tdapi.dart';
 final class Usernames extends TdObject {
   /// Describes usernames assigned to a user, a supergroup, or a channel
   const Usernames({
-    required this.activeUsernames,
-    required this.disabledUsernames,
+    this.activeUsernames = const [],
+    this.disabledUsernames = const [],
     required this.editableUsername,
-    required this.collectibleUsernames,
+    this.collectibleUsernames = const [],
     required this.secondaryUsername,
   });
 

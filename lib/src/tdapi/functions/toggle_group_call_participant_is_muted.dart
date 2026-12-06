@@ -11,7 +11,7 @@ final class ToggleGroupCallParticipantIsMuted extends TdFunction<Ok> {
   const ToggleGroupCallParticipantIsMuted({
     required this.groupCallId,
     required this.participantId,
-    required this.isMuted,
+    this.isMuted = false,
   });
 
   /// Group call identifier

@@ -10,7 +10,7 @@ final class SetChatDirectMessagesGroup extends TdFunction<Ok> {
   /// Changes direct messages group settings for a channel chat; requires owner privileges in the chat
   const SetChatDirectMessagesGroup({
     required this.chatId,
-    required this.isEnabled,
+    this.isEnabled = false,
     required this.paidMessageStarCount,
   });
 

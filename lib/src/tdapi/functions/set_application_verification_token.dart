@@ -10,7 +10,7 @@ final class SetApplicationVerificationToken extends TdFunction<Ok> {
   /// Informs TDLib that application or reCAPTCHA verification has been completed. Can be called before authorization
   const SetApplicationVerificationToken({
     required this.verificationId,
-    required this.token,
+    this.token = '',
   });
 
   /// Unique identifier for the verification process as received from updateApplicationVerificationRequired or updateApplicationRecaptchaVerificationRequired

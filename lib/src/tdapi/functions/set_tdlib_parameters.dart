@@ -9,19 +9,19 @@ part of '../tdapi.dart';
 final class SetTdlibParameters extends TdFunction<Ok> {
   /// Sets the parameters for TDLib initialization. Works only when the current authorization state is authorizationStateWaitTdlibParameters
   const SetTdlibParameters({
-    required this.useTestDc,
-    required this.databaseDirectory,
-    required this.filesDirectory,
+    this.useTestDc = false,
+    this.databaseDirectory = '',
+    this.filesDirectory = '',
     required this.databaseEncryptionKey,
-    required this.useFileDatabase,
-    required this.useChatInfoDatabase,
-    required this.useMessageDatabase,
-    required this.useSecretChats,
+    this.useFileDatabase = false,
+    this.useChatInfoDatabase = false,
+    this.useMessageDatabase = false,
+    this.useSecretChats = false,
     required this.apiId,
     required this.apiHash,
     required this.systemLanguageCode,
     required this.deviceModel,
-    required this.systemVersion,
+    this.systemVersion = '',
     required this.applicationVersion,
   });
 

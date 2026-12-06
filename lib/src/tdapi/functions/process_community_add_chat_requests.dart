@@ -10,7 +10,7 @@ final class ProcessCommunityAddChatRequests extends TdFunction<Ok> {
   /// Handles all pending requests to add chats to a community; requires can_edit_chat_list administrator right in the community
   const ProcessCommunityAddChatRequests({
     required this.communityId,
-    required this.approve,
+    this.approve = false,
   });
 
   /// Identifier of the community

@@ -10,7 +10,7 @@ final class RemoveFileFromDownloads extends TdFunction<Ok> {
   /// Removes a file from the file download list
   const RemoveFileFromDownloads({
     required this.fileId,
-    required this.deleteFromCache,
+    this.deleteFromCache = false,
   });
 
   /// Identifier of the downloaded file

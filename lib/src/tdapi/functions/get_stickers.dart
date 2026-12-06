@@ -10,7 +10,7 @@ final class GetStickers extends TdFunction<Stickers> {
   /// Returns stickers from the installed sticker sets that correspond to any of the given emoji or can be found by sticker-specific keywords. If the query is non-empty, then favorite, recently used, or trending stickers may also be returned
   const GetStickers({
     required this.stickerType,
-    required this.query,
+    this.query = '',
     required this.limit,
     required this.chatId,
   });

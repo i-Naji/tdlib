@@ -9,7 +9,7 @@ part of '../tdapi.dart';
 final class GetLocalizationTargetInfo
     extends TdFunction<LocalizationTargetInfo> {
   /// Returns information about the current localization target. This is an offline method if only_local is true. Can be called before authorization
-  const GetLocalizationTargetInfo({required this.onlyLocal});
+  const GetLocalizationTargetInfo({this.onlyLocal = false});
 
   /// Pass true to get only locally available information without sending network requests
   final bool onlyLocal;

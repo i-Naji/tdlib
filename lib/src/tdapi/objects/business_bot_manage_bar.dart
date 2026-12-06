@@ -9,8 +9,8 @@ final class BusinessBotManageBar extends TdObject {
   const BusinessBotManageBar({
     required this.botUserId,
     required this.manageUrl,
-    required this.isBotPaused,
-    required this.canBotReply,
+    this.isBotPaused = false,
+    this.canBotReply = false,
   });
 
   /// User identifier of the bot

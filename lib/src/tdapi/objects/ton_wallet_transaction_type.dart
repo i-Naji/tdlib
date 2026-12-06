@@ -97,9 +97,9 @@ final class TonWalletTransactionTypeTransfer extends TonWalletTransactionType {
   /// A transfer of TON Grams to or from the wallet
   const TonWalletTransactionTypeTransfer({
     required this.amount,
-    required this.isGasless,
+    this.isGasless = false,
     required this.comment,
-    required this.isCommentEncrypted,
+    this.isCommentEncrypted = false,
   });
 
   /// The received amount, in the smallest units of TON Grams; negative for outgoing transactions
@@ -161,9 +161,9 @@ final class TonWalletTransactionTypeNftTransfer
   /// A transfer of a TON NFT to or from the wallet
   const TonWalletTransactionTypeNftTransfer({
     required this.nft,
-    required this.isOutgoing,
+    this.isOutgoing = false,
     required this.comment,
-    required this.isCommentEncrypted,
+    this.isCommentEncrypted = false,
   });
 
   /// The transferred NFT
@@ -225,8 +225,8 @@ final class TonWalletTransactionTypeTelegramGiftTransfer
   /// A Telegram gift was minted as a TON NFT directly to the wallet, or a minted gift was linked to or unlinked from a Telegram account. Information about the other user isn't available
   const TonWalletTransactionTypeTelegramGiftTransfer({
     required this.nft,
-    required this.isOutgoing,
-    required this.isSaved,
+    this.isOutgoing = false,
+    this.isSaved = false,
   });
 
   /// The minted or transferred NFT
@@ -379,7 +379,7 @@ final class TonWalletTransactionTypeTelegramGiftListing
   /// A Telegram gift was put up for sale on the TON blockchain or its price was changed
   const TonWalletTransactionTypeTelegramGiftListing({
     this.nft,
-    required this.oldPrice,
+    this.oldPrice = 0,
     required this.price,
     required this.amount,
   });
@@ -494,11 +494,11 @@ final class TonWalletTransactionTypeTelegramGiftOfferCreation
   const TonWalletTransactionTypeTelegramGiftOfferCreation({
     this.nft,
     required this.offerAddress,
-    required this.counterpartyAddress,
+    this.counterpartyAddress = '',
     required this.price,
     required this.amount,
     required this.serviceFeeAmount,
-    required this.expirationDate,
+    this.expirationDate = 0,
   });
 
   /// The NFT for which the offer was created; may be null if unknown
@@ -582,7 +582,7 @@ final class TonWalletTransactionTypeTelegramGiftOfferAcceptance
   /// An offer to buy a Telegram gift was accepted on the TON blockchain. The buyer received the NFT and the seller received the price
   const TonWalletTransactionTypeTelegramGiftOfferAcceptance({
     this.nft,
-    required this.isBuyer,
+    this.isBuyer = false,
     required this.offerAddress,
     required this.counterpartyAddress,
     required this.price,
@@ -664,8 +664,8 @@ final class TonWalletTransactionTypeTelegramGiftOfferCancellation
   const TonWalletTransactionTypeTelegramGiftOfferCancellation({
     this.nft,
     required this.offerAddress,
-    required this.counterpartyAddress,
-    required this.price,
+    this.counterpartyAddress = '',
+    this.price = 0,
     required this.refundAmount,
     required this.fineAmount,
   });
@@ -745,8 +745,8 @@ final class TonWalletTransactionTypeTelegramGiftOfferDecline
   const TonWalletTransactionTypeTelegramGiftOfferDecline({
     this.nft,
     required this.offerAddress,
-    required this.counterpartyAddress,
-    required this.price,
+    this.counterpartyAddress = '',
+    this.price = 0,
     required this.refundAmount,
   });
 
@@ -818,8 +818,8 @@ final class TonWalletTransactionTypeTelegramGiftOfferExpiration
   const TonWalletTransactionTypeTelegramGiftOfferExpiration({
     this.nft,
     required this.offerAddress,
-    required this.counterpartyAddress,
-    required this.price,
+    this.counterpartyAddress = '',
+    this.price = 0,
     required this.refundAmount,
   });
 

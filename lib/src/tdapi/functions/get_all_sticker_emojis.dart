@@ -12,7 +12,7 @@ final class GetAllStickerEmojis extends TdFunction<Emojis> {
     required this.stickerType,
     required this.query,
     required this.chatId,
-    required this.returnOnlyMainEmoji,
+    this.returnOnlyMainEmoji = false,
   });
 
   /// Type of the stickers to search for

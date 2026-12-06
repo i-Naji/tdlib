@@ -9,7 +9,7 @@ final class StarGiveawayWinnerOption extends TdObject {
   const StarGiveawayWinnerOption({
     required this.winnerCount,
     required this.wonStarCount,
-    required this.isDefault,
+    this.isDefault = false,
   });
 
   /// The number of users who will be chosen as winners

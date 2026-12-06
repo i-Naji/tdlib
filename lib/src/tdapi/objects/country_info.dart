@@ -10,9 +10,9 @@ final class CountryInfo extends TdObject {
     required this.countryCode,
     required this.name,
     required this.englishName,
-    required this.flagEmoji,
-    required this.isHidden,
-    required this.callingCodes,
+    this.flagEmoji = '',
+    this.isHidden = false,
+    this.callingCodes = const [],
     this.extra,
     this.clientId,
   });

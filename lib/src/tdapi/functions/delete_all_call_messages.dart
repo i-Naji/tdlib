@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class DeleteAllCallMessages extends TdFunction<Ok> {
   /// Deletes all call messages
-  const DeleteAllCallMessages({required this.revoke});
+  const DeleteAllCallMessages({this.revoke = false});
 
   /// Pass true to delete the messages for all users
   final bool revoke;

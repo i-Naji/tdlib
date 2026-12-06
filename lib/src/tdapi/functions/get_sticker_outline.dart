@@ -10,8 +10,8 @@ final class GetStickerOutline extends TdFunction<Outline> {
   /// Returns the outline of a sticker. This is an offline method. Returns a 404 error if the outline isn't known
   const GetStickerOutline({
     required this.stickerFileId,
-    required this.forAnimatedEmoji,
-    required this.forClickedAnimatedEmojiMessage,
+    this.forAnimatedEmoji = false,
+    this.forClickedAnimatedEmojiMessage = false,
   });
 
   /// File identifier of the sticker

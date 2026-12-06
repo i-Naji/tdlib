@@ -11,10 +11,10 @@ final class SetGameScore extends TdFunction<Message> {
   const SetGameScore({
     required this.chatId,
     required this.messageId,
-    required this.editMessage,
+    this.editMessage = false,
     required this.userId,
     required this.score,
-    required this.force,
+    this.force = false,
   });
 
   /// The chat to which the message with the game belongs

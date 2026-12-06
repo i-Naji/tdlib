@@ -11,8 +11,8 @@ final class ReplyToCallbackQueryWithEphemeralMessage
   /// Replies to a callback query with an ephemeral message; for bots only. Returns the sent message
   const ReplyToCallbackQueryWithEphemeralMessage({
     required this.callbackQueryId,
-    required this.replaceCallbackQueryMessage,
-    required this.protectContent,
+    this.replaceCallbackQueryMessage = false,
+    this.protectContent = false,
     this.replyMarkup,
     required this.inputMessageContent,
   });

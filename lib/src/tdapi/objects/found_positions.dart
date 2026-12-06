@@ -8,7 +8,7 @@ final class FoundPositions extends TdObject {
   /// Contains 0-based positions of matched objects
   const FoundPositions({
     required this.totalCount,
-    required this.positions,
+    this.positions = const [],
     this.extra,
     this.clientId,
   });

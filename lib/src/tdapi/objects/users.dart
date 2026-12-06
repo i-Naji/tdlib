@@ -8,7 +8,7 @@ final class Users extends TdObject {
   /// Represents a list of users
   const Users({
     required this.totalCount,
-    required this.userIds,
+    this.userIds = const [],
     this.extra,
     this.clientId,
   });

@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class RemoveRecentSticker extends TdFunction<Ok> {
   /// Removes a sticker from the list of recently used stickers
-  const RemoveRecentSticker({required this.isAttached, required this.sticker});
+  const RemoveRecentSticker({this.isAttached = false, required this.sticker});
 
   /// Pass true to remove the sticker from the list of stickers recently attached to photo or video files; pass false to remove the sticker from the list of recently sent stickers
   final bool isAttached;

@@ -45,7 +45,7 @@ final class UndecodedCallState extends CallState {
 /// The call is pending, waiting to be accepted by a user
 final class CallStatePending extends CallState {
   /// The call is pending, waiting to be accepted by a user
-  const CallStatePending({required this.isCreated, required this.isReceived});
+  const CallStatePending({this.isCreated = false, this.isReceived = false});
 
   /// True, if the call has already been created by the server
   final bool isCreated;
@@ -112,12 +112,12 @@ final class CallStateReady extends CallState {
   /// The call is ready to use
   const CallStateReady({
     required this.protocol,
-    required this.servers,
+    this.servers = const [],
     required this.config,
     required this.encryptionKey,
-    required this.emojis,
-    required this.allowP2p,
-    required this.isGroupCallSupported,
+    this.emojis = const [],
+    this.allowP2p = false,
+    this.isGroupCallSupported = false,
     required this.customParameters,
   });
 
@@ -232,9 +232,9 @@ final class CallStateDiscarded extends CallState {
   /// The call has ended successfully
   const CallStateDiscarded({
     required this.reason,
-    required this.needRating,
-    required this.needDebugInformation,
-    required this.needLog,
+    this.needRating = false,
+    this.needDebugInformation = false,
+    this.needLog = false,
   });
 
   /// The reason why the call has ended

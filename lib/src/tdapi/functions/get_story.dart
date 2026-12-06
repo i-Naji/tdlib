@@ -11,7 +11,7 @@ final class GetStory extends TdFunction<Story> {
   const GetStory({
     required this.storyPosterChatId,
     required this.storyId,
-    required this.onlyLocal,
+    this.onlyLocal = false,
   });
 
   /// Identifier of the chat that posted the story

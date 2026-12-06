@@ -49,7 +49,7 @@ final class MessageSchedulingStateSendAtDate extends MessageSchedulingState {
   /// The message will be sent at the specified date
   const MessageSchedulingStateSendAtDate({
     required this.sendDate,
-    required this.repeatPeriod,
+    this.repeatPeriod = 0,
   });
 
   /// Point in time (Unix timestamp) when the message will be sent. The date must be within 367 days in the future

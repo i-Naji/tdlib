@@ -6,7 +6,11 @@ part of '../tdapi.dart';
 /// Contains a list of options for buying Telegram Stars
 final class StarPaymentOptions extends TdObject {
   /// Contains a list of options for buying Telegram Stars
-  const StarPaymentOptions({required this.options, this.extra, this.clientId});
+  const StarPaymentOptions({
+    this.options = const [],
+    this.extra,
+    this.clientId,
+  });
 
   /// The list of options
   final List<StarPaymentOption> options;

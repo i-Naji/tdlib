@@ -12,7 +12,7 @@ final class InputIdentityDocument extends TdObject {
     required this.frontSide,
     this.reverseSide,
     this.selfie,
-    required this.translation,
+    this.translation = const [],
   });
 
   /// Document number; 1-24 characters

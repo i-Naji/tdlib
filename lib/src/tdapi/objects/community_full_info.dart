@@ -8,10 +8,10 @@ final class CommunityFullInfo extends TdObject {
   /// Contains full information about a community
   const CommunityFullInfo({
     required this.photo,
-    required this.chats,
-    required this.administratorCount,
-    required this.bannedCount,
-    required this.addChatRequestCount,
+    this.chats = const [],
+    this.administratorCount = 0,
+    this.bannedCount = 0,
+    this.addChatRequestCount = 0,
     required this.notificationSettings,
     this.extra,
     this.clientId,

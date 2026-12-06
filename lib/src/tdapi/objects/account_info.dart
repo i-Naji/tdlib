@@ -7,11 +7,11 @@ part of '../tdapi.dart';
 final class AccountInfo extends TdObject {
   /// Contains basic information about another user who started a chat with the current user
   const AccountInfo({
-    required this.registrationMonth,
-    required this.registrationYear,
-    required this.phoneNumberCountryCode,
-    required this.lastNameChangeDate,
-    required this.lastPhotoChangeDate,
+    this.registrationMonth = 0,
+    this.registrationYear = 0,
+    this.phoneNumberCountryCode = '',
+    this.lastNameChangeDate = 0,
+    this.lastPhotoChangeDate = 0,
   });
 
   /// Month when the user was registered in Telegram; 0-12; may be 0 if unknown

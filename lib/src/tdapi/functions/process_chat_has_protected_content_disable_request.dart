@@ -12,7 +12,7 @@ final class ProcessChatHasProtectedContentDisableRequest
   const ProcessChatHasProtectedContentDisableRequest({
     required this.chatId,
     required this.requestMessageId,
-    required this.approve,
+    this.approve = false,
   });
 
   /// Chat identifier

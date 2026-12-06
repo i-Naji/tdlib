@@ -10,7 +10,7 @@ final class SecretChat extends TdObject {
     required this.id,
     required this.userId,
     required this.state,
-    required this.isOutbound,
+    this.isOutbound = false,
     required this.keyHash,
     required this.layer,
     this.extra,

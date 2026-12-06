@@ -10,8 +10,8 @@ final class DeleteChatHistory extends TdFunction<Ok> {
   /// Deletes all messages in the chat. Use the chat.can_be_deleted_only_for_self and chat.can_be_deleted_for_all_users fields to find whether and how the method can be applied to the chat
   const DeleteChatHistory({
     required this.chatId,
-    required this.removeFromChatList,
-    required this.revoke,
+    this.removeFromChatList = false,
+    this.revoke = false,
   });
 
   /// Chat identifier

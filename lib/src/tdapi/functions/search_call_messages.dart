@@ -11,7 +11,7 @@ final class SearchCallMessages extends TdFunction<FoundMessages> {
   const SearchCallMessages({
     required this.offset,
     required this.limit,
-    required this.onlyMissed,
+    this.onlyMissed = false,
   });
 
   /// Offset of the first entry to return as received from the previous request; use an empty string to get the first chunk of results

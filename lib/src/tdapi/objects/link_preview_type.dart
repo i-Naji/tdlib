@@ -45,7 +45,7 @@ final class UndecodedLinkPreviewType extends LinkPreviewType {
 /// The link is a link to a media album consisting of photos and videos
 final class LinkPreviewTypeAlbum extends LinkPreviewType {
   /// The link is a link to a media album consisting of photos and videos
-  const LinkPreviewTypeAlbum({required this.media, required this.caption});
+  const LinkPreviewTypeAlbum({this.media = const [], required this.caption});
 
   /// The list of album media
   final List<LinkPreviewAlbumMedia> media;
@@ -327,7 +327,7 @@ final class LinkPreviewTypeChat extends LinkPreviewType {
   const LinkPreviewTypeChat({
     required this.type,
     this.photo,
-    required this.createsJoinRequest,
+    this.createsJoinRequest = false,
   });
 
   /// Type of the chat
@@ -687,7 +687,7 @@ final class LinkPreviewTypeExternalAudio extends LinkPreviewType {
   const LinkPreviewTypeExternalAudio({
     required this.url,
     required this.mimeType,
-    required this.duration,
+    this.duration = 0,
   });
 
   /// URL of the audio file
@@ -741,9 +741,9 @@ final class LinkPreviewTypeExternalVideo extends LinkPreviewType {
   const LinkPreviewTypeExternalVideo({
     required this.url,
     required this.mimeType,
-    required this.width,
-    required this.height,
-    required this.duration,
+    this.width = 0,
+    this.height = 0,
+    this.duration = 0,
   });
 
   /// URL of the video file
@@ -852,7 +852,7 @@ final class LinkPreviewTypeGiftAuction extends LinkPreviewType {
 /// The link is a link to a gift collection
 final class LinkPreviewTypeGiftCollection extends LinkPreviewType {
   /// The link is a link to a gift collection
-  const LinkPreviewTypeGiftCollection({required this.icons});
+  const LinkPreviewTypeGiftCollection({this.icons = const []});
 
   /// Icons for some gifts from the collection; may be empty
   final List<Sticker> icons;
@@ -1145,7 +1145,7 @@ final class LinkPreviewTypeSticker extends LinkPreviewType {
 /// The link is a link to a sticker set
 final class LinkPreviewTypeStickerSet extends LinkPreviewType {
   /// The link is a link to a sticker set
-  const LinkPreviewTypeStickerSet({required this.stickers});
+  const LinkPreviewTypeStickerSet({this.stickers = const []});
 
   /// Up to 4 stickers from the sticker set
   final List<Sticker> stickers;
@@ -1303,7 +1303,7 @@ final class LinkPreviewTypeSupergroupBoost extends LinkPreviewType {
 /// The link is a link to a text composition style
 final class LinkPreviewTypeTextCompositionStyle extends LinkPreviewType {
   /// The link is a link to a text composition style
-  const LinkPreviewTypeTextCompositionStyle({required this.customEmojiId});
+  const LinkPreviewTypeTextCompositionStyle({this.customEmojiId = 0});
 
   /// Identifier of the custom emoji corresponding to the style; 0 if none
   final int customEmojiId;
@@ -1339,7 +1339,7 @@ final class LinkPreviewTypeTextCompositionStyle extends LinkPreviewType {
 /// The link is a link to a cloud theme. TDLib has no theme support yet
 final class LinkPreviewTypeTheme extends LinkPreviewType {
   /// The link is a link to a cloud theme. TDLib has no theme support yet
-  const LinkPreviewTypeTheme({required this.documents, this.settings});
+  const LinkPreviewTypeTheme({this.documents = const [], this.settings});
 
   /// The list of files with the theme description
   final List<Document> documents;
@@ -1442,7 +1442,7 @@ final class LinkPreviewTypeUpgradedGift extends LinkPreviewType {
 /// The link is a link to a user
 final class LinkPreviewTypeUser extends LinkPreviewType {
   /// The link is a link to a user
-  const LinkPreviewTypeUser({this.photo, required this.isBot});
+  const LinkPreviewTypeUser({this.photo, this.isBot = false});
 
   /// Photo of the user; may be null if none
   final ChatPhoto? photo;
@@ -1539,8 +1539,8 @@ final class LinkPreviewTypeVideoChat extends LinkPreviewType {
   /// The link is a link to a video chat
   const LinkPreviewTypeVideoChat({
     this.photo,
-    required this.isLiveStream,
-    required this.joinsAsSpeaker,
+    this.isLiveStream = false,
+    this.joinsAsSpeaker = false,
   });
 
   /// Photo of the chat with the video chat; may be null if none

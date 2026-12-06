@@ -11,7 +11,7 @@ final class CreateStoryAlbum extends TdFunction<StoryAlbum> {
   const CreateStoryAlbum({
     required this.storyPosterChatId,
     required this.name,
-    required this.storyIds,
+    this.storyIds = const [],
   });
 
   /// Identifier of the chat that posted the stories

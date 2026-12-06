@@ -8,8 +8,8 @@ final class PassportAuthorizationForm extends TdObject {
   /// Contains information about a Telegram Passport authorization form that was requested
   const PassportAuthorizationForm({
     required this.id,
-    required this.requiredElements,
-    required this.privacyPolicyUrl,
+    this.requiredElements = const [],
+    this.privacyPolicyUrl = '',
     this.extra,
     this.clientId,
   });

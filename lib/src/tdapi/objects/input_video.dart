@@ -11,11 +11,11 @@ final class InputVideo extends TdObject {
     this.thumbnail,
     this.cover,
     required this.startTimestamp,
-    required this.addedStickerFileIds,
+    this.addedStickerFileIds = const [],
     required this.duration,
     required this.width,
     required this.height,
-    required this.supportsStreaming,
+    this.supportsStreaming = false,
   });
 
   /// Video file to be sent. The video is expected to be re-encoded to MPEG4 format with H.264 codec by the sender

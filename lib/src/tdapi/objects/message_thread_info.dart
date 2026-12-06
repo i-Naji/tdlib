@@ -11,7 +11,7 @@ final class MessageThreadInfo extends TdObject {
     required this.messageThreadId,
     this.replyInfo,
     required this.unreadMessageCount,
-    required this.messages,
+    this.messages = const [],
     this.draftMessage,
     this.extra,
     this.clientId,

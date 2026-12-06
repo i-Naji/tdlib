@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class SetCustomLanguagePack extends TdFunction<Ok> {
   /// Adds or changes a custom local language pack to the current localization target
-  const SetCustomLanguagePack({required this.info, required this.strings});
+  const SetCustomLanguagePack({required this.info, this.strings = const []});
 
   /// Information about the language pack. The language pack identifier must start with 'X', consist only of English letters, digits, and hyphens, and must not exceed 64 characters. Can be called before authorization
   final LanguagePackInfo info;

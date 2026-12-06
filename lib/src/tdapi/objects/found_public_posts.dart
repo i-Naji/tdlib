@@ -7,10 +7,10 @@ part of '../tdapi.dart';
 final class FoundPublicPosts extends TdObject {
   /// Contains a list of messages found by a public post search
   const FoundPublicPosts({
-    required this.messages,
-    required this.nextOffset,
+    this.messages = const [],
+    this.nextOffset = '',
     this.searchLimits,
-    required this.areLimitsExceeded,
+    this.areLimitsExceeded = false,
     this.extra,
     this.clientId,
   });

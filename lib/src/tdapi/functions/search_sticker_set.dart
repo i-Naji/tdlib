@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [StickerSet].
 final class SearchStickerSet extends TdFunction<StickerSet> {
   /// Searches for a sticker set by its name
-  const SearchStickerSet({required this.name, required this.ignoreCache});
+  const SearchStickerSet({required this.name, this.ignoreCache = false});
 
   /// Name of the sticker set
   final String name;

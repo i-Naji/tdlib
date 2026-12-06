@@ -7,8 +7,8 @@ part of '../tdapi.dart';
 final class PassportElementsWithErrors extends TdObject {
   /// Contains information about Telegram Passport elements and corresponding errors
   const PassportElementsWithErrors({
-    required this.elements,
-    required this.errors,
+    this.elements = const [],
+    this.errors = const [],
     this.extra,
     this.clientId,
   });

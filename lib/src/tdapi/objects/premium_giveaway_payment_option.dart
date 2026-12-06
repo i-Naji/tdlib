@@ -11,7 +11,7 @@ final class PremiumGiveawayPaymentOption extends TdObject {
     required this.amount,
     required this.winnerCount,
     required this.monthCount,
-    required this.storeProductId,
+    this.storeProductId = '',
     required this.storeProductQuantity,
   });
 

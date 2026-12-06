@@ -10,8 +10,8 @@ final class Passkey extends TdObject {
     required this.id,
     required this.name,
     required this.additionDate,
-    required this.lastUsageDate,
-    required this.softwareIconCustomEmojiId,
+    this.lastUsageDate = 0,
+    this.softwareIconCustomEmojiId = 0,
     this.extra,
     this.clientId,
   });

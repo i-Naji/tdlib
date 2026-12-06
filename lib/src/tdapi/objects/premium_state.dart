@@ -8,9 +8,9 @@ final class PremiumState extends TdObject {
   /// Contains state of Telegram Premium subscription and promotion videos for Premium features
   const PremiumState({
     required this.state,
-    required this.paymentOptions,
-    required this.animations,
-    required this.businessAnimations,
+    this.paymentOptions = const [],
+    this.animations = const [],
+    this.businessAnimations = const [],
     this.extra,
     this.clientId,
   });

@@ -47,7 +47,7 @@ final class UndecodedTonConnectConnectItem extends TonConnectConnectItem {
 /// Address of the wallet
 final class TonConnectConnectItemAddress extends TonConnectConnectItem {
   /// Address of the wallet
-  const TonConnectConnectItemAddress({required this.network});
+  const TonConnectConnectItemAddress({this.network = ''});
 
   /// Stringified TON network global_id (e.g., "-239" for mainnet); may be empty
   final String network;

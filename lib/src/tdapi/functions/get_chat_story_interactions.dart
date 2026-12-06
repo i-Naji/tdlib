@@ -12,7 +12,7 @@ final class GetChatStoryInteractions extends TdFunction<StoryInteractions> {
     required this.storyPosterChatId,
     required this.storyId,
     this.reactionType,
-    required this.preferForwards,
+    this.preferForwards = false,
     required this.offset,
     required this.limit,
   });

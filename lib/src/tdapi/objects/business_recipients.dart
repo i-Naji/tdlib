@@ -7,13 +7,13 @@ part of '../tdapi.dart';
 final class BusinessRecipients extends TdObject {
   /// Describes private chats chosen for automatic interaction with a business
   const BusinessRecipients({
-    required this.chatIds,
-    required this.excludedChatIds,
-    required this.selectExistingChats,
-    required this.selectNewChats,
-    required this.selectContacts,
-    required this.selectNonContacts,
-    required this.excludeSelected,
+    this.chatIds = const [],
+    this.excludedChatIds = const [],
+    this.selectExistingChats = false,
+    this.selectNewChats = false,
+    this.selectContacts = false,
+    this.selectNonContacts = false,
+    this.excludeSelected = false,
   });
 
   /// Identifiers of selected private chats

@@ -8,10 +8,7 @@ part of '../tdapi.dart';
 /// Returns [StickerSets].
 final class GetOwnedStickerSets extends TdFunction<StickerSets> {
   /// Returns sticker sets owned by the current user
-  const GetOwnedStickerSets({
-    required this.offsetStickerSetId,
-    required this.limit,
-  });
+  const GetOwnedStickerSets({this.offsetStickerSetId = 0, required this.limit});
 
   /// Identifier of the sticker set from which to return owned sticker sets; use 0 to get results from the beginning
   final int offsetStickerSetId;

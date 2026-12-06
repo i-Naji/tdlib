@@ -9,8 +9,8 @@ final class InlineQueryResults extends TdObject {
   const InlineQueryResults({
     required this.inlineQueryId,
     this.button,
-    required this.results,
-    required this.nextOffset,
+    this.results = const [],
+    this.nextOffset = '',
     this.extra,
     this.clientId,
   });

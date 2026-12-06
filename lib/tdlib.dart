@@ -25,4 +25,5 @@ export 'src/engine/web_transport_stub.dart'
 // through this library on native platforms.
 export 'src/tdclient/platform_interfaces/td_native_plugin.dart'
     show TdNativePlugin;
+export 'src/tdapi/methods.dart';
 export 'src/tdapi/tdapi.dart';

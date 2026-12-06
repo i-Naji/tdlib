@@ -8,8 +8,8 @@ final class ChatBoostSlot extends TdObject {
   /// Describes a slot for chat boost
   const ChatBoostSlot({
     required this.slotId,
-    required this.currentlyBoostedChatId,
-    required this.startDate,
+    this.currentlyBoostedChatId = 0,
+    this.startDate = 0,
     required this.expirationDate,
     required this.cooldownUntilDate,
   });

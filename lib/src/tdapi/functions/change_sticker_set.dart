@@ -10,8 +10,8 @@ final class ChangeStickerSet extends TdFunction<Ok> {
   /// Installs/uninstalls or activates/archives a sticker set
   const ChangeStickerSet({
     required this.setId,
-    required this.isInstalled,
-    required this.isArchived,
+    this.isInstalled = false,
+    this.isArchived = false,
   });
 
   /// Identifier of the sticker set

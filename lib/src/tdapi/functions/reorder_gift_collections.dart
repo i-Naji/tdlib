@@ -10,7 +10,7 @@ final class ReorderGiftCollections extends TdFunction<Ok> {
   /// Changes the order of gift collections. If the collections are owned by a channel chat, then requires can_post_messages administrator right in the channel chat
   const ReorderGiftCollections({
     required this.ownerId,
-    required this.collectionIds,
+    this.collectionIds = const [],
   });
 
   /// Identifier of the user or the channel chat that owns the collection

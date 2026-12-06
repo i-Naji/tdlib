@@ -7,14 +7,14 @@ part of '../tdapi.dart';
 final class MessageLinkInfo extends TdObject {
   /// Contains information about a link to a message or a forum topic in a chat
   const MessageLinkInfo({
-    required this.isPublic,
+    this.isPublic = false,
     required this.chatId,
     this.topicId,
     this.message,
-    required this.mediaTimestamp,
-    required this.checklistTaskId,
+    this.mediaTimestamp = 0,
+    this.checklistTaskId = 0,
     required this.pollOptionId,
-    required this.forAlbum,
+    this.forAlbum = false,
     this.extra,
     this.clientId,
   });

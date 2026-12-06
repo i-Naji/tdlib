@@ -9,11 +9,11 @@ part of '../tdapi.dart';
 final class GetWebAppLinkUrl extends TdFunction<WebAppUrl> {
   /// Returns an HTTPS URL of a Web App to open after a link of the type internalLinkTypeWebApp is clicked
   const GetWebAppLinkUrl({
-    required this.chatId,
+    this.chatId = 0,
     required this.botUserId,
     required this.webAppShortName,
     required this.startParameter,
-    required this.allowWriteAccess,
+    this.allowWriteAccess = false,
     required this.parameters,
   });
 

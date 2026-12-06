@@ -10,7 +10,7 @@ final class SetSupergroupStickerSet extends TdFunction<Ok> {
   /// Changes the sticker set of a supergroup; requires can_change_info administrator right
   const SetSupergroupStickerSet({
     required this.supergroupId,
-    required this.stickerSetId,
+    this.stickerSetId = 0,
   });
 
   /// Identifier of the supergroup

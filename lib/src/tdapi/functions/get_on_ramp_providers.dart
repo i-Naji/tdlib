@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [OnRampProviders].
 final class GetOnRampProviders extends TdFunction<OnRampProviders> {
   /// Returns available on-ramp providers
-  const GetOnRampProviders({required this.cryptocurrency});
+  const GetOnRampProviders({this.cryptocurrency = ''});
 
   /// Pass a cryptocurrency to receive only providers that support it; pass an empty string to receive all providers
   final String cryptocurrency;

@@ -11,8 +11,8 @@ final class ShareUsersWithBot extends TdFunction<Ok> {
   const ShareUsersWithBot({
     required this.source,
     required this.buttonId,
-    required this.sharedUserIds,
-    required this.onlyCheck,
+    this.sharedUserIds = const [],
+    this.onlyCheck = false,
   });
 
   /// Source of the button

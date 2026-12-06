@@ -14,7 +14,7 @@ final class GetMapThumbnailFile extends TdFunction<File> {
     required this.width,
     required this.height,
     required this.scale,
-    required this.chatId,
+    this.chatId = 0,
   });
 
   /// Location of the map center

@@ -8,8 +8,8 @@ final class CommunityAddChatRequests extends TdObject {
   /// Contains a list of requests to add chats to a community
   const CommunityAddChatRequests({
     required this.totalCount,
-    required this.requests,
-    required this.nextOffset,
+    this.requests = const [],
+    this.nextOffset = '',
     this.extra,
     this.clientId,
   });

@@ -75,7 +75,7 @@ final class DateTimeFormattingTypeAbsolute extends DateTimeFormattingType {
   const DateTimeFormattingTypeAbsolute({
     required this.timePrecision,
     required this.datePrecision,
-    required this.showDayOfWeek,
+    this.showDayOfWeek = false,
   });
 
   /// The precision with which hours, minutes and seconds are shown

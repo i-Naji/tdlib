@@ -6,7 +6,11 @@ part of '../tdapi.dart';
 /// Contains a list of language pack strings
 final class LanguagePackStrings extends TdObject {
   /// Contains a list of language pack strings
-  const LanguagePackStrings({required this.strings, this.extra, this.clientId});
+  const LanguagePackStrings({
+    this.strings = const [],
+    this.extra,
+    this.clientId,
+  });
 
   /// A list of language pack strings
   final List<LanguagePackString> strings;

@@ -11,7 +11,7 @@ final class ToggleCommunityMemberIsBanned extends TdFunction<Ok> {
   const ToggleCommunityMemberIsBanned({
     required this.communityId,
     required this.memberId,
-    required this.isBanned,
+    this.isBanned = false,
   });
 
   /// Identifier of the community

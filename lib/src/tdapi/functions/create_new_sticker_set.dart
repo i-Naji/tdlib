@@ -11,11 +11,11 @@ final class CreateNewStickerSet extends TdFunction<StickerSet> {
   const CreateNewStickerSet({
     required this.userId,
     required this.title,
-    required this.name,
+    this.name = '',
     required this.stickerType,
-    required this.needsRepainting,
-    required this.stickers,
-    required this.source,
+    this.needsRepainting = false,
+    this.stickers = const [],
+    this.source = '',
   });
 
   /// Sticker set owner; ignored for regular users

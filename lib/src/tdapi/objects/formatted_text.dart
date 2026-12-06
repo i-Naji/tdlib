@@ -8,7 +8,7 @@ final class FormattedText extends TdObject {
   /// A text with some entities
   const FormattedText({
     required this.text,
-    required this.entities,
+    this.entities = const [],
     this.extra,
     this.clientId,
   });

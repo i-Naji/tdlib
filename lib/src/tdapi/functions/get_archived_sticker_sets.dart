@@ -10,7 +10,7 @@ final class GetArchivedStickerSets extends TdFunction<StickerSets> {
   /// Returns a list of archived sticker sets
   const GetArchivedStickerSets({
     required this.stickerType,
-    required this.offsetStickerSetId,
+    this.offsetStickerSetId = 0,
     required this.limit,
   });
 

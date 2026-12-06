@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Backgrounds].
 final class GetInstalledBackgrounds extends TdFunction<Backgrounds> {
   /// Returns backgrounds installed by the user
-  const GetInstalledBackgrounds({required this.forDarkTheme});
+  const GetInstalledBackgrounds({this.forDarkTheme = false});
 
   /// Pass true to order returned backgrounds for a dark theme
   final bool forDarkTheme;

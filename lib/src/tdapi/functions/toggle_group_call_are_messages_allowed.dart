@@ -10,7 +10,7 @@ final class ToggleGroupCallAreMessagesAllowed extends TdFunction<Ok> {
   /// Toggles whether participants of a group call can send messages there. Requires groupCall.can_toggle_are_messages_allowed right
   const ToggleGroupCallAreMessagesAllowed({
     required this.groupCallId,
-    required this.areMessagesAllowed,
+    this.areMessagesAllowed = false,
   });
 
   /// Group call identifier

@@ -10,7 +10,7 @@ final class ForumTopic extends TdObject {
     required this.info,
     this.lastMessage,
     required this.order,
-    required this.isPinned,
+    this.isPinned = false,
     required this.unreadCount,
     required this.lastReadInboxMessageId,
     required this.lastReadOutboxMessageId,

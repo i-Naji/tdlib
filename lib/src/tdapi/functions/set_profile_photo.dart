@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class SetProfilePhoto extends TdFunction<Ok> {
   /// Changes a profile photo for the current user
-  const SetProfilePhoto({required this.photo, required this.isPublic});
+  const SetProfilePhoto({required this.photo, this.isPublic = false});
 
   /// Profile photo to set
   final InputChatPhoto photo;

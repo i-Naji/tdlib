@@ -10,7 +10,7 @@ final class ToggleSupergroupIsAllHistoryAvailable extends TdFunction<Ok> {
   /// Toggles whether the message history of a supergroup is available to new members; requires can_change_info member right
   const ToggleSupergroupIsAllHistoryAvailable({
     required this.supergroupId,
-    required this.isAllHistoryAvailable,
+    this.isAllHistoryAvailable = false,
   });
 
   /// The identifier of the supergroup

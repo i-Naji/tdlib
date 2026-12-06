@@ -7,11 +7,11 @@ part of '../tdapi.dart';
 final class WebPageInstantView extends TdObject {
   /// Describes an instant view page for a web page
   const WebPageInstantView({
-    required this.blocks,
-    required this.viewCount,
+    this.blocks = const [],
+    this.viewCount = 0,
     required this.version,
-    required this.isRtl,
-    required this.isFull,
+    this.isRtl = false,
+    this.isFull = false,
     required this.feedbackLink,
     this.extra,
     this.clientId,

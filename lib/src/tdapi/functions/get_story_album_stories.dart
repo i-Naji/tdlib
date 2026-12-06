@@ -11,7 +11,7 @@ final class GetStoryAlbumStories extends TdFunction<Stories> {
   const GetStoryAlbumStories({
     required this.chatId,
     required this.storyAlbumId,
-    required this.offset,
+    this.offset = 0,
     required this.limit,
   });
 

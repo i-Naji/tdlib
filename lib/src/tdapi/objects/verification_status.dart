@@ -7,10 +7,10 @@ part of '../tdapi.dart';
 final class VerificationStatus extends TdObject {
   /// Contains information about the verification status of a chat or a user
   const VerificationStatus({
-    required this.isVerified,
-    required this.isScam,
-    required this.isFake,
-    required this.botVerificationIconCustomEmojiId,
+    this.isVerified = false,
+    this.isScam = false,
+    this.isFake = false,
+    this.botVerificationIconCustomEmojiId = 0,
   });
 
   /// True, if the chat or the user is verified by Telegram

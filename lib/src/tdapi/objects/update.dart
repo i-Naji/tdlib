@@ -569,7 +569,7 @@ final class UpdateMessageIsPinned extends Update {
   const UpdateMessageIsPinned({
     required this.chatId,
     required this.messageId,
-    required this.isPinned,
+    this.isPinned = false,
     this.extra,
     this.clientId,
   });
@@ -846,7 +846,7 @@ final class UpdateMessageUnreadReactions extends Update {
   const UpdateMessageUnreadReactions({
     required this.chatId,
     required this.messageId,
-    required this.unreadReactions,
+    this.unreadReactions = const [],
     required this.unreadReactionCount,
     this.extra,
     this.clientId,
@@ -927,7 +927,7 @@ final class UpdateMessageContainsUnreadPollVotes extends Update {
   const UpdateMessageContainsUnreadPollVotes({
     required this.chatId,
     required this.messageId,
-    required this.containsUnreadPollVotes,
+    this.containsUnreadPollVotes = false,
     required this.unreadPollVoteCount,
     this.extra,
     this.clientId,
@@ -1444,10 +1444,10 @@ final class UpdateChatAccentColors extends Update {
   const UpdateChatAccentColors({
     required this.chatId,
     required this.accentColorId,
-    required this.backgroundCustomEmojiId,
+    this.backgroundCustomEmojiId = 0,
     this.upgradedGiftColors,
     required this.profileAccentColorId,
-    required this.profileBackgroundCustomEmojiId,
+    this.profileBackgroundCustomEmojiId = 0,
     this.extra,
     this.clientId,
   });
@@ -1610,7 +1610,7 @@ final class UpdateChatLastMessage extends Update {
   const UpdateChatLastMessage({
     required this.chatId,
     this.lastMessage,
-    required this.positions,
+    this.positions = const [],
     this.extra,
     this.clientId,
   });
@@ -2197,7 +2197,7 @@ final class UpdateChatDraftMessage extends Update {
   const UpdateChatDraftMessage({
     required this.chatId,
     this.draftMessage,
-    required this.positions,
+    this.positions = const [],
     this.extra,
     this.clientId,
   });
@@ -3102,7 +3102,7 @@ final class UpdateChatDefaultDisableNotification extends Update {
   /// The value of the default disable_notification parameter, used when a message is sent to the chat, was changed
   const UpdateChatDefaultDisableNotification({
     required this.chatId,
-    required this.defaultDisableNotification,
+    this.defaultDisableNotification = false,
     this.extra,
     this.clientId,
   });
@@ -3166,7 +3166,7 @@ final class UpdateChatHasProtectedContent extends Update {
   /// Chat content was allowed or restricted for saving
   const UpdateChatHasProtectedContent({
     required this.chatId,
-    required this.hasProtectedContent,
+    this.hasProtectedContent = false,
     this.extra,
     this.clientId,
   });
@@ -3228,7 +3228,7 @@ final class UpdateChatIsTranslatable extends Update {
   /// Translation of chat messages was enabled or disabled
   const UpdateChatIsTranslatable({
     required this.chatId,
-    required this.isTranslatable,
+    this.isTranslatable = false,
     this.extra,
     this.clientId,
   });
@@ -3290,7 +3290,7 @@ final class UpdateChatIsMarkedAsUnread extends Update {
   /// A chat was marked as unread or was read
   const UpdateChatIsMarkedAsUnread({
     required this.chatId,
-    required this.isMarkedAsUnread,
+    this.isMarkedAsUnread = false,
     this.extra,
     this.clientId,
   });
@@ -3352,7 +3352,7 @@ final class UpdateChatViewAsTopics extends Update {
   /// A chat's default appearance has changed
   const UpdateChatViewAsTopics({
     required this.chatId,
-    required this.viewAsTopics,
+    this.viewAsTopics = false,
     this.extra,
     this.clientId,
   });
@@ -3476,7 +3476,7 @@ final class UpdateChatHasScheduledMessages extends Update {
   /// A chat's has_scheduled_messages field has changed
   const UpdateChatHasScheduledMessages({
     required this.chatId,
-    required this.hasScheduledMessages,
+    this.hasScheduledMessages = false,
     this.extra,
     this.clientId,
   });
@@ -3538,7 +3538,7 @@ final class UpdateChatHasWelcomeMessages extends Update {
   /// A chat's has_welcome_messages field has changed
   const UpdateChatHasWelcomeMessages({
     required this.chatId,
-    required this.hasWelcomeMessages,
+    this.hasWelcomeMessages = false,
     this.extra,
     this.clientId,
   });
@@ -3599,9 +3599,9 @@ final class UpdateChatHasWelcomeMessages extends Update {
 final class UpdateChatFolders extends Update {
   /// The list of chat folders or a chat folder has changed
   const UpdateChatFolders({
-    required this.chatFolders,
+    this.chatFolders = const [],
     required this.mainChatListPosition,
-    required this.areTagsEnabled,
+    this.areTagsEnabled = false,
     this.extra,
     this.clientId,
   });
@@ -3673,7 +3673,7 @@ final class UpdateChatOnlineMemberCount extends Update {
   /// The number of online group members has changed. This update with a non-zero number of online group members is sent only for currently opened chats. There is no guarantee that it is sent just after the number of online users has changed
   const UpdateChatOnlineMemberCount({
     required this.chatId,
-    required this.onlineMemberCount,
+    this.onlineMemberCount = 0,
     this.extra,
     this.clientId,
   });
@@ -4074,7 +4074,7 @@ final class UpdateQuickReplyShortcutDeleted extends Update {
 final class UpdateQuickReplyShortcuts extends Update {
   /// The list of quick reply shortcuts has changed
   const UpdateQuickReplyShortcuts({
-    required this.shortcutIds,
+    this.shortcutIds = const [],
     this.extra,
     this.clientId,
   });
@@ -4129,7 +4129,7 @@ final class UpdateQuickReplyShortcutMessages extends Update {
   /// The list of quick reply shortcut messages has changed
   const UpdateQuickReplyShortcutMessages({
     required this.shortcutId,
-    required this.messages,
+    this.messages = const [],
     this.extra,
     this.clientId,
   });
@@ -4195,7 +4195,7 @@ final class UpdateChatWelcomeMessages extends Update {
   /// The list of welcome messages of a chat has changed
   const UpdateChatWelcomeMessages({
     required this.chatId,
-    required this.messages,
+    this.messages = const [],
     this.extra,
     this.clientId,
   });
@@ -4311,7 +4311,7 @@ final class UpdateForumTopic extends Update {
   const UpdateForumTopic({
     required this.chatId,
     required this.forumTopicId,
-    required this.isPinned,
+    this.isPinned = false,
     required this.lastReadInboxMessageId,
     required this.lastReadOutboxMessageId,
     required this.unreadMentionCount,
@@ -4632,10 +4632,10 @@ final class UpdateNotificationGroup extends Update {
     required this.type,
     required this.chatId,
     required this.notificationSettingsChatId,
-    required this.notificationSoundId,
+    this.notificationSoundId = 0,
     required this.totalCount,
-    required this.addedNotifications,
-    required this.removedNotificationIds,
+    this.addedNotifications = const [],
+    this.removedNotificationIds = const [],
     this.extra,
     this.clientId,
   });
@@ -4748,7 +4748,7 @@ final class UpdateNotificationGroup extends Update {
 final class UpdateActiveNotifications extends Update {
   /// Contains active notifications that were shown on previous application launches. This update is sent only if the message database is used. In that case, it comes once before any updateNotification and updateNotificationGroup updates
   const UpdateActiveNotifications({
-    required this.groups,
+    this.groups = const [],
     this.extra,
     this.clientId,
   });
@@ -4805,8 +4805,8 @@ final class UpdateActiveNotifications extends Update {
 final class UpdateHavePendingNotifications extends Update {
   /// Describes whether there are some pending notification updates. Can be used to prevent the application from being killed while there are some pending notifications
   const UpdateHavePendingNotifications({
-    required this.haveDelayedNotifications,
-    required this.haveUnreceivedNotifications,
+    this.haveDelayedNotifications = false,
+    this.haveUnreceivedNotifications = false,
     this.extra,
     this.clientId,
   });
@@ -4872,9 +4872,9 @@ final class UpdateDeleteMessages extends Update {
   /// Some messages were deleted
   const UpdateDeleteMessages({
     required this.chatId,
-    required this.messageIds,
-    required this.isPermanent,
-    required this.fromCache,
+    this.messageIds = const [],
+    this.isPermanent = false,
+    this.fromCache = false,
     this.extra,
     this.clientId,
   });
@@ -5028,10 +5028,10 @@ final class UpdatePendingMessage extends Update {
   /// A new pending text or rich message was received in a chat with a bot. The message must be shown in the chat for at most getOption("pending_text_message_period") seconds, replace any other pending message with the same draft_id with animation, and be deleted whenever any incoming message or a pending message with another draft_id is received in the message thread
   const UpdatePendingMessage({
     required this.chatId,
-    required this.forumTopicId,
+    this.forumTopicId = 0,
     required this.draftId,
-    required this.canStop,
-    required this.keepOnStop,
+    this.canStop = false,
+    this.keepOnStop = false,
     required this.content,
     this.extra,
     this.clientId,
@@ -6200,8 +6200,8 @@ final class UpdateFileDownload extends Update {
   /// A file download was changed. This update is sent only after the file download list is loaded for the first time
   const UpdateFileDownload({
     required this.fileId,
-    required this.completeDate,
-    required this.isPaused,
+    this.completeDate = 0,
+    this.isPaused = false,
     required this.counts,
     this.extra,
     this.clientId,
@@ -6643,7 +6643,7 @@ final class UpdateGroupCallParticipants extends Update {
   /// The list of group call participants who can send and receive encrypted call data has changed; for group calls not bound to a chat only
   const UpdateGroupCallParticipants({
     required this.groupCallId,
-    required this.participantUserIds,
+    this.participantUserIds = const [],
     this.extra,
     this.clientId,
   });
@@ -6709,7 +6709,7 @@ final class UpdateGroupCallVerificationState extends Update {
   const UpdateGroupCallVerificationState({
     required this.groupCallId,
     required this.generation,
-    required this.emojis,
+    this.emojis = const [],
     this.extra,
     this.clientId,
   });
@@ -6982,7 +6982,7 @@ final class UpdateGroupCallMessagesDeleted extends Update {
   /// Some group call messages were deleted
   const UpdateGroupCallMessagesDeleted({
     required this.groupCallId,
-    required this.messageIds,
+    this.messageIds = const [],
     this.extra,
     this.clientId,
   });
@@ -7221,7 +7221,7 @@ final class UpdateGiftAuctionState extends Update {
 final class UpdateActiveGiftAuctions extends Update {
   /// The list of auctions in which the current user participates has changed
   const UpdateActiveGiftAuctions({
-    required this.states,
+    this.states = const [],
     this.extra,
     this.clientId,
   });
@@ -7508,7 +7508,7 @@ final class UpdateChatJoinResult extends Update {
   /// A join request from the user was completed
   const UpdateChatJoinResult({
     required this.queryId,
-    required this.chatId,
+    this.chatId = 0,
     required this.result,
     this.extra,
     this.clientId,
@@ -7939,8 +7939,8 @@ final class UpdateStoryListChatCount extends Update {
 final class UpdateStoryStealthMode extends Update {
   /// Story stealth mode settings have changed
   const UpdateStoryStealthMode({
-    required this.activeUntilDate,
-    required this.cooldownUntilDate,
+    this.activeUntilDate = 0,
+    this.cooldownUntilDate = 0,
     this.extra,
     this.clientId,
   });
@@ -8001,7 +8001,7 @@ final class UpdateStoryStealthMode extends Update {
 final class UpdateAllowedBotUsernamePremiumSuffixes extends Update {
   /// Lists of suffixes allowed in secondary bot usernames, which can be added in addition to the main username if the bot's owner has a Telegram Premium subscription
   const UpdateAllowedBotUsernamePremiumSuffixes({
-    required this.suffixes,
+    this.suffixes = const [],
     this.extra,
     this.clientId,
   });
@@ -8053,7 +8053,7 @@ final class UpdateAllowedBotUsernamePremiumSuffixes extends Update {
 final class UpdateTrustedMiniAppBots extends Update {
   /// Lists of bots whose Mini Apps must be allowed to read text from the clipboard and must be opened without a warning
   const UpdateTrustedMiniAppBots({
-    required this.botUserIds,
+    this.botUserIds = const [],
     this.extra,
     this.clientId,
   });
@@ -8219,7 +8219,7 @@ final class UpdateInstalledStickerSets extends Update {
   /// The list of installed sticker sets was updated
   const UpdateInstalledStickerSets({
     required this.stickerType,
-    required this.stickerSetIds,
+    this.stickerSetIds = const [],
     this.extra,
     this.clientId,
   });
@@ -8345,8 +8345,8 @@ final class UpdateTrendingStickerSets extends Update {
 final class UpdateRecentStickers extends Update {
   /// The list of recently used stickers was updated
   const UpdateRecentStickers({
-    required this.isAttached,
-    required this.stickerIds,
+    this.isAttached = false,
+    this.stickerIds = const [],
     this.extra,
     this.clientId,
   });
@@ -8407,7 +8407,7 @@ final class UpdateRecentStickers extends Update {
 final class UpdateFavoriteStickers extends Update {
   /// The list of favorite stickers was updated
   const UpdateFavoriteStickers({
-    required this.stickerIds,
+    this.stickerIds = const [],
     this.extra,
     this.clientId,
   });
@@ -8461,7 +8461,7 @@ final class UpdateFavoriteStickers extends Update {
 final class UpdateSavedAnimations extends Update {
   /// The list of saved animations was updated
   const UpdateSavedAnimations({
-    required this.animationIds,
+    this.animationIds = const [],
     this.extra,
     this.clientId,
   });
@@ -8515,7 +8515,7 @@ final class UpdateSavedAnimations extends Update {
 final class UpdateSavedNotificationSounds extends Update {
   /// The list of saved notification sounds was updated. This update may not be sent until information about a notification sound was requested for the first time
   const UpdateSavedNotificationSounds({
-    required this.notificationSoundIds,
+    this.notificationSoundIds = const [],
     this.extra,
     this.clientId,
   });
@@ -8574,7 +8574,7 @@ final class UpdateSavedNotificationSounds extends Update {
 final class UpdateDefaultBackground extends Update {
   /// The default background has changed
   const UpdateDefaultBackground({
-    required this.forDarkTheme,
+    this.forDarkTheme = false,
     this.background,
     this.extra,
     this.clientId,
@@ -8636,7 +8636,7 @@ final class UpdateDefaultBackground extends Update {
 final class UpdateEmojiChatThemes extends Update {
   /// The list of available emoji chat themes has changed
   const UpdateEmojiChatThemes({
-    required this.chatThemes,
+    this.chatThemes = const [],
     this.extra,
     this.clientId,
   });
@@ -8693,8 +8693,8 @@ final class UpdateEmojiChatThemes extends Update {
 final class UpdateAccentColors extends Update {
   /// The list of supported accent colors has changed
   const UpdateAccentColors({
-    required this.colors,
-    required this.availableAccentColorIds,
+    this.colors = const [],
+    this.availableAccentColorIds = const [],
     this.extra,
     this.clientId,
   });
@@ -8762,8 +8762,8 @@ final class UpdateAccentColors extends Update {
 final class UpdateProfileAccentColors extends Update {
   /// The list of supported accent colors for user profiles has changed
   const UpdateProfileAccentColors({
-    required this.colors,
-    required this.availableAccentColorIds,
+    this.colors = const [],
+    this.availableAccentColorIds = const [],
     this.extra,
     this.clientId,
   });
@@ -8887,7 +8887,7 @@ final class UpdateLanguagePackStrings extends Update {
   const UpdateLanguagePackStrings({
     required this.localizationTarget,
     required this.languagePackId,
-    required this.strings,
+    this.strings = const [],
     this.extra,
     this.clientId,
   });
@@ -9178,9 +9178,9 @@ final class UpdateWebProxyCarrierClosed extends Update {
 final class UpdateFreezeState extends Update {
   /// The freeze state of the current user's account has changed
   const UpdateFreezeState({
-    required this.isFrozen,
-    required this.freezingDate,
-    required this.deletionDate,
+    this.isFrozen = false,
+    this.freezingDate = 0,
+    this.deletionDate = 0,
     required this.appealLink,
     this.extra,
     this.clientId,
@@ -9441,7 +9441,7 @@ final class UpdateUnconfirmedSession extends Update {
 final class UpdateAttachmentMenuBots extends Update {
   /// The list of bots added to the attachment or side menu has changed
   const UpdateAttachmentMenuBots({
-    required this.bots,
+    this.bots = const [],
     this.extra,
     this.clientId,
   });
@@ -9552,7 +9552,7 @@ final class UpdateWebAppMessageSent extends Update {
 final class UpdateActiveEmojiReactions extends Update {
   /// The list of active emoji reactions has changed
   const UpdateActiveEmojiReactions({
-    required this.emojis,
+    this.emojis = const [],
     this.extra,
     this.clientId,
   });
@@ -9603,8 +9603,8 @@ final class UpdateActiveEmojiReactions extends Update {
 final class UpdateAvailableMessageEffects extends Update {
   /// The list of available message effects has changed
   const UpdateAvailableMessageEffects({
-    required this.reactionEffectIds,
-    required this.stickerEffectIds,
+    this.reactionEffectIds = const [],
+    this.stickerEffectIds = const [],
     this.extra,
     this.clientId,
   });
@@ -9776,7 +9776,7 @@ final class UpdateDefaultPaidReactionType extends Update {
 final class UpdateSavedMessagesTags extends Update {
   /// Tags used in Saved Messages or a Saved Messages topic have changed
   const UpdateSavedMessagesTags({
-    required this.savedMessagesTopicId,
+    this.savedMessagesTopicId = 0,
     required this.tags,
     this.extra,
     this.clientId,
@@ -9838,7 +9838,7 @@ final class UpdateSavedMessagesTags extends Update {
 final class UpdateActiveLiveLocationMessages extends Update {
   /// The list of messages with an active live location that need to be updated by the application has changed. The list is persistent across application restarts only if the message database is used
   const UpdateActiveLiveLocationMessages({
-    required this.messages,
+    this.messages = const [],
     this.extra,
     this.clientId,
   });
@@ -10164,7 +10164,7 @@ final class UpdateTonWalletTonConnectSession extends Update {
 final class UpdateTonWalletTonConnectSessionDisconnectRequired extends Update {
   /// TON Connect sessions must be disconnected in a regular way
   const UpdateTonWalletTonConnectSessionDisconnectRequired({
-    required this.sessionIds,
+    this.sessionIds = const [],
     this.extra,
     this.clientId,
   });
@@ -10402,9 +10402,9 @@ final class UpdateSpeechRecognitionTrial extends Update {
   /// The parameters of speech recognition without a Telegram Premium subscription have changed
   const UpdateSpeechRecognitionTrial({
     required this.maxMediaDuration,
-    required this.weeklyCount,
+    this.weeklyCount = 0,
     required this.leftCount,
-    required this.nextResetDate,
+    this.nextResetDate = 0,
     this.extra,
     this.clientId,
   });
@@ -10541,7 +10541,7 @@ final class UpdateSpeechRecognitionInFile extends Update {
 final class UpdateGroupCallMessageLevels extends Update {
   /// The levels of live story group call messages have changed
   const UpdateGroupCallMessageLevels({
-    required this.levels,
+    this.levels = const [],
     this.extra,
     this.clientId,
   });
@@ -10597,7 +10597,7 @@ final class UpdateGroupCallMessageLevels extends Update {
 /// The list of supported dice emojis has changed
 final class UpdateDiceEmojis extends Update {
   /// The list of supported dice emojis has changed
-  const UpdateDiceEmojis({required this.emojis, this.extra, this.clientId});
+  const UpdateDiceEmojis({this.emojis = const [], this.extra, this.clientId});
 
   /// The new list of supported dice emojis
   final List<String> emojis;
@@ -10767,7 +10767,7 @@ final class UpdateAnimationSearchParameters extends Update {
   /// The parameters of animation search through the getOption("animation_search_bot_username") bot have changed
   const UpdateAnimationSearchParameters({
     required this.provider,
-    required this.emojis,
+    this.emojis = const [],
     this.extra,
     this.clientId,
   });
@@ -10828,7 +10828,7 @@ final class UpdateAnimationSearchParameters extends Update {
 final class UpdateTextCompositionStyles extends Update {
   /// The styles supported for text composition have changed
   const UpdateTextCompositionStyles({
-    required this.styles,
+    this.styles = const [],
     this.extra,
     this.clientId,
   });
@@ -10885,8 +10885,8 @@ final class UpdateTextCompositionStyles extends Update {
 final class UpdateSuggestedActions extends Update {
   /// The list of actions suggested to the user has changed
   const UpdateSuggestedActions({
-    required this.addedActions,
-    required this.removedActions,
+    this.addedActions = const [],
+    this.removedActions = const [],
     this.extra,
     this.clientId,
   });
@@ -10953,7 +10953,7 @@ final class UpdateSuggestedActions extends Update {
 final class UpdateSpeedLimitNotification extends Update {
   /// Download or upload file speed for the user was limited, but it can be restored by subscription to Telegram Premium. The notification can be postponed until a file being downloaded or uploaded is visible to the user. Use getOption("premium_download_speedup") or getOption("premium_upload_speedup") to get the expected speedup after subscription to Telegram Premium
   const UpdateSpeedLimitNotification({
-    required this.isUpload,
+    this.isUpload = false,
     this.extra,
     this.clientId,
   });
@@ -11007,7 +11007,7 @@ final class UpdateSpeedLimitNotification extends Update {
 final class UpdateContactCloseBirthdays extends Update {
   /// The list of contacts who had birthdays recently or will have a birthday soon has changed
   const UpdateContactCloseBirthdays({
-    required this.closeBirthdayUsers,
+    this.closeBirthdayUsers = const [],
     this.extra,
     this.clientId,
   });
@@ -11312,7 +11312,7 @@ final class UpdateBusinessMessagesDeleted extends Update {
   const UpdateBusinessMessagesDeleted({
     required this.connectionId,
     required this.chatId,
-    required this.messageIds,
+    this.messageIds = const [],
     this.extra,
     this.clientId,
   });
@@ -11562,7 +11562,7 @@ final class UpdateNewGuestQuery extends Update {
   const UpdateNewGuestQuery({
     required this.id,
     required this.message,
-    required this.referenceMessages,
+    this.referenceMessages = const [],
     this.extra,
     this.clientId,
   });
@@ -11915,7 +11915,7 @@ final class UpdateNewWidgetQuery extends Update {
     required this.chatType,
     required this.queryType,
     required this.data,
-    required this.widgetId,
+    this.widgetId = 0,
     this.walletCard,
     this.extra,
     this.clientId,
@@ -12040,7 +12040,7 @@ final class UpdateNewInlineWidgetQuery extends Update {
     required this.chatType,
     required this.queryType,
     required this.data,
-    required this.widgetId,
+    this.widgetId = 0,
     this.walletCard,
     this.extra,
     this.clientId,
@@ -12331,7 +12331,7 @@ final class UpdateNewPreCheckoutQuery extends Update {
     required this.currency,
     required this.totalAmount,
     required this.invoicePayload,
-    required this.shippingOptionId,
+    this.shippingOptionId = '',
     this.orderInfo,
     this.extra,
     this.clientId,
@@ -12547,9 +12547,9 @@ final class UpdateUserSubscription extends Update {
   const UpdateUserSubscription({
     required this.userId,
     required this.payload,
-    required this.isCanceled,
-    required this.isRestored,
-    required this.isPaymentFailed,
+    this.isCanceled = false,
+    this.isRestored = false,
+    this.isPaymentFailed = false,
     this.extra,
     this.clientId,
   });
@@ -12678,8 +12678,8 @@ final class UpdatePollAnswer extends Update {
   const UpdatePollAnswer({
     required this.pollId,
     required this.voterId,
-    required this.optionIds,
-    required this.optionPositions,
+    this.optionIds = const [],
+    this.optionPositions = const [],
     this.extra,
     this.clientId,
   });
@@ -12820,8 +12820,8 @@ final class UpdateChatMember extends Update {
     required this.actorUserId,
     required this.date,
     this.inviteLink,
-    required this.viaJoinRequest,
-    required this.viaChatFolderInviteLink,
+    this.viaJoinRequest = false,
+    this.viaChatFolderInviteLink = false,
     required this.oldChatMember,
     required this.newChatMember,
     this.extra,
@@ -12932,7 +12932,7 @@ final class UpdateNewChatJoinRequest extends Update {
     required this.request,
     required this.userChatId,
     this.inviteLink,
-    required this.queryId,
+    this.queryId = 0,
     this.extra,
     this.clientId,
   });
@@ -13080,8 +13080,8 @@ final class UpdateMessageReaction extends Update {
     required this.messageId,
     required this.actorId,
     required this.date,
-    required this.oldReactionTypes,
-    required this.newReactionTypes,
+    this.oldReactionTypes = const [],
+    this.newReactionTypes = const [],
     this.extra,
     this.clientId,
   });
@@ -13179,7 +13179,7 @@ final class UpdateMessageReactions extends Update {
     required this.chatId,
     required this.messageId,
     required this.date,
-    required this.reactions,
+    this.reactions = const [],
     this.extra,
     this.clientId,
   });

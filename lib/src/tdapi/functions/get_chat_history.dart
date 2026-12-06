@@ -10,10 +10,10 @@ final class GetChatHistory extends TdFunction<Messages> {
   /// Returns messages in a chat. The messages are returned in reverse chronological order (i.e., in order of decreasing message.id). For optimal performance, the number of returned messages is chosen by TDLib. This is an offline method if only_local is true
   const GetChatHistory({
     required this.chatId,
-    required this.fromMessageId,
+    this.fromMessageId = 0,
     required this.offset,
     required this.limit,
-    required this.onlyLocal,
+    this.onlyLocal = false,
   });
 
   /// Chat identifier

@@ -11,7 +11,7 @@ final class SetDefaultBackground extends TdFunction<Background> {
   const SetDefaultBackground({
     this.background,
     this.type,
-    required this.forDarkTheme,
+    this.forDarkTheme = false,
   });
 
   /// The input background to use; pass null to create a new filled background

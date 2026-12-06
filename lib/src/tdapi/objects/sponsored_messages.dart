@@ -7,8 +7,8 @@ part of '../tdapi.dart';
 final class SponsoredMessages extends TdObject {
   /// Contains a list of sponsored messages
   const SponsoredMessages({
-    required this.messages,
-    required this.messagesBetween,
+    this.messages = const [],
+    this.messagesBetween = 0,
     this.extra,
     this.clientId,
   });

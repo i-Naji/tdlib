@@ -150,7 +150,7 @@ final class UserPrivacySettingRuleAllowPremiumUsers
 /// A rule to allow certain specified users to do something
 final class UserPrivacySettingRuleAllowUsers extends UserPrivacySettingRule {
   /// A rule to allow certain specified users to do something
-  const UserPrivacySettingRuleAllowUsers({required this.userIds});
+  const UserPrivacySettingRuleAllowUsers({this.userIds = const []});
 
   /// The user identifiers; the total number of users in all rules must not exceed 1000
   final List<int> userIds;
@@ -182,7 +182,7 @@ final class UserPrivacySettingRuleAllowUsers extends UserPrivacySettingRule {
 final class UserPrivacySettingRuleAllowChatMembers
     extends UserPrivacySettingRule {
   /// A rule to allow all members of certain specified basic groups and supergroups to do something
-  const UserPrivacySettingRuleAllowChatMembers({required this.chatIds});
+  const UserPrivacySettingRuleAllowChatMembers({this.chatIds = const []});
 
   /// The chat identifiers; the total number of chats in all rules must not exceed 20
   final List<int> chatIds;
@@ -292,7 +292,7 @@ final class UserPrivacySettingRuleRestrictBots extends UserPrivacySettingRule {
 /// A rule to restrict all specified users from doing something
 final class UserPrivacySettingRuleRestrictUsers extends UserPrivacySettingRule {
   /// A rule to restrict all specified users from doing something
-  const UserPrivacySettingRuleRestrictUsers({required this.userIds});
+  const UserPrivacySettingRuleRestrictUsers({this.userIds = const []});
 
   /// The user identifiers; the total number of users in all rules must not exceed 1000
   final List<int> userIds;
@@ -324,7 +324,7 @@ final class UserPrivacySettingRuleRestrictUsers extends UserPrivacySettingRule {
 final class UserPrivacySettingRuleRestrictChatMembers
     extends UserPrivacySettingRule {
   /// A rule to restrict all members of specified basic groups and supergroups from doing something
-  const UserPrivacySettingRuleRestrictChatMembers({required this.chatIds});
+  const UserPrivacySettingRuleRestrictChatMembers({this.chatIds = const []});
 
   /// The chat identifiers; the total number of chats in all rules must not exceed 20
   final List<int> chatIds;

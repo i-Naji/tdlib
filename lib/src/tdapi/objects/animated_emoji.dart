@@ -10,9 +10,9 @@ final class AnimatedEmoji extends TdObject {
     this.sticker,
     required this.stickerWidth,
     required this.stickerHeight,
-    required this.fitzpatrickType,
+    this.fitzpatrickType = 0,
     this.sound,
-    required this.isRegularEmoji,
+    this.isRegularEmoji = false,
     this.extra,
     this.clientId,
   });

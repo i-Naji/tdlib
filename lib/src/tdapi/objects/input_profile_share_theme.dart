@@ -48,8 +48,8 @@ final class UndecodedInputProfileShareTheme extends InputProfileShareTheme {
 final class InputProfileShareThemeEmoji extends InputProfileShareTheme {
   /// A theme with emoji placed on a background
   const InputProfileShareThemeEmoji({
-    required this.emojis,
-    required this.useDefaultBackground,
+    this.emojis = const [],
+    this.useDefaultBackground = false,
     required this.backgroundBackdropId,
   });
 

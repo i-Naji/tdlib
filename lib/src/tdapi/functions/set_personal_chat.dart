@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class SetPersonalChat extends TdFunction<Ok> {
   /// Changes the personal chat of the current user
-  const SetPersonalChat({required this.chatId});
+  const SetPersonalChat({this.chatId = 0});
 
   /// Identifier of the new personal chat; pass 0 to remove the chat. Use getSuitablePersonalChats to get suitable chats
   final int chatId;

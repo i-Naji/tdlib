@@ -6,7 +6,11 @@ part of '../tdapi.dart';
 /// Contains a list of emoji statuses
 final class EmojiStatuses extends TdObject {
   /// Contains a list of emoji statuses
-  const EmojiStatuses({required this.emojiStatuses, this.extra, this.clientId});
+  const EmojiStatuses({
+    this.emojiStatuses = const [],
+    this.extra,
+    this.clientId,
+  });
 
   /// The list of emoji status identifiers
   final List<EmojiStatus> emojiStatuses;

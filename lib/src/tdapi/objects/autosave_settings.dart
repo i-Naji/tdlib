@@ -10,7 +10,7 @@ final class AutosaveSettings extends TdObject {
     required this.privateChatSettings,
     required this.groupSettings,
     required this.channelSettings,
-    required this.exceptions,
+    this.exceptions = const [],
     this.extra,
     this.clientId,
   });

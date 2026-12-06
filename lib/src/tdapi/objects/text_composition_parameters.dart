@@ -7,10 +7,10 @@ part of '../tdapi.dart';
 final class TextCompositionParameters extends TdObject {
   /// Describes parameters of text composition with AI
   const TextCompositionParameters({
-    required this.translateToLanguageCode,
-    required this.styleName,
-    required this.addEmojis,
-    required this.fixText,
+    this.translateToLanguageCode = '',
+    this.styleName = '',
+    this.addEmojis = false,
+    this.fixText = false,
   });
 
   /// Language code to which the text will be translated; may be empty if none. See translateText.to_language_code for the list of supported values

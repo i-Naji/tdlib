@@ -9,12 +9,12 @@ final class PremiumGiftCodeInfo extends TdObject {
   const PremiumGiftCodeInfo({
     this.creatorId,
     required this.creationDate,
-    required this.isFromGiveaway,
-    required this.giveawayMessageId,
-    required this.monthCount,
+    this.isFromGiveaway = false,
+    this.giveawayMessageId = 0,
+    this.monthCount = 0,
     required this.dayCount,
-    required this.userId,
-    required this.useDate,
+    this.userId = 0,
+    this.useDate = 0,
     this.extra,
     this.clientId,
   });

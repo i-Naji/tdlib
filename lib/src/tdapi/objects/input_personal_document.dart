@@ -6,7 +6,10 @@ part of '../tdapi.dart';
 /// A personal document to be saved to Telegram Passport
 final class InputPersonalDocument extends TdObject {
   /// A personal document to be saved to Telegram Passport
-  const InputPersonalDocument({required this.files, required this.translation});
+  const InputPersonalDocument({
+    this.files = const [],
+    this.translation = const [],
+  });
 
   /// List of files containing the pages of the document
   final List<InputFile> files;

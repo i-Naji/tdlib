@@ -12,7 +12,7 @@ final class SearchPublicPosts extends TdFunction<FoundPublicPosts> {
     required this.query,
     required this.offset,
     required this.limit,
-    required this.starCount,
+    this.starCount = 0,
   });
 
   /// Query to search for

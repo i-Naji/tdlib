@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a list of chat boost slots
 final class ChatBoostSlots extends TdObject {
   /// Contains a list of chat boost slots
-  const ChatBoostSlots({required this.slots, this.extra, this.clientId});
+  const ChatBoostSlots({this.slots = const [], this.extra, this.clientId});
 
   /// List of boost slots
   final List<ChatBoostSlot> slots;

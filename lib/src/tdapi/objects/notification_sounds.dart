@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class NotificationSounds extends TdObject {
   /// Contains a list of notification sounds
   const NotificationSounds({
-    required this.notificationSounds,
+    this.notificationSounds = const [],
     this.extra,
     this.clientId,
   });

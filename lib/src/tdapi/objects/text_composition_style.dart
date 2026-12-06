@@ -8,13 +8,13 @@ final class TextCompositionStyle extends TdObject {
   /// Describes a style that can be used to compose a text
   const TextCompositionStyle({
     required this.name,
-    required this.customEmojiId,
+    this.customEmojiId = 0,
     required this.title,
-    required this.isCustom,
-    required this.isCreator,
-    required this.installCount,
+    this.isCustom = false,
+    this.isCreator = false,
+    this.installCount = 0,
     required this.prompt,
-    required this.creatorUserId,
+    this.creatorUserId = 0,
     this.englishExample,
     this.extra,
     this.clientId,

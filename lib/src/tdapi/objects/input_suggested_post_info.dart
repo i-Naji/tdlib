@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains information about a post to suggest
 final class InputSuggestedPostInfo extends TdObject {
   /// Contains information about a post to suggest
-  const InputSuggestedPostInfo({this.price, required this.sendDate});
+  const InputSuggestedPostInfo({this.price, this.sendDate = 0});
 
   /// Price of the suggested post; pass null to suggest a post without payment. If the current user isn't an administrator of the channel direct messages chat and doesn't have enough funds to pay for the post, then the error "BALANCE_TOO_LOW" will be returned immediately
   final SuggestedPostPrice? price;

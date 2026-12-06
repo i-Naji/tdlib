@@ -80,11 +80,11 @@ final class MessageSendingStateFailed extends MessageSendingState {
   /// The message failed to be sent
   const MessageSendingStateFailed({
     required this.error,
-    required this.canRetry,
-    required this.needAnotherSender,
-    required this.needAnotherReplyQuote,
-    required this.needDropReply,
-    required this.requiredPaidMessageStarCount,
+    this.canRetry = false,
+    this.needAnotherSender = false,
+    this.needAnotherReplyQuote = false,
+    this.needDropReply = false,
+    this.requiredPaidMessageStarCount = 0,
     required this.retryAfter,
   });
 

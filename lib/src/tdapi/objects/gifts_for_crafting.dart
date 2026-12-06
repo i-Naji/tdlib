@@ -8,9 +8,9 @@ final class GiftsForCrafting extends TdObject {
   /// Represents a list of gifts received by a user or a chat
   const GiftsForCrafting({
     required this.totalCount,
-    required this.gifts,
-    required this.attributePersistenceProbabilities,
-    required this.nextOffset,
+    this.gifts = const [],
+    this.attributePersistenceProbabilities = const [],
+    this.nextOffset = '',
     this.extra,
     this.clientId,
   });

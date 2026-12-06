@@ -88,7 +88,7 @@ final class ReportStoryResultOptionRequired extends ReportStoryResult {
   /// The user must choose an option to report the story and repeat the request with the chosen option
   const ReportStoryResultOptionRequired({
     required this.title,
-    required this.options,
+    this.options = const [],
     this.extra,
     this.clientId,
   });
@@ -153,7 +153,7 @@ final class ReportStoryResultTextRequired extends ReportStoryResult {
   /// The user must add additional text details to the report
   const ReportStoryResultTextRequired({
     required this.optionId,
-    required this.isOptional,
+    this.isOptional = false,
     this.extra,
     this.clientId,
   });

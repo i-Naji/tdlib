@@ -11,7 +11,7 @@ final class RemoveGiftCollectionGifts extends TdFunction<GiftCollection> {
   const RemoveGiftCollectionGifts({
     required this.ownerId,
     required this.collectionId,
-    required this.receivedGiftIds,
+    this.receivedGiftIds = const [],
   });
 
   /// Identifier of the user or the channel chat that owns the collection

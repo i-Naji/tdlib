@@ -11,7 +11,7 @@ final class RemoveStoryAlbumStories extends TdFunction<StoryAlbum> {
   const RemoveStoryAlbumStories({
     required this.chatId,
     required this.storyAlbumId,
-    required this.storyIds,
+    this.storyIds = const [],
   });
 
   /// Identifier of the chat that owns the stories

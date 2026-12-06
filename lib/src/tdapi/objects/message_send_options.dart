@@ -8,16 +8,16 @@ final class MessageSendOptions extends TdObject {
   /// Options to be used when a message is sent
   const MessageSendOptions({
     this.suggestedPostInfo,
-    required this.disableNotification,
-    required this.fromBackground,
-    required this.protectContent,
-    required this.allowPaidBroadcast,
+    this.disableNotification = false,
+    this.fromBackground = false,
+    this.protectContent = false,
+    this.allowPaidBroadcast = false,
     required this.paidMessageStarCount,
-    required this.updateOrderOfInstalledStickerSets,
+    this.updateOrderOfInstalledStickerSets = false,
     this.schedulingState,
-    required this.effectId,
+    this.effectId = 0,
     required this.sendingId,
-    required this.onlyPreview,
+    this.onlyPreview = false,
   });
 
   /// Information about the suggested post; pass null if none. For messages to a channel direct messages chat only. Applicable only to sendMessage and addOffer

@@ -10,7 +10,7 @@ final class GetKeywordEmojis extends TdFunction<Emojis> {
   /// Returns emojis matching the keyword. Supported only if the file database is enabled. The order of results is unspecified
   const GetKeywordEmojis({
     required this.text,
-    required this.inputLanguageCodes,
+    this.inputLanguageCodes = const [],
   });
 
   /// Text to search for

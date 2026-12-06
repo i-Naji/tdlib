@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Represents a list of group call streams
 final class GroupCallStreams extends TdObject {
   /// Represents a list of group call streams
-  const GroupCallStreams({required this.streams, this.extra, this.clientId});
+  const GroupCallStreams({this.streams = const [], this.extra, this.clientId});
 
   /// A list of group call streams
   final List<GroupCallStream> streams;

@@ -10,10 +10,10 @@ final class SendTextMessageDraft extends TdFunction<Ok> {
   /// Sends a draft for a text message being generated; for bots only
   const SendTextMessageDraft({
     required this.chatId,
-    required this.forumTopicId,
+    this.forumTopicId = 0,
     required this.draftId,
-    required this.canStop,
-    required this.keepOnStop,
+    this.canStop = false,
+    this.keepOnStop = false,
     this.text,
   });
 

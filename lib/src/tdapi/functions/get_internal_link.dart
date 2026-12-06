@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [HttpUrl].
 final class GetInternalLink extends TdFunction<HttpUrl> {
   /// Returns an HTTPS or a tg: link with the given type. Can be called before authorization
-  const GetInternalLink({required this.type, required this.isHttp});
+  const GetInternalLink({required this.type, this.isHttp = false});
 
   /// Expected type of the link
   final InternalLinkType type;

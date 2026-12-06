@@ -15,7 +15,7 @@ final class SendInlineQueryResultMessage extends TdFunction<Message> {
     this.options,
     required this.queryId,
     required this.resultId,
-    required this.hideViaBot,
+    this.hideViaBot = false,
   });
 
   /// Target chat

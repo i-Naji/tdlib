@@ -70,7 +70,7 @@ final class PollTypeRegular extends PollType {
 final class PollTypeQuiz extends PollType {
   /// A poll in quiz mode, which has predefined correct answers
   const PollTypeQuiz({
-    required this.correctOptionIds,
+    this.correctOptionIds = const [],
     required this.explanation,
     this.explanationMedia,
   });

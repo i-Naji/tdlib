@@ -9,7 +9,7 @@ final class BotCommand extends TdObject {
   const BotCommand({
     required this.command,
     required this.description,
-    required this.isEphemeral,
+    this.isEphemeral = false,
   });
 
   /// Text of the bot command

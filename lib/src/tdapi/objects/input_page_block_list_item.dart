@@ -7,10 +7,10 @@ part of '../tdapi.dart';
 final class InputPageBlockListItem extends TdObject {
   /// Describes an item of a list page block to be sent
   const InputPageBlockListItem({
-    required this.blocks,
-    required this.hasCheckbox,
-    required this.isChecked,
-    required this.value,
+    this.blocks = const [],
+    this.hasCheckbox = false,
+    this.isChecked = false,
+    this.value = 0,
     required this.type,
   });
 

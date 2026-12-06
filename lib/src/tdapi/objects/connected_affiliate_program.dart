@@ -11,7 +11,7 @@ final class ConnectedAffiliateProgram extends TdObject {
     required this.botUserId,
     required this.parameters,
     required this.connectionDate,
-    required this.isDisconnected,
+    this.isDisconnected = false,
     required this.userCount,
     required this.revenueStarCount,
     this.extra,

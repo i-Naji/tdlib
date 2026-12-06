@@ -7,21 +7,21 @@ part of '../tdapi.dart';
 final class ChatEventLogFilters extends TdObject {
   /// Represents a set of filters used to obtain a chat event log
   const ChatEventLogFilters({
-    required this.messageEdits,
-    required this.messageDeletions,
-    required this.messagePins,
-    required this.memberJoins,
-    required this.memberLeaves,
-    required this.memberInvites,
-    required this.memberPromotions,
-    required this.memberRestrictions,
-    required this.memberTagChanges,
-    required this.infoChanges,
-    required this.settingChanges,
-    required this.inviteLinkChanges,
-    required this.videoChatChanges,
-    required this.forumChanges,
-    required this.subscriptionExtensions,
+    this.messageEdits = false,
+    this.messageDeletions = false,
+    this.messagePins = false,
+    this.memberJoins = false,
+    this.memberLeaves = false,
+    this.memberInvites = false,
+    this.memberPromotions = false,
+    this.memberRestrictions = false,
+    this.memberTagChanges = false,
+    this.infoChanges = false,
+    this.settingChanges = false,
+    this.inviteLinkChanges = false,
+    this.videoChatChanges = false,
+    this.forumChanges = false,
+    this.subscriptionExtensions = false,
   });
 
   /// True, if message edits need to be returned

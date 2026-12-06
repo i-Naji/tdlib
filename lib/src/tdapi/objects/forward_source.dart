@@ -7,12 +7,12 @@ part of '../tdapi.dart';
 final class ForwardSource extends TdObject {
   /// Contains information about the last message from which a new message was last forwarded
   const ForwardSource({
-    required this.chatId,
-    required this.messageId,
+    this.chatId = 0,
+    this.messageId = 0,
     this.senderId,
     required this.senderName,
-    required this.date,
-    required this.isOutgoing,
+    this.date = 0,
+    this.isOutgoing = false,
   });
 
   /// Identifier of the chat to which the message that was forwarded belonged; may be 0 if unknown

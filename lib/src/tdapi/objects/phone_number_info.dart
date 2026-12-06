@@ -10,7 +10,7 @@ final class PhoneNumberInfo extends TdObject {
     this.country,
     required this.countryCallingCode,
     required this.formattedPhoneNumber,
-    required this.isAnonymous,
+    this.isAnonymous = false,
     this.extra,
     this.clientId,
   });

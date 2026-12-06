@@ -7,11 +7,11 @@ part of '../tdapi.dart';
 final class CommunityAdministratorRights extends TdObject {
   /// Describes rights of the administrator in a community
   const CommunityAdministratorRights({
-    required this.canManageCommunity,
-    required this.canChangeInfo,
-    required this.canEditChatList,
-    required this.canPromoteMembers,
-    required this.canBanMembers,
+    this.canManageCommunity = false,
+    this.canChangeInfo = false,
+    this.canEditChatList = false,
+    this.canPromoteMembers = false,
+    this.canBanMembers = false,
   });
 
   /// True, if the user is an administrator. Implied by any other privilege

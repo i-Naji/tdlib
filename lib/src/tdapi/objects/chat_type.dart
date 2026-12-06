@@ -106,7 +106,7 @@ final class ChatTypeSupergroup extends ChatType {
   /// A supergroup or channel (with unlimited members)
   const ChatTypeSupergroup({
     required this.supergroupId,
-    required this.isChannel,
+    this.isChannel = false,
   });
 
   /// Supergroup or channel identifier

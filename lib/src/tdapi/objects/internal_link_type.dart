@@ -346,7 +346,7 @@ final class InternalLinkTypeBotStart extends InternalLinkType {
   const InternalLinkTypeBotStart({
     required this.botUsername,
     required this.startParameter,
-    required this.autostart,
+    this.autostart = false,
     this.extra,
     this.clientId,
   });
@@ -1536,7 +1536,7 @@ final class InternalLinkTypeMessageDraft extends InternalLinkType {
   /// The link contains a message draft text. A share screen needs to be shown to the user; then the chosen chat must be opened and the text must be added to the input field
   const InternalLinkTypeMessageDraft({
     required this.text,
-    required this.containsLink,
+    this.containsLink = false,
     this.extra,
     this.clientId,
   });
@@ -1866,7 +1866,7 @@ final class InternalLinkTypePassportDataRequest extends InternalLinkType {
     required this.scope,
     required this.publicKey,
     required this.nonce,
-    required this.callbackUrl,
+    this.callbackUrl = '',
     this.extra,
     this.clientId,
   });
@@ -2219,8 +2219,8 @@ final class InternalLinkTypePublicChat extends InternalLinkType {
   const InternalLinkTypePublicChat({
     required this.chatUsername,
     required this.draftText,
-    required this.openProfile,
-    required this.unpaidMessagesToken,
+    this.openProfile = false,
+    this.unpaidMessagesToken = '',
     this.extra,
     this.clientId,
   });
@@ -2339,7 +2339,7 @@ final class InternalLinkTypeRequestManagedBot extends InternalLinkType {
   const InternalLinkTypeRequestManagedBot({
     required this.managerBotUsername,
     required this.suggestedBotUsername,
-    required this.suggestedBotName,
+    this.suggestedBotName = '',
     this.extra,
     this.clientId,
   });
@@ -2639,7 +2639,7 @@ final class InternalLinkTypeStickerSet extends InternalLinkType {
   /// The link is a link to a sticker set. Call searchStickerSet with the given sticker set name to process the link and show the sticker set. If the sticker set is found and the user wants to add it, then call changeStickerSet
   const InternalLinkTypeStickerSet({
     required this.stickerSetName,
-    required this.expectCustomEmoji,
+    this.expectCustomEmoji = false,
     this.extra,
     this.clientId,
   });
@@ -3203,8 +3203,8 @@ final class InternalLinkTypeUserPhoneNumber extends InternalLinkType {
   const InternalLinkTypeUserPhoneNumber({
     required this.phoneNumber,
     required this.draftText,
-    required this.openProfile,
-    required this.unpaidMessagesToken,
+    this.openProfile = false,
+    this.unpaidMessagesToken = '',
     this.extra,
     this.clientId,
   });
@@ -3280,7 +3280,7 @@ final class InternalLinkTypeUserToken extends InternalLinkType {
   /// The link is a link to a user by a temporary token. Call searchUserByToken with the given token to process the link. If the user is found, then call createPrivateChat and open the chat
   const InternalLinkTypeUserToken({
     required this.token,
-    required this.unpaidMessagesToken,
+    this.unpaidMessagesToken = '',
     this.extra,
     this.clientId,
   });
@@ -3343,7 +3343,7 @@ final class InternalLinkTypeVideoChat extends InternalLinkType {
   const InternalLinkTypeVideoChat({
     required this.chatUsername,
     required this.inviteHash,
-    required this.isLiveStream,
+    this.isLiveStream = false,
     this.extra,
     this.clientId,
   });

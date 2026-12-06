@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Chat].
 final class CreateSupergroupChat extends TdFunction<Chat> {
   /// Returns an existing chat corresponding to a known supergroup or channel
-  const CreateSupergroupChat({required this.supergroupId, required this.force});
+  const CreateSupergroupChat({required this.supergroupId, this.force = false});
 
   /// Supergroup or channel identifier
   final int supergroupId;

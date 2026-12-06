@@ -8,7 +8,7 @@ final class EmailAddressAuthenticationCodeInfo extends TdObject {
   /// Information about the email address authentication code that was sent
   const EmailAddressAuthenticationCodeInfo({
     required this.emailAddressPattern,
-    required this.length,
+    this.length = 0,
     this.extra,
     this.clientId,
   });

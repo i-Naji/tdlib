@@ -8,8 +8,8 @@ final class CommunityChat extends TdObject {
   /// Describes a chat in a community
   const CommunityChat({
     required this.chatId,
-    required this.canViewHistory,
-    required this.isHidden,
+    this.canViewHistory = false,
+    this.isHidden = false,
   });
 
   /// Identifier of the chat in the community

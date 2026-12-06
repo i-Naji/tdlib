@@ -8,7 +8,7 @@ final class DeepLinkInfo extends TdObject {
   /// Contains information about a tg: deep link
   const DeepLinkInfo({
     required this.text,
-    required this.needUpdateApplication,
+    this.needUpdateApplication = false,
     this.extra,
     this.clientId,
   });

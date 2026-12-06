@@ -11,7 +11,7 @@ final class SendTonWalletTransaction
   /// Sends a transaction signed by the application from the TON wallet of the current user without adding a message about it to any chat; can be used only if getOption("can_use_ton_wallet"). Use the method to send transactions described by upgradedGiftDepositInfo, giftOnChainPurchaseOfferTransaction, and GiftOnChainSaleTransaction objects
   const SendTonWalletTransaction({
     required this.regularTransactionData,
-    required this.gaslessTransactionData,
+    this.gaslessTransactionData = '',
   });
 
   /// Serialized signed data for a regular transaction

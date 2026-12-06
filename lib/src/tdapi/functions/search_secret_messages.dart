@@ -10,7 +10,7 @@ final class SearchSecretMessages extends TdFunction<FoundMessages> {
   /// Searches for messages in secret chats. Returns the results in reverse chronological order. For optimal performance, the number of returned messages is chosen by TDLib
   const SearchSecretMessages({
     required this.chatId,
-    required this.query,
+    this.query = '',
     required this.offset,
     required this.limit,
     this.filter,

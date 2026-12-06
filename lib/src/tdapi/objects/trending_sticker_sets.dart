@@ -8,8 +8,8 @@ final class TrendingStickerSets extends TdObject {
   /// Represents a list of trending sticker sets
   const TrendingStickerSets({
     required this.totalCount,
-    required this.sets,
-    required this.isPremium,
+    this.sets = const [],
+    this.isPremium = false,
     this.extra,
     this.clientId,
   });

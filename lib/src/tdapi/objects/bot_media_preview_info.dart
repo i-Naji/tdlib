@@ -7,8 +7,8 @@ part of '../tdapi.dart';
 final class BotMediaPreviewInfo extends TdObject {
   /// Contains a list of media previews of a bot for the given language and the list of languages for which the bot has dedicated previews
   const BotMediaPreviewInfo({
-    required this.previews,
-    required this.languageCodes,
+    this.previews = const [],
+    this.languageCodes = const [],
     this.extra,
     this.clientId,
   });

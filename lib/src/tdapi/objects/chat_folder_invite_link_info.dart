@@ -8,8 +8,8 @@ final class ChatFolderInviteLinkInfo extends TdObject {
   /// Contains information about an invite link to a chat folder
   const ChatFolderInviteLinkInfo({
     required this.chatFolderInfo,
-    required this.missingChatIds,
-    required this.addedChatIds,
+    this.missingChatIds = const [],
+    this.addedChatIds = const [],
     this.extra,
     this.clientId,
   });

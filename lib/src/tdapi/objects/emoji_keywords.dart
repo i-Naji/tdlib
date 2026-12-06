@@ -6,7 +6,11 @@ part of '../tdapi.dart';
 /// Represents a list of emojis with their keywords
 final class EmojiKeywords extends TdObject {
   /// Represents a list of emojis with their keywords
-  const EmojiKeywords({required this.emojiKeywords, this.extra, this.clientId});
+  const EmojiKeywords({
+    this.emojiKeywords = const [],
+    this.extra,
+    this.clientId,
+  });
 
   /// List of emojis with their keywords
   final List<EmojiKeyword> emojiKeywords;

@@ -9,7 +9,7 @@ part of '../tdapi.dart';
 final class GetMainWebApp extends TdFunction<MainWebApp> {
   /// Returns information needed to open the main Web App of a bot
   const GetMainWebApp({
-    required this.chatId,
+    this.chatId = 0,
     required this.botUserId,
     required this.startParameter,
     required this.parameters,

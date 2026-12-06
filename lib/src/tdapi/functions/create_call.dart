@@ -11,7 +11,7 @@ final class CreateCall extends TdFunction<CallId> {
   const CreateCall({
     required this.userId,
     required this.protocol,
-    required this.isVideo,
+    this.isVideo = false,
   });
 
   /// Identifier of the user to be called

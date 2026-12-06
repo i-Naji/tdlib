@@ -45,7 +45,7 @@ final class UndecodedProxyType extends ProxyType {
 /// A SOCKS5 proxy server
 final class ProxyTypeSocks5 extends ProxyType {
   /// A SOCKS5 proxy server
-  const ProxyTypeSocks5({required this.username, required this.password});
+  const ProxyTypeSocks5({this.username = '', this.password = ''});
 
   /// Username for logging in; may be empty
   final String username;
@@ -87,9 +87,9 @@ final class ProxyTypeSocks5 extends ProxyType {
 final class ProxyTypeHttp extends ProxyType {
   /// An HTTP transparent proxy server
   const ProxyTypeHttp({
-    required this.username,
-    required this.password,
-    required this.httpOnly,
+    this.username = '',
+    this.password = '',
+    this.httpOnly = false,
   });
 
   /// Username for logging in; may be empty
@@ -167,7 +167,7 @@ final class ProxyTypeMtproto extends ProxyType {
 /// A web proxy server. MTProto traffic goes through an HTTPS relay page hosted by the application in a hidden web view; see updateWebProxyCarrierOpened. The proxy server must be a domain name and the port must be 443
 final class ProxyTypeWeb extends ProxyType {
   /// A web proxy server. MTProto traffic goes through an HTTPS relay page hosted by the application in a hidden web view; see updateWebProxyCarrierOpened. The proxy server must be a domain name and the port must be 443
-  const ProxyTypeWeb({required this.path, required this.secret});
+  const ProxyTypeWeb({this.path = '', required this.secret});
 
   /// Base path of the relay on the server, without leading and trailing slashes; may be empty. Consists of 0-128 characters; each "/"-separated segment must match [A-Za-z0-9][A-Za-z0-9_-]*
   final String path;

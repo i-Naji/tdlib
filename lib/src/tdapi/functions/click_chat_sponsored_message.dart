@@ -11,8 +11,8 @@ final class ClickChatSponsoredMessage extends TdFunction<Ok> {
   const ClickChatSponsoredMessage({
     required this.chatId,
     required this.messageId,
-    required this.isMediaClick,
-    required this.fromFullscreen,
+    this.isMediaClick = false,
+    this.fromFullscreen = false,
   });
 
   /// Chat identifier of the sponsored message

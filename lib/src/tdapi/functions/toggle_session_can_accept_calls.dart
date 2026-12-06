@@ -10,7 +10,7 @@ final class ToggleSessionCanAcceptCalls extends TdFunction<Ok> {
   /// Toggles whether a session can accept incoming calls
   const ToggleSessionCanAcceptCalls({
     required this.sessionId,
-    required this.canAcceptCalls,
+    this.canAcceptCalls = false,
   });
 
   /// Session identifier

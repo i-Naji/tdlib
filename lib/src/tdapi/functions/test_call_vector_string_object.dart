@@ -9,7 +9,7 @@ part of '../tdapi.dart';
 final class TestCallVectorStringObject
     extends TdFunction<TestVectorStringObject> {
   /// Returns the received vector of objects containing a string; for testing only. This is an offline method. Can be called before authorization
-  const TestCallVectorStringObject({required this.x});
+  const TestCallVectorStringObject({this.x = const []});
 
   /// Vector of objects to return
   final List<TestString> x;

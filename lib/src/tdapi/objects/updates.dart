@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a list of updates
 final class Updates extends TdObject {
   /// Contains a list of updates
-  const Updates({required this.updates, this.extra, this.clientId});
+  const Updates({this.updates = const [], this.extra, this.clientId});
 
   /// List of updates
   final List<Update> updates;

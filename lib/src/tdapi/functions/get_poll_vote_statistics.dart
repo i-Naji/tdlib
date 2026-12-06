@@ -11,7 +11,7 @@ final class GetPollVoteStatistics extends TdFunction<PollVoteStatistics> {
   const GetPollVoteStatistics({
     required this.chatId,
     required this.messageId,
-    required this.isDark,
+    this.isDark = false,
   });
 
   /// Identifier of the chat to which the poll belongs

@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Represents an available reaction
 final class AvailableReaction extends TdObject {
   /// Represents an available reaction
-  const AvailableReaction({required this.type, required this.needsPremium});
+  const AvailableReaction({required this.type, this.needsPremium = false});
 
   /// Type of the reaction
   final ReactionType type;

@@ -9,7 +9,7 @@ final class TonTransaction extends TdObject {
   const TonTransaction({
     required this.id,
     required this.gramAmount,
-    required this.isRefund,
+    this.isRefund = false,
     required this.date,
     required this.type,
   });

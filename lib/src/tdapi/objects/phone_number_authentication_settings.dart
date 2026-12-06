@@ -7,13 +7,13 @@ part of '../tdapi.dart';
 final class PhoneNumberAuthenticationSettings extends TdObject {
   /// Contains settings for the authentication of the user's phone number
   const PhoneNumberAuthenticationSettings({
-    required this.allowFlashCall,
-    required this.allowMissedCall,
-    required this.isCurrentPhoneNumber,
-    required this.hasUnknownPhoneNumber,
-    required this.allowSmsRetrieverApi,
+    this.allowFlashCall = false,
+    this.allowMissedCall = false,
+    this.isCurrentPhoneNumber = false,
+    this.hasUnknownPhoneNumber = false,
+    this.allowSmsRetrieverApi = false,
     this.firebaseAuthenticationSettings,
-    required this.authenticationTokens,
+    this.authenticationTokens = const [],
   });
 
   /// Pass true if the authentication code may be sent via a flash call to the specified phone number

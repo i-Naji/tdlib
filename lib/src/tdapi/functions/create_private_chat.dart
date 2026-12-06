@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Chat].
 final class CreatePrivateChat extends TdFunction<Chat> {
   /// Returns an existing chat corresponding to a given user
-  const CreatePrivateChat({required this.userId, required this.force});
+  const CreatePrivateChat({required this.userId, this.force = false});
 
   /// User identifier
   final int userId;

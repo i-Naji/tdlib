@@ -8,13 +8,13 @@ final class Community extends TdObject {
   /// Represents a community consisting of supergroup chats, channel chats and chats with bots
   const Community({
     required this.id,
-    required this.haveAccess,
+    this.haveAccess = false,
     required this.name,
     this.photo,
     required this.date,
     required this.status,
     required this.permissions,
-    required this.areChatsCollapsed,
+    this.areChatsCollapsed = false,
   });
 
   /// Community identifier

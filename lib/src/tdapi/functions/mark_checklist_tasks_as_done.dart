@@ -11,8 +11,8 @@ final class MarkChecklistTasksAsDone extends TdFunction<Ok> {
   const MarkChecklistTasksAsDone({
     required this.chatId,
     required this.messageId,
-    required this.markedAsDoneTaskIds,
-    required this.markedAsNotDoneTaskIds,
+    this.markedAsDoneTaskIds = const [],
+    this.markedAsNotDoneTaskIds = const [],
   });
 
   /// Identifier of the chat with the message

@@ -10,9 +10,9 @@ final class TonConnectRequest extends TdObject {
     required this.sessionId,
     required this.messageId,
     required this.body,
-    required this.expirationDate,
-    required this.topic,
-    required this.traceId,
+    this.expirationDate = 0,
+    this.topic = '',
+    this.traceId = '',
   });
 
   /// Unique identifier of the session

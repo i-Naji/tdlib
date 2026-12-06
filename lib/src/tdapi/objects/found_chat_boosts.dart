@@ -8,8 +8,8 @@ final class FoundChatBoosts extends TdObject {
   /// Contains a list of boosts applied to a chat
   const FoundChatBoosts({
     required this.totalCount,
-    required this.boosts,
-    required this.nextOffset,
+    this.boosts = const [],
+    this.nextOffset = '',
     this.extra,
     this.clientId,
   });

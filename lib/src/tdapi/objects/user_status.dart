@@ -128,7 +128,7 @@ final class UserStatusOffline extends UserStatus {
 /// The user was online recently
 final class UserStatusRecently extends UserStatus {
   /// The user was online recently
-  const UserStatusRecently({required this.byMyPrivacySettings});
+  const UserStatusRecently({this.byMyPrivacySettings = false});
 
   /// The user's exact status is hidden because the current user enabled the userPrivacySettingShowStatus privacy setting for the user and has no Telegram Premium
   final bool byMyPrivacySettings;
@@ -163,7 +163,7 @@ final class UserStatusRecently extends UserStatus {
 /// The user is offline, but was online last week
 final class UserStatusLastWeek extends UserStatus {
   /// The user is offline, but was online last week
-  const UserStatusLastWeek({required this.byMyPrivacySettings});
+  const UserStatusLastWeek({this.byMyPrivacySettings = false});
 
   /// The user's exact status is hidden because the current user enabled the userPrivacySettingShowStatus privacy setting for the user and has no Telegram Premium
   final bool byMyPrivacySettings;
@@ -198,7 +198,7 @@ final class UserStatusLastWeek extends UserStatus {
 /// The user is offline, but was online last month
 final class UserStatusLastMonth extends UserStatus {
   /// The user is offline, but was online last month
-  const UserStatusLastMonth({required this.byMyPrivacySettings});
+  const UserStatusLastMonth({this.byMyPrivacySettings = false});
 
   /// The user's exact status is hidden because the current user enabled the userPrivacySettingShowStatus privacy setting for the user and has no Telegram Premium
   final bool byMyPrivacySettings;

@@ -8,7 +8,7 @@ final class BotCommands extends TdObject {
   /// Contains a list of bot commands
   const BotCommands({
     required this.botUserId,
-    required this.commands,
+    this.commands = const [],
     this.extra,
     this.clientId,
   });

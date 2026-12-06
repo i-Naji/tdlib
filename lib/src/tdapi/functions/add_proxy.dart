@@ -10,7 +10,7 @@ final class AddProxy extends TdFunction<AddedProxy> {
   /// Adds a proxy server for network requests. Can be called before authorization
   const AddProxy({
     required this.proxy,
-    required this.enable,
+    this.enable = false,
     required this.comment,
   });
 

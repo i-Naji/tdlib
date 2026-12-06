@@ -7,10 +7,10 @@ part of '../tdapi.dart';
 final class PollOptionProperties extends TdObject {
   /// Contains properties of a poll option and describes actions that can be done with the option right now
   const PollOptionProperties({
-    required this.canBeDeleted,
-    required this.canBeReplied,
-    required this.canBeRepliedInAnotherChat,
-    required this.canGetLink,
+    this.canBeDeleted = false,
+    this.canBeReplied = false,
+    this.canBeRepliedInAnotherChat = false,
+    this.canGetLink = false,
     this.extra,
     this.clientId,
   });

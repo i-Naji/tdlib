@@ -8,7 +8,7 @@ final class TonConnectConnectRequest extends TdObject {
   /// Contains information about a request to connect the user's TON wallet to a dApp using TON Connect
   const TonConnectConnectRequest({
     required this.manifestUrl,
-    required this.items,
+    this.items = const [],
   });
 
   /// URL of the manifest of the dApp

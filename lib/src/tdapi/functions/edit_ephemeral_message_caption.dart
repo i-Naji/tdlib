@@ -14,7 +14,7 @@ final class EditEphemeralMessageCaption extends TdFunction<Ok> {
     required this.ephemeralMessageId,
     this.replyMarkup,
     this.caption,
-    required this.showCaptionAboveMedia,
+    this.showCaptionAboveMedia = false,
   });
 
   /// The chat the message belongs to

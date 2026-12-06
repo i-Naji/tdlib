@@ -11,7 +11,7 @@ final class ToggleSupergroupUsernameIsActive extends TdFunction<Ok> {
   const ToggleSupergroupUsernameIsActive({
     required this.supergroupId,
     required this.username,
-    required this.isActive,
+    this.isActive = false,
   });
 
   /// Identifier of the supergroup or channel

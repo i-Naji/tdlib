@@ -13,7 +13,7 @@ final class EditTextCompositionStyle extends TdFunction<TextCompositionStyle> {
     required this.title,
     required this.customEmojiId,
     required this.prompt,
-    required this.showCreator,
+    this.showCreator = false,
   });
 
   /// Name of the style

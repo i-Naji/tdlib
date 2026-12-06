@@ -7,8 +7,8 @@ part of '../tdapi.dart';
 final class FoundUsers extends TdObject {
   /// Represents a list of found users
   const FoundUsers({
-    required this.userIds,
-    required this.nextOffset,
+    this.userIds = const [],
+    this.nextOffset = '',
     this.extra,
     this.clientId,
   });

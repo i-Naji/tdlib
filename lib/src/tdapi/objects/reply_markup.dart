@@ -45,7 +45,7 @@ final class UndecodedReplyMarkup extends ReplyMarkup {
 /// Instructs the application to remove the keyboard once this message has been received. This kind of keyboard can't be received in an incoming message; instead, updateChatReplyMarkup with reply_markup_message == null will be sent
 final class ReplyMarkupRemoveKeyboard extends ReplyMarkup {
   /// Instructs the application to remove the keyboard once this message has been received. This kind of keyboard can't be received in an incoming message; instead, updateChatReplyMarkup with reply_markup_message == null will be sent
-  const ReplyMarkupRemoveKeyboard({required this.isPersonal});
+  const ReplyMarkupRemoveKeyboard({this.isPersonal = false});
 
   /// True, if the keyboard is removed only for the mentioned users or the target user of a reply
   final bool isPersonal;
@@ -77,7 +77,7 @@ final class ReplyMarkupRemoveKeyboard extends ReplyMarkup {
 final class ReplyMarkupForceReply extends ReplyMarkup {
   /// Instructs the application to force a reply to this message
   const ReplyMarkupForceReply({
-    required this.isPersonal,
+    this.isPersonal = false,
     required this.inputFieldPlaceholder,
   });
 
@@ -123,12 +123,12 @@ final class ReplyMarkupForceReply extends ReplyMarkup {
 final class ReplyMarkupShowKeyboard extends ReplyMarkup {
   /// Contains a custom keyboard layout to quickly reply to bots
   const ReplyMarkupShowKeyboard({
-    required this.rows,
-    required this.isPersistent,
-    required this.resizeKeyboard,
-    required this.oneTime,
-    required this.isPersonal,
-    required this.forceReply,
+    this.rows = const [],
+    this.isPersistent = false,
+    this.resizeKeyboard = false,
+    this.oneTime = false,
+    this.isPersonal = false,
+    this.forceReply = false,
     required this.inputFieldPlaceholder,
   });
 
@@ -217,8 +217,8 @@ final class ReplyMarkupShowKeyboard extends ReplyMarkup {
 final class ReplyMarkupInlineKeyboard extends ReplyMarkup {
   /// Contains an inline keyboard layout
   const ReplyMarkupInlineKeyboard({
-    required this.rows,
-    required this.forceReply,
+    this.rows = const [],
+    this.forceReply = false,
   });
 
   /// A list of rows of inline keyboard buttons

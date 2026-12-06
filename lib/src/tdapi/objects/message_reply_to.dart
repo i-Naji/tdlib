@@ -46,10 +46,10 @@ final class UndecodedMessageReplyTo extends MessageReplyTo {
 final class MessageReplyToMessage extends MessageReplyTo {
   /// Describes a message replied to by a given message
   const MessageReplyToMessage({
-    required this.chatId,
-    required this.messageId,
+    this.chatId = 0,
+    this.messageId = 0,
     this.quote,
-    required this.checklistTaskId,
+    this.checklistTaskId = 0,
     required this.pollOptionId,
     this.origin,
     required this.originSendDate,

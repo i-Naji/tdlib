@@ -48,8 +48,8 @@ final class UndecodedStarSubscriptionType extends StarSubscriptionType {
 final class StarSubscriptionTypeChannel extends StarSubscriptionType {
   /// Describes a subscription to a channel chat
   const StarSubscriptionTypeChannel({
-    required this.canReuse,
-    required this.inviteLink,
+    this.canReuse = false,
+    this.inviteLink = '',
   });
 
   /// True, if the subscription is active and the user can use the method reuseStarSubscription to join the subscribed chat again
@@ -92,7 +92,7 @@ final class StarSubscriptionTypeChannel extends StarSubscriptionType {
 final class StarSubscriptionTypeBot extends StarSubscriptionType {
   /// Describes a subscription in a bot or a business account
   const StarSubscriptionTypeBot({
-    required this.isCanceledByBot,
+    this.isCanceledByBot = false,
     required this.title,
     required this.photo,
     required this.invoiceLink,

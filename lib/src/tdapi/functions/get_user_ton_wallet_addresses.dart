@@ -9,7 +9,7 @@ part of '../tdapi.dart';
 final class GetUserTonWalletAddresses
     extends TdFunction<UserTonWalletAddresses> {
   /// Returns TON wallet addresses of the specified users; can be used only if getOption("can_use_ton_wallet")
-  const GetUserTonWalletAddresses({required this.userIds});
+  const GetUserTonWalletAddresses({this.userIds = const []});
 
   /// Identifiers of the users whose wallet addresses have to be returned. If a user has no TON wallet, it will be skipped in the result
   final List<int> userIds;

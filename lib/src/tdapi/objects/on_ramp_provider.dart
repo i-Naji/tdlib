@@ -9,10 +9,10 @@ final class OnRampProvider extends TdObject {
   const OnRampProvider({
     required this.id,
     required this.name,
-    required this.cryptocurrencies,
-    required this.supportsBaseCurrencies,
-    required this.supportsLimits,
-    required this.supportsQuote,
+    this.cryptocurrencies = const [],
+    this.supportsBaseCurrencies = false,
+    this.supportsLimits = false,
+    this.supportsQuote = false,
   });
 
   /// Unique identifier of the provider

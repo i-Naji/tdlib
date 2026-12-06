@@ -10,7 +10,7 @@ final class MessageEffect extends TdObject {
     required this.id,
     this.staticIcon,
     required this.emoji,
-    required this.isPremium,
+    this.isPremium = false,
     required this.type,
     this.extra,
     this.clientId,

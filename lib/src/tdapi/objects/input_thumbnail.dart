@@ -8,8 +8,8 @@ final class InputThumbnail extends TdObject {
   /// A thumbnail to be sent along with a file; must be in JPEG or WEBP format for stickers, and less than 200 KB in size
   const InputThumbnail({
     required this.thumbnail,
-    required this.width,
-    required this.height,
+    this.width = 0,
+    this.height = 0,
   });
 
   /// Thumbnail file to send. Sending thumbnails by inputFileId or inputFileRemote is currently not supported

@@ -8,7 +8,7 @@ final class CallbackQueryAnswer extends TdObject {
   /// Contains a bot's answer to a callback query
   const CallbackQueryAnswer({
     required this.text,
-    required this.showAlert,
+    this.showAlert = false,
     required this.url,
     this.extra,
     this.clientId,

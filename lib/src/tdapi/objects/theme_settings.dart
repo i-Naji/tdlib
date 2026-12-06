@@ -11,8 +11,8 @@ final class ThemeSettings extends TdObject {
     required this.accentColor,
     this.background,
     this.outgoingMessageFill,
-    required this.animateOutgoingMessageFill,
-    required this.hasOutgoingMessageAccentColor,
+    this.animateOutgoingMessageFill = false,
+    this.hasOutgoingMessageAccentColor = false,
     required this.outgoingMessageAccentColor,
   });
 

@@ -8,8 +8,8 @@ final class FoundMessages extends TdObject {
   /// Contains a list of messages found by a search
   const FoundMessages({
     required this.totalCount,
-    required this.messages,
-    required this.nextOffset,
+    this.messages = const [],
+    this.nextOffset = '',
     this.extra,
     this.clientId,
   });

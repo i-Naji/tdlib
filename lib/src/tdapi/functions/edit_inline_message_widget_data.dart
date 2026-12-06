@@ -10,9 +10,9 @@ final class EditInlineMessageWidgetData extends TdFunction<Ok> {
   /// Edits data of a widget in an inline message sent via the bot; for bots only
   const EditInlineMessageWidgetData({
     required this.inlineMessageId,
-    required this.editPublicData,
+    this.editPublicData = false,
     required this.publicData,
-    required this.editChatData,
+    this.editChatData = false,
     required this.chatData,
   });
 

@@ -9,9 +9,9 @@ part of '../tdapi.dart';
 final class CreateNewBasicGroupChat extends TdFunction<CreatedBasicGroupChat> {
   /// Creates a new basic group and sends a corresponding messageBasicGroupChatCreate. Returns information about the newly created chat
   const CreateNewBasicGroupChat({
-    required this.userIds,
+    this.userIds = const [],
     required this.title,
-    required this.messageAutoDeleteTime,
+    this.messageAutoDeleteTime = 0,
   });
 
   /// Identifiers of users to be added to the basic group; may be empty to create a basic group without other members

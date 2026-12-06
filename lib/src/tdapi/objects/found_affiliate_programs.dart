@@ -8,8 +8,8 @@ final class FoundAffiliatePrograms extends TdObject {
   /// Represents a list of found affiliate programs
   const FoundAffiliatePrograms({
     required this.totalCount,
-    required this.programs,
-    required this.nextOffset,
+    this.programs = const [],
+    this.nextOffset = '',
     this.extra,
     this.clientId,
   });

@@ -14,8 +14,8 @@ final class GetMessageLink extends TdFunction<MessageLink> {
     required this.mediaTimestamp,
     required this.checklistTaskId,
     required this.pollOptionId,
-    required this.forAlbum,
-    required this.inMessageThread,
+    this.forAlbum = false,
+    this.inMessageThread = false,
   });
 
   /// Identifier of the chat to which the message belongs

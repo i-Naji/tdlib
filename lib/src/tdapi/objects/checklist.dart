@@ -8,11 +8,11 @@ final class Checklist extends TdObject {
   /// Describes a checklist
   const Checklist({
     required this.title,
-    required this.tasks,
-    required this.othersCanAddTasks,
-    required this.canAddTasks,
-    required this.othersCanMarkTasksAsDone,
-    required this.canMarkTasksAsDone,
+    this.tasks = const [],
+    this.othersCanAddTasks = false,
+    this.canAddTasks = false,
+    this.othersCanMarkTasksAsDone = false,
+    this.canMarkTasksAsDone = false,
   });
 
   /// Title of the checklist; may contain only Bold, Italic, Underline, Strikethrough, Spoiler, CustomEmoji, and DateTime entities

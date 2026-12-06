@@ -47,7 +47,7 @@ final class CallServerTypeTelegramReflector extends CallServerType {
   /// A Telegram call reflector
   const CallServerTypeTelegramReflector({
     required this.peerTag,
-    required this.isTcp,
+    this.isTcp = false,
   });
 
   /// A peer tag to be used with the reflector
@@ -92,8 +92,8 @@ final class CallServerTypeWebrtc extends CallServerType {
   const CallServerTypeWebrtc({
     required this.username,
     required this.password,
-    required this.supportsTurn,
-    required this.supportsStun,
+    this.supportsTurn = false,
+    this.supportsStun = false,
   });
 
   /// Username to be used for authentication

@@ -12,7 +12,7 @@ final class GetLoginUrl extends TdFunction<HttpUrl> {
     required this.chatId,
     required this.messageId,
     required this.buttonId,
-    required this.allowWriteAccess,
+    this.allowWriteAccess = false,
   });
 
   /// Chat identifier of the message with the button

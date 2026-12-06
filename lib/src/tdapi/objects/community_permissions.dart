@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Describes actions that a user is allowed to take in a community
 final class CommunityPermissions extends TdObject {
   /// Describes actions that a user is allowed to take in a community
-  const CommunityPermissions({required this.canEditChatList});
+  const CommunityPermissions({this.canEditChatList = false});
 
   /// True, if the user can change the chats added to the community
   final bool canEditChatList;

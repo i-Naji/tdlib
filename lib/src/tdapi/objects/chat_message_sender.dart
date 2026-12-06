@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Represents a message sender that can be used to send messages in a chat
 final class ChatMessageSender extends TdObject {
   /// Represents a message sender that can be used to send messages in a chat
-  const ChatMessageSender({required this.sender, required this.needsPremium});
+  const ChatMessageSender({required this.sender, this.needsPremium = false});
 
   /// The message sender
   final MessageSender sender;

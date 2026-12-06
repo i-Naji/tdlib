@@ -10,7 +10,7 @@ final class ToggleChatGiftNotifications extends TdFunction<Ok> {
   /// Toggles whether notifications for new gifts received by a channel chat are sent to the current user; requires can_post_messages administrator right in the chat
   const ToggleChatGiftNotifications({
     required this.chatId,
-    required this.areEnabled,
+    this.areEnabled = false,
   });
 
   /// Identifier of the channel chat

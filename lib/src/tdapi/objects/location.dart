@@ -9,7 +9,7 @@ final class Location extends TdObject {
   const Location({
     required this.latitude,
     required this.longitude,
-    required this.horizontalAccuracy,
+    this.horizontalAccuracy = 0.0,
   });
 
   /// Latitude of the location, in degrees; as defined by the sender

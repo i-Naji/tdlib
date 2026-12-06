@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class LocalizationTargetInfo extends TdObject {
   /// Contains information about the current localization target
   const LocalizationTargetInfo({
-    required this.languagePacks,
+    this.languagePacks = const [],
     this.extra,
     this.clientId,
   });

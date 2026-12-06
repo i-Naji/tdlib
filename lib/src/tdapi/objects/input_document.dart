@@ -9,7 +9,7 @@ final class InputDocument extends TdObject {
   const InputDocument({
     required this.document,
     this.thumbnail,
-    required this.disableContentTypeDetection,
+    this.disableContentTypeDetection = false,
   });
 
   /// File to be sent

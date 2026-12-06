@@ -7,15 +7,15 @@ part of '../tdapi.dart';
 final class AutoDownloadSettings extends TdObject {
   /// Contains auto-download settings
   const AutoDownloadSettings({
-    required this.isAutoDownloadEnabled,
+    this.isAutoDownloadEnabled = false,
     required this.maxPhotoFileSize,
     required this.maxVideoFileSize,
     required this.maxOtherFileSize,
     required this.videoUploadBitrate,
-    required this.preloadLargeVideos,
-    required this.preloadNextAudio,
-    required this.preloadStories,
-    required this.useLessDataForCalls,
+    this.preloadLargeVideos = false,
+    this.preloadNextAudio = false,
+    this.preloadStories = false,
+    this.useLessDataForCalls = false,
   });
 
   /// True, if the auto-download is enabled

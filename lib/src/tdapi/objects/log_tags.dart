@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a list of available TDLib internal log tags
 final class LogTags extends TdObject {
   /// Contains a list of available TDLib internal log tags
-  const LogTags({required this.tags, this.extra, this.clientId});
+  const LogTags({this.tags = const [], this.extra, this.clientId});
 
   /// List of log tags
   final List<String> tags;

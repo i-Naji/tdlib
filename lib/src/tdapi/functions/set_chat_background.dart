@@ -13,7 +13,7 @@ final class SetChatBackground extends TdFunction<Ok> {
     this.background,
     this.type,
     required this.darkThemeDimming,
-    required this.onlyForSelf,
+    this.onlyForSelf = false,
   });
 
   /// Chat identifier

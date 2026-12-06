@@ -11,7 +11,7 @@ final class DeleteGroupCallMessagesBySender extends TdFunction<Ok> {
   const DeleteGroupCallMessagesBySender({
     required this.groupCallId,
     required this.senderId,
-    required this.reportSpam,
+    this.reportSpam = false,
   });
 
   /// Group call identifier

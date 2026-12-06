@@ -48,8 +48,8 @@ final class UndecodedProfileShareTheme extends ProfileShareTheme {
 final class ProfileShareThemeEmoji extends ProfileShareTheme {
   /// A theme with emoji placed on a background
   const ProfileShareThemeEmoji({
-    required this.emojis,
-    required this.useDefaultBackground,
+    this.emojis = const [],
+    this.useDefaultBackground = false,
     required this.backgroundBackdropId,
   });
 

@@ -11,7 +11,7 @@ final class UserAuctionBid extends TdObject {
     required this.bidDate,
     required this.nextBidStarCount,
     required this.ownerId,
-    required this.wasReturned,
+    this.wasReturned = false,
   });
 
   /// The number of Telegram Stars that were put in the bid

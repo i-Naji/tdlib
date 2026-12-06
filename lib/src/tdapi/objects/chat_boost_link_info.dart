@@ -7,8 +7,8 @@ part of '../tdapi.dart';
 final class ChatBoostLinkInfo extends TdObject {
   /// Contains information about a link to boost a chat
   const ChatBoostLinkInfo({
-    required this.isPublic,
-    required this.chatId,
+    this.isPublic = false,
+    this.chatId = 0,
     this.extra,
     this.clientId,
   });

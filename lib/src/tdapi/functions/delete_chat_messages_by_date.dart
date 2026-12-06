@@ -12,7 +12,7 @@ final class DeleteChatMessagesByDate extends TdFunction<Ok> {
     required this.chatId,
     required this.minDate,
     required this.maxDate,
-    required this.revoke,
+    this.revoke = false,
   });
 
   /// Chat identifier

@@ -7,9 +7,9 @@ part of '../tdapi.dart';
 final class GiftUpgradeVariants extends TdObject {
   /// Contains all possible variants of upgraded gifts for the given regular gift
   const GiftUpgradeVariants({
-    required this.models,
-    required this.symbols,
-    required this.backdrops,
+    this.models = const [],
+    this.symbols = const [],
+    this.backdrops = const [],
     this.extra,
     this.clientId,
   });

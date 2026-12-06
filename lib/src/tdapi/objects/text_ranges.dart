@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a list of text parts
 final class TextRanges extends TdObject {
   /// Contains a list of text parts
-  const TextRanges({required this.ranges, this.extra, this.clientId});
+  const TextRanges({this.ranges = const [], this.extra, this.clientId});
 
   /// List of text parts
   final List<TextRange> ranges;

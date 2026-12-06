@@ -11,7 +11,7 @@ final class CreateForumTopic extends TdFunction<ForumTopicInfo> {
   const CreateForumTopic({
     required this.chatId,
     required this.name,
-    required this.isNameImplicit,
+    this.isNameImplicit = false,
     required this.icon,
   });
 

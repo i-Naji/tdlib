@@ -12,7 +12,7 @@ final class EditChatFolderInviteLink extends TdFunction<ChatFolderInviteLink> {
     required this.chatFolderId,
     required this.inviteLink,
     required this.name,
-    required this.chatIds,
+    this.chatIds = const [],
   });
 
   /// Chat folder identifier

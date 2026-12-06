@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class TonNft extends TdObject {
   /// Represents an NFT on the TON blockchain
   const TonNft({
-    required this.collectionAddress,
+    this.collectionAddress = '',
     required this.address,
     required this.ownerAddress,
     required this.index,
@@ -17,7 +17,7 @@ final class TonNft extends TdObject {
     this.thumbnail,
     this.content,
     this.sticker,
-    required this.attributes,
+    this.attributes = const [],
     this.extraValue,
     this.gift,
   });

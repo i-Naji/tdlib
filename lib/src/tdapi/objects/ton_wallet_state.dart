@@ -7,13 +7,13 @@ part of '../tdapi.dart';
 final class TonWalletState extends TdObject {
   /// Describes state of the wallet of the current user on the TON blockchain
   const TonWalletState({
-    required this.address,
-    required this.publicKey,
+    this.address = '',
+    this.publicKey = '',
     required this.gramAmount,
-    required this.isBeingCreated,
-    required this.isBackupEnabled,
-    required this.canEnableBackup,
-    required this.canExportPhrase,
+    this.isBeingCreated = false,
+    this.isBackupEnabled = false,
+    this.canEnableBackup = false,
+    this.canExportPhrase = false,
   });
 
   /// Address of the wallet; may be empty if none

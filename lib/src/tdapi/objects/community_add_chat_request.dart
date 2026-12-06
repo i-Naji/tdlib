@@ -8,7 +8,7 @@ final class CommunityAddChatRequest extends TdObject {
   /// Describes a request to add a chat to a community
   const CommunityAddChatRequest({
     required this.chatId,
-    required this.isHidden,
+    this.isHidden = false,
     required this.senderUserId,
     required this.date,
   });

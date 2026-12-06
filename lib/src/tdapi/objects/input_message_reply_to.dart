@@ -50,8 +50,8 @@ final class InputMessageReplyToMessage extends InputMessageReplyTo {
   const InputMessageReplyToMessage({
     required this.messageId,
     this.quote,
-    required this.checklistTaskId,
-    required this.pollOptionId,
+    this.checklistTaskId = 0,
+    this.pollOptionId = '',
   });
 
   /// The identifier of the message to be replied to in the same chat and forum topic. A message can be replied to in the same chat and forum topic only if messageProperties.can_be_replied
@@ -113,8 +113,8 @@ final class InputMessageReplyToExternalMessage extends InputMessageReplyTo {
     required this.chatId,
     required this.messageId,
     this.quote,
-    required this.checklistTaskId,
-    required this.pollOptionId,
+    this.checklistTaskId = 0,
+    this.pollOptionId = '',
   });
 
   /// The identifier of the chat to which the message to be replied to belongs

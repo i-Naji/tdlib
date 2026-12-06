@@ -13,7 +13,7 @@ final class SearchChatMessages extends TdFunction<FoundChatMessages> {
     this.topicId,
     required this.query,
     this.senderId,
-    required this.fromMessageId,
+    this.fromMessageId = 0,
     required this.offset,
     required this.limit,
     this.filter,

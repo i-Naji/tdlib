@@ -10,7 +10,7 @@ final class ToggleSupergroupCanHaveSponsoredMessages extends TdFunction<Ok> {
   /// Toggles whether sponsored messages are shown in the channel chat; requires owner privileges in the channel. The chat must have at least chatBoostFeatures.min_sponsored_message_disable_boost_level boost level to disable sponsored messages
   const ToggleSupergroupCanHaveSponsoredMessages({
     required this.supergroupId,
-    required this.canHaveSponsoredMessages,
+    this.canHaveSponsoredMessages = false,
   });
 
   /// The identifier of the channel

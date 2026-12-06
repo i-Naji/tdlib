@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Represents a list of stickers
 final class Stickers extends TdObject {
   /// Represents a list of stickers
-  const Stickers({required this.stickers, this.extra, this.clientId});
+  const Stickers({this.stickers = const [], this.extra, this.clientId});
 
   /// List of stickers
   final List<Sticker> stickers;

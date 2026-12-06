@@ -8,8 +8,8 @@ final class FoundFileDownloads extends TdObject {
   /// Contains a list of downloaded files found by a search
   const FoundFileDownloads({
     required this.totalCounts,
-    required this.files,
-    required this.nextOffset,
+    this.files = const [],
+    this.nextOffset = '',
     this.extra,
     this.clientId,
   });

@@ -8,7 +8,7 @@ final class ValidatedOrderInfo extends TdObject {
   /// Contains a temporary identifier of validated order information, which is stored for one hour, and the available shipping options
   const ValidatedOrderInfo({
     required this.orderInfoId,
-    required this.shippingOptions,
+    this.shippingOptions = const [],
     this.extra,
     this.clientId,
   });

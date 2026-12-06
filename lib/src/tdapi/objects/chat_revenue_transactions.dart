@@ -8,8 +8,8 @@ final class ChatRevenueTransactions extends TdObject {
   /// Contains a list of chat revenue transactions
   const ChatRevenueTransactions({
     required this.gramAmount,
-    required this.transactions,
-    required this.nextOffset,
+    this.transactions = const [],
+    this.nextOffset = '',
     this.extra,
     this.clientId,
   });

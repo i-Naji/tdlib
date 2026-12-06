@@ -12,7 +12,7 @@ final class GetUpgradedGiftDepositInfo
   const GetUpgradedGiftDepositInfo({
     required this.ownerId,
     required this.name,
-    required this.hideSender,
+    this.hideSender = false,
   });
 
   /// Identifier of the user or the channel chat that will receive the gift

@@ -6,7 +6,11 @@ part of '../tdapi.dart';
 /// Represents a list of currency exchange rates
 final class CurrencyExchangeRates extends TdObject {
   /// Represents a list of currency exchange rates
-  const CurrencyExchangeRates({required this.rates, this.extra, this.clientId});
+  const CurrencyExchangeRates({
+    this.rates = const [],
+    this.extra,
+    this.clientId,
+  });
 
   /// A list of currency exchange rates
   final List<CurrencyExchangeRate> rates;

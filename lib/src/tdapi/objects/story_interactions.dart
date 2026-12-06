@@ -10,8 +10,8 @@ final class StoryInteractions extends TdObject {
     required this.totalCount,
     required this.totalForwardCount,
     required this.totalReactionCount,
-    required this.interactions,
-    required this.nextOffset,
+    this.interactions = const [],
+    this.nextOffset = '',
     this.extra,
     this.clientId,
   });

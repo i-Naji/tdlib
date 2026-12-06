@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [StarRevenueStatistics].
 final class GetStarRevenueStatistics extends TdFunction<StarRevenueStatistics> {
   /// Returns detailed Telegram Star revenue statistics
-  const GetStarRevenueStatistics({required this.ownerId, required this.isDark});
+  const GetStarRevenueStatistics({required this.ownerId, this.isDark = false});
 
   /// Identifier of the owner of the Telegram Stars; can be an identifier of the current user, an owned bot, or a supergroup or a channel chat with supergroupFullInfo.can_get_star_revenue_statistics == true
   final MessageSender ownerId;

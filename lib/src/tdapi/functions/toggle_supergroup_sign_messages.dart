@@ -10,8 +10,8 @@ final class ToggleSupergroupSignMessages extends TdFunction<Ok> {
   /// Toggles whether the sender signature or a link to the account is added to sent messages in a channel; requires can_change_info member right
   const ToggleSupergroupSignMessages({
     required this.supergroupId,
-    required this.signMessages,
-    required this.showMessageSender,
+    this.signMessages = false,
+    this.showMessageSender = false,
   });
 
   /// Identifier of the channel

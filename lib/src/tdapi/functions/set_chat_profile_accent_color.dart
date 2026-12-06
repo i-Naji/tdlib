@@ -11,7 +11,7 @@ final class SetChatProfileAccentColor extends TdFunction<Ok> {
   const SetChatProfileAccentColor({
     required this.chatId,
     required this.profileAccentColorId,
-    required this.profileBackgroundCustomEmojiId,
+    this.profileBackgroundCustomEmojiId = 0,
   });
 
   /// Chat identifier

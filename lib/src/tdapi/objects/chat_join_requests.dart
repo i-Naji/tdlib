@@ -8,7 +8,7 @@ final class ChatJoinRequests extends TdObject {
   /// Contains a list of requests to join a chat
   const ChatJoinRequests({
     required this.totalCount,
-    required this.requests,
+    this.requests = const [],
     this.extra,
     this.clientId,
   });

@@ -9,10 +9,10 @@ part of '../tdapi.dart';
 final class SearchStringsByPrefix extends TdFunction<FoundPositions> {
   /// Searches for the specified query by word prefixes in the provided strings. Returns 0-based positions of strings that matched. Can be called synchronously
   const SearchStringsByPrefix({
-    required this.strings,
+    this.strings = const [],
     required this.query,
     required this.limit,
-    required this.returnNoneForEmptyQuery,
+    this.returnNoneForEmptyQuery = false,
   });
 
   /// The strings to search in for the query

@@ -8,7 +8,7 @@ final class GroupCallVideoSourceGroup extends TdObject {
   /// Describes a group of video synchronization source identifiers
   const GroupCallVideoSourceGroup({
     required this.semantics,
-    required this.sourceIds,
+    this.sourceIds = const [],
   });
 
   /// The semantics of sources; one of "SIM" or "FID"

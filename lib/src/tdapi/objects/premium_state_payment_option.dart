@@ -8,8 +8,8 @@ final class PremiumStatePaymentOption extends TdObject {
   /// Describes an option for buying or upgrading Telegram Premium for self
   const PremiumStatePaymentOption({
     required this.paymentOption,
-    required this.isCurrent,
-    required this.isUpgrade,
+    this.isCurrent = false,
+    this.isUpgrade = false,
     required this.lastTransactionId,
   });
 

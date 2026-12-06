@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a list of game high scores
 final class GameHighScores extends TdObject {
   /// Contains a list of game high scores
-  const GameHighScores({required this.scores, this.extra, this.clientId});
+  const GameHighScores({this.scores = const [], this.extra, this.clientId});
 
   /// A list of game high scores
   final List<GameHighScore> scores;

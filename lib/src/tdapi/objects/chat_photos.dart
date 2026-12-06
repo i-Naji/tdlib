@@ -8,7 +8,7 @@ final class ChatPhotos extends TdObject {
   /// Contains a list of chat or user profile photos
   const ChatPhotos({
     required this.totalCount,
-    required this.photos,
+    this.photos = const [],
     this.extra,
     this.clientId,
   });

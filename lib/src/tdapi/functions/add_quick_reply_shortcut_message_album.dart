@@ -11,8 +11,8 @@ final class AddQuickReplyShortcutMessageAlbum
   /// Adds 2-10 messages grouped together into an album to a quick reply shortcut. Currently, only audio, document, photo, and video messages can be grouped into an album. Documents and audio files can only be grouped in an album with messages of the same type. Returns the sent messages
   const AddQuickReplyShortcutMessageAlbum({
     required this.shortcutName,
-    required this.replyToMessageId,
-    required this.inputMessageContents,
+    this.replyToMessageId = 0,
+    this.inputMessageContents = const [],
   });
 
   /// Name of the target shortcut

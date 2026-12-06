@@ -47,7 +47,7 @@ final class UndecodedEmojiCategorySource extends EmojiCategorySource {
 /// The category contains a list of similar emoji to search for in getStickers and searchStickers for stickers, or getInlineQueryResults with the bot getOption("animation_search_bot_username") for animations
 final class EmojiCategorySourceSearch extends EmojiCategorySource {
   /// The category contains a list of similar emoji to search for in getStickers and searchStickers for stickers, or getInlineQueryResults with the bot getOption("animation_search_bot_username") for animations
-  const EmojiCategorySourceSearch({required this.emojis});
+  const EmojiCategorySourceSearch({this.emojis = const []});
 
   /// List of emojis to search for
   final List<String> emojis;

@@ -9,7 +9,7 @@ final class ShippingOption extends TdObject {
   const ShippingOption({
     required this.id,
     required this.title,
-    required this.priceParts,
+    this.priceParts = const [],
   });
 
   /// Shipping option identifier

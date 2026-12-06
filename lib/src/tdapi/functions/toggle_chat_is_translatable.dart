@@ -10,7 +10,7 @@ final class ToggleChatIsTranslatable extends TdFunction<Ok> {
   /// Changes the translatable state of a chat
   const ToggleChatIsTranslatable({
     required this.chatId,
-    required this.isTranslatable,
+    this.isTranslatable = false,
   });
 
   /// Chat identifier

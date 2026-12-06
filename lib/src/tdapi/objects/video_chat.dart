@@ -7,8 +7,8 @@ part of '../tdapi.dart';
 final class VideoChat extends TdObject {
   /// Describes a video chat, i.e., a group call bound to a chat
   const VideoChat({
-    required this.groupCallId,
-    required this.hasParticipants,
+    this.groupCallId = 0,
+    this.hasParticipants = false,
     this.defaultParticipantId,
   });
 

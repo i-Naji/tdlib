@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [ChatBoostFeatures].
 final class GetChatBoostFeatures extends TdFunction<ChatBoostFeatures> {
   /// Returns the list of features available for different chat boost levels. This is an offline method
-  const GetChatBoostFeatures({required this.isChannel});
+  const GetChatBoostFeatures({this.isChannel = false});
 
   /// Pass true to get the list of features for channels; pass false to get the list of features for supergroups
   final bool isChannel;

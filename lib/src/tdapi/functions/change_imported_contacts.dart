@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [ImportedContacts].
 final class ChangeImportedContacts extends TdFunction<ImportedContacts> {
   /// Changes imported contacts using the list of contacts saved on the device. Imports newly added contacts and, if at least the file database is enabled, deletes recently deleted contacts. The query result depends on the result of the previous query, so only one query is possible at the same time
-  const ChangeImportedContacts({required this.contacts});
+  const ChangeImportedContacts({this.contacts = const []});
 
   /// The new list of contacts to import
   final List<ImportedContact> contacts;

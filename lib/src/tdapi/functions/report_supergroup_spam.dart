@@ -10,7 +10,7 @@ final class ReportSupergroupSpam extends TdFunction<Ok> {
   /// Reports messages in a supergroup as spam; requires administrator rights in the supergroup
   const ReportSupergroupSpam({
     required this.supergroupId,
-    required this.messageIds,
+    this.messageIds = const [],
   });
 
   /// Supergroup identifier

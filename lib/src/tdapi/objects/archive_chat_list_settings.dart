@@ -7,9 +7,9 @@ part of '../tdapi.dart';
 final class ArchiveChatListSettings extends TdObject {
   /// Contains settings for automatic moving of chats to and from the Archive chat list
   const ArchiveChatListSettings({
-    required this.archiveAndMuteNewChatsFromUnknownUsers,
-    required this.keepUnmutedChatsArchived,
-    required this.keepChatsFromFoldersArchived,
+    this.archiveAndMuteNewChatsFromUnknownUsers = false,
+    this.keepUnmutedChatsArchived = false,
+    this.keepChatsFromFoldersArchived = false,
     this.extra,
     this.clientId,
   });

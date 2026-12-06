@@ -8,7 +8,7 @@ final class SpeechRecognitionModel extends TdObject {
   /// Describes a model for on-device speech recognition
   const SpeechRecognitionModel({
     required this.document,
-    required this.languageCodes,
+    this.languageCodes = const [],
     required this.version,
   });
 

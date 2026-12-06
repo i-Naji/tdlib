@@ -10,7 +10,7 @@ final class EditStarSubscription extends TdFunction<Ok> {
   /// Cancels or re-enables a Telegram Star subscription
   const EditStarSubscription({
     required this.subscriptionId,
-    required this.isCanceled,
+    this.isCanceled = false,
   });
 
   /// Identifier of the subscription to change

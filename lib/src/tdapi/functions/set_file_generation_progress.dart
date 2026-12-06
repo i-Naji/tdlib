@@ -10,7 +10,7 @@ final class SetFileGenerationProgress extends TdFunction<Ok> {
   /// Informs TDLib about file generation progress
   const SetFileGenerationProgress({
     required this.generationId,
-    required this.expectedSize,
+    this.expectedSize = 0,
     required this.localPrefixSize,
   });
 

@@ -8,7 +8,7 @@ final class ChatMembers extends TdObject {
   /// Contains a list of chat members
   const ChatMembers({
     required this.totalCount,
-    required this.members,
+    this.members = const [],
     this.extra,
     this.clientId,
   });

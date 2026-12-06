@@ -139,9 +139,9 @@ final class MessageAnimation extends MessageContent {
   const MessageAnimation({
     required this.animation,
     required this.caption,
-    required this.showCaptionAboveMedia,
-    required this.hasSpoiler,
-    required this.isSecret,
+    this.showCaptionAboveMedia = false,
+    this.hasSpoiler = false,
+    this.isSecret = false,
   });
 
   /// The animation description
@@ -288,9 +288,9 @@ final class MessagePaidMedia extends MessageContent {
   /// A message with paid media
   const MessagePaidMedia({
     required this.starCount,
-    required this.media,
+    this.media = const [],
     required this.caption,
-    required this.showCaptionAboveMedia,
+    this.showCaptionAboveMedia = false,
   });
 
   /// Number of Telegram Stars needed to buy access to the media in the message
@@ -355,9 +355,9 @@ final class MessagePhoto extends MessageContent {
     required this.photo,
     this.video,
     required this.caption,
-    required this.showCaptionAboveMedia,
-    required this.hasSpoiler,
-    required this.isSecret,
+    this.showCaptionAboveMedia = false,
+    this.hasSpoiler = false,
+    this.isSecret = false,
   });
 
   /// The photo
@@ -428,7 +428,7 @@ final class MessagePhoto extends MessageContent {
 /// A sticker message
 final class MessageSticker extends MessageContent {
   /// A sticker message
-  const MessageSticker({required this.sticker, required this.isPremium});
+  const MessageSticker({required this.sticker, this.isPremium = false});
 
   /// The sticker description
   final Sticker sticker;
@@ -470,14 +470,14 @@ final class MessageVideo extends MessageContent {
   /// A video message
   const MessageVideo({
     required this.video,
-    required this.alternativeVideos,
-    required this.storyboards,
+    this.alternativeVideos = const [],
+    this.storyboards = const [],
     this.cover,
     required this.startTimestamp,
     required this.caption,
-    required this.showCaptionAboveMedia,
-    required this.hasSpoiler,
-    required this.isSecret,
+    this.showCaptionAboveMedia = false,
+    this.hasSpoiler = false,
+    this.isSecret = false,
   });
 
   /// The video description
@@ -577,8 +577,8 @@ final class MessageVideoNote extends MessageContent {
   /// A video note message
   const MessageVideoNote({
     required this.videoNote,
-    required this.isViewed,
-    required this.isSecret,
+    this.isViewed = false,
+    this.isSecret = false,
   });
 
   /// The video note description
@@ -632,7 +632,7 @@ final class MessageVoiceNote extends MessageContent {
   const MessageVoiceNote({
     required this.voiceNote,
     required this.caption,
-    required this.isListened,
+    this.isListened = false,
   });
 
   /// The voice note description
@@ -779,7 +779,7 @@ final class MessageExpiredVoiceNote extends MessageContent {
 /// A message with a live location
 final class MessageLiveLocation extends MessageContent {
   /// A message with a live location
-  const MessageLiveLocation({required this.location, required this.expiresIn});
+  const MessageLiveLocation({required this.location, this.expiresIn = 0});
 
   /// The current location
   final LiveLocation location;
@@ -1070,7 +1070,7 @@ final class MessagePoll extends MessageContent {
     required this.poll,
     required this.description,
     this.media,
-    required this.canAddOption,
+    this.canAddOption = false,
   });
 
   /// Information about the poll
@@ -1203,7 +1203,7 @@ final class MessageStory extends MessageContent {
   const MessageStory({
     required this.storyPosterChatId,
     required this.storyId,
-    required this.viaMention,
+    this.viaMention = false,
   });
 
   /// Identifier of the chat that posted the story
@@ -1254,17 +1254,17 @@ final class MessageStory extends MessageContent {
 final class MessageWidget extends MessageContent {
   /// A message with an HTML widget
   const MessageWidget({
-    required this.width,
-    required this.height,
+    this.width = 0,
+    this.height = 0,
     required this.html,
     required this.publicData,
     required this.chatData,
-    required this.widgetId,
+    this.widgetId = 0,
     required this.caption,
-    required this.showCaptionAboveMedia,
-    required this.isCopy,
-    required this.canSendQueries,
-    required this.canSendBackgroundQueries,
+    this.showCaptionAboveMedia = false,
+    this.isCopy = false,
+    this.canSendQueries = false,
+    this.canSendBackgroundQueries = false,
   });
 
   /// Width of the widget; 0 if the widget must occupy the whole width of the message bubble
@@ -1407,8 +1407,8 @@ final class MessageInvoice extends MessageContent {
     required this.currency,
     required this.totalAmount,
     required this.startParameter,
-    required this.isTest,
-    required this.needShippingAddress,
+    this.isTest = false,
+    this.needShippingAddress = false,
     required this.receiptMessageId,
     this.paidMedia,
     this.paidMediaCaption,
@@ -1510,7 +1510,7 @@ final class MessageCall extends MessageContent {
   /// A message with information about an ended call
   const MessageCall({
     required this.uniqueId,
-    required this.isVideo,
+    this.isVideo = false,
     required this.discardReason,
     required this.duration,
   });
@@ -1574,11 +1574,11 @@ final class MessageGroupCall extends MessageContent {
   /// A message with information about a group call not bound to a chat. If the message is incoming, the call isn't active, isn't missed, and has no duration, and getOption("can_accept_calls") is true, then the incoming call screen must be shown to the user. Use getGroupCallParticipants to show current group call participants on the screen. Use joinGroupCall to accept the call or declineGroupCallInvitation to decline it. If the call becomes active or missed, then the call screen must be hidden
   const MessageGroupCall({
     required this.uniqueId,
-    required this.isActive,
-    required this.wasMissed,
-    required this.isVideo,
+    this.isActive = false,
+    this.wasMissed = false,
+    this.isVideo = false,
     required this.duration,
-    required this.otherParticipantIds,
+    this.otherParticipantIds = const [],
   });
 
   /// Persistent unique group call identifier
@@ -1758,7 +1758,7 @@ final class MessageInviteVideoChatParticipants extends MessageContent {
   /// A message with information about an invitation to a video chat
   const MessageInviteVideoChatParticipants({
     required this.groupCallId,
-    required this.userIds,
+    this.userIds = const [],
   });
 
   /// Identifier of the video chat. The video chat can be received through the method getGroupCall
@@ -1913,7 +1913,7 @@ final class MessageBasicGroupChatCreate extends MessageContent {
   /// A newly created basic group
   const MessageBasicGroupChatCreate({
     required this.title,
-    required this.memberUserIds,
+    this.memberUserIds = const [],
   });
 
   /// Title of the basic group
@@ -2070,7 +2070,7 @@ final class MessageChatDeletePhoto extends MessageContent {
 /// The owner of the chat has left
 final class MessageChatOwnerLeft extends MessageContent {
   /// The owner of the chat has left
-  const MessageChatOwnerLeft({required this.newOwnerUserId});
+  const MessageChatOwnerLeft({this.newOwnerUserId = 0});
 
   /// Identifier of the user who will become the new owner of the chat if the previous owner doesn't return; 0 if none
   final int newOwnerUserId;
@@ -2139,8 +2139,8 @@ final class MessageChatHasProtectedContentToggled extends MessageContent {
   /// The chat has_protected_content setting was changed or a request to change it was rejected
   const MessageChatHasProtectedContentToggled({
     required this.requestMessageId,
-    required this.oldHasProtectedContent,
-    required this.newHasProtectedContent,
+    this.oldHasProtectedContent = false,
+    this.newHasProtectedContent = false,
   });
 
   /// Identifier of the message with the request to change the setting; can be an identifier of a deleted message or 0
@@ -2196,7 +2196,7 @@ final class MessageChatHasProtectedContentDisableRequested
     extends MessageContent {
   /// The chat has_protected_content setting was requested to be disabled
   const MessageChatHasProtectedContentDisableRequested({
-    required this.isExpired,
+    this.isExpired = false,
   });
 
   /// True, if the request has expired
@@ -2234,7 +2234,7 @@ final class MessageChatHasProtectedContentDisableRequested
 /// New chat members were added
 final class MessageChatAddMembers extends MessageContent {
   /// New chat members were added
-  const MessageChatAddMembers({required this.memberUserIds});
+  const MessageChatAddMembers({this.memberUserIds = const []});
 
   /// User identifiers of the new members
   final List<int> memberUserIds;
@@ -2563,9 +2563,9 @@ final class MessageScreenshotTaken extends MessageContent {
 final class MessageChatSetBackground extends MessageContent {
   /// A new background was set in the chat
   const MessageChatSetBackground({
-    required this.oldBackgroundMessageId,
+    this.oldBackgroundMessageId = 0,
     required this.background,
-    required this.onlyForSelf,
+    this.onlyForSelf = false,
   });
 
   /// Identifier of the message with a previously set same background; 0 if none. Can be an identifier of a deleted message
@@ -2651,7 +2651,7 @@ final class MessageChatSetTheme extends MessageContent {
 final class MessageChatSetMessageAutoDeleteTime extends MessageContent {
   /// The auto-delete or self-destruct timer for messages in the chat has been changed
   const MessageChatSetMessageAutoDeleteTime({
-    required this.messageAutoDeleteTime,
+    this.messageAutoDeleteTime = 0,
     required this.fromUserId,
   });
 
@@ -2730,7 +2730,7 @@ final class MessageForumTopicCreated extends MessageContent {
   /// A forum topic has been created
   const MessageForumTopicCreated({
     required this.name,
-    required this.isNameImplicit,
+    this.isNameImplicit = false,
     required this.icon,
   });
 
@@ -2784,8 +2784,8 @@ final class MessageForumTopicEdited extends MessageContent {
   /// A forum topic has been edited
   const MessageForumTopicEdited({
     required this.name,
-    required this.editIconCustomEmojiId,
-    required this.iconCustomEmojiId,
+    this.editIconCustomEmojiId = false,
+    this.iconCustomEmojiId = 0,
   });
 
   /// If non-empty, the new name of the topic
@@ -2836,7 +2836,7 @@ final class MessageForumTopicEdited extends MessageContent {
 /// A forum topic has been closed or opened
 final class MessageForumTopicIsClosedToggled extends MessageContent {
   /// A forum topic has been closed or opened
-  const MessageForumTopicIsClosedToggled({required this.isClosed});
+  const MessageForumTopicIsClosedToggled({this.isClosed = false});
 
   /// True, if the topic was closed; otherwise, the topic was reopened
   final bool isClosed;
@@ -2868,7 +2868,7 @@ final class MessageForumTopicIsClosedToggled extends MessageContent {
 /// The General forum topic has been hidden or unhidden
 final class MessageForumTopicIsHiddenToggled extends MessageContent {
   /// The General forum topic has been hidden or unhidden
-  const MessageForumTopicIsHiddenToggled({required this.isHidden});
+  const MessageForumTopicIsHiddenToggled({this.isHidden = false});
 
   /// True, if the topic was hidden; otherwise, the topic was unhidden
   final bool isHidden;
@@ -3122,13 +3122,13 @@ final class MessagePaymentSuccessful extends MessageContent {
   /// A payment has been sent to a bot or a business account
   const MessagePaymentSuccessful({
     required this.invoiceChatId,
-    required this.invoiceMessageId,
+    this.invoiceMessageId = 0,
     required this.currency,
     required this.totalAmount,
-    required this.subscriptionUntilDate,
-    required this.isRecurring,
-    required this.isFirstRecurring,
-    required this.invoiceName,
+    this.subscriptionUntilDate = 0,
+    this.isRecurring = false,
+    this.isFirstRecurring = false,
+    this.invoiceName = '',
   });
 
   /// Identifier of the chat containing the corresponding invoice message
@@ -3217,11 +3217,11 @@ final class MessagePaymentSuccessfulBot extends MessageContent {
   const MessagePaymentSuccessfulBot({
     required this.currency,
     required this.totalAmount,
-    required this.subscriptionUntilDate,
-    required this.isRecurring,
-    required this.isFirstRecurring,
+    this.subscriptionUntilDate = 0,
+    this.isRecurring = false,
+    this.isFirstRecurring = false,
     required this.invoicePayload,
-    required this.shippingOptionId,
+    this.shippingOptionId = '',
     this.orderInfo,
     required this.telegramPaymentChargeId,
     required this.providerPaymentChargeId,
@@ -3409,14 +3409,14 @@ final class MessagePaymentRefunded extends MessageContent {
 final class MessageGiftedPremium extends MessageContent {
   /// Telegram Premium was gifted to a user
   const MessageGiftedPremium({
-    required this.gifterUserId,
-    required this.receiverUserId,
+    this.gifterUserId = 0,
+    this.receiverUserId = 0,
     required this.text,
     required this.currency,
     required this.amount,
-    required this.cryptocurrency,
-    required this.cryptocurrencyAmount,
-    required this.monthCount,
+    this.cryptocurrency = '',
+    this.cryptocurrencyAmount = 0,
+    this.monthCount = 0,
     required this.dayCount,
     this.sticker,
   });
@@ -3521,13 +3521,13 @@ final class MessagePremiumGiftCode extends MessageContent {
   const MessagePremiumGiftCode({
     this.creatorId,
     required this.text,
-    required this.isFromGiveaway,
-    required this.isUnclaimed,
+    this.isFromGiveaway = false,
+    this.isUnclaimed = false,
     required this.currency,
-    required this.amount,
-    required this.cryptocurrency,
-    required this.cryptocurrencyAmount,
-    required this.monthCount,
+    this.amount = 0,
+    this.cryptocurrency = '',
+    this.cryptocurrencyAmount = 0,
+    this.monthCount = 0,
     required this.dayCount,
     this.sticker,
     required this.code,
@@ -3741,9 +3741,9 @@ final class MessageGiveaway extends MessageContent {
 final class MessageGiveawayCompleted extends MessageContent {
   /// A giveaway without public winners has been completed for the chat
   const MessageGiveawayCompleted({
-    required this.giveawayMessageId,
+    this.giveawayMessageId = 0,
     required this.winnerCount,
-    required this.isStarGiveaway,
+    this.isStarGiveaway = false,
     required this.unclaimedPrizeCount,
   });
 
@@ -3807,12 +3807,12 @@ final class MessageGiveawayWinners extends MessageContent {
     required this.giveawayMessageId,
     required this.additionalChatCount,
     required this.actualWinnersSelectionDate,
-    required this.onlyNewMembers,
-    required this.wasRefunded,
+    this.onlyNewMembers = false,
+    this.wasRefunded = false,
     required this.prize,
     required this.prizeDescription,
     required this.winnerCount,
-    required this.winnerUserIds,
+    this.winnerUserIds = const [],
     required this.unclaimedPrizeCount,
   });
 
@@ -3924,12 +3924,12 @@ final class MessageGiveawayWinners extends MessageContent {
 final class MessageGiftedStars extends MessageContent {
   /// Telegram Stars were gifted to a user
   const MessageGiftedStars({
-    required this.gifterUserId,
-    required this.receiverUserId,
+    this.gifterUserId = 0,
+    this.receiverUserId = 0,
     required this.currency,
     required this.amount,
-    required this.cryptocurrency,
-    required this.cryptocurrencyAmount,
+    this.cryptocurrency = '',
+    this.cryptocurrencyAmount = 0,
     required this.starCount,
     required this.transactionId,
     this.sticker,
@@ -4026,8 +4026,8 @@ final class MessageGiftedStars extends MessageContent {
 final class MessageGiftedGrams extends MessageContent {
   /// TON Grams were gifted to a user
   const MessageGiftedGrams({
-    required this.gifterUserId,
-    required this.receiverUserId,
+    this.gifterUserId = 0,
+    this.receiverUserId = 0,
     required this.gramAmount,
     required this.transactionId,
     this.sticker,
@@ -4099,8 +4099,8 @@ final class MessageGiveawayPrizeStars extends MessageContent {
     required this.starCount,
     required this.transactionId,
     required this.boostedChatId,
-    required this.giveawayMessageId,
-    required this.isUnclaimed,
+    this.giveawayMessageId = 0,
+    this.isUnclaimed = false,
     this.sticker,
   });
 
@@ -4174,12 +4174,12 @@ final class MessageGiveawayPrizeStars extends MessageContent {
 final class MessageTonWalletTransfer extends MessageContent {
   /// Represents a transfer with the TON wallet of the current user
   const MessageTonWalletTransfer({
-    required this.senderUserId,
-    required this.transactionId,
+    this.senderUserId = 0,
+    this.transactionId = '',
     required this.peerAddress,
     required this.amount,
     required this.comment,
-    required this.isCommentEncrypted,
+    this.isCommentEncrypted = false,
     required this.onRampProviderName,
   });
 
@@ -4262,9 +4262,9 @@ final class MessageTonConnectRequest extends MessageContent {
   const MessageTonConnectRequest({
     required this.sessionId,
     required this.state,
-    required this.dappName,
-    required this.topic,
-    required this.traceId,
+    this.dappName = '',
+    this.topic = '',
+    this.traceId = '',
   });
 
   /// Unique identifier of the TON Connect session
@@ -4335,20 +4335,20 @@ final class MessageGift extends MessageContent {
     required this.receiverId,
     required this.receivedGiftId,
     required this.text,
-    required this.uniqueGiftNumber,
-    required this.sellStarCount,
+    this.uniqueGiftNumber = 0,
+    this.sellStarCount = 0,
     required this.prepaidUpgradeStarCount,
-    required this.isUpgradeSeparate,
-    required this.isFromAuction,
-    required this.isPrivate,
-    required this.isSaved,
-    required this.isPrepaidUpgrade,
-    required this.canBeUpgraded,
-    required this.canBeDeleted,
-    required this.wasConverted,
-    required this.wasUpgraded,
-    required this.wasRefunded,
-    required this.upgradedReceivedGiftId,
+    this.isUpgradeSeparate = false,
+    this.isFromAuction = false,
+    this.isPrivate = false,
+    this.isSaved = false,
+    this.isPrepaidUpgrade = false,
+    this.canBeUpgraded = false,
+    this.canBeDeleted = false,
+    this.wasConverted = false,
+    this.wasUpgraded = false,
+    this.wasRefunded = false,
+    this.upgradedReceivedGiftId = '',
     required this.prepaidUpgradeHash,
   });
 
@@ -4527,15 +4527,15 @@ final class MessageUpgradedGift extends MessageContent {
     required this.origin,
     required this.receivedGiftId,
     required this.text,
-    required this.isPrivate,
-    required this.isSaved,
-    required this.canBeTransferred,
-    required this.wasTransferred,
+    this.isPrivate = false,
+    this.isSaved = false,
+    this.canBeTransferred = false,
+    this.wasTransferred = false,
     required this.transferStarCount,
-    required this.dropOriginalDetailsStarCount,
-    required this.nextTransferDate,
-    required this.nextResaleDate,
-    required this.mintDate,
+    this.dropOriginalDetailsStarCount = 0,
+    this.nextTransferDate = 0,
+    this.nextResaleDate = 0,
+    this.mintDate = 0,
     required this.craftDate,
   });
 
@@ -4809,8 +4809,8 @@ final class MessageUpgradedGiftPurchaseOfferRejected extends MessageContent {
   const MessageUpgradedGiftPurchaseOfferRejected({
     required this.gift,
     required this.price,
-    required this.offerMessageId,
-    required this.wasExpired,
+    this.offerMessageId = 0,
+    this.wasExpired = false,
   });
 
   /// The gift
@@ -4871,7 +4871,7 @@ final class MessageUpgradedGiftOnChainPurchaseOffer extends MessageContent {
   /// An on-chain offer to purchase an upgraded gift was sent or received
   const MessageUpgradedGiftOnChainPurchaseOffer({
     required this.gift,
-    required this.isBuyer,
+    this.isBuyer = false,
     required this.state,
     required this.offerAddress,
     required this.gramAmount,
@@ -5044,8 +5044,8 @@ final class MessagePaidMessagePriceChanged extends MessageContent {
 final class MessageDirectMessagePriceChanged extends MessageContent {
   /// A price for direct messages was changed in the channel chat
   const MessageDirectMessagePriceChanged({
-    required this.isEnabled,
-    required this.paidMessageStarCount,
+    this.isEnabled = false,
+    this.paidMessageStarCount = 0,
   });
 
   /// True, if the direct messages group was enabled for the channel; false otherwise
@@ -5117,9 +5117,9 @@ final class MessageUnpaidMessagesAllowedByLink extends MessageContent {
 final class MessageChecklistTasksDone extends MessageContent {
   /// Some tasks from a checklist were marked as done or not done
   const MessageChecklistTasksDone({
-    required this.checklistMessageId,
-    required this.markedAsDoneTaskIds,
-    required this.markedAsNotDoneTaskIds,
+    this.checklistMessageId = 0,
+    this.markedAsDoneTaskIds = const [],
+    this.markedAsNotDoneTaskIds = const [],
   });
 
   /// Identifier of the message with the checklist; may be 0 or an identifier of a deleted message
@@ -5178,8 +5178,8 @@ final class MessageChecklistTasksDone extends MessageContent {
 final class MessageChecklistTasksAdded extends MessageContent {
   /// Some tasks were added to a checklist
   const MessageChecklistTasksAdded({
-    required this.checklistMessageId,
-    required this.tasks,
+    this.checklistMessageId = 0,
+    this.tasks = const [],
   });
 
   /// Identifier of the message with the checklist; may be 0 or an identifier of a deleted message
@@ -5227,7 +5227,7 @@ final class MessageChecklistTasksAdded extends MessageContent {
 final class MessageSuggestedPostApprovalFailed extends MessageContent {
   /// Approval of the suggested post has failed because the user who proposed the post didn't have enough funds
   const MessageSuggestedPostApprovalFailed({
-    required this.suggestedPostMessageId,
+    this.suggestedPostMessageId = 0,
     required this.price,
   });
 
@@ -5275,7 +5275,7 @@ final class MessageSuggestedPostApprovalFailed extends MessageContent {
 final class MessageSuggestedPostApproved extends MessageContent {
   /// A suggested post was approved
   const MessageSuggestedPostApproved({
-    required this.suggestedPostMessageId,
+    this.suggestedPostMessageId = 0,
     this.price,
     required this.sendDate,
   });
@@ -5330,7 +5330,7 @@ final class MessageSuggestedPostApproved extends MessageContent {
 final class MessageSuggestedPostDeclined extends MessageContent {
   /// A suggested post was declined
   const MessageSuggestedPostDeclined({
-    required this.suggestedPostMessageId,
+    this.suggestedPostMessageId = 0,
     required this.comment,
   });
 
@@ -5377,7 +5377,7 @@ final class MessageSuggestedPostDeclined extends MessageContent {
 final class MessageSuggestedPostPaid extends MessageContent {
   /// A suggested post was published for getOption("suggested_post_lifetime_min") seconds and payment for the post was received
   const MessageSuggestedPostPaid({
-    required this.suggestedPostMessageId,
+    this.suggestedPostMessageId = 0,
     required this.starAmount,
     required this.gramAmount,
   });
@@ -5432,7 +5432,7 @@ final class MessageSuggestedPostPaid extends MessageContent {
 final class MessageSuggestedPostRefunded extends MessageContent {
   /// A suggested post was refunded
   const MessageSuggestedPostRefunded({
-    required this.suggestedPostMessageId,
+    this.suggestedPostMessageId = 0,
     required this.reason,
   });
 
@@ -5502,7 +5502,7 @@ final class MessageContactRegistered extends MessageContent {
 /// The current user shared users who were requested by the bot
 final class MessageUsersShared extends MessageContent {
   /// The current user shared users who were requested by the bot
-  const MessageUsersShared({required this.users, required this.buttonId});
+  const MessageUsersShared({this.users = const [], required this.buttonId});
 
   /// The shared users
   final List<SharedUser> users;
@@ -5695,7 +5695,7 @@ final class MessageWebAppDataReceived extends MessageContent {
 /// Telegram Passport data has been sent to a bot
 final class MessagePassportDataSent extends MessageContent {
   /// Telegram Passport data has been sent to a bot
-  const MessagePassportDataSent({required this.types});
+  const MessagePassportDataSent({this.types = const []});
 
   /// List of Telegram Passport element types sent
   final List<PassportElementType> types;
@@ -5732,7 +5732,7 @@ final class MessagePassportDataSent extends MessageContent {
 final class MessagePassportDataReceived extends MessageContent {
   /// Telegram Passport data has been received; for bots only
   const MessagePassportDataReceived({
-    required this.elements,
+    this.elements = const [],
     required this.credentials,
   });
 

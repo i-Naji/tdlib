@@ -6,7 +6,11 @@ part of '../tdapi.dart';
 /// Contains a list of gift collections
 final class GiftCollections extends TdObject {
   /// Contains a list of gift collections
-  const GiftCollections({required this.collections, this.extra, this.clientId});
+  const GiftCollections({
+    this.collections = const [],
+    this.extra,
+    this.clientId,
+  });
 
   /// List of gift collections
   final List<GiftCollection> collections;

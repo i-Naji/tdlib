@@ -8,7 +8,7 @@ final class ChatBoostLink extends TdObject {
   /// Contains an HTTPS link to boost a chat
   const ChatBoostLink({
     required this.link,
-    required this.isPublic,
+    this.isPublic = false,
     this.extra,
     this.clientId,
   });

@@ -10,9 +10,9 @@ final class BlockMessageSenderFromReplies extends TdFunction<Ok> {
   /// Blocks the original sender of a message in the Replies chat
   const BlockMessageSenderFromReplies({
     required this.messageId,
-    required this.deleteMessage,
-    required this.deleteAllMessages,
-    required this.reportSpam,
+    this.deleteMessage = false,
+    this.deleteAllMessages = false,
+    this.reportSpam = false,
   });
 
   /// The identifier of an incoming message in the Replies chat

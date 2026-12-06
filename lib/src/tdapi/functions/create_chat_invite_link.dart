@@ -11,9 +11,9 @@ final class CreateChatInviteLink extends TdFunction<ChatInviteLink> {
   const CreateChatInviteLink({
     required this.chatId,
     required this.name,
-    required this.expirationDate,
-    required this.memberLimit,
-    required this.createsJoinRequest,
+    this.expirationDate = 0,
+    this.memberLimit = 0,
+    this.createsJoinRequest = false,
   });
 
   /// Chat identifier

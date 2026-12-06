@@ -10,7 +10,7 @@ final class ToggleSupergroupJoinToSendMessages extends TdFunction<Ok> {
   /// Toggles whether joining is mandatory to send messages to a discussion supergroup; requires can_restrict_members administrator right
   const ToggleSupergroupJoinToSendMessages({
     required this.supergroupId,
-    required this.joinToSendMessages,
+    this.joinToSendMessages = false,
   });
 
   /// Identifier of the supergroup that isn't a broadcast group

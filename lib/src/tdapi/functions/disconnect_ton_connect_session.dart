@@ -8,10 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class DisconnectTonConnectSession extends TdFunction<Ok> {
   /// Closes a TON Connect session
-  const DisconnectTonConnectSession({
-    required this.sessionId,
-    required this.body,
-  });
+  const DisconnectTonConnectSession({required this.sessionId, this.body = ''});
 
   /// Unique identifier of the TON Connect session to close
   final int sessionId;

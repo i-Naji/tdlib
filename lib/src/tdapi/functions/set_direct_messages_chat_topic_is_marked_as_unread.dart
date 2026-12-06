@@ -11,7 +11,7 @@ final class SetDirectMessagesChatTopicIsMarkedAsUnread extends TdFunction<Ok> {
   const SetDirectMessagesChatTopicIsMarkedAsUnread({
     required this.chatId,
     required this.topicId,
-    required this.isMarkedAsUnread,
+    this.isMarkedAsUnread = false,
   });
 
   /// Chat identifier of the channel direct messages chat

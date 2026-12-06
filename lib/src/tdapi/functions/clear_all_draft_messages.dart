@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class ClearAllDraftMessages extends TdFunction<Ok> {
   /// Clears message drafts in all chats
-  const ClearAllDraftMessages({required this.excludeSecretChats});
+  const ClearAllDraftMessages({this.excludeSecretChats = false});
 
   /// Pass true to keep local message drafts in secret chats
   final bool excludeSecretChats;

@@ -8,7 +8,7 @@ final class GroupCallParticipants extends TdObject {
   /// Contains identifiers of group call participants
   const GroupCallParticipants({
     required this.totalCount,
-    required this.participantIds,
+    this.participantIds = const [],
     this.extra,
     this.clientId,
   });

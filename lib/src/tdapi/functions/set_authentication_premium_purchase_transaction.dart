@@ -10,7 +10,7 @@ final class SetAuthenticationPremiumPurchaseTransaction extends TdFunction<Ok> {
   /// Informs the server about an in-store purchase of Telegram Premium before authorization. Works only when the current authorization state is authorizationStateWaitPremiumPurchase
   const SetAuthenticationPremiumPurchaseTransaction({
     required this.transaction,
-    required this.isRestore,
+    this.isRestore = false,
     required this.premiumDayCount,
     required this.currency,
     required this.amount,

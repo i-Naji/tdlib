@@ -10,7 +10,7 @@ final class ToggleSavedMessagesTopicIsPinned extends TdFunction<Ok> {
   /// Changes the pinned state of a Saved Messages topic. There can be up to getOption("pinned_saved_messages_topic_count_max") pinned topics. The limit can be increased with Telegram Premium
   const ToggleSavedMessagesTopicIsPinned({
     required this.savedMessagesTopicId,
-    required this.isPinned,
+    this.isPinned = false,
   });
 
   /// Identifier of the Saved Messages topic to pin or unpin

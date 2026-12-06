@@ -11,9 +11,9 @@ final class UpgradedGiftColors extends TdObject {
     required this.modelCustomEmojiId,
     required this.symbolCustomEmojiId,
     required this.lightThemeAccentColor,
-    required this.lightThemeColors,
+    this.lightThemeColors = const [],
     required this.darkThemeAccentColor,
-    required this.darkThemeColors,
+    this.darkThemeColors = const [],
   });
 
   /// Unique identifier of the upgraded gift colors

@@ -10,7 +10,7 @@ final class ToggleGroupCallScreenSharingIsPaused extends TdFunction<Ok> {
   /// Pauses or unpauses screen sharing in a joined group call; not supported in live stories
   const ToggleGroupCallScreenSharingIsPaused({
     required this.groupCallId,
-    required this.isPaused,
+    this.isPaused = false,
   });
 
   /// Group call identifier

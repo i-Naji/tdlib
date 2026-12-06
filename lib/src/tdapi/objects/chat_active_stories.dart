@@ -9,10 +9,10 @@ final class ChatActiveStories extends TdObject {
   const ChatActiveStories({
     required this.chatId,
     this.list,
-    required this.order,
-    required this.canBeArchived,
+    this.order = 0,
+    this.canBeArchived = false,
     required this.maxReadStoryId,
-    required this.stories,
+    this.stories = const [],
     this.extra,
     this.clientId,
   });

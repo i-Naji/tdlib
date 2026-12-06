@@ -9,7 +9,7 @@ final class TonConnectSession extends TdObject {
   const TonConnectSession({
     required this.id,
     required this.dappClientId,
-    required this.walletClientId,
+    this.walletClientId = '',
     required this.creationDate,
     required this.manifest,
     required this.nonce,

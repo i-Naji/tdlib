@@ -9,7 +9,7 @@ final class InputAnimation extends TdObject {
   const InputAnimation({
     required this.animation,
     this.thumbnail,
-    required this.addedStickerFileIds,
+    this.addedStickerFileIds = const [],
     required this.duration,
     required this.width,
     required this.height,

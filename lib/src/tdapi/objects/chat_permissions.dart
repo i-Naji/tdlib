@@ -7,22 +7,22 @@ part of '../tdapi.dart';
 final class ChatPermissions extends TdObject {
   /// Describes actions that a user is allowed to take in a chat
   const ChatPermissions({
-    required this.canSendBasicMessages,
-    required this.canSendAudios,
-    required this.canSendDocuments,
-    required this.canSendPhotos,
-    required this.canSendVideos,
-    required this.canSendVideoNotes,
-    required this.canSendVoiceNotes,
-    required this.canSendPolls,
-    required this.canSendOtherMessages,
-    required this.canAddLinkPreviews,
-    required this.canReactToMessages,
-    required this.canEditTag,
-    required this.canChangeInfo,
-    required this.canInviteUsers,
-    required this.canPinMessages,
-    required this.canCreateTopics,
+    this.canSendBasicMessages = false,
+    this.canSendAudios = false,
+    this.canSendDocuments = false,
+    this.canSendPhotos = false,
+    this.canSendVideos = false,
+    this.canSendVideoNotes = false,
+    this.canSendVoiceNotes = false,
+    this.canSendPolls = false,
+    this.canSendOtherMessages = false,
+    this.canAddLinkPreviews = false,
+    this.canReactToMessages = false,
+    this.canEditTag = false,
+    this.canChangeInfo = false,
+    this.canInviteUsers = false,
+    this.canPinMessages = false,
+    this.canCreateTopics = false,
   });
 
   /// True, if the user can send text messages, rich messages, contacts, giveaways, giveaway winners, invoices, locations, and venues

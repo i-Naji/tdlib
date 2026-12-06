@@ -9,7 +9,7 @@ final class StorageStatistics extends TdObject {
   const StorageStatistics({
     required this.size,
     required this.count,
-    required this.byChat,
+    this.byChat = const [],
     this.extra,
     this.clientId,
   });

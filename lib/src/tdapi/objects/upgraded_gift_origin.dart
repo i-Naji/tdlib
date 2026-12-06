@@ -47,7 +47,7 @@ final class UndecodedUpgradedGiftOrigin extends UpgradedGiftOrigin {
 /// The gift was obtained by upgrading a previously received gift
 final class UpgradedGiftOriginUpgrade extends UpgradedGiftOrigin {
   /// The gift was obtained by upgrading a previously received gift
-  const UpgradedGiftOriginUpgrade({required this.giftMessageId});
+  const UpgradedGiftOriginUpgrade({this.giftMessageId = 0});
 
   /// Identifier of the message with the regular gift that was upgraded; may be 0 or an identifier of a deleted message
   final int giftMessageId;

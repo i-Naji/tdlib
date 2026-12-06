@@ -11,7 +11,7 @@ final class ToggleChatIsPinned extends TdFunction<Ok> {
   const ToggleChatIsPinned({
     required this.chatList,
     required this.chatId,
-    required this.isPinned,
+    this.isPinned = false,
   });
 
   /// Chat list in which to change the pinned state of the chat

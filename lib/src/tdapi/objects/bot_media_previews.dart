@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a list of media previews of a bot
 final class BotMediaPreviews extends TdObject {
   /// Contains a list of media previews of a bot
-  const BotMediaPreviews({required this.previews, this.extra, this.clientId});
+  const BotMediaPreviews({this.previews = const [], this.extra, this.clientId});
 
   /// List of media previews
   final List<BotMediaPreview> previews;

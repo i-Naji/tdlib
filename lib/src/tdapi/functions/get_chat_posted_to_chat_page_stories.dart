@@ -10,7 +10,7 @@ final class GetChatPostedToChatPageStories extends TdFunction<Stories> {
   /// Returns the list of stories that were posted by the given chat to its chat page. If from_story_id == 0, then pinned stories are returned first. Then, stories are returned in reverse chronological order (i.e., in order of decreasing story.id). For optimal performance, the number of returned stories is chosen by TDLib
   const GetChatPostedToChatPageStories({
     required this.chatId,
-    required this.fromStoryId,
+    this.fromStoryId = 0,
     required this.limit,
   });
 

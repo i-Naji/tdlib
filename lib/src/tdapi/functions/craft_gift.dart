@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [CraftGiftResult].
 final class CraftGift extends TdFunction<CraftGiftResult> {
   /// Crafts a new gift from other gifts that will be permanently lost
-  const CraftGift({required this.receivedGiftIds});
+  const CraftGift({this.receivedGiftIds = const []});
 
   /// Identifiers of the gifts to use for crafting. In the case of a successful craft, the resulting gift will have the number of the first gift. Consequently, unless getOption("can_craft_with_minted_first_gift") is true, the first gift must not be minted, which means it must have an empty gift_address
   final List<String> receivedGiftIds;

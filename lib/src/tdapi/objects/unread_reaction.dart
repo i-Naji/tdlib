@@ -9,7 +9,7 @@ final class UnreadReaction extends TdObject {
   const UnreadReaction({
     required this.type,
     required this.senderId,
-    required this.isBig,
+    this.isBig = false,
   });
 
   /// Type of the reaction

@@ -11,7 +11,7 @@ final class AddChecklistTasks extends TdFunction<Ok> {
   const AddChecklistTasks({
     required this.chatId,
     required this.messageId,
-    required this.tasks,
+    this.tasks = const [],
   });
 
   /// Identifier of the chat with the message

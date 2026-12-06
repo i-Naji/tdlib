@@ -10,7 +10,7 @@ final class ToggleGroupCallIsMyVideoEnabled extends TdFunction<Ok> {
   /// Toggles whether the current user's video is enabled
   const ToggleGroupCallIsMyVideoEnabled({
     required this.groupCallId,
-    required this.isMyVideoEnabled,
+    this.isMyVideoEnabled = false,
   });
 
   /// Group call identifier

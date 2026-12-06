@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [HttpUrl].
 final class GetExternalLink extends TdFunction<HttpUrl> {
   /// Returns an HTTP URL that can be used to automatically authorize the current user on a website after clicking an HTTP link. Use the method getExternalLinkInfo to find whether a prior user confirmation is needed. May return an empty link if just a toast about successful login has to be shown
-  const GetExternalLink({required this.link, required this.allowWriteAccess});
+  const GetExternalLink({required this.link, this.allowWriteAccess = false});
 
   /// The HTTP link
   final String link;

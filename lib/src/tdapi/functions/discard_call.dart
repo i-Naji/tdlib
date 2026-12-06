@@ -10,10 +10,10 @@ final class DiscardCall extends TdFunction<Ok> {
   /// Discards a call
   const DiscardCall({
     required this.callId,
-    required this.isDisconnected,
+    this.isDisconnected = false,
     required this.inviteLink,
     required this.duration,
-    required this.isVideo,
+    this.isVideo = false,
     required this.connectionId,
   });
 

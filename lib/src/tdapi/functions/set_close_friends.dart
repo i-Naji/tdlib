@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class SetCloseFriends extends TdFunction<Ok> {
   /// Changes the list of close friends of the current user
-  const SetCloseFriends({required this.userIds});
+  const SetCloseFriends({this.userIds = const []});
 
   /// User identifiers of close friends; the users must be contacts of the current user
   final List<int> userIds;

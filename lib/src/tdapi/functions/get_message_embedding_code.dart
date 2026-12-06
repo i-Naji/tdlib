@@ -11,7 +11,7 @@ final class GetMessageEmbeddingCode extends TdFunction<Text> {
   const GetMessageEmbeddingCode({
     required this.chatId,
     required this.messageId,
-    required this.forAlbum,
+    this.forAlbum = false,
   });
 
   /// Identifier of the chat to which the message belongs

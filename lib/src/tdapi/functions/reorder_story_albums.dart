@@ -8,7 +8,10 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class ReorderStoryAlbums extends TdFunction<Ok> {
   /// Changes the order of story albums. If the albums are owned by a supergroup or a channel chat, then requires can_edit_stories administrator right in the chat
-  const ReorderStoryAlbums({required this.chatId, required this.storyAlbumIds});
+  const ReorderStoryAlbums({
+    required this.chatId,
+    this.storyAlbumIds = const [],
+  });
 
   /// Identifier of the chat that owns the stories
   final int chatId;

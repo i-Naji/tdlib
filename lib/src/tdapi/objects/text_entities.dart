@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a list of text entities
 final class TextEntities extends TdObject {
   /// Contains a list of text entities
-  const TextEntities({required this.entities, this.extra, this.clientId});
+  const TextEntities({this.entities = const [], this.extra, this.clientId});
 
   /// List of text entities
   final List<TextEntity> entities;

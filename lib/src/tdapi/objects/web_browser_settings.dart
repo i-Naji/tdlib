@@ -7,10 +7,10 @@ part of '../tdapi.dart';
 final class WebBrowserSettings extends TdObject {
   /// Describes web browser settings
   const WebBrowserSettings({
-    required this.openExternalBrowser,
-    required this.externalExceptions,
-    required this.inAppExceptions,
-    required this.displayCloseButton,
+    this.openExternalBrowser = false,
+    this.externalExceptions = const [],
+    this.inAppExceptions = const [],
+    this.displayCloseButton = false,
   });
 
   /// True, if links are opened in an external browser by default

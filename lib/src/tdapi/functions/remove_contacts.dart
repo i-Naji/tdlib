@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class RemoveContacts extends TdFunction<Ok> {
   /// Removes users from the contact list
-  const RemoveContacts({required this.userIds});
+  const RemoveContacts({this.userIds = const []});
 
   /// Identifiers of users to be deleted
   final List<int> userIds;

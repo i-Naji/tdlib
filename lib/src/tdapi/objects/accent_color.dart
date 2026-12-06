@@ -9,8 +9,8 @@ final class AccentColor extends TdObject {
   const AccentColor({
     required this.id,
     required this.builtInAccentColorId,
-    required this.lightThemeColors,
-    required this.darkThemeColors,
+    this.lightThemeColors = const [],
+    this.darkThemeColors = const [],
     required this.minChannelChatBoostLevel,
   });
 

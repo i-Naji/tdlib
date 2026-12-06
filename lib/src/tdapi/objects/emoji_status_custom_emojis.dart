@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class EmojiStatusCustomEmojis extends TdObject {
   /// Contains a list of custom emoji identifiers for emoji statuses
   const EmojiStatusCustomEmojis({
-    required this.customEmojiIds,
+    this.customEmojiIds = const [],
     this.extra,
     this.clientId,
   });

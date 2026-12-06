@@ -8,7 +8,7 @@ final class MessageLink extends TdObject {
   /// Contains an HTTPS link to a message in a supergroup or channel, or a forum topic
   const MessageLink({
     required this.link,
-    required this.isPublic,
+    this.isPublic = false,
     this.extra,
     this.clientId,
   });

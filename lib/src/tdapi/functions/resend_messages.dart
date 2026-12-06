@@ -10,7 +10,7 @@ final class ResendMessages extends TdFunction<Messages> {
   /// Resends messages that failed to send. Can be called only for messages for which messageSendingStateFailed.can_retry is true and after the time specified in messageSendingStateFailed.retry_after has passed. If a message is re-sent, the corresponding message that failed to send is deleted. Returns the sent messages in the same order as the message identifiers passed in message_ids. If a message can't be re-sent, null will be returned instead of the message
   const ResendMessages({
     required this.chatId,
-    required this.messageIds,
+    this.messageIds = const [],
     this.quote,
     required this.paidMessageStarCount,
   });

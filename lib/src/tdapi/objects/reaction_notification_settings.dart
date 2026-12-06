@@ -10,8 +10,8 @@ final class ReactionNotificationSettings extends TdObject {
     required this.messageReactionSource,
     required this.storyReactionSource,
     required this.pollVoteSource,
-    required this.soundId,
-    required this.showPreview,
+    this.soundId = 0,
+    this.showPreview = false,
   });
 
   /// Source of message reactions for which notifications are shown

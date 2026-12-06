@@ -9,7 +9,7 @@ part of '../tdapi.dart';
 final class SearchPublicStoriesByTag extends TdFunction<FoundStories> {
   /// Searches for public stories containing the given hashtag or cashtag. For optimal performance, the number of returned stories is chosen by TDLib and can be smaller than the specified limit
   const SearchPublicStoriesByTag({
-    required this.storyPosterChatId,
+    this.storyPosterChatId = 0,
     required this.tag,
     required this.offset,
     required this.limit,

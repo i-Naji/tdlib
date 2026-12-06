@@ -12,7 +12,7 @@ final class SendCallRating extends TdFunction<Ok> {
     required this.callId,
     required this.rating,
     required this.comment,
-    required this.problems,
+    this.problems = const [],
   });
 
   /// Call identifier

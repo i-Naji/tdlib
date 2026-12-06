@@ -10,7 +10,7 @@ final class ToggleSessionCanAcceptSecretChats extends TdFunction<Ok> {
   /// Toggles whether a session can accept incoming secret chats
   const ToggleSessionCanAcceptSecretChats({
     required this.sessionId,
-    required this.canAcceptSecretChats,
+    this.canAcceptSecretChats = false,
   });
 
   /// Session identifier

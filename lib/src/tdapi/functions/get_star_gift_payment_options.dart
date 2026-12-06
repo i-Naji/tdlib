@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [StarPaymentOptions].
 final class GetStarGiftPaymentOptions extends TdFunction<StarPaymentOptions> {
   /// Returns available options for Telegram Stars gifting
-  const GetStarGiftPaymentOptions({required this.userId});
+  const GetStarGiftPaymentOptions({this.userId = 0});
 
   /// Identifier of the user who will receive Telegram Stars; pass 0 to get options for an unspecified user
   final int userId;

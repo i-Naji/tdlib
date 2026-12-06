@@ -83,7 +83,7 @@ final class ChatAvailableReactionsAll extends ChatAvailableReactions {
 final class ChatAvailableReactionsSome extends ChatAvailableReactions {
   /// Only specific reactions are available in the chat
   const ChatAvailableReactionsSome({
-    required this.reactions,
+    this.reactions = const [],
     required this.maxReactionCount,
   });
 

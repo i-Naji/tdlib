@@ -8,15 +8,15 @@ final class ChatBoostStatus extends TdObject {
   /// Describes current boost status of a chat
   const ChatBoostStatus({
     required this.boostUrl,
-    required this.appliedSlotIds,
+    this.appliedSlotIds = const [],
     required this.level,
-    required this.giftCodeBoostCount,
+    this.giftCodeBoostCount = 0,
     required this.boostCount,
     required this.currentLevelBoostCount,
-    required this.nextLevelBoostCount,
-    required this.premiumMemberCount,
-    required this.premiumMemberPercentage,
-    required this.prepaidGiveaways,
+    this.nextLevelBoostCount = 0,
+    this.premiumMemberCount = 0,
+    this.premiumMemberPercentage = 0.0,
+    this.prepaidGiveaways = const [],
     this.extra,
     this.clientId,
   });

@@ -10,7 +10,7 @@ final class ToggleChatDefaultDisableNotification extends TdFunction<Ok> {
   /// Changes the value of the default disable_notification parameter, used when a message is sent to a chat
   const ToggleChatDefaultDisableNotification({
     required this.chatId,
-    required this.defaultDisableNotification,
+    this.defaultDisableNotification = false,
   });
 
   /// Chat identifier

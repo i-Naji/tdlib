@@ -10,7 +10,7 @@ final class BusinessAwayMessageSettings extends TdObject {
     required this.shortcutId,
     required this.recipients,
     required this.schedule,
-    required this.offlineOnly,
+    this.offlineOnly = false,
   });
 
   /// Unique quick reply shortcut identifier for the away messages

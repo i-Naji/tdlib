@@ -9,7 +9,7 @@ part of '../tdapi.dart';
 final class ReorderChatFolders extends TdFunction<Ok> {
   /// Changes the order of chat folders
   const ReorderChatFolders({
-    required this.chatFolderIds,
+    this.chatFolderIds = const [],
     required this.mainChatListPosition,
   });
 

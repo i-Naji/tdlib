@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Represents a list of message viewers
 final class MessageViewers extends TdObject {
   /// Represents a list of message viewers
-  const MessageViewers({required this.viewers, this.extra, this.clientId});
+  const MessageViewers({this.viewers = const [], this.extra, this.clientId});
 
   /// List of message viewers
   final List<MessageViewer> viewers;

@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Describes an emoji to be shown instead of the Telegram Premium badge
 final class EmojiStatus extends TdObject {
   /// Describes an emoji to be shown instead of the Telegram Premium badge
-  const EmojiStatus({required this.type, required this.expirationDate});
+  const EmojiStatus({required this.type, this.expirationDate = 0});
 
   /// Type of the emoji status
   final EmojiStatusType type;

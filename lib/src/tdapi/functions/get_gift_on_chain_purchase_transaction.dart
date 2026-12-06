@@ -14,7 +14,7 @@ final class GetGiftOnChainPurchaseTransaction
     required this.ownerId,
     required this.gramAmount,
     required this.text,
-    required this.isPrivate,
+    this.isPrivate = false,
   });
 
   /// Name of the upgraded gift

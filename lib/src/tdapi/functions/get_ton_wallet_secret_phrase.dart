@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [TonWalletSecretPhrase].
 final class GetTonWalletSecretPhrase extends TdFunction<TonWalletSecretPhrase> {
   /// Returns the secret phrase of the user's TON wallet. Works only if tonWalletState.can_export_phrase is true
-  const GetTonWalletSecretPhrase({required this.password});
+  const GetTonWalletSecretPhrase({this.password = ''});
 
   /// Password of the current user; pass an empty string unless an error with a message "PASSWORD_MISSING" was received for a passwordless request
   final String password;

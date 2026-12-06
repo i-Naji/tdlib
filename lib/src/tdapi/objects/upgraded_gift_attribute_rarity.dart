@@ -49,7 +49,7 @@ final class UndecodedUpgradedGiftAttributeRarity
 final class UpgradedGiftAttributeRarityPerMille
     extends UpgradedGiftAttributeRarity {
   /// The rarity is represented as the numeric frequency of the model
-  const UpgradedGiftAttributeRarityPerMille({required this.perMille});
+  const UpgradedGiftAttributeRarityPerMille({this.perMille = 0});
 
   /// The number of upgraded gifts that receive this attribute for each 1000 gifts upgraded; if 0, then it can be shown as "&lt;0.1%"
   final int perMille;

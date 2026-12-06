@@ -10,7 +10,7 @@ final class GetLanguagePackStrings extends TdFunction<LanguagePackStrings> {
   /// Returns strings from a language pack in the current localization target by their keys. Can be called before authorization
   const GetLanguagePackStrings({
     required this.languagePackId,
-    required this.keys,
+    this.keys = const [],
   });
 
   /// Language pack identifier of the strings to be returned

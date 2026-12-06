@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [WebPageInstantView].
 final class GetWebPageInstantView extends TdFunction<WebPageInstantView> {
   /// Returns an instant view version of a web page if available. This is an offline method if only_local is true. Returns a 404 error if the web page has no instant view page
-  const GetWebPageInstantView({required this.url, required this.onlyLocal});
+  const GetWebPageInstantView({required this.url, this.onlyLocal = false});
 
   /// The web page URL
   final String url;

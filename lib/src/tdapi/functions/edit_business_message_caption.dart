@@ -14,7 +14,7 @@ final class EditBusinessMessageCaption extends TdFunction<BusinessMessage> {
     required this.messageId,
     this.replyMarkup,
     this.caption,
-    required this.showCaptionAboveMedia,
+    this.showCaptionAboveMedia = false,
   });
 
   /// Unique identifier of the business connection on behalf of which the message was sent

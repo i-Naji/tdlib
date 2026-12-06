@@ -9,7 +9,7 @@ final class StarTransaction extends TdObject {
   const StarTransaction({
     required this.id,
     required this.starAmount,
-    required this.isRefund,
+    this.isRefund = false,
     required this.date,
     required this.type,
   });

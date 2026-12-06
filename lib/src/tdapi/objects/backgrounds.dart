@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a list of backgrounds
 final class Backgrounds extends TdObject {
   /// Contains a list of backgrounds
-  const Backgrounds({required this.backgrounds, this.extra, this.clientId});
+  const Backgrounds({this.backgrounds = const [], this.extra, this.clientId});
 
   /// A list of backgrounds
   final List<Background> backgrounds;

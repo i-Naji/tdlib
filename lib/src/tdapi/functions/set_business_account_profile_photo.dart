@@ -11,7 +11,7 @@ final class SetBusinessAccountProfilePhoto extends TdFunction<Ok> {
   const SetBusinessAccountProfilePhoto({
     required this.businessConnectionId,
     this.photo,
-    required this.isPublic,
+    this.isPublic = false,
   });
 
   /// Unique identifier of the business connection

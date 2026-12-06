@@ -10,8 +10,8 @@ final class RecoverAuthenticationPassword extends TdFunction<Ok> {
   /// Recovers the 2-step verification password with a password recovery code sent to an email address that was previously set up. Works only when the current authorization state is authorizationStateWaitPassword
   const RecoverAuthenticationPassword({
     required this.recoveryCode,
-    required this.newPassword,
-    required this.newHint,
+    this.newPassword = '',
+    this.newHint = '',
   });
 
   /// Recovery code to check

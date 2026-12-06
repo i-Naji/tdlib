@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Represents a list of story albums
 final class StoryAlbums extends TdObject {
   /// Represents a list of story albums
-  const StoryAlbums({required this.albums, this.extra, this.clientId});
+  const StoryAlbums({this.albums = const [], this.extra, this.clientId});
 
   /// List of story albums
   final List<StoryAlbum> albums;

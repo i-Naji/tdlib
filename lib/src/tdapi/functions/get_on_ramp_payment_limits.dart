@@ -12,7 +12,7 @@ final class GetOnRampPaymentLimits extends TdFunction<OnRampPaymentLimits> {
     required this.providerId,
     required this.cryptocurrency,
     required this.baseCurrency,
-    required this.paymentMethodName,
+    this.paymentMethodName = '',
   });
 
   /// Unique identifier of the on-ramp provider

@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class ProfileShareThemeBackdrops extends TdObject {
   /// Contains a list of backdrops that can be used as a background of a theme of the screen for sharing a link to a user or a chat
   const ProfileShareThemeBackdrops({
-    required this.backdrops,
+    this.backdrops = const [],
     this.extra,
     this.clientId,
   });

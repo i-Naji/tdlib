@@ -7,22 +7,22 @@ part of '../tdapi.dart';
 final class ChatNotificationSettings extends TdObject {
   /// Contains information about notification settings for a chat or a forum topic
   const ChatNotificationSettings({
-    required this.useDefaultMuteFor,
+    this.useDefaultMuteFor = false,
     required this.muteFor,
-    required this.useDefaultSound,
-    required this.soundId,
-    required this.useDefaultShowPreview,
-    required this.showPreview,
-    required this.useDefaultMuteStories,
-    required this.muteStories,
-    required this.useDefaultStorySound,
-    required this.storySoundId,
-    required this.useDefaultShowStoryPoster,
-    required this.showStoryPoster,
-    required this.useDefaultDisablePinnedMessageNotifications,
-    required this.disablePinnedMessageNotifications,
-    required this.useDefaultDisableMentionNotifications,
-    required this.disableMentionNotifications,
+    this.useDefaultSound = false,
+    this.soundId = 0,
+    this.useDefaultShowPreview = false,
+    this.showPreview = false,
+    this.useDefaultMuteStories = false,
+    this.muteStories = false,
+    this.useDefaultStorySound = false,
+    this.storySoundId = 0,
+    this.useDefaultShowStoryPoster = false,
+    this.showStoryPoster = false,
+    this.useDefaultDisablePinnedMessageNotifications = false,
+    this.disablePinnedMessageNotifications = false,
+    this.useDefaultDisableMentionNotifications = false,
+    this.disableMentionNotifications = false,
   });
 
   /// If true, the value for the topic's chat, the chat's community, or the relevant type of chat is used instead of mute_for

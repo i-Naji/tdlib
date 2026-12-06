@@ -88,7 +88,7 @@ final class ReportChatResultOptionRequired extends ReportChatResult {
   /// The user must choose an option to report the chat and repeat the request with the chosen option
   const ReportChatResultOptionRequired({
     required this.title,
-    required this.options,
+    this.options = const [],
     this.extra,
     this.clientId,
   });
@@ -153,7 +153,7 @@ final class ReportChatResultTextRequired extends ReportChatResult {
   /// The user must add additional text details to the report
   const ReportChatResultTextRequired({
     required this.optionId,
-    required this.isOptional,
+    this.isOptional = false,
     this.extra,
     this.clientId,
   });

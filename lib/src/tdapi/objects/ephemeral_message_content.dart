@@ -7,8 +7,8 @@ part of '../tdapi.dart';
 final class EphemeralMessageContent extends TdObject {
   /// Describes ephemeral content of a regular message, which must be shown instead of the regular content
   const EphemeralMessageContent({
-    required this.canBeSaved,
-    required this.hasTimestampedMedia,
+    this.canBeSaved = false,
+    this.hasTimestampedMedia = false,
     required this.content,
     this.replyMarkup,
   });

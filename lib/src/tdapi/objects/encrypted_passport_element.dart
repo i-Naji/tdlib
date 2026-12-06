@@ -12,8 +12,8 @@ final class EncryptedPassportElement extends TdObject {
     this.frontSide,
     this.reverseSide,
     this.selfie,
-    required this.translation,
-    required this.files,
+    this.translation = const [],
+    this.files = const [],
     required this.value,
     required this.hash,
   });

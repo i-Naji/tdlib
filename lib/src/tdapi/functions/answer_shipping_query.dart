@@ -10,7 +10,7 @@ final class AnswerShippingQuery extends TdFunction<Ok> {
   /// Sets the result of a shipping query; for bots only
   const AnswerShippingQuery({
     required this.shippingQueryId,
-    required this.shippingOptions,
+    this.shippingOptions = const [],
     required this.errorMessage,
   });
 

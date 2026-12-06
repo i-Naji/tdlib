@@ -7,11 +7,11 @@ part of '../tdapi.dart';
 final class AvailableReactions extends TdObject {
   /// Represents a list of reactions that can be added to a message
   const AvailableReactions({
-    required this.topReactions,
-    required this.recentReactions,
-    required this.popularReactions,
-    required this.allowCustomEmoji,
-    required this.areTags,
+    this.topReactions = const [],
+    this.recentReactions = const [],
+    this.popularReactions = const [],
+    this.allowCustomEmoji = false,
+    this.areTags = false,
     this.unavailabilityReason,
     this.extra,
     this.clientId,

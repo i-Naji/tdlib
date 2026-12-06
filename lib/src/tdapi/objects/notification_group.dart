@@ -11,7 +11,7 @@ final class NotificationGroup extends TdObject {
     required this.type,
     required this.chatId,
     required this.totalCount,
-    required this.notifications,
+    this.notifications = const [],
   });
 
   /// Unique persistent auto-incremented from 1 identifier of the notification group

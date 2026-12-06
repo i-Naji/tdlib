@@ -11,7 +11,7 @@ final class PhotoSize extends TdObject {
     required this.photo,
     required this.width,
     required this.height,
-    required this.progressiveSizes,
+    this.progressiveSizes = const [],
   });
 
   /// Image type (see https://core.telegram.org/constructor/photoSize)

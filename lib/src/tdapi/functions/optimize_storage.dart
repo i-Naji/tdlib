@@ -13,10 +13,10 @@ final class OptimizeStorage extends TdFunction<StorageStatistics> {
     required this.ttl,
     required this.count,
     required this.immunityDelay,
-    required this.fileTypes,
-    required this.chatIds,
-    required this.excludeChatIds,
-    required this.returnDeletedFileStatistics,
+    this.fileTypes = const [],
+    this.chatIds = const [],
+    this.excludeChatIds = const [],
+    this.returnDeletedFileStatistics = false,
     required this.chatLimit,
   });
 

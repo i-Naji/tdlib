@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class ReadDatePrivacySettings extends TdObject {
   /// Contains privacy settings for message read date in private chats. Read dates are always shown to the users who can see the online status of the current user regardless of this setting
   const ReadDatePrivacySettings({
-    required this.showReadDate,
+    this.showReadDate = false,
     this.extra,
     this.clientId,
   });

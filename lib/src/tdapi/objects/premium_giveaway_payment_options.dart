@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class PremiumGiveawayPaymentOptions extends TdObject {
   /// Contains a list of options for creating a Telegram Premium giveaway or manual distribution of Telegram Premium among chat members
   const PremiumGiveawayPaymentOptions({
-    required this.options,
+    this.options = const [],
     this.extra,
     this.clientId,
   });

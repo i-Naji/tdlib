@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Represents a list of communities
 final class Communities extends TdObject {
   /// Represents a list of communities
-  const Communities({required this.communityIds, this.extra, this.clientId});
+  const Communities({this.communityIds = const [], this.extra, this.clientId});
 
   /// List of community identifiers
   final List<int> communityIds;

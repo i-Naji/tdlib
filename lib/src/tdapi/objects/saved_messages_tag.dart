@@ -9,7 +9,7 @@ final class SavedMessagesTag extends TdObject {
   const SavedMessagesTag({
     required this.tag,
     required this.label,
-    required this.count,
+    this.count = 0,
   });
 
   /// The tag

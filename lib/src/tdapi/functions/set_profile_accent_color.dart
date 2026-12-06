@@ -10,7 +10,7 @@ final class SetProfileAccentColor extends TdFunction<Ok> {
   /// Changes the accent color and background custom emoji for the profile of the current user; for Telegram Premium users only
   const SetProfileAccentColor({
     required this.profileAccentColorId,
-    required this.profileBackgroundCustomEmojiId,
+    this.profileBackgroundCustomEmojiId = 0,
   });
 
   /// Identifier of the accent color to use for the profile; pass -1 if none

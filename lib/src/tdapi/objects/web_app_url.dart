@@ -8,7 +8,7 @@ final class WebAppUrl extends TdObject {
   /// Contains information about a Web App URL
   const WebAppUrl({
     required this.url,
-    required this.requireSameOrigin,
+    this.requireSameOrigin = false,
     this.extra,
     this.clientId,
   });

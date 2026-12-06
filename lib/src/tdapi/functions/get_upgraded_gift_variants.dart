@@ -10,8 +10,8 @@ final class GetUpgradedGiftVariants extends TdFunction<GiftUpgradeVariants> {
   /// Returns all possible variants of upgraded gifts for a regular gift
   const GetUpgradedGiftVariants({
     required this.regularGiftId,
-    required this.returnUpgradeModels,
-    required this.returnCraftModels,
+    this.returnUpgradeModels = false,
+    this.returnCraftModels = false,
   });
 
   /// Identifier of the regular gift

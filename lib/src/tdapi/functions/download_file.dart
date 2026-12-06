@@ -12,8 +12,8 @@ final class DownloadFile extends TdFunction<File> {
     required this.fileId,
     required this.priority,
     required this.offset,
-    required this.limit,
-    required this.synchronous,
+    this.limit = 0,
+    this.synchronous = false,
   });
 
   /// Identifier of the file to download

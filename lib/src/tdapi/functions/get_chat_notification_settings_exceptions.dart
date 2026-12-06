@@ -10,7 +10,7 @@ final class GetChatNotificationSettingsExceptions extends TdFunction<Chats> {
   /// Returns the list of chats with non-default notification settings for new messages
   const GetChatNotificationSettingsExceptions({
     this.scope,
-    required this.compareSound,
+    this.compareSound = false,
   });
 
   /// If specified, only chats from the scope will be returned; pass null to return chats from all scopes

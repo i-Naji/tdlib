@@ -47,7 +47,7 @@ final class LoginUrlInfoOpen extends LoginUrlInfo {
   /// An HTTP URL needs to be opened
   const LoginUrlInfoOpen({
     required this.url,
-    required this.skipConfirmation,
+    this.skipConfirmation = false,
     this.extra,
     this.clientId,
   });
@@ -111,7 +111,7 @@ final class LoginUrlInfoRequestConfirmation extends LoginUrlInfo {
     required this.url,
     required this.domain,
     required this.botUserId,
-    required this.requestWriteAccess,
+    this.requestWriteAccess = false,
     this.extra,
     this.clientId,
   });

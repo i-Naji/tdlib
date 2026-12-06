@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a list of sponsored chats
 final class SponsoredChats extends TdObject {
   /// Contains a list of sponsored chats
-  const SponsoredChats({required this.chats, this.extra, this.clientId});
+  const SponsoredChats({this.chats = const [], this.extra, this.clientId});
 
   /// List of sponsored chats
   final List<SponsoredChat> chats;

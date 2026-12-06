@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [EmojiKeywords].
 final class SearchEmojis extends TdFunction<EmojiKeywords> {
   /// Searches for emojis by keywords. Supported only if the file database is enabled. The order of results is unspecified
-  const SearchEmojis({required this.text, required this.inputLanguageCodes});
+  const SearchEmojis({required this.text, this.inputLanguageCodes = const []});
 
   /// Text to search for
   final String text;

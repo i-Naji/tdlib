@@ -10,7 +10,7 @@ final class DeleteChatBackground extends TdFunction<Ok> {
   /// Deletes the background in a specific chat
   const DeleteChatBackground({
     required this.chatId,
-    required this.restorePrevious,
+    this.restorePrevious = false,
   });
 
   /// Chat identifier

@@ -8,7 +8,7 @@ final class TonConnectRequests extends TdObject {
   /// Represents a session with its pending TON Connect requests
   const TonConnectRequests({
     required this.session,
-    required this.requests,
+    this.requests = const [],
     this.extra,
     this.clientId,
   });

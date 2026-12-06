@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Stickers].
 final class GetCustomEmojiStickers extends TdFunction<Stickers> {
   /// Returns the list of custom emoji stickers by their identifiers. Stickers are returned in arbitrary order. Only found stickers are returned
-  const GetCustomEmojiStickers({required this.customEmojiIds});
+  const GetCustomEmojiStickers({this.customEmojiIds = const []});
 
   /// Identifiers of custom emoji stickers. At most 200 custom emoji stickers can be received simultaneously
   final List<int> customEmojiIds;

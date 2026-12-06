@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class SetBotSettings extends TdFunction<Ok> {
   /// Changes settings of a bot. Can be called only if userTypeBot.can_be_edited == true
-  const SetBotSettings({required this.botUserId, required this.settings});
+  const SetBotSettings({required this.botUserId, this.settings = const []});
 
   /// Identifier of the target bot
   final int botUserId;

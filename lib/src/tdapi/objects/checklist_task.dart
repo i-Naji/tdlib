@@ -10,7 +10,7 @@ final class ChecklistTask extends TdObject {
     required this.id,
     required this.text,
     this.completedBy,
-    required this.completionDate,
+    this.completionDate = 0,
   });
 
   /// Unique identifier of the task

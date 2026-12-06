@@ -8,11 +8,11 @@ final class GiftsForResale extends TdObject {
   /// Describes gifts available for resale
   const GiftsForResale({
     required this.totalCount,
-    required this.gifts,
-    required this.models,
-    required this.symbols,
-    required this.backdrops,
-    required this.nextOffset,
+    this.gifts = const [],
+    this.models = const [],
+    this.symbols = const [],
+    this.backdrops = const [],
+    this.nextOffset = '',
     this.extra,
     this.clientId,
   });

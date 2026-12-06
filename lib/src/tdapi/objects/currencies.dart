@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Represents a list of currencies
 final class Currencies extends TdObject {
   /// Represents a list of currencies
-  const Currencies({required this.currencies, this.extra, this.clientId});
+  const Currencies({this.currencies = const [], this.extra, this.clientId});
 
   /// A list of ISO 4217 currency codes
   final List<String> currencies;

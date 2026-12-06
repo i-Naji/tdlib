@@ -10,7 +10,7 @@ final class GramRevenueStatus extends TdObject {
     required this.totalAmount,
     required this.balanceAmount,
     required this.availableAmount,
-    required this.withdrawalEnabled,
+    this.withdrawalEnabled = false,
   });
 
   /// Total amount earned, in the smallest units of TON Grams

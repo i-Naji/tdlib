@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class TonWalletTransferResult extends TdObject {
   /// Represents result of sending a transaction from the current user's TON wallet
   const TonWalletTransferResult({
-    required this.isGasless,
+    this.isGasless = false,
     required this.msgHash,
     this.transaction,
     this.extra,

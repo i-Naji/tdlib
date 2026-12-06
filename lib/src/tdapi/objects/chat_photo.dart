@@ -10,7 +10,7 @@ final class ChatPhoto extends TdObject {
     required this.id,
     required this.addedDate,
     this.minithumbnail,
-    required this.sizes,
+    this.sizes = const [],
     this.animation,
     this.smallAnimation,
     this.sticker,

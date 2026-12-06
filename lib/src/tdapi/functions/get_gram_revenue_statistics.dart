@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [GramRevenueStatistics].
 final class GetGramRevenueStatistics extends TdFunction<GramRevenueStatistics> {
   /// Returns detailed TON Gram revenue statistics of the current user
-  const GetGramRevenueStatistics({required this.isDark});
+  const GetGramRevenueStatistics({this.isDark = false});
 
   /// Pass true if a dark theme is used by the application
   final bool isDark;

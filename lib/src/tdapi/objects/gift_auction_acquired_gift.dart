@@ -12,9 +12,9 @@ final class GiftAuctionAcquiredGift extends TdObject {
     required this.starCount,
     required this.auctionRoundNumber,
     required this.auctionRoundPosition,
-    required this.uniqueGiftNumber,
+    this.uniqueGiftNumber = 0,
     required this.text,
-    required this.isPrivate,
+    this.isPrivate = false,
   });
 
   /// Receiver of the gift

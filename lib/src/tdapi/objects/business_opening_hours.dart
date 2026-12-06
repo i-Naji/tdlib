@@ -8,7 +8,7 @@ final class BusinessOpeningHours extends TdObject {
   /// Describes opening hours of a business
   const BusinessOpeningHours({
     required this.timeZoneId,
-    required this.openingHours,
+    this.openingHours = const [],
   });
 
   /// Unique time zone identifier

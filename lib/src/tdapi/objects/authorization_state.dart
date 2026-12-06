@@ -131,7 +131,7 @@ final class AuthorizationStateWaitPremiumPurchase extends AuthorizationState {
   /// The user must buy Telegram Premium as an in-store purchase to log in. Call checkAuthenticationPremiumPurchase and then setAuthenticationPremiumPurchaseTransaction
   const AuthorizationStateWaitPremiumPurchase({
     required this.storeProductId,
-    required this.premiumDayCount,
+    this.premiumDayCount = 0,
     required this.supportEmailAddress,
     required this.supportEmailSubject,
     this.extra,
@@ -209,8 +209,8 @@ final class AuthorizationStateWaitPremiumPurchase extends AuthorizationState {
 final class AuthorizationStateWaitEmailAddress extends AuthorizationState {
   /// TDLib needs the user's email address to authorize. Call setAuthenticationEmailAddress to provide the email address, or directly call checkAuthenticationEmailCode with an Apple ID/Google ID token if allowed
   const AuthorizationStateWaitEmailAddress({
-    required this.allowAppleId,
-    required this.allowGoogleId,
+    this.allowAppleId = false,
+    this.allowGoogleId = false,
     this.extra,
     this.clientId,
   });
@@ -272,8 +272,8 @@ final class AuthorizationStateWaitEmailAddress extends AuthorizationState {
 final class AuthorizationStateWaitEmailCode extends AuthorizationState {
   /// TDLib needs the user's authentication code sent to an email address to authorize. Call checkAuthenticationEmailCode to provide the code
   const AuthorizationStateWaitEmailCode({
-    required this.allowAppleId,
-    required this.allowGoogleId,
+    this.allowAppleId = false,
+    this.allowGoogleId = false,
     required this.codeInfo,
     this.emailAddressResetState,
     this.extra,
@@ -527,9 +527,9 @@ final class AuthorizationStateWaitRegistration extends AuthorizationState {
 final class AuthorizationStateWaitPassword extends AuthorizationState {
   /// The user has been authorized, but needs to enter a 2-step verification password to start using the application. Call checkAuthenticationPassword to provide the password, or requestAuthenticationPasswordRecovery to recover the password, or deleteAccount to delete the account after a week
   const AuthorizationStateWaitPassword({
-    required this.passwordHint,
-    required this.hasRecoveryEmailAddress,
-    required this.hasPassportData,
+    this.passwordHint = '',
+    this.hasRecoveryEmailAddress = false,
+    this.hasPassportData = false,
     required this.recoveryEmailAddressPattern,
     this.extra,
     this.clientId,

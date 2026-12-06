@@ -47,7 +47,7 @@ final class UndecodedRichMessageSource extends RichMessageSource {
 /// A rich message defined by blocks
 final class RichMessageSourceBlocks extends RichMessageSource {
   /// A rich message defined by blocks
-  const RichMessageSourceBlocks({required this.blocks});
+  const RichMessageSourceBlocks({this.blocks = const []});
 
   /// Content of the message
   final List<InputPageBlock> blocks;
@@ -83,7 +83,7 @@ final class RichMessageSourceBlocks extends RichMessageSource {
 /// A Markdown-formatted rich message; for bots only
 final class RichMessageSourceMarkdown extends RichMessageSource {
   /// A Markdown-formatted rich message; for bots only
-  const RichMessageSourceMarkdown({required this.text, required this.media});
+  const RichMessageSourceMarkdown({required this.text, this.media = const []});
 
   /// Markdown-formatted text of the message
   final String text;
@@ -129,7 +129,7 @@ final class RichMessageSourceMarkdown extends RichMessageSource {
 /// An HTML-formatted rich message; for bots only
 final class RichMessageSourceHtml extends RichMessageSource {
   /// An HTML-formatted rich message; for bots only
-  const RichMessageSourceHtml({required this.text, required this.media});
+  const RichMessageSourceHtml({required this.text, this.media = const []});
 
   /// HTML-formatted text of the message
   final String text;

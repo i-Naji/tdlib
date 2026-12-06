@@ -10,7 +10,7 @@ final class SetPinnedForumTopics extends TdFunction<Ok> {
   /// Changes the order of pinned topics in a forum supergroup chat or a chat with a bot with topics; requires can_manage_topics administrator right in the supergroup
   const SetPinnedForumTopics({
     required this.chatId,
-    required this.forumTopicIds,
+    this.forumTopicIds = const [],
   });
 
   /// Chat identifier

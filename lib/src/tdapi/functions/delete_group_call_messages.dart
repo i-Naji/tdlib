@@ -10,8 +10,8 @@ final class DeleteGroupCallMessages extends TdFunction<Ok> {
   /// Deletes messages in a group call; for live story calls only. Requires groupCallMessage.can_be_deleted right
   const DeleteGroupCallMessages({
     required this.groupCallId,
-    required this.messageIds,
-    required this.reportSpam,
+    this.messageIds = const [],
+    this.reportSpam = false,
   });
 
   /// Group call identifier

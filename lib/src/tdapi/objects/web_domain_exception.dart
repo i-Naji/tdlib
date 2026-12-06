@@ -10,7 +10,7 @@ final class WebDomainException extends TdObject {
     required this.url,
     required this.domain,
     required this.title,
-    required this.faviconCustomEmojiId,
+    this.faviconCustomEmojiId = 0,
   });
 
   /// URL for which the exception is made

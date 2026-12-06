@@ -7,10 +7,10 @@ part of '../tdapi.dart';
 final class StorageStatisticsByChat extends TdObject {
   /// Contains the storage usage statistics for a specific chat
   const StorageStatisticsByChat({
-    required this.chatId,
+    this.chatId = 0,
     required this.size,
     required this.count,
-    required this.byFileType,
+    this.byFileType = const [],
   });
 
   /// Chat identifier; 0 if none

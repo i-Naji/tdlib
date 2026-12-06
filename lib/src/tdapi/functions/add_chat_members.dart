@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [FailedToAddMembers].
 final class AddChatMembers extends TdFunction<FailedToAddMembers> {
   /// Adds multiple new members to a chat; requires can_invite_users member right. Currently, this method is available only in supergroups and channels. This method can't be used to join a chat. Members can't be added to a channel if it has more than 200 members. Returns information about members who weren't added
-  const AddChatMembers({required this.chatId, required this.userIds});
+  const AddChatMembers({required this.chatId, this.userIds = const []});
 
   /// Chat identifier
   final int chatId;

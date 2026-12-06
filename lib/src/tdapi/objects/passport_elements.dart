@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains information about saved Telegram Passport elements
 final class PassportElements extends TdObject {
   /// Contains information about saved Telegram Passport elements
-  const PassportElements({required this.elements, this.extra, this.clientId});
+  const PassportElements({this.elements = const [], this.extra, this.clientId});
 
   /// Telegram Passport elements
   final List<PassportElement> elements;

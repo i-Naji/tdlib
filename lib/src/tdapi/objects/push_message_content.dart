@@ -47,7 +47,7 @@ final class UndecodedPushMessageContent extends PushMessageContent {
 /// A general message with hidden content
 final class PushMessageContentHidden extends PushMessageContent {
   /// A general message with hidden content
-  const PushMessageContentHidden({required this.isPinned});
+  const PushMessageContentHidden({this.isPinned = false});
 
   /// True, if the message is a pinned message with the specified content
   final bool isPinned;
@@ -81,7 +81,7 @@ final class PushMessageContentAnimation extends PushMessageContent {
   const PushMessageContentAnimation({
     this.animation,
     required this.caption,
-    required this.isPinned,
+    this.isPinned = false,
   });
 
   /// Message content; may be null
@@ -132,7 +132,7 @@ final class PushMessageContentAnimation extends PushMessageContent {
 /// An audio message
 final class PushMessageContentAudio extends PushMessageContent {
   /// An audio message
-  const PushMessageContentAudio({this.audio, required this.isPinned});
+  const PushMessageContentAudio({this.audio, this.isPinned = false});
 
   /// Message content; may be null
   final Audio? audio;
@@ -175,7 +175,7 @@ final class PushMessageContentAudio extends PushMessageContent {
 /// A message with a user contact
 final class PushMessageContentContact extends PushMessageContent {
   /// A message with a user contact
-  const PushMessageContentContact({required this.name, required this.isPinned});
+  const PushMessageContentContact({required this.name, this.isPinned = false});
 
   /// Contact's name
   final String name;
@@ -216,7 +216,7 @@ final class PushMessageContentContact extends PushMessageContent {
 /// A contact has registered with Telegram
 final class PushMessageContentContactRegistered extends PushMessageContent {
   /// A contact has registered with Telegram
-  const PushMessageContentContactRegistered({required this.asPremiumAccount});
+  const PushMessageContentContactRegistered({this.asPremiumAccount = false});
 
   /// True, if the user joined Telegram as a Telegram Premium account
   final bool asPremiumAccount;
@@ -252,7 +252,7 @@ final class PushMessageContentContactRegistered extends PushMessageContent {
 /// A document message (a general file)
 final class PushMessageContentDocument extends PushMessageContent {
   /// A document message (a general file)
-  const PushMessageContentDocument({this.document, required this.isPinned});
+  const PushMessageContentDocument({this.document, this.isPinned = false});
 
   /// Message content; may be null
   final Document? document;
@@ -295,7 +295,7 @@ final class PushMessageContentDocument extends PushMessageContent {
 /// A message with a game
 final class PushMessageContentGame extends PushMessageContent {
   /// A message with a game
-  const PushMessageContentGame({required this.title, required this.isPinned});
+  const PushMessageContentGame({required this.title, this.isPinned = false});
 
   /// Game title; empty for a pinned game message
   final String title;
@@ -339,7 +339,7 @@ final class PushMessageContentGameScore extends PushMessageContent {
   const PushMessageContentGameScore({
     required this.title,
     required this.score,
-    required this.isPinned,
+    this.isPinned = false,
   });
 
   /// Game title; empty for a pinned message
@@ -390,10 +390,7 @@ final class PushMessageContentGameScore extends PushMessageContent {
 /// A message with an invoice from a bot
 final class PushMessageContentInvoice extends PushMessageContent {
   /// A message with an invoice from a bot
-  const PushMessageContentInvoice({
-    required this.price,
-    required this.isPinned,
-  });
+  const PushMessageContentInvoice({required this.price, this.isPinned = false});
 
   /// Product price
   final String price;
@@ -435,8 +432,8 @@ final class PushMessageContentInvoice extends PushMessageContent {
 final class PushMessageContentLocation extends PushMessageContent {
   /// A message with a location
   const PushMessageContentLocation({
-    required this.isLive,
-    required this.isPinned,
+    this.isLive = false,
+    this.isPinned = false,
   });
 
   /// True, if the location is live
@@ -480,7 +477,7 @@ final class PushMessageContentPaidMedia extends PushMessageContent {
   /// A message with paid media
   const PushMessageContentPaidMedia({
     required this.starCount,
-    required this.isPinned,
+    this.isPinned = false,
   });
 
   /// Number of Telegram Stars needed to buy access to the media in the message; 0 for a pinned message
@@ -525,8 +522,8 @@ final class PushMessageContentPhoto extends PushMessageContent {
   const PushMessageContentPhoto({
     this.photo,
     required this.caption,
-    required this.isSecret,
-    required this.isPinned,
+    this.isSecret = false,
+    this.isPinned = false,
   });
 
   /// Message content; may be null
@@ -586,8 +583,8 @@ final class PushMessageContentPoll extends PushMessageContent {
   /// A message with a poll
   const PushMessageContentPoll({
     required this.question,
-    required this.isRegular,
-    required this.isPinned,
+    this.isRegular = false,
+    this.isPinned = false,
   });
 
   /// Poll question
@@ -677,7 +674,7 @@ final class PushMessageContentGiveaway extends PushMessageContent {
   const PushMessageContentGiveaway({
     required this.winnerCount,
     this.prize,
-    required this.isPinned,
+    this.isPinned = false,
   });
 
   /// Number of users who will receive giveaway prizes; 0 for a pinned message
@@ -729,7 +726,7 @@ final class PushMessageContentGiveaway extends PushMessageContent {
 final class PushMessageContentTonWalletTransfer extends PushMessageContent {
   /// A message with a TON wallet transfer
   const PushMessageContentTonWalletTransfer({
-    required this.senderUserId,
+    this.senderUserId = 0,
     required this.amount,
     required this.comment,
   });
@@ -783,7 +780,7 @@ final class PushMessageContentTonWalletTransfer extends PushMessageContent {
 /// A message with a request from a dApp was received through TON Connect
 final class PushMessageContentTonConnectRequest extends PushMessageContent {
   /// A message with a request from a dApp was received through TON Connect
-  const PushMessageContentTonConnectRequest({required this.dappName});
+  const PushMessageContentTonConnectRequest({this.dappName = ''});
 
   /// Name of the dApp; may be empty if unknown
   final String dappName;
@@ -819,7 +816,7 @@ final class PushMessageContentGift extends PushMessageContent {
   /// A message with a gift
   const PushMessageContentGift({
     required this.starCount,
-    required this.isPrepaidUpgrade,
+    this.isPrepaidUpgrade = false,
   });
 
   /// Number of Telegram Stars that the sender paid for the gift
@@ -862,8 +859,8 @@ final class PushMessageContentGift extends PushMessageContent {
 final class PushMessageContentUpgradedGift extends PushMessageContent {
   /// A message with an upgraded gift
   const PushMessageContentUpgradedGift({
-    required this.isUpgrade,
-    required this.isPrepaidUpgrade,
+    this.isUpgrade = false,
+    this.isPrepaidUpgrade = false,
   });
 
   /// True, if the gift was obtained by upgrading a previously received gift; otherwise, if is_prepaid_upgrade == false, then this is a transferred or resold gift
@@ -935,8 +932,8 @@ final class PushMessageContentSticker extends PushMessageContent {
   /// A message with a sticker
   const PushMessageContentSticker({
     this.sticker,
-    required this.emoji,
-    required this.isPinned,
+    this.emoji = '',
+    this.isPinned = false,
   });
 
   /// Message content; may be null
@@ -988,8 +985,8 @@ final class PushMessageContentSticker extends PushMessageContent {
 final class PushMessageContentStory extends PushMessageContent {
   /// A message with a story
   const PushMessageContentStory({
-    required this.isMention,
-    required this.isPinned,
+    this.isMention = false,
+    this.isPinned = false,
   });
 
   /// True, if the user was mentioned in the story
@@ -1031,7 +1028,7 @@ final class PushMessageContentStory extends PushMessageContent {
 /// A text message
 final class PushMessageContentText extends PushMessageContent {
   /// A text message
-  const PushMessageContentText({required this.text, required this.isPinned});
+  const PushMessageContentText({required this.text, this.isPinned = false});
 
   /// Message text
   final String text;
@@ -1074,7 +1071,7 @@ final class PushMessageContentChecklist extends PushMessageContent {
   /// A message with a checklist
   const PushMessageContentChecklist({
     required this.title,
-    required this.isPinned,
+    this.isPinned = false,
   });
 
   /// Checklist title
@@ -1119,8 +1116,8 @@ final class PushMessageContentVideo extends PushMessageContent {
   const PushMessageContentVideo({
     this.video,
     required this.caption,
-    required this.isSecret,
-    required this.isPinned,
+    this.isSecret = false,
+    this.isPinned = false,
   });
 
   /// Message content; may be null
@@ -1178,7 +1175,7 @@ final class PushMessageContentVideo extends PushMessageContent {
 /// A video note message
 final class PushMessageContentVideoNote extends PushMessageContent {
   /// A video note message
-  const PushMessageContentVideoNote({this.videoNote, required this.isPinned});
+  const PushMessageContentVideoNote({this.videoNote, this.isPinned = false});
 
   /// Message content; may be null
   final VideoNote? videoNote;
@@ -1221,7 +1218,7 @@ final class PushMessageContentVideoNote extends PushMessageContent {
 /// A voice note message
 final class PushMessageContentVoiceNote extends PushMessageContent {
   /// A voice note message
-  const PushMessageContentVoiceNote({this.voiceNote, required this.isPinned});
+  const PushMessageContentVoiceNote({this.voiceNote, this.isPinned = false});
 
   /// Message content; may be null
   final VoiceNote? voiceNote;
@@ -1344,7 +1341,7 @@ final class PushMessageContentInviteVideoChatParticipants
     extends PushMessageContent {
   /// An invitation of participants to a video chat or live stream
   const PushMessageContentInviteVideoChatParticipants({
-    required this.isCurrentUser,
+    this.isCurrentUser = false,
   });
 
   /// True, if the current user was invited to the video chat or the live stream
@@ -1385,8 +1382,8 @@ final class PushMessageContentChatAddMembers extends PushMessageContent {
   /// New chat members were invited to a group
   const PushMessageContentChatAddMembers({
     required this.memberName,
-    required this.isCurrentUser,
-    required this.isReturned,
+    this.isCurrentUser = false,
+    this.isReturned = false,
   });
 
   /// Name of the added member
@@ -1493,7 +1490,7 @@ final class PushMessageContentChatChangeTitle extends PushMessageContent {
 /// A chat background was edited
 final class PushMessageContentChatSetBackground extends PushMessageContent {
   /// A chat background was edited
-  const PushMessageContentChatSetBackground({required this.isSame});
+  const PushMessageContentChatSetBackground({this.isSame = false});
 
   /// True, if the set background is the same as the background of the current user
   final bool isSame;
@@ -1552,8 +1549,8 @@ final class PushMessageContentChatDeleteMember extends PushMessageContent {
   /// A chat member was deleted
   const PushMessageContentChatDeleteMember({
     required this.memberName,
-    required this.isCurrentUser,
-    required this.isLeft,
+    this.isCurrentUser = false,
+    this.isLeft = false,
   });
 
   /// Name of the deleted member
@@ -1911,10 +1908,10 @@ final class PushMessageContentMediaAlbum extends PushMessageContent {
   /// A media album
   const PushMessageContentMediaAlbum({
     required this.totalCount,
-    required this.hasPhotos,
-    required this.hasVideos,
-    required this.hasAudios,
-    required this.hasDocuments,
+    this.hasPhotos = false,
+    this.hasVideos = false,
+    this.hasAudios = false,
+    this.hasDocuments = false,
   });
 
   /// Number of messages in the album

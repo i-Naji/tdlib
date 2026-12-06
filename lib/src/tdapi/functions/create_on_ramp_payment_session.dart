@@ -13,14 +13,14 @@ final class CreateOnRampPaymentSession
     required this.providerId,
     required this.cryptocurrency,
     required this.address,
-    required this.paymentMethodName,
-    required this.baseCurrency,
-    required this.cryptocurrencyAmount,
-    required this.baseCurrencyAmount,
-    required this.memo,
+    this.paymentMethodName = '',
+    this.baseCurrency = '',
+    this.cryptocurrencyAmount = '',
+    this.baseCurrencyAmount = '',
+    this.memo = '',
     required this.theme,
-    required this.successReturnUrl,
-    required this.failReturnUrl,
+    this.successReturnUrl = '',
+    this.failReturnUrl = '',
   });
 
   /// Unique identifier of the on-ramp provider

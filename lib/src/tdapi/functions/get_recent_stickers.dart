@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Stickers].
 final class GetRecentStickers extends TdFunction<Stickers> {
   /// Returns a list of recently used stickers
-  const GetRecentStickers({required this.isAttached});
+  const GetRecentStickers({this.isAttached = false});
 
   /// Pass true to return stickers and masks that were recently attached to photos or video files; pass false to return recently sent stickers
   final bool isAttached;

@@ -8,7 +8,10 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class SetPinnedGifts extends TdFunction<Ok> {
   /// Changes the list of pinned gifts on the current user's or the channel's profile page; requires can_post_messages administrator right in the channel chat
-  const SetPinnedGifts({required this.ownerId, required this.receivedGiftIds});
+  const SetPinnedGifts({
+    required this.ownerId,
+    this.receivedGiftIds = const [],
+  });
 
   /// Identifier of the user or the channel chat that received the gifts
   final MessageSender ownerId;

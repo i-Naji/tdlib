@@ -10,7 +10,7 @@ final class SetChatMessageAutoDeleteTime extends TdFunction<Ok> {
   /// Changes the message auto-delete or self-destruct (for secret chats) time in a chat. Requires can_change_info administrator right in basic groups, supergroups, and channels. Message auto-delete time can't be changed in a chat with the current user (Saved Messages) and the chat 777000 (Telegram).
   const SetChatMessageAutoDeleteTime({
     required this.chatId,
-    required this.messageAutoDeleteTime,
+    this.messageAutoDeleteTime = 0,
   });
 
   /// Chat identifier

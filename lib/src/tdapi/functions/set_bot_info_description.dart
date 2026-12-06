@@ -10,7 +10,7 @@ final class SetBotInfoDescription extends TdFunction<Ok> {
   /// Sets the text shown in the chat with a bot if the chat is empty. Can be called only if userTypeBot.can_be_edited == true
   const SetBotInfoDescription({
     required this.botUserId,
-    required this.languageCode,
+    this.languageCode = '',
     required this.description,
   });
 

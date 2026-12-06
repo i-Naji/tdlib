@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Represents a list of added proxy servers
 final class AddedProxies extends TdObject {
   /// Represents a list of added proxy servers
-  const AddedProxies({required this.proxies, this.extra, this.clientId});
+  const AddedProxies({this.proxies = const [], this.extra, this.clientId});
 
   /// List of proxy servers
   final List<AddedProxy> proxies;

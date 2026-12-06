@@ -49,11 +49,11 @@ final class PaymentFormTypeRegular extends PaymentFormType {
     required this.invoice,
     required this.paymentProviderUserId,
     required this.paymentProvider,
-    required this.additionalPaymentOptions,
+    this.additionalPaymentOptions = const [],
     this.savedOrderInfo,
-    required this.savedCredentials,
-    required this.canSaveCredentials,
-    required this.needPassword,
+    this.savedCredentials = const [],
+    this.canSaveCredentials = false,
+    this.needPassword = false,
   });
 
   /// Full information about the invoice

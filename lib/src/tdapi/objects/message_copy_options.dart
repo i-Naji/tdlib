@@ -7,10 +7,10 @@ part of '../tdapi.dart';
 final class MessageCopyOptions extends TdObject {
   /// Options to be used when message content is copied without reference to the original sender. Service messages, messages with messageInvoice, messagePaidMedia, messageGiveaway, or messageGiveawayWinners content can't be copied
   const MessageCopyOptions({
-    required this.sendCopy,
-    required this.replaceCaption,
+    this.sendCopy = false,
+    this.replaceCaption = false,
     this.newCaption,
-    required this.newShowCaptionAboveMedia,
+    this.newShowCaptionAboveMedia = false,
   });
 
   /// True, if the content of the message needs to be copied without reference to the original sender. Always true if the message is forwarded to a secret chat or is local. Use messageProperties.can_be_copied and messageProperties.can_be_copied_to_secret_chat to check whether the message is suitable

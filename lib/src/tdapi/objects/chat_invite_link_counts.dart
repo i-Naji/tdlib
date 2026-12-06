@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class ChatInviteLinkCounts extends TdObject {
   /// Contains a list of chat invite link counts
   const ChatInviteLinkCounts({
-    required this.inviteLinkCounts,
+    this.inviteLinkCounts = const [],
     this.extra,
     this.clientId,
   });

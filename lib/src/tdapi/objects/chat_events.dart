@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a list of chat events
 final class ChatEvents extends TdObject {
   /// Contains a list of chat events
-  const ChatEvents({required this.events, this.extra, this.clientId});
+  const ChatEvents({this.events = const [], this.extra, this.clientId});
 
   /// List of events
   final List<ChatEvent> events;

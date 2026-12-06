@@ -8,8 +8,8 @@ final class TermsOfService extends TdObject {
   /// Contains Telegram terms of service
   const TermsOfService({
     required this.text,
-    required this.minUserAge,
-    required this.showPopup,
+    this.minUserAge = 0,
+    this.showPopup = false,
   });
 
   /// Text of the terms of service

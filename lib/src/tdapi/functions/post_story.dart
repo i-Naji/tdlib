@@ -15,11 +15,11 @@ final class PostStory extends TdFunction<Story> {
     this.caption,
     this.music,
     required this.privacySettings,
-    required this.albumIds,
+    this.albumIds = const [],
     required this.activePeriod,
     this.fromStoryFullId,
-    required this.isPostedToChatPage,
-    required this.protectContent,
+    this.isPostedToChatPage = false,
+    this.protectContent = false,
   });
 
   /// Identifier of the chat that will post the story. Pass the Saved Messages chat identifier when posting a story on behalf of the current user

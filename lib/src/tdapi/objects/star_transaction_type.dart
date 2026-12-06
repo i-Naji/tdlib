@@ -151,7 +151,7 @@ final class StarTransactionTypeFragmentDeposit extends StarTransactionType {
 /// The transaction is a deposit of Telegram Stars by another user; relevant for regular users only
 final class StarTransactionTypeUserDeposit extends StarTransactionType {
   /// The transaction is a deposit of Telegram Stars by another user; relevant for regular users only
-  const StarTransactionTypeUserDeposit({required this.userId, this.sticker});
+  const StarTransactionTypeUserDeposit({this.userId = 0, this.sticker});
 
   /// Identifier of the user who gifted Telegram Stars; 0 if the user was anonymous
   final int userId;
@@ -196,7 +196,7 @@ final class StarTransactionTypeGiveawayDeposit extends StarTransactionType {
   /// The transaction is a deposit of Telegram Stars from a giveaway; relevant for regular users only
   const StarTransactionTypeGiveawayDeposit({
     required this.chatId,
-    required this.giveawayMessageId,
+    this.giveawayMessageId = 0,
   });
 
   /// Identifier of a supergroup or a channel chat that created the giveaway
@@ -349,7 +349,7 @@ final class StarTransactionTypeBotPaidMediaPurchase
   /// The transaction is a purchase of paid media from a bot or a business account by the current user; relevant for regular users only
   const StarTransactionTypeBotPaidMediaPurchase({
     required this.userId,
-    required this.media,
+    this.media = const [],
   });
 
   /// Identifier of the bot or the business account user who sent the paid media
@@ -399,7 +399,7 @@ final class StarTransactionTypeBotPaidMediaSale extends StarTransactionType {
   /// The transaction is a sale of paid media by the bot or a business account managed by the bot; relevant for bots only
   const StarTransactionTypeBotPaidMediaSale({
     required this.userId,
-    required this.media,
+    this.media = const [],
     required this.payload,
     this.affiliate,
   });
@@ -466,8 +466,8 @@ final class StarTransactionTypeChannelPaidMediaPurchase
   /// The transaction is a purchase of paid media from a channel by the current user; relevant for regular users only
   const StarTransactionTypeChannelPaidMediaPurchase({
     required this.chatId,
-    required this.messageId,
-    required this.media,
+    this.messageId = 0,
+    this.media = const [],
   });
 
   /// Identifier of the channel chat that sent the paid media
@@ -526,8 +526,8 @@ final class StarTransactionTypeChannelPaidMediaSale
   /// The transaction is a sale of paid media by the channel chat; relevant for channel chats only
   const StarTransactionTypeChannelPaidMediaSale({
     required this.userId,
-    required this.messageId,
-    required this.media,
+    this.messageId = 0,
+    this.media = const [],
   });
 
   /// Identifier of the user who bought the media
@@ -1325,7 +1325,7 @@ final class StarTransactionTypeUpgradedGiftSale extends StarTransactionType {
     required this.gift,
     required this.commissionPerMille,
     required this.commissionStarAmount,
-    required this.viaOffer,
+    this.viaOffer = false,
   });
 
   /// Identifier of the user who bought the gift
@@ -1397,7 +1397,7 @@ final class StarTransactionTypeChannelPaidReactionSend
   /// The transaction is the sending of a paid reaction to a message in a channel chat by the current user; relevant for regular users only
   const StarTransactionTypeChannelPaidReactionSend({
     required this.chatId,
-    required this.messageId,
+    this.messageId = 0,
   });
 
   /// Identifier of the channel chat
@@ -1446,7 +1446,7 @@ final class StarTransactionTypeChannelPaidReactionReceive
   /// The transaction is the receiving of a paid reaction to a message by the channel chat; relevant for channel chats only
   const StarTransactionTypeChannelPaidReactionReceive({
     required this.userId,
-    required this.messageId,
+    this.messageId = 0,
   });
 
   /// Identifier of the user who added the paid reaction

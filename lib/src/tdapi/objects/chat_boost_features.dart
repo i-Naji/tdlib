@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class ChatBoostFeatures extends TdObject {
   /// Contains a list of features available on the first chat boost levels
   const ChatBoostFeatures({
-    required this.features,
+    this.features = const [],
     required this.minProfileBackgroundCustomEmojiBoostLevel,
     required this.minBackgroundCustomEmojiBoostLevel,
     required this.minEmojiStatusBoostLevel,

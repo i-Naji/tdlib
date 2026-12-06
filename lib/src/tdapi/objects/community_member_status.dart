@@ -73,7 +73,7 @@ final class CommunityMemberStatusCreator extends CommunityMemberStatus {
 final class CommunityMemberStatusAdministrator extends CommunityMemberStatus {
   /// The user is a member of the community and has some additional privileges
   const CommunityMemberStatusAdministrator({
-    required this.canBeEdited,
+    this.canBeEdited = false,
     required this.rights,
   });
 

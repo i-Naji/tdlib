@@ -8,7 +8,7 @@ final class File extends TdObject {
   /// Represents a file
   const File({
     required this.id,
-    required this.size,
+    this.size = 0,
     required this.expectedSize,
     required this.local,
     required this.remote,

@@ -13,7 +13,7 @@ final class GetChatSparseMessagePositions extends TdFunction<MessagePositions> {
     required this.filter,
     required this.fromMessageId,
     required this.limit,
-    required this.savedMessagesTopicId,
+    this.savedMessagesTopicId = 0,
   });
 
   /// Identifier of the chat in which to return information about message positions

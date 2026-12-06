@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class ChatInviteLinkInfo extends TdObject {
   /// Contains information about a chat invite link
   const ChatInviteLinkInfo({
-    required this.chatId,
+    this.chatId = 0,
     required this.accessibleFor,
     required this.type,
     required this.title,
@@ -15,10 +15,10 @@ final class ChatInviteLinkInfo extends TdObject {
     required this.accentColorId,
     required this.description,
     required this.memberCount,
-    required this.memberUserIds,
+    this.memberUserIds = const [],
     this.subscriptionInfo,
-    required this.createsJoinRequest,
-    required this.isPublic,
+    this.createsJoinRequest = false,
+    this.isPublic = false,
     this.verificationStatus,
     this.extra,
     this.clientId,

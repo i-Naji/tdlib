@@ -10,7 +10,7 @@ final class DeleteChatFolder extends TdFunction<Ok> {
   /// Deletes an existing chat folder
   const DeleteChatFolder({
     required this.chatFolderId,
-    required this.leaveChatIds,
+    this.leaveChatIds = const [],
   });
 
   /// Chat folder identifier

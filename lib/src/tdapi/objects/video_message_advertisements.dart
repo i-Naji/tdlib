@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class VideoMessageAdvertisements extends TdObject {
   /// Contains a list of advertisements to be shown while a video from a message is watched
   const VideoMessageAdvertisements({
-    required this.advertisements,
+    this.advertisements = const [],
     required this.startDelay,
     required this.betweenDelay,
     this.extra,

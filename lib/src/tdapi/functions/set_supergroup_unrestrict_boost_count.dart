@@ -10,7 +10,7 @@ final class SetSupergroupUnrestrictBoostCount extends TdFunction<Ok> {
   /// Changes the number of times the supergroup must be boosted by a user to ignore slow mode and chat permission restrictions; requires can_restrict_members administrator right
   const SetSupergroupUnrestrictBoostCount({
     required this.supergroupId,
-    required this.unrestrictBoostCount,
+    this.unrestrictBoostCount = 0,
   });
 
   /// Identifier of the supergroup

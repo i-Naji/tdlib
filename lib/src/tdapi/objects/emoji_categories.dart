@@ -6,7 +6,11 @@ part of '../tdapi.dart';
 /// Represents a list of emoji categories
 final class EmojiCategories extends TdObject {
   /// Represents a list of emoji categories
-  const EmojiCategories({required this.categories, this.extra, this.clientId});
+  const EmojiCategories({
+    this.categories = const [],
+    this.extra,
+    this.clientId,
+  });
 
   /// List of categories
   final List<EmojiCategory> categories;

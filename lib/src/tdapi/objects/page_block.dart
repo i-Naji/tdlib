@@ -109,7 +109,7 @@ final class PageBlockSubtitle extends PageBlock {
 /// The author and publishing date of a page; instant view only
 final class PageBlockAuthorDate extends PageBlock {
   /// The author and publishing date of a page; instant view only
-  const PageBlockAuthorDate({required this.author, required this.publishDate});
+  const PageBlockAuthorDate({required this.author, this.publishDate = 0});
 
   /// Author
   final RichText author;
@@ -504,7 +504,7 @@ final class PageBlockAnchor extends PageBlock {
 /// A list of data blocks
 final class PageBlockList extends PageBlock {
   /// A list of data blocks
-  const PageBlockList({required this.items});
+  const PageBlockList({this.items = const []});
 
   /// The items of the list
   final List<PageBlockListItem> items;
@@ -539,7 +539,7 @@ final class PageBlockList extends PageBlock {
 /// A block quote
 final class PageBlockBlockQuote extends PageBlock {
   /// A block quote
-  const PageBlockBlockQuote({required this.blocks, this.credit});
+  const PageBlockBlockQuote({this.blocks = const [], this.credit});
 
   /// Quote blocks
   final List<PageBlock> blocks;
@@ -585,7 +585,7 @@ final class PageBlockBlockQuote extends PageBlock {
 /// An expandable block quote
 final class PageBlockExpandableBlockQuote extends PageBlock {
   /// An expandable block quote
-  const PageBlockExpandableBlockQuote({required this.blocks, this.credit});
+  const PageBlockExpandableBlockQuote({this.blocks = const [], this.credit});
 
   /// Quote blocks
   final List<PageBlock> blocks;
@@ -675,8 +675,8 @@ final class PageBlockAnimation extends PageBlock {
   const PageBlockAnimation({
     this.animation,
     this.caption,
-    required this.needAutoplay,
-    required this.hasSpoiler,
+    this.needAutoplay = false,
+    this.hasSpoiler = false,
   });
 
   /// Animation file; may be null
@@ -823,7 +823,7 @@ final class PageBlockPhoto extends PageBlock {
     this.photo,
     this.caption,
     required this.url,
-    required this.hasSpoiler,
+    this.hasSpoiler = false,
   });
 
   /// Photo file; may be null
@@ -883,9 +883,9 @@ final class PageBlockVideo extends PageBlock {
   const PageBlockVideo({
     this.video,
     this.caption,
-    required this.needAutoplay,
-    required this.isLooped,
-    required this.hasSpoiler,
+    this.needAutoplay = false,
+    this.isLooped = false,
+    this.hasSpoiler = false,
   });
 
   /// Video file; may be null
@@ -1027,11 +1027,11 @@ final class PageBlockEmbedded extends PageBlock {
     required this.url,
     required this.html,
     this.posterPhoto,
-    required this.width,
-    required this.height,
+    this.width = 0,
+    this.height = 0,
     this.caption,
-    required this.isFullWidth,
-    required this.allowScrolling,
+    this.isFullWidth = false,
+    this.allowScrolling = false,
   });
 
   /// URL of the embedded page, if available
@@ -1121,8 +1121,8 @@ final class PageBlockEmbeddedPost extends PageBlock {
     required this.url,
     required this.author,
     this.authorPhoto,
-    required this.date,
-    required this.blocks,
+    this.date = 0,
+    this.blocks = const [],
     this.caption,
   });
 
@@ -1198,7 +1198,7 @@ final class PageBlockEmbeddedPost extends PageBlock {
 /// A collage
 final class PageBlockCollage extends PageBlock {
   /// A collage
-  const PageBlockCollage({required this.blocks, this.caption});
+  const PageBlockCollage({this.blocks = const [], this.caption});
 
   /// Collage item contents
   final List<PageBlock> blocks;
@@ -1244,7 +1244,7 @@ final class PageBlockCollage extends PageBlock {
 /// A slideshow
 final class PageBlockSlideshow extends PageBlock {
   /// A slideshow
-  const PageBlockSlideshow({required this.blocks, this.caption});
+  const PageBlockSlideshow({this.blocks = const [], this.caption});
 
   /// Slideshow item contents
   final List<PageBlock> blocks;
@@ -1354,10 +1354,10 @@ final class PageBlockTable extends PageBlock {
   /// A table
   const PageBlockTable({
     this.caption,
-    required this.cells,
-    required this.isBordered,
-    required this.isStriped,
-    required this.isCompact,
+    this.cells = const [],
+    this.isBordered = false,
+    this.isStriped = false,
+    this.isCompact = false,
   });
 
   /// Table caption; may be null if none
@@ -1431,8 +1431,8 @@ final class PageBlockDetails extends PageBlock {
   /// A collapsible block
   const PageBlockDetails({
     required this.header,
-    required this.blocks,
-    required this.isOpen,
+    this.blocks = const [],
+    this.isOpen = false,
   });
 
   /// Always visible heading for the block
@@ -1488,7 +1488,7 @@ final class PageBlockRelatedArticles extends PageBlock {
   /// Related articles; instant view only
   const PageBlockRelatedArticles({
     required this.header,
-    required this.articles,
+    this.articles = const [],
   });
 
   /// Block header
@@ -1604,7 +1604,7 @@ final class PageBlockMap extends PageBlock {
 /// A list of buttons shown in a row
 final class PageBlockButtonRow extends PageBlock {
   /// A list of buttons shown in a row
-  const PageBlockButtonRow({required this.buttons, this.align});
+  const PageBlockButtonRow({this.buttons = const [], this.align});
 
   /// The buttons
   final List<InlineButton> buttons;

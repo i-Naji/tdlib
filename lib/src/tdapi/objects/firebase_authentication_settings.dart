@@ -78,7 +78,7 @@ final class FirebaseAuthenticationSettingsIos
   /// Settings for Firebase Authentication in the official iOS application
   const FirebaseAuthenticationSettingsIos({
     required this.deviceToken,
-    required this.isAppSandbox,
+    this.isAppSandbox = false,
   });
 
   /// Device token from the Apple Push Notification service

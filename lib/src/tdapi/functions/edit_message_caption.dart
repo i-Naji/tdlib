@@ -13,7 +13,7 @@ final class EditMessageCaption extends TdFunction<Message> {
     required this.messageId,
     this.replyMarkup,
     this.caption,
-    required this.showCaptionAboveMedia,
+    this.showCaptionAboveMedia = false,
   });
 
   /// The chat the message belongs to

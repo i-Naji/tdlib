@@ -9,7 +9,7 @@ final class ChatPosition extends TdObject {
   const ChatPosition({
     required this.list,
     required this.order,
-    required this.isPinned,
+    this.isPinned = false,
     this.source,
   });
 

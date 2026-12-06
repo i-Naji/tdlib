@@ -12,10 +12,10 @@ final class ForwardMessages extends TdFunction<Messages> {
     required this.chatId,
     this.topicId,
     required this.fromChatId,
-    required this.messageIds,
+    this.messageIds = const [],
     this.options,
-    required this.sendCopy,
-    required this.removeCaption,
+    this.sendCopy = false,
+    this.removeCaption = false,
   });
 
   /// Identifier of the chat to which to forward messages

@@ -7,10 +7,10 @@ part of '../tdapi.dart';
 final class PasswordState extends TdObject {
   /// Represents the current state of 2-step verification
   const PasswordState({
-    required this.hasPassword,
-    required this.passwordHint,
-    required this.hasRecoveryEmailAddress,
-    required this.hasPassportData,
+    this.hasPassword = false,
+    this.passwordHint = '',
+    this.hasRecoveryEmailAddress = false,
+    this.hasPassportData = false,
     this.recoveryEmailAddressCodeInfo,
     required this.loginEmailAddressPattern,
     required this.pendingResetDate,

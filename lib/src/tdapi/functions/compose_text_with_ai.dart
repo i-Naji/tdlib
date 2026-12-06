@@ -10,9 +10,9 @@ final class ComposeTextWithAi extends TdFunction<FormattedText> {
   /// Changes text using an AI model; must not be used in secret chats. May return an error with a message "AICOMPOSE_FLOOD_PREMIUM" if Telegram Premium is required to send further requests
   const ComposeTextWithAi({
     required this.text,
-    required this.translateToLanguageCode,
-    required this.styleName,
-    required this.addEmojis,
+    this.translateToLanguageCode = '',
+    this.styleName = '',
+    this.addEmojis = false,
   });
 
   /// The original text

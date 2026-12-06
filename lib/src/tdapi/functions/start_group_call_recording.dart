@@ -11,8 +11,8 @@ final class StartGroupCallRecording extends TdFunction<Ok> {
   const StartGroupCallRecording({
     required this.groupCallId,
     required this.title,
-    required this.recordVideo,
-    required this.usePortraitOrientation,
+    this.recordVideo = false,
+    this.usePortraitOrientation = false,
   });
 
   /// Group call identifier

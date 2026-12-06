@@ -9,7 +9,7 @@ final class AddedReaction extends TdObject {
   const AddedReaction({
     required this.type,
     required this.senderId,
-    required this.isOutgoing,
+    this.isOutgoing = false,
     required this.date,
   });
 

@@ -12,7 +12,7 @@ final class SetStoryReaction extends TdFunction<Ok> {
     required this.storyPosterChatId,
     required this.storyId,
     this.reactionType,
-    required this.updateRecentReactions,
+    this.updateRecentReactions = false,
   });
 
   /// The identifier of the poster of the story

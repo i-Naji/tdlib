@@ -12,7 +12,7 @@ final class GetChatMessageCount extends TdFunction<Count> {
     required this.chatId,
     this.topicId,
     required this.filter,
-    required this.returnLocal,
+    this.returnLocal = false,
   });
 
   /// Identifier of the chat in which to count messages

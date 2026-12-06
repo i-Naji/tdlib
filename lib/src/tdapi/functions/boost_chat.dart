@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [ChatBoostSlots].
 final class BoostChat extends TdFunction<ChatBoostSlots> {
   /// Boosts a chat and returns the list of available chat boost slots for the current user after the boost
-  const BoostChat({required this.chatId, required this.slotIds});
+  const BoostChat({required this.chatId, this.slotIds = const []});
 
   /// Identifier of the chat
   final int chatId;

@@ -82,7 +82,7 @@ final class JsonValueNull extends JsonValue {
 /// Represents a boolean JSON value
 final class JsonValueBoolean extends JsonValue {
   /// Represents a boolean JSON value
-  const JsonValueBoolean({required this.value, this.extra, this.clientId});
+  const JsonValueBoolean({this.value = false, this.extra, this.clientId});
 
   /// The value
   final bool value;
@@ -214,7 +214,7 @@ final class JsonValueString extends JsonValue {
 /// Represents a JSON array
 final class JsonValueArray extends JsonValue {
   /// Represents a JSON array
-  const JsonValueArray({required this.values, this.extra, this.clientId});
+  const JsonValueArray({this.values = const [], this.extra, this.clientId});
 
   /// The list of array elements
   final List<JsonValue> values;
@@ -266,7 +266,7 @@ final class JsonValueArray extends JsonValue {
 /// Represents a JSON object
 final class JsonValueObject extends JsonValue {
   /// Represents a JSON object
-  const JsonValueObject({required this.members, this.extra, this.clientId});
+  const JsonValueObject({this.members = const [], this.extra, this.clientId});
 
   /// The list of object members
   final List<JsonObjectMember> members;

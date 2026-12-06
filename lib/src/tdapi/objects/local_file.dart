@@ -7,11 +7,11 @@ part of '../tdapi.dart';
 final class LocalFile extends TdObject {
   /// Represents a local file
   const LocalFile({
-    required this.path,
-    required this.canBeDownloaded,
-    required this.canBeDeleted,
-    required this.isDownloadingActive,
-    required this.isDownloadingCompleted,
+    this.path = '',
+    this.canBeDownloaded = false,
+    this.canBeDeleted = false,
+    this.isDownloadingActive = false,
+    this.isDownloadingCompleted = false,
     required this.downloadOffset,
     required this.downloadedPrefixSize,
     required this.downloadedSize,

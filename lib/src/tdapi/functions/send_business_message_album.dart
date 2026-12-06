@@ -12,10 +12,10 @@ final class SendBusinessMessageAlbum extends TdFunction<BusinessMessages> {
     required this.businessConnectionId,
     required this.chatId,
     this.replyTo,
-    required this.disableNotification,
-    required this.protectContent,
+    this.disableNotification = false,
+    this.protectContent = false,
     required this.effectId,
-    required this.inputMessageContents,
+    this.inputMessageContents = const [],
   });
 
   /// Unique identifier of the business connection on behalf of which to send the request

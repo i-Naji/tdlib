@@ -11,7 +11,7 @@ final class ProcessCommunityAddChatRequest extends TdFunction<Ok> {
   const ProcessCommunityAddChatRequest({
     required this.communityId,
     required this.chatId,
-    required this.approve,
+    this.approve = false,
   });
 
   /// Identifier of the community

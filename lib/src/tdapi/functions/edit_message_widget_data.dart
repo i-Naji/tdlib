@@ -11,9 +11,9 @@ final class EditMessageWidgetData extends TdFunction<Ok> {
   const EditMessageWidgetData({
     required this.chatId,
     required this.messageId,
-    required this.editPublicData,
+    this.editPublicData = false,
     required this.publicData,
-    required this.editChatData,
+    this.editChatData = false,
     required this.chatData,
   });
 

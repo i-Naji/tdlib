@@ -10,7 +10,7 @@ final class AllowUnpaidMessagesFromUser extends TdFunction<Ok> {
   /// Allows the specified user to send unpaid private messages to the current user by adding a rule to userPrivacySettingAllowUnpaidMessages
   const AllowUnpaidMessagesFromUser({
     required this.userId,
-    required this.refundPayments,
+    this.refundPayments = false,
   });
 
   /// Identifier of the user

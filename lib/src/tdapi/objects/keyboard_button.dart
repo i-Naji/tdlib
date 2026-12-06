@@ -8,7 +8,7 @@ final class KeyboardButton extends TdObject {
   /// Represents a single button in a bot keyboard
   const KeyboardButton({
     required this.text,
-    required this.iconCustomEmojiId,
+    this.iconCustomEmojiId = 0,
     required this.style,
     required this.type,
     this.extra,

@@ -8,7 +8,7 @@ final class ChatInviteLinks extends TdObject {
   /// Contains a list of chat invite links
   const ChatInviteLinks({
     required this.totalCount,
-    required this.inviteLinks,
+    this.inviteLinks = const [],
     this.extra,
     this.clientId,
   });

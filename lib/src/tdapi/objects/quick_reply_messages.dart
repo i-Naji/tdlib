@@ -6,7 +6,11 @@ part of '../tdapi.dart';
 /// Contains a list of quick reply messages
 final class QuickReplyMessages extends TdObject {
   /// Contains a list of quick reply messages
-  const QuickReplyMessages({required this.messages, this.extra, this.clientId});
+  const QuickReplyMessages({
+    this.messages = const [],
+    this.extra,
+    this.clientId,
+  });
 
   /// List of quick reply messages; messages may be null
   final List<QuickReplyMessage> messages;

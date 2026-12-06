@@ -12,7 +12,7 @@ final class EditInlineMessageCaption extends TdFunction<Ok> {
     required this.inlineMessageId,
     this.replyMarkup,
     this.caption,
-    required this.showCaptionAboveMedia,
+    this.showCaptionAboveMedia = false,
   });
 
   /// Inline message identifier

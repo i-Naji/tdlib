@@ -7,10 +7,10 @@ part of '../tdapi.dart';
 final class TargetChatTypes extends TdObject {
   /// Describes allowed types for the target chat
   const TargetChatTypes({
-    required this.allowUserChats,
-    required this.allowBotChats,
-    required this.allowGroupChats,
-    required this.allowChannelChats,
+    this.allowUserChats = false,
+    this.allowBotChats = false,
+    this.allowGroupChats = false,
+    this.allowChannelChats = false,
   });
 
   /// True, if private chats with ordinary users are allowed

@@ -8,9 +8,9 @@ final class InputChecklist extends TdObject {
   /// Describes a checklist to be sent
   const InputChecklist({
     required this.title,
-    required this.tasks,
-    required this.othersCanAddTasks,
-    required this.othersCanMarkTasksAsDone,
+    this.tasks = const [],
+    this.othersCanAddTasks = false,
+    this.othersCanMarkTasksAsDone = false,
   });
 
   /// Title of the checklist; 1-getOption("checklist_title_length_max") characters. May contain only Bold, Italic, Underline, Strikethrough, Spoiler, CustomEmoji, and DateTime entities

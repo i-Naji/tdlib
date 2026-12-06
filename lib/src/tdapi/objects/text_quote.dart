@@ -8,9 +8,9 @@ final class TextQuote extends TdObject {
   /// Describes manually or automatically chosen quote from another message
   const TextQuote({
     required this.text,
-    required this.richTexts,
+    this.richTexts = const [],
     required this.position,
-    required this.isManual,
+    this.isManual = false,
   });
 
   /// Text of the quote. Only Bold, Italic, Underline, Strikethrough, Spoiler, CustomEmoji, and DateTime entities can be present in the text. May be empty if the quote was chosen from a rich message

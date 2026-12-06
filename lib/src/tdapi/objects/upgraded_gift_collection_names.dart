@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class UpgradedGiftCollectionNames extends TdObject {
   /// Contains a list of names of upgraded gift collections. The name of the collection of an upgraded gift is the part of upgradedGift.name before the last "-"
   const UpgradedGiftCollectionNames({
-    required this.names,
+    this.names = const [],
     this.extra,
     this.clientId,
   });

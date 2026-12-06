@@ -8,8 +8,8 @@ final class Stories extends TdObject {
   /// Represents a list of stories
   const Stories({
     required this.totalCount,
-    required this.stories,
-    required this.pinnedStoryIds,
+    this.stories = const [],
+    this.pinnedStoryIds = const [],
     this.extra,
     this.clientId,
   });

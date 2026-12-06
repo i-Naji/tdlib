@@ -12,7 +12,7 @@ final class ShareChatWithBot extends TdFunction<Ok> {
     required this.source,
     required this.buttonId,
     required this.sharedChatId,
-    required this.onlyCheck,
+    this.onlyCheck = false,
   });
 
   /// Source of the button

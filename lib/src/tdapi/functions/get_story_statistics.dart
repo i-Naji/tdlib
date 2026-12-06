@@ -11,7 +11,7 @@ final class GetStoryStatistics extends TdFunction<StoryStatistics> {
   const GetStoryStatistics({
     required this.chatId,
     required this.storyId,
-    required this.isDark,
+    this.isDark = false,
   });
 
   /// Chat identifier

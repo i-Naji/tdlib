@@ -51,9 +51,9 @@ final class GiftOnChainSaleTransactionFragment
   /// The transaction for a gift sold on-chain on Fragment. The transaction consists of one message, which must be sent to nft_address with gram_amount attached and with payload as the message body. Use sendTonWalletTransaction to send the transaction
   const GiftOnChainSaleTransactionFragment({
     required this.nftAddress,
-    required this.payload,
+    this.payload = '',
     required this.gramAmount,
-    required this.isGaslessTransferAvailable,
+    this.isGaslessTransferAvailable = false,
     this.extra,
     this.clientId,
   });
@@ -134,8 +134,8 @@ final class GiftOnChainSaleTransactionFixedPrice
   /// The transaction for a gift sold on-chain using a fixed-price sale contract. All messages must be signed and sent in one transfer in the specified order. Use sendTonWalletTransaction with regular_transaction_data and gasless_transaction_data created from messages and gasless_messages respectively to send the transaction
   const GiftOnChainSaleTransactionFixedPrice({
     required this.saleAddress,
-    required this.messages,
-    required this.gaslessMessages,
+    this.messages = const [],
+    this.gaslessMessages = const [],
     this.extra,
     this.clientId,
   });

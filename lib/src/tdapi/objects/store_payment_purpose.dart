@@ -48,8 +48,8 @@ final class UndecodedStorePaymentPurpose extends StorePaymentPurpose {
 final class StorePaymentPurposePremiumSubscription extends StorePaymentPurpose {
   /// The user subscribing to Telegram Premium
   const StorePaymentPurposePremiumSubscription({
-    required this.isRestore,
-    required this.isUpgrade,
+    this.isRestore = false,
+    this.isUpgrade = false,
   });
 
   /// Pass true if this is a restore of a Telegram Premium purchase; only for the App Store
@@ -160,7 +160,7 @@ final class StorePaymentPurposePremiumGiftCodes extends StorePaymentPurpose {
     required this.boostedChatId,
     required this.currency,
     required this.amount,
-    required this.userIds,
+    this.userIds = const [],
     required this.text,
   });
 
@@ -359,7 +359,7 @@ final class StorePaymentPurposeStars extends StorePaymentPurpose {
     required this.currency,
     required this.amount,
     required this.starCount,
-    required this.chatId,
+    this.chatId = 0,
   });
 
   /// ISO 4217 currency code of the payment currency

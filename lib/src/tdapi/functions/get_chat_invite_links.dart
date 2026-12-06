@@ -11,8 +11,8 @@ final class GetChatInviteLinks extends TdFunction<ChatInviteLinks> {
   const GetChatInviteLinks({
     required this.chatId,
     required this.creatorUserId,
-    required this.isRevoked,
-    required this.offsetDate,
+    this.isRevoked = false,
+    this.offsetDate = 0,
     required this.offsetInviteLink,
     required this.limit,
   });

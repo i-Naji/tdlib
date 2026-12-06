@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class InviteUsersToBot extends TdFunction<Ok> {
   /// Invites users to private chats with a bot owned by the current user. Can be called only if userTypeBot.can_be_edited == true. Each invited user will receive a message of the type messageBotInvite, and the bot will be able to send messages to that user. The request succeeds if at least one user was invited
-  const InviteUsersToBot({required this.botUserId, required this.userIds});
+  const InviteUsersToBot({required this.botUserId, this.userIds = const []});
 
   /// Identifier of the bot
   final int botUserId;

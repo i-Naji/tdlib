@@ -13,7 +13,7 @@ final class CreateTextCompositionStyle
     required this.title,
     required this.customEmojiId,
     required this.prompt,
-    required this.showCreator,
+    this.showCreator = false,
   });
 
   /// Title of the style; 1-getOption("text_composition_style_title_length_max") characters

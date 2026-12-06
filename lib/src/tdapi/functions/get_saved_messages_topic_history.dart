@@ -10,7 +10,7 @@ final class GetSavedMessagesTopicHistory extends TdFunction<Messages> {
   /// Returns messages in a Saved Messages topic. The messages are returned in reverse chronological order (i.e., in order of decreasing message.id)
   const GetSavedMessagesTopicHistory({
     required this.savedMessagesTopicId,
-    required this.fromMessageId,
+    this.fromMessageId = 0,
     required this.offset,
     required this.limit,
   });

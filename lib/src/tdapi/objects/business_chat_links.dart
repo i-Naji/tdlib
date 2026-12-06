@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a list of business chat links created by the user
 final class BusinessChatLinks extends TdObject {
   /// Contains a list of business chat links created by the user
-  const BusinessChatLinks({required this.links, this.extra, this.clientId});
+  const BusinessChatLinks({this.links = const [], this.extra, this.clientId});
 
   /// List of links
   final List<BusinessChatLink> links;

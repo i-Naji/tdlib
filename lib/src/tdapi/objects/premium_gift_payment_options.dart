@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class PremiumGiftPaymentOptions extends TdObject {
   /// Contains a list of options for gifting Telegram Premium to a user
   const PremiumGiftPaymentOptions({
-    required this.options,
+    this.options = const [],
     this.extra,
     this.clientId,
   });

@@ -8,9 +8,9 @@ final class BusinessConnectedBotInfo extends TdObject {
   /// Describes a connection of a bot to an account
   const BusinessConnectedBotInfo({
     required this.bot,
-    required this.connectionDate,
-    required this.deviceModel,
-    required this.location,
+    this.connectionDate = 0,
+    this.deviceModel = '',
+    this.location = '',
     this.extra,
     this.clientId,
   });

@@ -8,7 +8,7 @@ final class NetworkStatistics extends TdObject {
   /// A full list of available network statistic entries
   const NetworkStatistics({
     required this.sinceDate,
-    required this.entries,
+    this.entries = const [],
     this.extra,
     this.clientId,
   });

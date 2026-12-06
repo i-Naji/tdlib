@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Describes a forum topic icon
 final class ForumTopicIcon extends TdObject {
   /// Describes a forum topic icon
-  const ForumTopicIcon({required this.color, required this.customEmojiId});
+  const ForumTopicIcon({required this.color, this.customEmojiId = 0});
 
   /// Color of the topic icon in RGB format
   final int color;

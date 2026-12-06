@@ -10,12 +10,12 @@ final class CreateNewSupergroupChat extends TdFunction<Chat> {
   /// Creates a new supergroup or channel and sends a corresponding messageSupergroupChatCreate. Returns the newly created chat
   const CreateNewSupergroupChat({
     required this.title,
-    required this.isForum,
-    required this.isChannel,
+    this.isForum = false,
+    this.isChannel = false,
     required this.description,
     this.location,
-    required this.messageAutoDeleteTime,
-    required this.forImport,
+    this.messageAutoDeleteTime = 0,
+    this.forImport = false,
   });
 
   /// Title of the new chat; 1-128 characters

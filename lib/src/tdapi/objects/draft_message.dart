@@ -10,7 +10,7 @@ final class DraftMessage extends TdObject {
     this.replyTo,
     required this.date,
     required this.content,
-    required this.effectId,
+    this.effectId = 0,
     this.suggestedPostInfo,
   });
 

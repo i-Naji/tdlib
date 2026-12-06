@@ -8,8 +8,8 @@ final class ChatInviteLinkSubscriptionInfo extends TdObject {
   /// Contains information about the subscription plan that must be paid for by the user to use a chat invite link
   const ChatInviteLinkSubscriptionInfo({
     required this.pricing,
-    required this.canReuse,
-    required this.formId,
+    this.canReuse = false,
+    this.formId = 0,
   });
 
   /// Information about the subscription plan that must be paid for by the user to use the link

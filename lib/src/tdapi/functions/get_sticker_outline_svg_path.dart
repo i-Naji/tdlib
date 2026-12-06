@@ -10,8 +10,8 @@ final class GetStickerOutlineSvgPath extends TdFunction<Text> {
   /// Returns the outline of a sticker as an SVG path. This is an offline method. Returns an empty string if the outline isn't known
   const GetStickerOutlineSvgPath({
     required this.stickerFileId,
-    required this.forAnimatedEmoji,
-    required this.forClickedAnimatedEmojiMessage,
+    this.forAnimatedEmoji = false,
+    this.forClickedAnimatedEmojiMessage = false,
   });
 
   /// File identifier of the sticker

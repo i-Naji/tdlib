@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class SetChatPinnedStories extends TdFunction<Ok> {
   /// Changes the list of pinned stories on a chat page; requires can_edit_stories administrator right in the chat
-  const SetChatPinnedStories({required this.chatId, required this.storyIds});
+  const SetChatPinnedStories({required this.chatId, this.storyIds = const []});
 
   /// Identifier of the chat that posted the stories
   final int chatId;

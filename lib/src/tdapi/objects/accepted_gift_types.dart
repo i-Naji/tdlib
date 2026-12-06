@@ -7,11 +7,11 @@ part of '../tdapi.dart';
 final class AcceptedGiftTypes extends TdObject {
   /// Describes gift types that are accepted by a user
   const AcceptedGiftTypes({
-    required this.unlimitedGifts,
-    required this.limitedGifts,
-    required this.upgradedGifts,
-    required this.giftsFromChannels,
-    required this.premiumSubscription,
+    this.unlimitedGifts = false,
+    this.limitedGifts = false,
+    this.upgradedGifts = false,
+    this.giftsFromChannels = false,
+    this.premiumSubscription = false,
   });
 
   /// True, if unlimited regular gifts are accepted

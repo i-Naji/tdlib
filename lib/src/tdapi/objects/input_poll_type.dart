@@ -45,7 +45,7 @@ final class UndecodedInputPollType extends InputPollType {
 /// A regular poll
 final class InputPollTypeRegular extends InputPollType {
   /// A regular poll
-  const InputPollTypeRegular({required this.allowAddingOptions});
+  const InputPollTypeRegular({this.allowAddingOptions = false});
 
   /// True, if answer options can be added to the poll after creation; not supported in channel chats and for anonymous polls
   final bool allowAddingOptions;
@@ -81,7 +81,7 @@ final class InputPollTypeRegular extends InputPollType {
 final class InputPollTypeQuiz extends InputPollType {
   /// A poll in quiz mode, which has predefined correct answers
   const InputPollTypeQuiz({
-    required this.correctOptionIds,
+    this.correctOptionIds = const [],
     required this.explanation,
     this.explanationMedia,
   });

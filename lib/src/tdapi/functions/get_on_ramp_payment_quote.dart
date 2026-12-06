@@ -12,9 +12,9 @@ final class GetOnRampPaymentQuote extends TdFunction<OnRampPaymentQuote> {
     required this.providerId,
     required this.cryptocurrency,
     required this.baseCurrency,
-    required this.cryptocurrencyAmount,
-    required this.baseCurrencyAmount,
-    required this.paymentMethodName,
+    this.cryptocurrencyAmount = '',
+    this.baseCurrencyAmount = '',
+    this.paymentMethodName = '',
   });
 
   /// Unique identifier of the on-ramp provider

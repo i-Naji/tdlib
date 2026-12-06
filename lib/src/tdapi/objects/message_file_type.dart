@@ -45,7 +45,7 @@ final class UndecodedMessageFileType extends MessageFileType {
 /// The messages were exported from a private chat
 final class MessageFileTypePrivate extends MessageFileType {
   /// The messages were exported from a private chat
-  const MessageFileTypePrivate({required this.name, this.extra, this.clientId});
+  const MessageFileTypePrivate({this.name = '', this.extra, this.clientId});
 
   /// Name of the other party; may be empty if unrecognized
   final String name;
@@ -92,7 +92,7 @@ final class MessageFileTypePrivate extends MessageFileType {
 /// The messages were exported from a group chat
 final class MessageFileTypeGroup extends MessageFileType {
   /// The messages were exported from a group chat
-  const MessageFileTypeGroup({required this.title, this.extra, this.clientId});
+  const MessageFileTypeGroup({this.title = '', this.extra, this.clientId});
 
   /// Title of the group chat; may be empty if unrecognized
   final String title;

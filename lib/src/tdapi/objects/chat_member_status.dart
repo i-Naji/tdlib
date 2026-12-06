@@ -48,8 +48,8 @@ final class UndecodedChatMemberStatus extends ChatMemberStatus {
 final class ChatMemberStatusCreator extends ChatMemberStatus {
   /// The user is the owner of the chat and has all the administrator privileges
   const ChatMemberStatusCreator({
-    required this.isAnonymous,
-    required this.isMember,
+    this.isAnonymous = false,
+    this.isMember = false,
   });
 
   /// True, if the creator isn't shown in the chat member list and sends messages anonymously; applicable to supergroups only
@@ -92,7 +92,7 @@ final class ChatMemberStatusCreator extends ChatMemberStatus {
 final class ChatMemberStatusAdministrator extends ChatMemberStatus {
   /// The user is a member of the chat and has some additional privileges. In basic groups, administrators have all applicable rights. In supergroups and channels, any subset of the rights can be chosen for an administrator
   const ChatMemberStatusAdministrator({
-    required this.canBeEdited,
+    this.canBeEdited = false,
     required this.rights,
   });
 
@@ -137,7 +137,7 @@ final class ChatMemberStatusAdministrator extends ChatMemberStatus {
 /// The user is a member of the chat, without any additional privileges or restrictions
 final class ChatMemberStatusMember extends ChatMemberStatus {
   /// The user is a member of the chat, without any additional privileges or restrictions
-  const ChatMemberStatusMember({required this.memberUntilDate});
+  const ChatMemberStatusMember({this.memberUntilDate = 0});
 
   /// Point in time (Unix timestamp) when the user will be removed from the chat because of the expired subscription; 0 if never. Ignored in setChatMemberStatus
   final int memberUntilDate;
@@ -173,8 +173,8 @@ final class ChatMemberStatusMember extends ChatMemberStatus {
 final class ChatMemberStatusRestricted extends ChatMemberStatus {
   /// The user is under certain restrictions in the chat. Not supported in basic groups and channels
   const ChatMemberStatusRestricted({
-    required this.isMember,
-    required this.restrictedUntilDate,
+    this.isMember = false,
+    this.restrictedUntilDate = 0,
     required this.permissions,
   });
 
@@ -250,7 +250,7 @@ final class ChatMemberStatusLeft extends ChatMemberStatus {
 /// The user or the chat was banned (and hence is not a member of the chat). Implies the user can't return to the chat, view messages, or be used as a participant identifier to join a video chat of the chat
 final class ChatMemberStatusBanned extends ChatMemberStatus {
   /// The user or the chat was banned (and hence is not a member of the chat). Implies the user can't return to the chat, view messages, or be used as a participant identifier to join a video chat of the chat
-  const ChatMemberStatusBanned({required this.bannedUntilDate});
+  const ChatMemberStatusBanned({this.bannedUntilDate = 0});
 
   /// Point in time (Unix timestamp) when the user will be unbanned; 0 if never. If the user is banned for more than 366 days or for less than 30 seconds from the current time, the user is considered to be banned forever. Always 0 in basic groups
   final int bannedUntilDate;

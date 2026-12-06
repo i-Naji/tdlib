@@ -6,7 +6,11 @@ part of '../tdapi.dart';
 /// Contains a list of websites the current user is logged in to with Telegram
 final class ConnectedWebsites extends TdObject {
   /// Contains a list of websites the current user is logged in to with Telegram
-  const ConnectedWebsites({required this.websites, this.extra, this.clientId});
+  const ConnectedWebsites({
+    this.websites = const [],
+    this.extra,
+    this.clientId,
+  });
 
   /// List of connected websites
   final List<ConnectedWebsite> websites;

@@ -7,9 +7,9 @@ part of '../tdapi.dart';
 final class ProfileAccentColors extends TdObject {
   /// Contains information about supported accent colors for user profile photo background in RGB format
   const ProfileAccentColors({
-    required this.paletteColors,
-    required this.backgroundColors,
-    required this.storyColors,
+    this.paletteColors = const [],
+    this.backgroundColors = const [],
+    this.storyColors = const [],
   });
 
   /// The list of 1-2 colors in RGB format, describing the colors, as expected to be shown in the color palette settings

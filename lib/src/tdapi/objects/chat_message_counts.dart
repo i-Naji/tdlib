@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains approximate numbers of messages in a chat
 final class ChatMessageCounts extends TdObject {
   /// Contains approximate numbers of messages in a chat
-  const ChatMessageCounts({required this.counts, this.extra, this.clientId});
+  const ChatMessageCounts({this.counts = const [], this.extra, this.clientId});
 
   /// Approximate number of messages for each of the requested filters in the same order; -1 for the numbers of messages, which are unknown locally, if only local data was requested
   final List<int> counts;

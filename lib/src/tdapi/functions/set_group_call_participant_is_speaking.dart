@@ -12,7 +12,7 @@ final class SetGroupCallParticipantIsSpeaking
   const SetGroupCallParticipantIsSpeaking({
     required this.groupCallId,
     required this.audioSource,
-    required this.isSpeaking,
+    this.isSpeaking = false,
   });
 
   /// Group call identifier

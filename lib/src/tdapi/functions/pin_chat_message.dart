@@ -11,8 +11,8 @@ final class PinChatMessage extends TdFunction<Ok> {
   const PinChatMessage({
     required this.chatId,
     required this.messageId,
-    required this.disableNotification,
-    required this.onlyForSelf,
+    this.disableNotification = false,
+    this.onlyForSelf = false,
   });
 
   /// Identifier of the chat

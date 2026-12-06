@@ -10,8 +10,8 @@ final class FileDownload extends TdObject {
     required this.fileId,
     required this.message,
     required this.addDate,
-    required this.completeDate,
-    required this.isPaused,
+    this.completeDate = 0,
+    this.isPaused = false,
   });
 
   /// File identifier

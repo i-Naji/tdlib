@@ -11,7 +11,7 @@ final class DeleteBotMediaPreviews extends TdFunction<Ok> {
   const DeleteBotMediaPreviews({
     required this.botUserId,
     required this.languageCode,
-    required this.fileIds,
+    this.fileIds = const [],
   });
 
   /// Identifier of the target bot. The bot must be owned and must have the main Web App

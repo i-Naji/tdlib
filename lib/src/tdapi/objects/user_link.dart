@@ -8,8 +8,8 @@ final class UserLink extends TdObject {
   /// Contains an HTTPS URL that can be used to get information about a user
   const UserLink({
     required this.url,
-    required this.expiresIn,
-    required this.canGetPermanentLink,
+    this.expiresIn = 0,
+    this.canGetPermanentLink = false,
     this.extra,
     this.clientId,
   });

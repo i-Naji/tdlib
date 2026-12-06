@@ -8,8 +8,8 @@ final class Background extends TdObject {
   /// Describes a chat background
   const Background({
     required this.id,
-    required this.isDefault,
-    required this.isDark,
+    this.isDefault = false,
+    this.isDark = false,
     required this.name,
     this.document,
     required this.type,

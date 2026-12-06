@@ -10,11 +10,11 @@ final class StarGiveawayPaymentOption extends TdObject {
     required this.currency,
     required this.amount,
     required this.starCount,
-    required this.storeProductId,
+    this.storeProductId = '',
     required this.yearlyBoostCount,
-    required this.winnerOptions,
-    required this.isDefault,
-    required this.isAdditional,
+    this.winnerOptions = const [],
+    this.isDefault = false,
+    this.isAdditional = false,
   });
 
   /// ISO 4217 currency code for the payment

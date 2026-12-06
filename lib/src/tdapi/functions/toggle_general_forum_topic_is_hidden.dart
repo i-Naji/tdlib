@@ -10,7 +10,7 @@ final class ToggleGeneralForumTopicIsHidden extends TdFunction<Ok> {
   /// Toggles whether the General topic is hidden in a forum supergroup chat; requires can_manage_topics administrator right in the supergroup
   const ToggleGeneralForumTopicIsHidden({
     required this.chatId,
-    required this.isHidden,
+    this.isHidden = false,
   });
 
   /// Identifier of the chat

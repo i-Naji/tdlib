@@ -6,10 +6,7 @@ part of '../tdapi.dart';
 /// Contains information about the original story that was reposted
 final class StoryRepostInfo extends TdObject {
   /// Contains information about the original story that was reposted
-  const StoryRepostInfo({
-    required this.origin,
-    required this.isContentModified,
-  });
+  const StoryRepostInfo({required this.origin, this.isContentModified = false});
 
   /// Origin of the story that was reposted
   final StoryOrigin origin;

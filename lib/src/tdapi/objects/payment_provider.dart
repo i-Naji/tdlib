@@ -93,9 +93,9 @@ final class PaymentProviderStripe extends PaymentProvider {
   /// Stripe payment provider
   const PaymentProviderStripe({
     required this.publishableKey,
-    required this.needCountry,
-    required this.needPostalCode,
-    required this.needCardholderName,
+    this.needCountry = false,
+    this.needPostalCode = false,
+    this.needCardholderName = false,
   });
 
   /// Stripe API publishable key

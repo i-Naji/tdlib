@@ -122,8 +122,8 @@ final class StoryAreaTypeSuggestedReaction extends StoryAreaType {
   const StoryAreaTypeSuggestedReaction({
     required this.reactionType,
     required this.totalCount,
-    required this.isDark,
-    required this.isFlipped,
+    this.isDark = false,
+    this.isFlipped = false,
   });
 
   /// Type of the reaction

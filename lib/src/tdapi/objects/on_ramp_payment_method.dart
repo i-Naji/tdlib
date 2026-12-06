@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Describes a payment method of an on-ramp provider
 final class OnRampPaymentMethod extends TdObject {
   /// Describes a payment method of an on-ramp provider
-  const OnRampPaymentMethod({required this.name, required this.isAvailable});
+  const OnRampPaymentMethod({required this.name, this.isAvailable = false});
 
   /// Name of the method
   final String name;

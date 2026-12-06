@@ -704,7 +704,7 @@ final class RichTextUrl extends RichText {
   const RichTextUrl({
     required this.text,
     required this.url,
-    required this.isCached,
+    this.isCached = false,
   });
 
   /// Text
@@ -877,11 +877,7 @@ final class RichTextCustomEmoji extends RichText {
 /// A small image inside the text; instant view only
 final class RichTextIcon extends RichText {
   /// A small image inside the text; instant view only
-  const RichTextIcon({
-    required this.document,
-    required this.width,
-    required this.height,
-  });
+  const RichTextIcon({required this.document, this.width = 0, this.height = 0});
 
   /// The image represented as a document. The image can be in GIF, JPEG, or PNG format
   final Document document;
@@ -1203,7 +1199,7 @@ final class RichTextAnchorLink extends RichText {
 /// A concatenation of rich texts
 final class RichTexts extends RichText {
   /// A concatenation of rich texts
-  const RichTexts({required this.texts});
+  const RichTexts({this.texts = const []});
 
   /// Texts
   final List<RichText> texts;

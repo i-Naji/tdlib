@@ -10,7 +10,7 @@ final class EmojiCategory extends TdObject {
     required this.name,
     required this.icon,
     required this.source,
-    required this.isGreeting,
+    this.isGreeting = false,
   });
 
   /// Name of the category

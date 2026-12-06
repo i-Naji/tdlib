@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class ToggleChatFolderTags extends TdFunction<Ok> {
   /// Toggles whether chat folder tags are enabled
-  const ToggleChatFolderTags({required this.areTagsEnabled});
+  const ToggleChatFolderTags({this.areTagsEnabled = false});
 
   /// Pass true to enable folder tags; pass false to disable them
   final bool areTagsEnabled;

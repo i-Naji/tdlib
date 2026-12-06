@@ -9,7 +9,7 @@ final class Notification extends TdObject {
   const Notification({
     required this.id,
     required this.date,
-    required this.isSilent,
+    this.isSilent = false,
     required this.type,
   });
 

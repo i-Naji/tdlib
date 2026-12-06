@@ -8,7 +8,7 @@ final class ForumTopics extends TdObject {
   /// Describes a list of forum topics
   const ForumTopics({
     required this.totalCount,
-    required this.topics,
+    this.topics = const [],
     required this.nextOffsetDate,
     required this.nextOffsetMessageId,
     required this.nextOffsetForumTopicId,

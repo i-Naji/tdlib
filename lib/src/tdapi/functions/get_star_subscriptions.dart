@@ -8,10 +8,7 @@ part of '../tdapi.dart';
 /// Returns [StarSubscriptions].
 final class GetStarSubscriptions extends TdFunction<StarSubscriptions> {
   /// Returns the list of Telegram Star subscriptions for the current user
-  const GetStarSubscriptions({
-    required this.onlyExpiring,
-    required this.offset,
-  });
+  const GetStarSubscriptions({this.onlyExpiring = false, required this.offset});
 
   /// Pass true to receive only expiring subscriptions for which there aren't enough Telegram Stars to extend
   final bool onlyExpiring;

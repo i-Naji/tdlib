@@ -86,7 +86,7 @@ final class LogStreamFile extends LogStream {
   const LogStreamFile({
     required this.path,
     required this.maxFileSize,
-    required this.redirectStderr,
+    this.redirectStderr = false,
     this.extra,
     this.clientId,
   });

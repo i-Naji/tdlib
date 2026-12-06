@@ -11,8 +11,8 @@ final class GetChatMessageCounts extends TdFunction<ChatMessageCounts> {
   const GetChatMessageCounts({
     required this.chatId,
     this.topicId,
-    required this.filters,
-    required this.returnLocal,
+    this.filters = const [],
+    this.returnLocal = false,
   });
 
   /// Identifier of the chat in which to count messages

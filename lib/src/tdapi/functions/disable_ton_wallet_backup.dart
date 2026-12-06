@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class DisableTonWalletBackup extends TdFunction<Ok> {
   /// Disables backup of the TON wallet of the user. Works only if tonWalletState.is_backup_enabled is true
-  const DisableTonWalletBackup({required this.password});
+  const DisableTonWalletBackup({this.password = ''});
 
   /// Password of the current user; pass an empty string unless an error with a message "PASSWORD_MISSING" was received for a passwordless request
   final String password;

@@ -11,7 +11,7 @@ final class ProcessChatJoinRequest extends TdFunction<Ok> {
   const ProcessChatJoinRequest({
     required this.chatId,
     required this.userId,
-    required this.approve,
+    this.approve = false,
   });
 
   /// Chat identifier

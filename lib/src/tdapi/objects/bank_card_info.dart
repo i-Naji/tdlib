@@ -8,7 +8,7 @@ final class BankCardInfo extends TdObject {
   /// Information about a bank card
   const BankCardInfo({
     required this.title,
-    required this.actions,
+    this.actions = const [],
     this.extra,
     this.clientId,
   });

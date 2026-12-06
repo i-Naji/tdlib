@@ -8,7 +8,7 @@ final class AffiliateProgramParameters extends TdObject {
   /// Describes parameters of an affiliate program
   const AffiliateProgramParameters({
     required this.commissionPerMille,
-    required this.monthCount,
+    this.monthCount = 0,
   });
 
   /// The number of Telegram Stars received by the affiliate for each 1000 Telegram Stars received by the program owner; getOption("affiliate_program_commission_per_mille_min")-getOption("affiliate_program_commission_per_mille_max")

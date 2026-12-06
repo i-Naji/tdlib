@@ -11,10 +11,10 @@ final class GetChatEventLog extends TdFunction<ChatEvents> {
   const GetChatEventLog({
     required this.chatId,
     required this.query,
-    required this.fromEventId,
+    this.fromEventId = 0,
     required this.limit,
     this.filters,
-    required this.userIds,
+    this.userIds = const [],
   });
 
   /// Chat identifier

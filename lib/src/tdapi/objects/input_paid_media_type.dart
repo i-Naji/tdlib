@@ -84,7 +84,7 @@ final class InputPaidMediaTypeVideo extends InputPaidMediaType {
     this.cover,
     required this.startTimestamp,
     required this.duration,
-    required this.supportsStreaming,
+    this.supportsStreaming = false,
   });
 
   /// Cover of the video; pass null to skip cover uploading

@@ -9,8 +9,8 @@ part of '../tdapi.dart';
 final class ChangeWebBrowserSettings extends TdFunction<Ok> {
   /// Changes web browser settings
   const ChangeWebBrowserSettings({
-    required this.openExternalBrowser,
-    required this.displayCloseButton,
+    this.openExternalBrowser = false,
+    this.displayCloseButton = false,
   });
 
   /// Pass true if links must be opened in an external browser by default

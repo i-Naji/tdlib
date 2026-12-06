@@ -10,7 +10,7 @@ final class ProcessGiftPurchaseOffer extends TdFunction<Ok> {
   /// Handles a pending gift purchase offer
   const ProcessGiftPurchaseOffer({
     required this.messageId,
-    required this.accept,
+    this.accept = false,
   });
 
   /// Identifier of the message with the gift purchase offer

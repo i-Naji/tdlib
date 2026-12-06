@@ -11,7 +11,7 @@ final class GetDirectMessagesChatTopicHistory extends TdFunction<Messages> {
   const GetDirectMessagesChatTopicHistory({
     required this.chatId,
     required this.topicId,
-    required this.fromMessageId,
+    this.fromMessageId = 0,
     required this.offset,
     required this.limit,
   });

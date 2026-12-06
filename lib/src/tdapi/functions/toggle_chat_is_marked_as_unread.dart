@@ -10,7 +10,7 @@ final class ToggleChatIsMarkedAsUnread extends TdFunction<Ok> {
   /// Changes the marked as unread state of a chat
   const ToggleChatIsMarkedAsUnread({
     required this.chatId,
-    required this.isMarkedAsUnread,
+    this.isMarkedAsUnread = false,
   });
 
   /// Chat identifier

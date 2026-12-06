@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class UserTonWalletAddresses extends TdObject {
   /// Represents a list of TON wallet addresses of users
   const UserTonWalletAddresses({
-    required this.addresses,
+    this.addresses = const [],
     this.extra,
     this.clientId,
   });

@@ -11,8 +11,8 @@ final class ProfilePhoto extends TdObject {
     required this.small,
     required this.big,
     this.minithumbnail,
-    required this.hasAnimation,
-    required this.isPersonal,
+    this.hasAnimation = false,
+    this.isPersonal = false,
   });
 
   /// Photo identifier; 0 for an empty photo. Can be used to find a photo in a list of user profile photos

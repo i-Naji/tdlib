@@ -11,7 +11,7 @@ final class ToggleStoryIsPostedToChatPage extends TdFunction<Ok> {
   const ToggleStoryIsPostedToChatPage({
     required this.storyPosterChatId,
     required this.storyId,
-    required this.isPostedToChatPage,
+    this.isPostedToChatPage = false,
   });
 
   /// Identifier of the chat that posted the story

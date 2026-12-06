@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Represents a list of on-ramp providers
 final class OnRampProviders extends TdObject {
   /// Represents a list of on-ramp providers
-  const OnRampProviders({required this.providers, this.extra, this.clientId});
+  const OnRampProviders({this.providers = const [], this.extra, this.clientId});
 
   /// A list of providers
   final List<OnRampProvider> providers;

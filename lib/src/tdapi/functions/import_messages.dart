@@ -11,7 +11,7 @@ final class ImportMessages extends TdFunction<Ok> {
   const ImportMessages({
     required this.chatId,
     required this.messageFile,
-    required this.attachedFiles,
+    this.attachedFiles = const [],
   });
 
   /// Identifier of a chat to which the messages will be imported. It must be an identifier of a private chat with a mutual contact or an identifier of a supergroup chat with can_change_info member right

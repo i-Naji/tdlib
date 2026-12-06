@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class RecommendedChatFolders extends TdObject {
   /// Contains a list of recommended chat folders
   const RecommendedChatFolders({
-    required this.chatFolders,
+    this.chatFolders = const [],
     this.extra,
     this.clientId,
   });

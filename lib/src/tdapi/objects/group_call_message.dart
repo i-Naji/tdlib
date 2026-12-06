@@ -12,8 +12,8 @@ final class GroupCallMessage extends TdObject {
     required this.date,
     required this.text,
     required this.paidMessageStarCount,
-    required this.isFromOwner,
-    required this.canBeDeleted,
+    this.isFromOwner = false,
+    this.canBeDeleted = false,
   });
 
   /// Unique message identifier within the group call

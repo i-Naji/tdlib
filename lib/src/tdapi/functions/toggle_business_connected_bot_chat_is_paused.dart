@@ -10,7 +10,7 @@ final class ToggleBusinessConnectedBotChatIsPaused extends TdFunction<Ok> {
   /// Pauses or resumes the connected business bot in a specific chat
   const ToggleBusinessConnectedBotChatIsPaused({
     required this.chatId,
-    required this.isPaused,
+    this.isPaused = false,
   });
 
   /// Chat identifier

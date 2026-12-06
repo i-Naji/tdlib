@@ -10,7 +10,7 @@ final class InviteVideoChatParticipants extends TdFunction<Ok> {
   /// Invites users to an active video chat. Sends a service message of the type messageInviteVideoChatParticipants to the chat bound to the group call
   const InviteVideoChatParticipants({
     required this.groupCallId,
-    required this.userIds,
+    this.userIds = const [],
   });
 
   /// Group call identifier

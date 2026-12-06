@@ -8,7 +8,7 @@ final class ChatInviteLinkMembers extends TdObject {
   /// Contains a list of chat members who joined a chat via an invite link
   const ChatInviteLinkMembers({
     required this.totalCount,
-    required this.members,
+    this.members = const [],
     this.extra,
     this.clientId,
   });

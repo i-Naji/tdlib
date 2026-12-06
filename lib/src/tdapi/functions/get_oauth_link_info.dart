@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [OauthLinkInfo].
 final class GetOauthLinkInfo extends TdFunction<OauthLinkInfo> {
   /// Returns information about an OAuth deep link. Use checkOauthRequestMatchCode, acceptOauthRequest, or declineOauthRequest to process the link
-  const GetOauthLinkInfo({required this.url, required this.inAppOrigin});
+  const GetOauthLinkInfo({required this.url, this.inAppOrigin = ''});
 
   /// URL of the link
   final String url;

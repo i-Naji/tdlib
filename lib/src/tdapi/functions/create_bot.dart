@@ -12,7 +12,7 @@ final class CreateBot extends TdFunction<User> {
     required this.managerBotUserId,
     required this.name,
     required this.username,
-    required this.viaLink,
+    this.viaLink = false,
   });
 
   /// Identifier of the bot that will manage the created bot

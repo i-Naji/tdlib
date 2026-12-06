@@ -11,7 +11,7 @@ final class ValidateOrderInfo extends TdFunction<ValidatedOrderInfo> {
   const ValidateOrderInfo({
     required this.inputInvoice,
     this.orderInfo,
-    required this.allowSave,
+    this.allowSave = false,
   });
 
   /// The invoice

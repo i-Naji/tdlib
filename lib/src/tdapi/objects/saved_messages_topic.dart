@@ -9,7 +9,7 @@ final class SavedMessagesTopic extends TdObject {
   const SavedMessagesTopic({
     required this.id,
     required this.type,
-    required this.isPinned,
+    this.isPinned = false,
     required this.order,
     this.lastMessage,
     this.draftMessage,

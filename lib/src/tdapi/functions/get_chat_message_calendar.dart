@@ -12,7 +12,7 @@ final class GetChatMessageCalendar extends TdFunction<MessageCalendar> {
     required this.chatId,
     this.topicId,
     required this.filter,
-    required this.fromMessageId,
+    this.fromMessageId = 0,
   });
 
   /// Identifier of the chat in which to return information about messages

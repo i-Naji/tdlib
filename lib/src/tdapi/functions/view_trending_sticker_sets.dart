@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class ViewTrendingStickerSets extends TdFunction<Ok> {
   /// Informs the server that some trending sticker sets have been viewed by the user
-  const ViewTrendingStickerSets({required this.stickerSetIds});
+  const ViewTrendingStickerSets({this.stickerSetIds = const []});
 
   /// Identifiers of viewed trending sticker sets
   final List<int> stickerSetIds;

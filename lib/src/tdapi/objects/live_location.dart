@@ -9,8 +9,8 @@ final class LiveLocation extends TdObject {
   const LiveLocation({
     required this.location,
     required this.livePeriod,
-    required this.heading,
-    required this.proximityAlertRadius,
+    this.heading = 0,
+    this.proximityAlertRadius = 0,
   });
 
   /// The current location

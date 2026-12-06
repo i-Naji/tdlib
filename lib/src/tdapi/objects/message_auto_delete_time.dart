@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains default auto-delete timer setting for new chats
 final class MessageAutoDeleteTime extends TdObject {
   /// Contains default auto-delete timer setting for new chats
-  const MessageAutoDeleteTime({required this.time, this.extra, this.clientId});
+  const MessageAutoDeleteTime({this.time = 0, this.extra, this.clientId});
 
   /// Message auto-delete time, in seconds. If 0, then messages aren't deleted automatically
   final int time;

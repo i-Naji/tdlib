@@ -8,7 +8,7 @@ final class MessageCalendar extends TdObject {
   /// Contains information about found messages, split by days according to the option "utc_time_offset"
   const MessageCalendar({
     required this.totalCount,
-    required this.days,
+    this.days = const [],
     this.extra,
     this.clientId,
   });

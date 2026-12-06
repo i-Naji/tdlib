@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class TemporaryPasswordState extends TdObject {
   /// Contains information about the availability of a temporary password
   const TemporaryPasswordState({
-    required this.hasPassword,
+    this.hasPassword = false,
     required this.validFor,
     this.extra,
     this.clientId,

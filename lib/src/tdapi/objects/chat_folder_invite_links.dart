@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class ChatFolderInviteLinks extends TdObject {
   /// Represents a list of chat folder invite links
   const ChatFolderInviteLinks({
-    required this.inviteLinks,
+    this.inviteLinks = const [],
     this.extra,
     this.clientId,
   });

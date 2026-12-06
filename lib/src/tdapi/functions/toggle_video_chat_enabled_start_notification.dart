@@ -10,7 +10,7 @@ final class ToggleVideoChatEnabledStartNotification extends TdFunction<Ok> {
   /// Toggles whether the current user will receive a notification when the video chat starts; for scheduled video chats only
   const ToggleVideoChatEnabledStartNotification({
     required this.groupCallId,
-    required this.enabledStartNotification,
+    this.enabledStartNotification = false,
   });
 
   /// Group call identifier

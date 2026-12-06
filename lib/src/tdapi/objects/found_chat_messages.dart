@@ -8,8 +8,8 @@ final class FoundChatMessages extends TdObject {
   /// Contains a list of messages found by a search in a given chat
   const FoundChatMessages({
     required this.totalCount,
-    required this.messages,
-    required this.nextFromMessageId,
+    this.messages = const [],
+    this.nextFromMessageId = 0,
     this.extra,
     this.clientId,
   });

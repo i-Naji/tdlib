@@ -8,10 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class ToggleGiftIsSaved extends TdFunction<Ok> {
   /// Toggles whether a gift is shown on the current user's or the channel's profile page; requires can_post_messages administrator right in the channel chat
-  const ToggleGiftIsSaved({
-    required this.receivedGiftId,
-    required this.isSaved,
-  });
+  const ToggleGiftIsSaved({required this.receivedGiftId, this.isSaved = false});
 
   /// Identifier of the gift
   final String receivedGiftId;

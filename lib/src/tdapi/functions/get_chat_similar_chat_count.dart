@@ -10,7 +10,7 @@ final class GetChatSimilarChatCount extends TdFunction<Count> {
   /// Returns the approximate number of chats similar to the given chat
   const GetChatSimilarChatCount({
     required this.chatId,
-    required this.returnLocal,
+    this.returnLocal = false,
   });
 
   /// Identifier of the target chat; must be an identifier of a channel chat

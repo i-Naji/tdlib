@@ -7,9 +7,9 @@ part of '../tdapi.dart';
 final class Photo extends TdObject {
   /// Describes a photo
   const Photo({
-    required this.hasStickers,
+    this.hasStickers = false,
     this.minithumbnail,
-    required this.sizes,
+    this.sizes = const [],
   });
 
   /// True, if stickers were added to the photo. The list of corresponding sticker sets can be received using getAttachedStickerSets

@@ -49,7 +49,7 @@ final class NotificationTypeNewMessage extends NotificationType {
   /// A new message was received
   const NotificationTypeNewMessage({
     required this.message,
-    required this.showPreview,
+    this.showPreview = false,
   });
 
   /// The message
@@ -148,7 +148,7 @@ final class NotificationTypeNewPushMessage extends NotificationType {
     required this.messageId,
     required this.senderId,
     required this.senderName,
-    required this.isOutgoing,
+    this.isOutgoing = false,
     required this.content,
   });
 

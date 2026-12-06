@@ -12,7 +12,7 @@ final class GetOnRampPaymentAvailability
   const GetOnRampPaymentAvailability({
     required this.providerId,
     required this.cryptocurrency,
-    required this.baseCurrency,
+    this.baseCurrency = '',
   });
 
   /// Unique identifier of the on-ramp provider

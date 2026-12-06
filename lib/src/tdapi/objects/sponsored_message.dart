@@ -8,14 +8,14 @@ final class SponsoredMessage extends TdObject {
   /// Describes a sponsored message
   const SponsoredMessage({
     required this.messageId,
-    required this.isRecommended,
-    required this.canBeReported,
+    this.isRecommended = false,
+    this.canBeReported = false,
     required this.content,
     required this.sponsor,
     required this.title,
     required this.buttonText,
     required this.accentColorId,
-    required this.backgroundCustomEmojiId,
+    this.backgroundCustomEmojiId = 0,
     required this.additionalInfo,
   });
 

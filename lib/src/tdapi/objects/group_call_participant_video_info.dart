@@ -7,9 +7,9 @@ part of '../tdapi.dart';
 final class GroupCallParticipantVideoInfo extends TdObject {
   /// Contains information about a group call participant's video channel
   const GroupCallParticipantVideoInfo({
-    required this.sourceGroups,
+    this.sourceGroups = const [],
     required this.endpointId,
-    required this.isPaused,
+    this.isPaused = false,
   });
 
   /// List of synchronization source groups of the video

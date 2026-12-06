@@ -10,7 +10,7 @@ final class ToggleCommunityAreChatsCollapsed extends TdFunction<Ok> {
   /// Changes whether all chats of a community are collapsed into one entry in the chat list. If the chats are expanded, then the community is removed from all chat folders
   const ToggleCommunityAreChatsCollapsed({
     required this.communityId,
-    required this.areChatsCollapsed,
+    this.areChatsCollapsed = false,
   });
 
   /// Identifier of the community

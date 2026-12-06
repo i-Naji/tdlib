@@ -10,10 +10,10 @@ final class ComposeRichMessageWithAi extends TdFunction<RichMessage> {
   /// Changes a rich message using an AI model. May return an error with a message "AICOMPOSE_FLOOD_PREMIUM" if Telegram Premium is required to send further requests
   const ComposeRichMessageWithAi({
     required this.message,
-    required this.translateToLanguageCode,
-    required this.styleName,
+    this.translateToLanguageCode = '',
+    this.styleName = '',
     required this.customPrompt,
-    required this.addEmojis,
+    this.addEmojis = false,
   });
 
   /// The original message

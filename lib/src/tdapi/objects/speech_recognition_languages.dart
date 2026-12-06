@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class SpeechRecognitionLanguages extends TdObject {
   /// Contains a list of probable languages of speech
   const SpeechRecognitionLanguages({
-    required this.languageCodes,
+    this.languageCodes = const [],
     this.extra,
     this.clientId,
   });

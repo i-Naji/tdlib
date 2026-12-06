@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Represents a list of animations
 final class Animations extends TdObject {
   /// Represents a list of animations
-  const Animations({required this.animations, this.extra, this.clientId});
+  const Animations({this.animations = const [], this.extra, this.clientId});
 
   /// List of animations
   final List<Animation> animations;

@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a list of t.me URLs
 final class TMeUrls extends TdObject {
   /// Contains a list of t.me URLs
-  const TMeUrls({required this.urls, this.extra, this.clientId});
+  const TMeUrls({this.urls = const [], this.extra, this.clientId});
 
   /// List of URLs
   final List<TMeUrl> urls;

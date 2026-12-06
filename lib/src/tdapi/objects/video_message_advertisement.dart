@@ -11,7 +11,7 @@ final class VideoMessageAdvertisement extends TdObject {
     required this.text,
     required this.minDisplayDuration,
     required this.maxDisplayDuration,
-    required this.canBeReported,
+    this.canBeReported = false,
     required this.sponsor,
     required this.title,
     required this.additionalInfo,

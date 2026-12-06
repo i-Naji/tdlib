@@ -10,7 +10,7 @@ final class GetGroupsInCommon extends TdFunction<Chats> {
   /// Returns a list of common group chats with a given user. Chats are sorted by their type and creation date
   const GetGroupsInCommon({
     required this.userId,
-    required this.offsetChatId,
+    this.offsetChatId = 0,
     required this.limit,
   });
 

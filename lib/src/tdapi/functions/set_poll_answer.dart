@@ -11,7 +11,7 @@ final class SetPollAnswer extends TdFunction<Ok> {
   const SetPollAnswer({
     required this.chatId,
     required this.messageId,
-    required this.optionIds,
+    this.optionIds = const [],
   });
 
   /// Identifier of the chat to which the poll belongs

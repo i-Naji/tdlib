@@ -47,7 +47,7 @@ final class UndecodedStoryPrivacySettings extends StoryPrivacySettings {
 /// The story can be viewed by everyone
 final class StoryPrivacySettingsEveryone extends StoryPrivacySettings {
   /// The story can be viewed by everyone
-  const StoryPrivacySettingsEveryone({required this.exceptUserIds});
+  const StoryPrivacySettingsEveryone({this.exceptUserIds = const []});
 
   /// Identifiers of the users who can't see the story; always unknown and empty for non-owned stories
   final List<int> exceptUserIds;
@@ -82,7 +82,7 @@ final class StoryPrivacySettingsEveryone extends StoryPrivacySettings {
 /// The story can be viewed by all contacts except chosen users
 final class StoryPrivacySettingsContacts extends StoryPrivacySettings {
   /// The story can be viewed by all contacts except chosen users
-  const StoryPrivacySettingsContacts({required this.exceptUserIds});
+  const StoryPrivacySettingsContacts({this.exceptUserIds = const []});
 
   /// User identifiers of the contacts who can't see the story; always unknown and empty for non-owned stories
   final List<int> exceptUserIds;
@@ -143,7 +143,7 @@ final class StoryPrivacySettingsCloseFriends extends StoryPrivacySettings {
 /// The story can be viewed by certain specified users
 final class StoryPrivacySettingsSelectedUsers extends StoryPrivacySettings {
   /// The story can be viewed by certain specified users
-  const StoryPrivacySettingsSelectedUsers({required this.userIds});
+  const StoryPrivacySettingsSelectedUsers({this.userIds = const []});
 
   /// Identifiers of the users; always unknown and empty for non-owned stories
   final List<int> userIds;

@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Messages].
 final class GetMessages extends TdFunction<Messages> {
   /// Returns information about messages. If a message is not found, returns null at the corresponding position of the result
-  const GetMessages({required this.chatId, required this.messageIds});
+  const GetMessages({required this.chatId, this.messageIds = const []});
 
   /// Identifier of the chat the messages belong to
   final int chatId;

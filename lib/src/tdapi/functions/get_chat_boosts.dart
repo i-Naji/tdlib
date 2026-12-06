@@ -10,7 +10,7 @@ final class GetChatBoosts extends TdFunction<FoundChatBoosts> {
   /// Returns the list of boosts applied to a chat; requires administrator rights in the chat
   const GetChatBoosts({
     required this.chatId,
-    required this.onlyGiftCodes,
+    this.onlyGiftCodes = false,
     required this.offset,
     required this.limit,
   });

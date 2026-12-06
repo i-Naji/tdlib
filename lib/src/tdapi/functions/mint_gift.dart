@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class MintGift extends TdFunction<Ok> {
   /// Mints an upgraded gift as an NFT on the TON blockchain and sends the NFT directly to the TON wallet of the current user, which is created automatically if the user has no wallet yet; requires owner privileges for gifts owned by a chat. The user must have a valid temporary password; see createTemporaryPassword. Minting is irreversible. The NFT will be received by the wallet in a few seconds after the request succeeds
-  const MintGift({required this.receivedGiftId, required this.keepOnProfile});
+  const MintGift({required this.receivedGiftId, this.keepOnProfile = false});
 
   /// Identifier of the gift
   final String receivedGiftId;

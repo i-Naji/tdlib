@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [SavedMessagesTags].
 final class GetSavedMessagesTags extends TdFunction<SavedMessagesTags> {
   /// Returns tags used in Saved Messages or a Saved Messages topic
-  const GetSavedMessagesTags({required this.savedMessagesTopicId});
+  const GetSavedMessagesTags({this.savedMessagesTopicId = 0});
 
   /// Identifier of the Saved Messages topic whose tags will be returned; pass 0 to get all Saved Messages tags
   final int savedMessagesTopicId;

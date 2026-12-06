@@ -8,11 +8,11 @@ final class PageBlockRelatedArticle extends TdObject {
   /// Contains information about a related article
   const PageBlockRelatedArticle({
     required this.url,
-    required this.title,
-    required this.description,
+    this.title = '',
+    this.description = '',
     this.photo,
-    required this.author,
-    required this.publishDate,
+    this.author = '',
+    this.publishDate = 0,
   });
 
   /// Related article URL

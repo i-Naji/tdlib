@@ -11,7 +11,7 @@ final class RateSpeechRecognition extends TdFunction<Ok> {
   const RateSpeechRecognition({
     required this.chatId,
     required this.messageId,
-    required this.isGood,
+    this.isGood = false,
   });
 
   /// Identifier of the chat to which the message belongs

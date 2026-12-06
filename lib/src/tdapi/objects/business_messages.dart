@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a list of messages from a business account as received by a bot
 final class BusinessMessages extends TdObject {
   /// Contains a list of messages from a business account as received by a bot
-  const BusinessMessages({required this.messages, this.extra, this.clientId});
+  const BusinessMessages({this.messages = const [], this.extra, this.clientId});
 
   /// List of business messages
   final List<BusinessMessage> messages;

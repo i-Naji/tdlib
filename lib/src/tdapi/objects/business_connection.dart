@@ -12,7 +12,7 @@ final class BusinessConnection extends TdObject {
     required this.userChatId,
     required this.date,
     this.rights,
-    required this.isEnabled,
+    this.isEnabled = false,
     this.extra,
     this.clientId,
   });

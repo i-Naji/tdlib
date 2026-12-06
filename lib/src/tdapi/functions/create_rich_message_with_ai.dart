@@ -11,7 +11,7 @@ final class CreateRichMessageWithAi extends TdFunction<RichMessage> {
   const CreateRichMessageWithAi({
     required this.prompt,
     required this.languageCode,
-    required this.addEmojis,
+    this.addEmojis = false,
   });
 
   /// Prompt that will be used to create the message; 0-getOption("text_composition_style_prompt_length_max") characters

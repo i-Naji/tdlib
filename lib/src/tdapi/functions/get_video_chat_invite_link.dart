@@ -10,7 +10,7 @@ final class GetVideoChatInviteLink extends TdFunction<HttpUrl> {
   /// Returns an invite link to a video chat in a public chat
   const GetVideoChatInviteLink({
     required this.groupCallId,
-    required this.canSelfUnmute,
+    this.canSelfUnmute = false,
   });
 
   /// Group call identifier

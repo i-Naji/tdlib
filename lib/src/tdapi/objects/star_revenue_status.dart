@@ -10,8 +10,8 @@ final class StarRevenueStatus extends TdObject {
     required this.totalAmount,
     required this.currentAmount,
     required this.availableAmount,
-    required this.withdrawalEnabled,
-    required this.nextWithdrawalIn,
+    this.withdrawalEnabled = false,
+    this.nextWithdrawalIn = 0,
   });
 
   /// Total Telegram Star amount earned

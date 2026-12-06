@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class CancelDownloadFile extends TdFunction<Ok> {
   /// Stops the downloading of a file. If a file has already been downloaded, does nothing
-  const CancelDownloadFile({required this.fileId, required this.onlyIfPending});
+  const CancelDownloadFile({required this.fileId, this.onlyIfPending = false});
 
   /// Identifier of a file to stop downloading
   final int fileId;

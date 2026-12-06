@@ -10,9 +10,9 @@ final class ToggleSupergroupIsForum extends TdFunction<Ok> {
   /// Toggles whether the supergroup is a forum; requires owner privileges in the supergroup. Discussion supergroups can't be converted to forums
   const ToggleSupergroupIsForum({
     required this.supergroupId,
-    required this.isForum,
-    required this.hasForumTabs,
-    required this.hasForumSidebar,
+    this.isForum = false,
+    this.hasForumTabs = false,
+    this.hasForumSidebar = false,
   });
 
   /// Identifier of the supergroup

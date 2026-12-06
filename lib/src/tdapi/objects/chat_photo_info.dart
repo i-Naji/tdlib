@@ -10,8 +10,8 @@ final class ChatPhotoInfo extends TdObject {
     required this.small,
     required this.big,
     this.minithumbnail,
-    required this.hasAnimation,
-    required this.isPersonal,
+    this.hasAnimation = false,
+    this.isPersonal = false,
   });
 
   /// A small (160x160) chat photo variant in JPEG format. The file can be downloaded only before the photo is changed

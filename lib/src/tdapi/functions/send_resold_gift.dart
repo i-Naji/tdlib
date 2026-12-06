@@ -13,7 +13,7 @@ final class SendResoldGift extends TdFunction<GiftResaleResult> {
     required this.ownerId,
     required this.price,
     required this.text,
-    required this.isPrivate,
+    this.isPrivate = false,
   });
 
   /// Name of the upgraded gift to send

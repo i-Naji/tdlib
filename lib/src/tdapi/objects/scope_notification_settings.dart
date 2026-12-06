@@ -8,14 +8,14 @@ final class ScopeNotificationSettings extends TdObject {
   /// Contains information about notification settings for several chats
   const ScopeNotificationSettings({
     required this.muteFor,
-    required this.soundId,
-    required this.showPreview,
-    required this.useDefaultMuteStories,
-    required this.muteStories,
-    required this.storySoundId,
-    required this.showStoryPoster,
-    required this.disablePinnedMessageNotifications,
-    required this.disableMentionNotifications,
+    this.soundId = 0,
+    this.showPreview = false,
+    this.useDefaultMuteStories = false,
+    this.muteStories = false,
+    this.storySoundId = 0,
+    this.showStoryPoster = false,
+    this.disablePinnedMessageNotifications = false,
+    this.disableMentionNotifications = false,
     this.extra,
     this.clientId,
   });

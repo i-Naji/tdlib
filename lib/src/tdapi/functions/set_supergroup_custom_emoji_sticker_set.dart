@@ -10,7 +10,7 @@ final class SetSupergroupCustomEmojiStickerSet extends TdFunction<Ok> {
   /// Changes the custom emoji sticker set of a supergroup; requires can_change_info administrator right. The chat must have at least chatBoostFeatures.min_custom_emoji_sticker_set_boost_level boost level to set a custom emoji sticker set
   const SetSupergroupCustomEmojiStickerSet({
     required this.supergroupId,
-    required this.customEmojiStickerSetId,
+    this.customEmojiStickerSetId = 0,
   });
 
   /// Identifier of the supergroup

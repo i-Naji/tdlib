@@ -11,7 +11,7 @@ final class SummarizeMessage extends TdFunction<FormattedText> {
   const SummarizeMessage({
     required this.chatId,
     required this.messageId,
-    required this.translateToLanguageCode,
+    this.translateToLanguageCode = '',
     required this.tone,
   });
 

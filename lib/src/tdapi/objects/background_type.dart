@@ -46,8 +46,8 @@ final class UndecodedBackgroundType extends BackgroundType {
 final class BackgroundTypeWallpaper extends BackgroundType {
   /// A wallpaper in JPEG format
   const BackgroundTypeWallpaper({
-    required this.isBlurred,
-    required this.isMoving,
+    this.isBlurred = false,
+    this.isMoving = false,
   });
 
   /// True, if the wallpaper must be downscaled to fit in a 450x450 square and then box-blurred with a radius of 12
@@ -92,8 +92,8 @@ final class BackgroundTypePattern extends BackgroundType {
   const BackgroundTypePattern({
     required this.fill,
     required this.intensity,
-    required this.isInverted,
-    required this.isMoving,
+    this.isInverted = false,
+    this.isMoving = false,
   });
 
   /// Fill of the background

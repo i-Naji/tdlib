@@ -78,6 +78,16 @@ void main() {
     expect(await version, isA<OptionValueString>());
   });
 
+  test('api methods send the same request', () async {
+    final version = client.api.getOption(name: 'version');
+    transport.push(client.id, {
+      '@type': 'optionValueString',
+      '@extra': transport.extraOf('getOption'),
+      'value': '1.8.71',
+    });
+    expect((await version as OptionValueString).value, '1.8.71');
+  });
+
   test('a reply that fails to decode fails only its request', () async {
     final me = client.invoke(const GetMe());
     transport.push(client.id, {

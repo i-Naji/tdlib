@@ -11,7 +11,7 @@ final class ToggleForumTopicIsClosed extends TdFunction<Ok> {
   const ToggleForumTopicIsClosed({
     required this.chatId,
     required this.forumTopicId,
-    required this.isClosed,
+    this.isClosed = false,
   });
 
   /// Identifier of the chat

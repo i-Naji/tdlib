@@ -9,9 +9,9 @@ part of '../tdapi.dart';
 final class RemoveAllFilesFromDownloads extends TdFunction<Ok> {
   /// Removes all files from the file download list
   const RemoveAllFilesFromDownloads({
-    required this.onlyActive,
-    required this.onlyCompleted,
-    required this.deleteFromCache,
+    this.onlyActive = false,
+    this.onlyCompleted = false,
+    this.deleteFromCache = false,
   });
 
   /// Pass true to remove only active downloads, including paused

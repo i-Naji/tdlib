@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class PaymentResult extends TdObject {
   /// Contains the result of a payment request
   const PaymentResult({
-    required this.success,
+    this.success = false,
     required this.verificationUrl,
     this.extra,
     this.clientId,

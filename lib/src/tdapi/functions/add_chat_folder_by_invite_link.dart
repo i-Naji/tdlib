@@ -10,7 +10,7 @@ final class AddChatFolderByInviteLink extends TdFunction<Ok> {
   /// Adds a chat folder by an invite link
   const AddChatFolderByInviteLink({
     required this.inviteLink,
-    required this.chatIds,
+    this.chatIds = const [],
   });
 
   /// Invite link for the chat folder

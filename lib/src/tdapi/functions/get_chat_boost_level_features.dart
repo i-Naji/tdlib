@@ -10,7 +10,7 @@ final class GetChatBoostLevelFeatures
     extends TdFunction<ChatBoostLevelFeatures> {
   /// Returns the list of features available on the specific chat boost level. This is an offline method
   const GetChatBoostLevelFeatures({
-    required this.isChannel,
+    this.isChannel = false,
     required this.level,
   });
 

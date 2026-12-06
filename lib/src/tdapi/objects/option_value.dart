@@ -45,7 +45,7 @@ final class UndecodedOptionValue extends OptionValue {
 /// Represents a boolean option
 final class OptionValueBoolean extends OptionValue {
   /// Represents a boolean option
-  const OptionValueBoolean({required this.value, this.extra, this.clientId});
+  const OptionValueBoolean({this.value = false, this.extra, this.clientId});
 
   /// The value of the option
   final bool value;

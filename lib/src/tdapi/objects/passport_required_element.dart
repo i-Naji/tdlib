@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a description of the required Telegram Passport element that was requested by a service
 final class PassportRequiredElement extends TdObject {
   /// Contains a description of the required Telegram Passport element that was requested by a service
-  const PassportRequiredElement({required this.suitableElements});
+  const PassportRequiredElement({this.suitableElements = const []});
 
   /// List of Telegram Passport elements any of which is enough to provide
   final List<PassportSuitableElement> suitableElements;

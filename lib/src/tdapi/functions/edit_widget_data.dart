@@ -11,7 +11,7 @@ final class EditWidgetData extends TdFunction<Ok> {
   const EditWidgetData({
     required this.widgetId,
     required this.publicData,
-    required this.cacheTime,
+    this.cacheTime = 0,
   });
 
   /// Identifier of the shared widget

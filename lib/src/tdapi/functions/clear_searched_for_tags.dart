@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class ClearSearchedForTags extends TdFunction<Ok> {
   /// Clears the list of recently searched for hashtags or cashtags
-  const ClearSearchedForTags({required this.clearCashtags});
+  const ClearSearchedForTags({this.clearCashtags = false});
 
   /// Pass true to clear the list of recently searched for cashtags; otherwise, the list of recently searched for hashtags will be cleared
   final bool clearCashtags;

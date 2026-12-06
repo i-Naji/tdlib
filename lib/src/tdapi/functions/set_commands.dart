@@ -10,8 +10,8 @@ final class SetCommands extends TdFunction<Ok> {
   /// Sets the list of commands supported by the bot for the given user scope and language; for bots only
   const SetCommands({
     this.scope,
-    required this.languageCode,
-    required this.commands,
+    this.languageCode = '',
+    this.commands = const [],
   });
 
   /// The scope to which the commands are relevant; pass null to change commands in the default bot command scope

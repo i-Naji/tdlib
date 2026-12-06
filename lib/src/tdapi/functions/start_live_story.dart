@@ -11,9 +11,9 @@ final class StartLiveStory extends TdFunction<StartLiveStoryResult> {
   const StartLiveStory({
     required this.chatId,
     required this.privacySettings,
-    required this.protectContent,
-    required this.isRtmpStream,
-    required this.enableMessages,
+    this.protectContent = false,
+    this.isRtmpStream = false,
+    this.enableMessages = false,
     required this.paidMessageStarCount,
   });
 

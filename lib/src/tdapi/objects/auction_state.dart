@@ -49,9 +49,9 @@ final class AuctionStateActive extends AuctionState {
     required this.startDate,
     required this.endDate,
     required this.minBid,
-    required this.bidLevels,
-    required this.topBidderUserIds,
-    required this.rounds,
+    this.bidLevels = const [],
+    this.topBidderUserIds = const [],
+    this.rounds = const [],
     required this.currentRoundEndDate,
     required this.currentRoundNumber,
     required this.totalRoundCount,
@@ -192,7 +192,7 @@ final class AuctionStateFinished extends AuctionState {
     required this.acquiredItemCount,
     required this.telegramListedItemCount,
     required this.fragmentListedItemCount,
-    required this.fragmentUrl,
+    this.fragmentUrl = '',
   });
 
   /// Point in time (Unix timestamp) when the auction started

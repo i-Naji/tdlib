@@ -130,7 +130,7 @@ final class InputFileGenerated extends InputFile {
   const InputFileGenerated({
     required this.originalPath,
     required this.conversion,
-    required this.expectedSize,
+    this.expectedSize = 0,
   });
 
   /// Local path to a file from which the file is generated. The path doesn't have to be a valid path and is used by TDLib only to detect the name and MIME type of the generated file

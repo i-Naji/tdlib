@@ -10,8 +10,8 @@ final class StarPaymentOption extends TdObject {
     required this.currency,
     required this.amount,
     required this.starCount,
-    required this.storeProductId,
-    required this.isAdditional,
+    this.storeProductId = '',
+    this.isAdditional = false,
   });
 
   /// ISO 4217 currency code for the payment

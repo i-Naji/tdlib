@@ -7,8 +7,8 @@ part of '../tdapi.dart';
 final class GiftChatThemes extends TdObject {
   /// Contains a list of chat themes based on upgraded gifts
   const GiftChatThemes({
-    required this.themes,
-    required this.nextOffset,
+    this.themes = const [],
+    this.nextOffset = '',
     this.extra,
     this.clientId,
   });

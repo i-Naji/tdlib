@@ -9,9 +9,9 @@ part of '../tdapi.dart';
 final class GetUserLink extends TdFunction<UserLink> {
   /// Returns an HTTPS link that can be used to get information about the current user
   const GetUserLink({
-    required this.removeMessagesFee,
-    required this.returnPermanentLink,
-    required this.revokePreviousLinks,
+    this.removeMessagesFee = false,
+    this.returnPermanentLink = false,
+    this.revokePreviousLinks = false,
   });
 
   /// Pass true to get a link that allows other users to send unpaid messages to the current user. By default, a temporary link is returned in this case

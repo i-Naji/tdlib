@@ -7,20 +7,20 @@ part of '../tdapi.dart';
 final class BusinessBotRights extends TdObject {
   /// Describes rights of a business bot
   const BusinessBotRights({
-    required this.canReply,
-    required this.canReadMessages,
-    required this.canDeleteSentMessages,
-    required this.canDeleteAllMessages,
-    required this.canEditName,
-    required this.canEditBio,
-    required this.canEditProfilePhoto,
-    required this.canEditUsername,
-    required this.canViewGiftsAndStars,
-    required this.canSellGifts,
-    required this.canChangeGiftSettings,
-    required this.canTransferAndUpgradeGifts,
-    required this.canTransferStars,
-    required this.canManageStories,
+    this.canReply = false,
+    this.canReadMessages = false,
+    this.canDeleteSentMessages = false,
+    this.canDeleteAllMessages = false,
+    this.canEditName = false,
+    this.canEditBio = false,
+    this.canEditProfilePhoto = false,
+    this.canEditUsername = false,
+    this.canViewGiftsAndStars = false,
+    this.canSellGifts = false,
+    this.canChangeGiftSettings = false,
+    this.canTransferAndUpgradeGifts = false,
+    this.canTransferStars = false,
+    this.canManageStories = false,
   });
 
   /// True, if the bot can send and edit messages in the private chats that had incoming messages in the last 24 hours

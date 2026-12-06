@@ -12,8 +12,8 @@ final class SendGift extends TdFunction<Ok> {
     required this.giftId,
     required this.ownerId,
     required this.text,
-    required this.isPrivate,
-    required this.payForUpgrade,
+    this.isPrivate = false,
+    this.payForUpgrade = false,
   });
 
   /// Identifier of the gift to send

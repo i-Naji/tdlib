@@ -9,7 +9,7 @@ part of '../tdapi.dart';
 final class ReplaceTonWallet extends TdFunction<Ok> {
   /// Replaces the current TON wallet with another existing v6r2 wallet or changes the private key of the current TON wallet; can be used only if getOption("can_use_ton_wallet")
   const ReplaceTonWallet({
-    required this.password,
+    this.password = '',
     required this.anchorPublicKey,
     required this.proof,
   });

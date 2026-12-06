@@ -11,7 +11,7 @@ final class SendTonConnectSessionConnectResult extends TdFunction<Ok> {
   const SendTonConnectSessionConnectResult({
     required this.sessionId,
     required this.challengeAnswer,
-    required this.isError,
+    this.isError = false,
     required this.body,
     required this.traceId,
   });

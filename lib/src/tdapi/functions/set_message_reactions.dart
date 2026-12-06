@@ -11,8 +11,8 @@ final class SetMessageReactions extends TdFunction<Ok> {
   const SetMessageReactions({
     required this.chatId,
     required this.messageId,
-    required this.reactionTypes,
-    required this.isBig,
+    this.reactionTypes = const [],
+    this.isBig = false,
   });
 
   /// Identifier of the chat to which the message belongs

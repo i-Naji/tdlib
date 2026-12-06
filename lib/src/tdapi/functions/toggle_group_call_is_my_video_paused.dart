@@ -10,7 +10,7 @@ final class ToggleGroupCallIsMyVideoPaused extends TdFunction<Ok> {
   /// Toggles whether the current user's video is paused
   const ToggleGroupCallIsMyVideoPaused({
     required this.groupCallId,
-    required this.isMyVideoPaused,
+    this.isMyVideoPaused = false,
   });
 
   /// Group call identifier

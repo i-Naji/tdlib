@@ -8,12 +8,12 @@ final class TonWalletTransaction extends TdObject {
   /// Represents a transaction with the TON wallet of the current user
   const TonWalletTransaction({
     required this.id,
-    required this.peerAddress,
-    required this.peerUserId,
-    required this.peerDomain,
+    this.peerAddress = '',
+    this.peerUserId = 0,
+    this.peerDomain = '',
     required this.date,
     required this.feeAmount,
-    required this.isSuspectedSpam,
+    this.isSuspectedSpam = false,
     required this.state,
     required this.type,
     this.extra,

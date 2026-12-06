@@ -9,7 +9,7 @@ final class AvailableGift extends TdObject {
   const AvailableGift({
     required this.gift,
     required this.resaleCount,
-    required this.minResaleStarCount,
+    this.minResaleStarCount = 0,
     required this.title,
   });
 

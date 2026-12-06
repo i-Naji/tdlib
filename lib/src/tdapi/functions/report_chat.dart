@@ -11,7 +11,7 @@ final class ReportChat extends TdFunction<ReportChatResult> {
   const ReportChat({
     required this.chatId,
     required this.optionId,
-    required this.messageIds,
+    this.messageIds = const [],
     required this.text,
   });
 

@@ -8,20 +8,20 @@ final class Invoice extends TdObject {
   /// Product invoice
   const Invoice({
     required this.currency,
-    required this.priceParts,
-    required this.subscriptionPeriod,
+    this.priceParts = const [],
+    this.subscriptionPeriod = 0,
     required this.maxTipAmount,
-    required this.suggestedTipAmounts,
+    this.suggestedTipAmounts = const [],
     required this.recurringPaymentTermsOfServiceUrl,
     required this.termsOfServiceUrl,
-    required this.isTest,
-    required this.needName,
-    required this.needPhoneNumber,
-    required this.needEmailAddress,
-    required this.needShippingAddress,
-    required this.sendPhoneNumberToProvider,
-    required this.sendEmailAddressToProvider,
-    required this.isFlexible,
+    this.isTest = false,
+    this.needName = false,
+    this.needPhoneNumber = false,
+    this.needEmailAddress = false,
+    this.needShippingAddress = false,
+    this.sendPhoneNumberToProvider = false,
+    this.sendEmailAddressToProvider = false,
+    this.isFlexible = false,
   });
 
   /// ISO 4217 currency code

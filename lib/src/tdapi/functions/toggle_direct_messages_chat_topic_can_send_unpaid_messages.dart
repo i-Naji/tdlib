@@ -12,8 +12,8 @@ final class ToggleDirectMessagesChatTopicCanSendUnpaidMessages
   const ToggleDirectMessagesChatTopicCanSendUnpaidMessages({
     required this.chatId,
     required this.topicId,
-    required this.canSendUnpaidMessages,
-    required this.refundPayments,
+    this.canSendUnpaidMessages = false,
+    this.refundPayments = false,
   });
 
   /// Chat identifier

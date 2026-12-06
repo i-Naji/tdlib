@@ -10,7 +10,7 @@ final class InputPaidMedia extends TdObject {
     required this.type,
     required this.media,
     this.thumbnail,
-    required this.addedStickerFileIds,
+    this.addedStickerFileIds = const [],
     required this.width,
     required this.height,
   });

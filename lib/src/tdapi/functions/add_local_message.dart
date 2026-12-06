@@ -12,7 +12,7 @@ final class AddLocalMessage extends TdFunction<Message> {
     required this.chatId,
     required this.senderId,
     this.replyTo,
-    required this.disableNotification,
+    this.disableNotification = false,
     required this.inputMessageContent,
   });
 

@@ -212,7 +212,7 @@ final class SuggestedActionConvertToBroadcastGroup extends SuggestedAction {
 /// Suggests that the user set a 2-step verification password to be able to log in again
 final class SuggestedActionSetPassword extends SuggestedAction {
   /// Suggests that the user set a 2-step verification password to be able to log in again
-  const SuggestedActionSetPassword({required this.authorizationDelay});
+  const SuggestedActionSetPassword({this.authorizationDelay = 0});
 
   /// The number of days to pass between consecutive authorizations if the user declines to set a password; if 0, then the user is advised to set the password for security reasons
   final int authorizationDelay;
@@ -527,7 +527,7 @@ final class SuggestedActionCustom extends SuggestedAction {
 /// Suggests that the user add a login email address. Call isLoginEmailAddressRequired, and then setLoginEmailAddress or checkLoginEmailAddressCode to change the login email address
 final class SuggestedActionSetLoginEmailAddress extends SuggestedAction {
   /// Suggests that the user add a login email address. Call isLoginEmailAddressRequired, and then setLoginEmailAddress or checkLoginEmailAddressCode to change the login email address
-  const SuggestedActionSetLoginEmailAddress({required this.canBeHidden});
+  const SuggestedActionSetLoginEmailAddress({this.canBeHidden = false});
 
   /// True, if the suggested action can be hidden using hideSuggestedAction. Otherwise, the user must not be able to use the application without setting up the email address
   final bool canBeHidden;

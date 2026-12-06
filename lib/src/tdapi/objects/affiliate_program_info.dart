@@ -8,7 +8,7 @@ final class AffiliateProgramInfo extends TdObject {
   /// Contains information about an active affiliate program
   const AffiliateProgramInfo({
     required this.parameters,
-    required this.endDate,
+    this.endDate = 0,
     required this.dailyRevenuePerUserAmount,
   });
 

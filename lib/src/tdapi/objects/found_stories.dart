@@ -8,8 +8,8 @@ final class FoundStories extends TdObject {
   /// Contains a list of stories found by a search
   const FoundStories({
     required this.totalCount,
-    required this.stories,
-    required this.nextOffset,
+    this.stories = const [],
+    this.nextOffset = '',
     this.extra,
     this.clientId,
   });

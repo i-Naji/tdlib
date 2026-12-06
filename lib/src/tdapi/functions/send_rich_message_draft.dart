@@ -10,10 +10,10 @@ final class SendRichMessageDraft extends TdFunction<Ok> {
   /// Sends a draft for a rich message being generated; for bots only
   const SendRichMessageDraft({
     required this.chatId,
-    required this.forumTopicId,
+    this.forumTopicId = 0,
     required this.draftId,
-    required this.canStop,
-    required this.keepOnStop,
+    this.canStop = false,
+    this.keepOnStop = false,
     required this.message,
   });
 

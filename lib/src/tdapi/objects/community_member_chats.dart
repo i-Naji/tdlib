@@ -7,8 +7,8 @@ part of '../tdapi.dart';
 final class CommunityMemberChats extends TdObject {
   /// Contains information about chats in a community that are joined or owned by a member of the community
   const CommunityMemberChats({
-    required this.ownedChatIds,
-    required this.joinedChatIds,
+    this.ownedChatIds = const [],
+    this.joinedChatIds = const [],
     this.extra,
     this.clientId,
   });

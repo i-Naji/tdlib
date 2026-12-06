@@ -9,8 +9,8 @@ final class ChatAdministrator extends TdObject {
   const ChatAdministrator({
     required this.userId,
     required this.customTitle,
-    required this.isOwner,
-    required this.canBeEdited,
+    this.isOwner = false,
+    this.canBeEdited = false,
   });
 
   /// User identifier of the administrator

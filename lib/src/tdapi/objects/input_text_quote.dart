@@ -8,7 +8,7 @@ final class InputTextQuote extends TdObject {
   /// Describes manually chosen quote from another message
   const InputTextQuote({
     required this.text,
-    required this.richTexts,
+    this.richTexts = const [],
     required this.position,
   });
 

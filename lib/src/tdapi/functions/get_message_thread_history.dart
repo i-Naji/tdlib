@@ -11,7 +11,7 @@ final class GetMessageThreadHistory extends TdFunction<Messages> {
   const GetMessageThreadHistory({
     required this.chatId,
     required this.messageId,
-    required this.fromMessageId,
+    this.fromMessageId = 0,
     required this.offset,
     required this.limit,
   });

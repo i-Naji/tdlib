@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// A simple object containing a vector of numbers; for testing only
 final class TestVectorInt extends TdObject {
   /// A simple object containing a vector of numbers; for testing only
-  const TestVectorInt({required this.value, this.extra, this.clientId});
+  const TestVectorInt({this.value = const [], this.extra, this.clientId});
 
   /// Vector of numbers
   final List<int> value;

@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class SetStickerKeywords extends TdFunction<Ok> {
   /// Changes the list of keywords of a sticker. The sticker must belong to a regular or custom emoji sticker set that is owned by the current user
-  const SetStickerKeywords({required this.sticker, required this.keywords});
+  const SetStickerKeywords({required this.sticker, this.keywords = const []});
 
   /// Sticker
   final InputFile sticker;

@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class UserPrivacySettingRules extends TdObject {
   /// A list of privacy rules. Rules are matched in the specified order. The first matched rule defines the privacy setting for a given user. If no rule matches, the action is not allowed
   const UserPrivacySettingRules({
-    required this.rules,
+    this.rules = const [],
     this.extra,
     this.clientId,
   });

@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a list of tags used in Saved Messages
 final class SavedMessagesTags extends TdObject {
   /// Contains a list of tags used in Saved Messages
-  const SavedMessagesTags({required this.tags, this.extra, this.clientId});
+  const SavedMessagesTags({this.tags = const [], this.extra, this.clientId});
 
   /// List of tags
   final List<SavedMessagesTag> tags;

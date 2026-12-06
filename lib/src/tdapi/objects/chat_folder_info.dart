@@ -11,8 +11,8 @@ final class ChatFolderInfo extends TdObject {
     required this.name,
     required this.icon,
     required this.colorId,
-    required this.isShareable,
-    required this.hasMyInviteLinks,
+    this.isShareable = false,
+    this.hasMyInviteLinks = false,
     this.extra,
     this.clientId,
   });

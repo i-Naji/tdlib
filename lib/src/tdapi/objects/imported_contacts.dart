@@ -7,8 +7,8 @@ part of '../tdapi.dart';
 final class ImportedContacts extends TdObject {
   /// Represents the result of an importContacts request
   const ImportedContacts({
-    required this.userIds,
-    required this.importerCount,
+    this.userIds = const [],
+    this.importerCount = const [],
     this.extra,
     this.clientId,
   });

@@ -48,7 +48,7 @@ final class GiveawayInfoOngoing extends GiveawayInfo {
   const GiveawayInfoOngoing({
     required this.creationDate,
     required this.status,
-    required this.isEnded,
+    this.isEnded = false,
     this.extra,
     this.clientId,
   });
@@ -118,12 +118,12 @@ final class GiveawayInfoCompleted extends GiveawayInfo {
   const GiveawayInfoCompleted({
     required this.creationDate,
     required this.actualWinnersSelectionDate,
-    required this.wasRefunded,
-    required this.isWinner,
+    this.wasRefunded = false,
+    this.isWinner = false,
     required this.winnerCount,
     required this.activationCount,
     required this.giftCode,
-    required this.wonStarCount,
+    this.wonStarCount = 0,
     this.extra,
     this.clientId,
   });

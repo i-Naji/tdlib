@@ -9,9 +9,9 @@ part of '../tdapi.dart';
 final class SearchFileDownloads extends TdFunction<FoundFileDownloads> {
   /// Searches for files in the file download list or recently downloaded files from the list
   const SearchFileDownloads({
-    required this.query,
-    required this.onlyActive,
-    required this.onlyCompleted,
+    this.query = '',
+    this.onlyActive = false,
+    this.onlyCompleted = false,
     required this.offset,
     required this.limit,
   });

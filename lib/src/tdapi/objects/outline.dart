@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Represents outline of an image
 final class Outline extends TdObject {
   /// Represents outline of an image
-  const Outline({required this.paths, this.extra, this.clientId});
+  const Outline({this.paths = const [], this.extra, this.clientId});
 
   /// The list of closed vector paths
   final List<ClosedVectorPath> paths;

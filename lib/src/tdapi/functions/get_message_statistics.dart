@@ -11,7 +11,7 @@ final class GetMessageStatistics extends TdFunction<MessageStatistics> {
   const GetMessageStatistics({
     required this.chatId,
     required this.messageId,
-    required this.isDark,
+    this.isDark = false,
   });
 
   /// Chat identifier

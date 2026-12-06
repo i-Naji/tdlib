@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [ChatStatistics].
 final class GetChatStatistics extends TdFunction<ChatStatistics> {
   /// Returns detailed statistics about a chat. Currently, this method can be used only for supergroups and channels. Can be used only if supergroupFullInfo.can_get_statistics == true
-  const GetChatStatistics({required this.chatId, required this.isDark});
+  const GetChatStatistics({required this.chatId, this.isDark = false});
 
   /// Chat identifier
   final int chatId;

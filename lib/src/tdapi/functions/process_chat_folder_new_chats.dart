@@ -10,7 +10,7 @@ final class ProcessChatFolderNewChats extends TdFunction<Ok> {
   /// Processes new chats added to a shareable chat folder by its owner
   const ProcessChatFolderNewChats({
     required this.chatFolderId,
-    required this.addedChatIds,
+    this.addedChatIds = const [],
   });
 
   /// Chat folder identifier

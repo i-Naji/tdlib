@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a list of chat lists
 final class ChatLists extends TdObject {
   /// Contains a list of chat lists
-  const ChatLists({required this.chatLists, this.extra, this.clientId});
+  const ChatLists({this.chatLists = const [], this.extra, this.clientId});
 
   /// List of chat lists
   final List<ChatList> chatLists;

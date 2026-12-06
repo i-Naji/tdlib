@@ -47,7 +47,7 @@ final class UndecodedTonTransactionType extends TonTransactionType {
 /// The transaction is a deposit of Grams from Fragment
 final class TonTransactionTypeFragmentDeposit extends TonTransactionType {
   /// The transaction is a deposit of Grams from Fragment
-  const TonTransactionTypeFragmentDeposit({required this.isGift, this.sticker});
+  const TonTransactionTypeFragmentDeposit({this.isGift = false, this.sticker});
 
   /// True, if the transaction is a gift from another user
   final bool isGift;
@@ -249,7 +249,7 @@ final class TonTransactionTypeUpgradedGiftSale extends TonTransactionType {
     required this.gift,
     required this.commissionPerMille,
     required this.commissionGramAmount,
-    required this.viaOffer,
+    this.viaOffer = false,
   });
 
   /// Identifier of the user who bought the gift

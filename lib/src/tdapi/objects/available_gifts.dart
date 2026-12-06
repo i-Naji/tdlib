@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains a list of gifts that can be sent to another user or channel chat
 final class AvailableGifts extends TdObject {
   /// Contains a list of gifts that can be sent to another user or channel chat
-  const AvailableGifts({required this.gifts, this.extra, this.clientId});
+  const AvailableGifts({this.gifts = const [], this.extra, this.clientId});
 
   /// The list of gifts
   final List<AvailableGift> gifts;

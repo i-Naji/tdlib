@@ -12,7 +12,7 @@ final class LaunchPrepaidGiveaway extends TdFunction<Ok> {
     required this.giveawayId,
     required this.parameters,
     required this.winnerCount,
-    required this.starCount,
+    this.starCount = 0,
   });
 
   /// Unique identifier of the prepaid giveaway

@@ -8,7 +8,7 @@ final class Messages extends TdObject {
   /// Contains a list of messages
   const Messages({
     required this.totalCount,
-    required this.messages,
+    this.messages = const [],
     this.extra,
     this.clientId,
   });

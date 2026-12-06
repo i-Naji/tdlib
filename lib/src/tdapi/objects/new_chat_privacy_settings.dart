@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class NewChatPrivacySettings extends TdObject {
   /// Contains privacy settings for chats with non-contacts
   const NewChatPrivacySettings({
-    required this.allowNewChatsFromUnknownUsers,
+    this.allowNewChatsFromUnknownUsers = false,
     required this.incomingPaidMessageStarCount,
     this.extra,
     this.clientId,

@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class StarGiveawayPaymentOptions extends TdObject {
   /// Contains a list of options for creating a Telegram Star giveaway
   const StarGiveawayPaymentOptions({
-    required this.options,
+    this.options = const [],
     this.extra,
     this.clientId,
   });

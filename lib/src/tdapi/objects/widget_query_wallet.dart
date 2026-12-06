@@ -9,7 +9,7 @@ final class WidgetQueryWallet extends TdObject {
   const WidgetQueryWallet({
     required this.address,
     required this.gramAmount,
-    required this.publicKey,
+    this.publicKey = '',
     required this.stateInit,
   });
 

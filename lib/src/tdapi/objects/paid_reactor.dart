@@ -9,9 +9,9 @@ final class PaidReactor extends TdObject {
   const PaidReactor({
     this.senderId,
     required this.starCount,
-    required this.isTop,
-    required this.isMe,
-    required this.isAnonymous,
+    this.isTop = false,
+    this.isMe = false,
+    this.isAnonymous = false,
   });
 
   /// Identifier of the user or chat that added the reactions; may be null for anonymous reactors that aren't the current user

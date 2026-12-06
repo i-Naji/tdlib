@@ -317,7 +317,7 @@ final class InputPageBlockAnchor extends InputPageBlock {
 /// A list of data blocks
 final class InputPageBlockList extends InputPageBlock {
   /// A list of data blocks
-  const InputPageBlockList({required this.items});
+  const InputPageBlockList({this.items = const []});
 
   /// The items of the list
   final List<InputPageBlockListItem> items;
@@ -353,7 +353,7 @@ final class InputPageBlockList extends InputPageBlock {
 /// A block quote
 final class InputPageBlockBlockQuote extends InputPageBlock {
   /// A block quote
-  const InputPageBlockBlockQuote({required this.blocks, this.credit});
+  const InputPageBlockBlockQuote({this.blocks = const [], this.credit});
 
   /// Quote blocks
   final List<InputPageBlock> blocks;
@@ -399,7 +399,10 @@ final class InputPageBlockBlockQuote extends InputPageBlock {
 /// An expandable block quote
 final class InputPageBlockExpandableBlockQuote extends InputPageBlock {
   /// An expandable block quote
-  const InputPageBlockExpandableBlockQuote({required this.blocks, this.credit});
+  const InputPageBlockExpandableBlockQuote({
+    this.blocks = const [],
+    this.credit,
+  });
 
   /// Quote blocks
   final List<InputPageBlock> blocks;
@@ -492,7 +495,7 @@ final class InputPageBlockAnimation extends InputPageBlock {
   const InputPageBlockAnimation({
     required this.animation,
     this.caption,
-    required this.hasSpoiler,
+    this.hasSpoiler = false,
   });
 
   /// The animation to be sent
@@ -632,7 +635,7 @@ final class InputPageBlockPhoto extends InputPageBlock {
   const InputPageBlockPhoto({
     required this.photo,
     this.caption,
-    required this.hasSpoiler,
+    this.hasSpoiler = false,
   });
 
   /// The photo to be sent
@@ -686,7 +689,7 @@ final class InputPageBlockVideo extends InputPageBlock {
   const InputPageBlockVideo({
     required this.video,
     this.caption,
-    required this.hasSpoiler,
+    this.hasSpoiler = false,
   });
 
   /// The video to be sent
@@ -780,7 +783,7 @@ final class InputPageBlockVoiceNote extends InputPageBlock {
 /// A collage
 final class InputPageBlockCollage extends InputPageBlock {
   /// A collage
-  const InputPageBlockCollage({required this.blocks, this.caption});
+  const InputPageBlockCollage({this.blocks = const [], this.caption});
 
   /// Collage item contents
   final List<InputPageBlock> blocks;
@@ -826,7 +829,7 @@ final class InputPageBlockCollage extends InputPageBlock {
 /// A slideshow
 final class InputPageBlockSlideshow extends InputPageBlock {
   /// A slideshow
-  const InputPageBlockSlideshow({required this.blocks, this.caption});
+  const InputPageBlockSlideshow({this.blocks = const [], this.caption});
 
   /// Slideshow item contents
   final List<InputPageBlock> blocks;
@@ -874,10 +877,10 @@ final class InputPageBlockTable extends InputPageBlock {
   /// A table
   const InputPageBlockTable({
     required this.caption,
-    required this.cells,
-    required this.isBordered,
-    required this.isStriped,
-    required this.isCompact,
+    this.cells = const [],
+    this.isBordered = false,
+    this.isStriped = false,
+    this.isCompact = false,
   });
 
   /// Table caption
@@ -952,8 +955,8 @@ final class InputPageBlockDetails extends InputPageBlock {
   /// A collapsible block
   const InputPageBlockDetails({
     required this.header,
-    required this.blocks,
-    required this.isOpen,
+    this.blocks = const [],
+    this.isOpen = false,
   });
 
   /// Always visible heading for the block
@@ -1077,7 +1080,7 @@ final class InputPageBlockMap extends InputPageBlock {
 /// A list of buttons shown in a row
 final class InputPageBlockButtonRow extends InputPageBlock {
   /// A list of buttons shown in a row
-  const InputPageBlockButtonRow({required this.buttons, this.align});
+  const InputPageBlockButtonRow({this.buttons = const [], this.align});
 
   /// The buttons
   final List<InlineButton> buttons;

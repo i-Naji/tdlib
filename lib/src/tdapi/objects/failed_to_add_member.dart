@@ -8,8 +8,8 @@ final class FailedToAddMember extends TdObject {
   /// Contains information about a user who has failed to be added to a chat
   const FailedToAddMember({
     required this.userId,
-    required this.premiumWouldAllowInvite,
-    required this.premiumRequiredToSendMessages,
+    this.premiumWouldAllowInvite = false,
+    this.premiumRequiredToSendMessages = false,
   });
 
   /// User identifier

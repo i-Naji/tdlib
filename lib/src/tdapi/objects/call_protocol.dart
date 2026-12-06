@@ -7,11 +7,11 @@ part of '../tdapi.dart';
 final class CallProtocol extends TdObject {
   /// Specifies the supported call protocols
   const CallProtocol({
-    required this.udpP2p,
-    required this.udpReflector,
+    this.udpP2p = false,
+    this.udpReflector = false,
     required this.minLayer,
     required this.maxLayer,
-    required this.libraryVersions,
+    this.libraryVersions = const [],
   });
 
   /// True, if UDP peer-to-peer connections are supported

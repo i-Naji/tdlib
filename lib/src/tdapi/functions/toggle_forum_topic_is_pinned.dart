@@ -11,7 +11,7 @@ final class ToggleForumTopicIsPinned extends TdFunction<Ok> {
   const ToggleForumTopicIsPinned({
     required this.chatId,
     required this.forumTopicId,
-    required this.isPinned,
+    this.isPinned = false,
   });
 
   /// Chat identifier

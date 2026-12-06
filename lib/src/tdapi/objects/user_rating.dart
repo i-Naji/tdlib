@@ -8,10 +8,10 @@ final class UserRating extends TdObject {
   /// Contains description of user rating
   const UserRating({
     required this.level,
-    required this.isMaximumLevelReached,
+    this.isMaximumLevelReached = false,
     required this.rating,
     required this.currentLevelRating,
-    required this.nextLevelRating,
+    this.nextLevelRating = 0,
   });
 
   /// The level of the user; may be negative

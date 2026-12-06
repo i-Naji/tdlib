@@ -8,10 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class SetChatDiscussionGroup extends TdFunction<Ok> {
   /// Changes the discussion group of a channel chat; requires can_change_info administrator right in the channel if it is specified
-  const SetChatDiscussionGroup({
-    required this.chatId,
-    required this.discussionChatId,
-  });
+  const SetChatDiscussionGroup({this.chatId = 0, this.discussionChatId = 0});
 
   /// Identifier of the channel chat. Pass 0 to remove a link from the supergroup passed in the second argument to a linked channel chat (requires can_pin_messages member right in the supergroup)
   final int chatId;

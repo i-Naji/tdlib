@@ -7,11 +7,11 @@ part of '../tdapi.dart';
 final class OnRampPaymentAvailability extends TdObject {
   /// Describes availability of cryptocurrency purchase through an on-ramp provider
   const OnRampPaymentAvailability({
-    required this.isAllowed,
-    required this.isPurchaseAllowed,
-    required this.methods,
+    this.isAllowed = false,
+    this.isPurchaseAllowed = false,
+    this.methods = const [],
     required this.countryCode,
-    required this.state,
+    this.state = '',
     this.extra,
     this.clientId,
   });

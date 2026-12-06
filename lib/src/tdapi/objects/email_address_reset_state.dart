@@ -47,7 +47,7 @@ final class UndecodedEmailAddressResetState extends EmailAddressResetState {
 /// The email address can be reset after the given period. Call resetAuthenticationEmailAddress to reset it and allow the user to authorize with a code sent to the user's phone number
 final class EmailAddressResetStateAvailable extends EmailAddressResetState {
   /// The email address can be reset after the given period. Call resetAuthenticationEmailAddress to reset it and allow the user to authorize with a code sent to the user's phone number
-  const EmailAddressResetStateAvailable({required this.waitPeriod});
+  const EmailAddressResetStateAvailable({this.waitPeriod = 0});
 
   /// Time required to wait before the email address can be reset; 0 if the user is subscribed to Telegram Premium
   final int waitPeriod;

@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Represents a list of emojis
 final class Emojis extends TdObject {
   /// Represents a list of emojis
-  const Emojis({required this.emojis, this.extra, this.clientId});
+  const Emojis({this.emojis = const [], this.extra, this.clientId});
 
   /// List of emojis
   final List<String> emojis;

@@ -7,11 +7,11 @@ part of '../tdapi.dart';
 final class LinkPreviewOptions extends TdObject {
   /// Options to be used for generation of a link preview
   const LinkPreviewOptions({
-    required this.isDisabled,
-    required this.url,
-    required this.forceSmallMedia,
-    required this.forceLargeMedia,
-    required this.showAboveText,
+    this.isDisabled = false,
+    this.url = '',
+    this.forceSmallMedia = false,
+    this.forceLargeMedia = false,
+    this.showAboveText = false,
   });
 
   /// True, if the link preview must be disabled

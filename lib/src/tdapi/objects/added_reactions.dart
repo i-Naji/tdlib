@@ -8,8 +8,8 @@ final class AddedReactions extends TdObject {
   /// Represents a list of reactions added to a message
   const AddedReactions({
     required this.totalCount,
-    required this.reactions,
-    required this.nextOffset,
+    this.reactions = const [],
+    this.nextOffset = '',
     this.extra,
     this.clientId,
   });

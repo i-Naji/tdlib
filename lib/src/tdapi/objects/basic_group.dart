@@ -10,8 +10,8 @@ final class BasicGroup extends TdObject {
     required this.id,
     required this.memberCount,
     required this.status,
-    required this.isActive,
-    required this.upgradedToSupergroupId,
+    this.isActive = false,
+    this.upgradedToSupergroupId = 0,
     this.extra,
     this.clientId,
   });

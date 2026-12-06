@@ -10,8 +10,8 @@ final class DeleteMessages extends TdFunction<Ok> {
   /// Deletes messages
   const DeleteMessages({
     required this.chatId,
-    required this.messageIds,
-    required this.revoke,
+    this.messageIds = const [],
+    this.revoke = false,
   });
 
   /// Chat identifier

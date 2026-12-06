@@ -11,7 +11,7 @@ final class ReadFilePart extends TdFunction<Data> {
   const ReadFilePart({
     required this.fileId,
     required this.offset,
-    required this.count,
+    this.count = 0,
   });
 
   /// Identifier of the file. The file must be located in the TDLib file cache

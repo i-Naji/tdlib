@@ -127,7 +127,7 @@ final class ReportSponsoredResultOptionRequired extends ReportSponsoredResult {
   /// The user must choose an option to report the message and repeat the request with the chosen option
   const ReportSponsoredResultOptionRequired({
     required this.title,
-    required this.options,
+    this.options = const [],
     this.extra,
     this.clientId,
   });

@@ -91,7 +91,7 @@ final class ChatEventMessageDeleted extends ChatEventAction {
   /// A message was deleted
   const ChatEventMessageDeleted({
     required this.message,
-    required this.canReportAntiSpamFalsePositive,
+    this.canReportAntiSpamFalsePositive = false,
   });
 
   /// Deleted message
@@ -263,7 +263,7 @@ final class ChatEventMemberJoinedByInviteLink extends ChatEventAction {
   /// A new member joined the chat via an invite link
   const ChatEventMemberJoinedByInviteLink({
     required this.inviteLink,
-    required this.viaChatFolderInviteLink,
+    this.viaChatFolderInviteLink = false,
   });
 
   /// Invite link used to join the chat
@@ -1118,8 +1118,8 @@ final class ChatEventSlowModeDelayChanged extends ChatEventAction {
 final class ChatEventStickerSetChanged extends ChatEventAction {
   /// The supergroup sticker set was changed
   const ChatEventStickerSetChanged({
-    required this.oldStickerSetId,
-    required this.newStickerSetId,
+    this.oldStickerSetId = 0,
+    this.newStickerSetId = 0,
   });
 
   /// Previous identifier of the chat sticker set; 0 if none
@@ -1164,8 +1164,8 @@ final class ChatEventStickerSetChanged extends ChatEventAction {
 final class ChatEventCustomEmojiStickerSetChanged extends ChatEventAction {
   /// The supergroup sticker set with allowed custom emoji was changed
   const ChatEventCustomEmojiStickerSetChanged({
-    required this.oldStickerSetId,
-    required this.newStickerSetId,
+    this.oldStickerSetId = 0,
+    this.newStickerSetId = 0,
   });
 
   /// Previous identifier of the chat sticker set; 0 if none
@@ -1298,8 +1298,8 @@ final class ChatEventUsernameChanged extends ChatEventAction {
 final class ChatEventActiveUsernamesChanged extends ChatEventAction {
   /// The chat active usernames were changed
   const ChatEventActiveUsernamesChanged({
-    required this.oldUsernames,
-    required this.newUsernames,
+    this.oldUsernames = const [],
+    this.newUsernames = const [],
   });
 
   /// Previous list of active usernames
@@ -1345,9 +1345,9 @@ final class ChatEventAccentColorChanged extends ChatEventAction {
   /// The chat accent color or background custom emoji were changed
   const ChatEventAccentColorChanged({
     required this.oldAccentColorId,
-    required this.oldBackgroundCustomEmojiId,
+    this.oldBackgroundCustomEmojiId = 0,
     required this.newAccentColorId,
-    required this.newBackgroundCustomEmojiId,
+    this.newBackgroundCustomEmojiId = 0,
   });
 
   /// Previous identifier of chat accent color
@@ -1413,9 +1413,9 @@ final class ChatEventProfileAccentColorChanged extends ChatEventAction {
   /// The chat's profile accent color or profile background custom emoji were changed
   const ChatEventProfileAccentColorChanged({
     required this.oldProfileAccentColorId,
-    required this.oldProfileBackgroundCustomEmojiId,
+    this.oldProfileBackgroundCustomEmojiId = 0,
     required this.newProfileAccentColorId,
-    required this.newProfileBackgroundCustomEmojiId,
+    this.newProfileBackgroundCustomEmojiId = 0,
   });
 
   /// Previous identifier of the chat's profile accent color; -1 if none
@@ -1486,9 +1486,7 @@ final class ChatEventProfileAccentColorChanged extends ChatEventAction {
 /// The has_protected_content setting of a chat was toggled
 final class ChatEventHasProtectedContentToggled extends ChatEventAction {
   /// The has_protected_content setting of a chat was toggled
-  const ChatEventHasProtectedContentToggled({
-    required this.hasProtectedContent,
-  });
+  const ChatEventHasProtectedContentToggled({this.hasProtectedContent = false});
 
   /// New value of has_protected_content
   final bool hasProtectedContent;
@@ -1524,7 +1522,7 @@ final class ChatEventHasProtectedContentToggled extends ChatEventAction {
 /// The can_invite_users permission of a supergroup chat was toggled
 final class ChatEventInvitesToggled extends ChatEventAction {
   /// The can_invite_users permission of a supergroup chat was toggled
-  const ChatEventInvitesToggled({required this.canInviteUsers});
+  const ChatEventInvitesToggled({this.canInviteUsers = false});
 
   /// New value of the can_invite_users permission
   final bool canInviteUsers;
@@ -1560,7 +1558,7 @@ final class ChatEventInvitesToggled extends ChatEventAction {
 final class ChatEventIsAllHistoryAvailableToggled extends ChatEventAction {
   /// The is_all_history_available setting of a supergroup was toggled
   const ChatEventIsAllHistoryAvailableToggled({
-    required this.isAllHistoryAvailable,
+    this.isAllHistoryAvailable = false,
   });
 
   /// New value of is_all_history_available
@@ -1600,7 +1598,7 @@ final class ChatEventHasAggressiveAntiSpamEnabledToggled
     extends ChatEventAction {
   /// The has_aggressive_anti_spam_enabled setting of a supergroup was toggled
   const ChatEventHasAggressiveAntiSpamEnabledToggled({
-    required this.hasAggressiveAntiSpamEnabled,
+    this.hasAggressiveAntiSpamEnabled = false,
   });
 
   /// New value of has_aggressive_anti_spam_enabled
@@ -1642,7 +1640,7 @@ final class ChatEventHasAggressiveAntiSpamEnabledToggled
 /// The sign_messages setting of a channel was toggled
 final class ChatEventSignMessagesToggled extends ChatEventAction {
   /// The sign_messages setting of a channel was toggled
-  const ChatEventSignMessagesToggled({required this.signMessages});
+  const ChatEventSignMessagesToggled({this.signMessages = false});
 
   /// New value of sign_messages
   final bool signMessages;
@@ -1677,7 +1675,7 @@ final class ChatEventSignMessagesToggled extends ChatEventAction {
 /// The show_message_sender setting of a channel was toggled
 final class ChatEventShowMessageSenderToggled extends ChatEventAction {
   /// The show_message_sender setting of a channel was toggled
-  const ChatEventShowMessageSenderToggled({required this.showMessageSender});
+  const ChatEventShowMessageSenderToggled({this.showMessageSender = false});
 
   /// New value of show_message_sender
   final bool showMessageSender;
@@ -1714,7 +1712,7 @@ final class ChatEventShowMessageSenderToggled extends ChatEventAction {
 final class ChatEventAutomaticTranslationToggled extends ChatEventAction {
   /// The has_automatic_translation setting of a channel was toggled
   const ChatEventAutomaticTranslationToggled({
-    required this.hasAutomaticTranslation,
+    this.hasAutomaticTranslation = false,
   });
 
   /// New value of has_automatic_translation
@@ -1935,7 +1933,7 @@ final class ChatEventVideoChatMuteNewParticipantsToggled
     extends ChatEventAction {
   /// The mute_new_participants setting of a video chat was toggled
   const ChatEventVideoChatMuteNewParticipantsToggled({
-    required this.muteNewParticipants,
+    this.muteNewParticipants = false,
   });
 
   /// New value of the mute_new_participants setting
@@ -1977,7 +1975,7 @@ final class ChatEventVideoChatParticipantIsMutedToggled
   /// A video chat participant was muted or unmuted
   const ChatEventVideoChatParticipantIsMutedToggled({
     required this.participantId,
-    required this.isMuted,
+    this.isMuted = false,
   });
 
   /// Identifier of the affected group call participant
@@ -2072,7 +2070,7 @@ final class ChatEventVideoChatParticipantVolumeLevelChanged
 /// The is_forum setting of a supergroup was toggled
 final class ChatEventIsForumToggled extends ChatEventAction {
   /// The is_forum setting of a supergroup was toggled
-  const ChatEventIsForumToggled({required this.isForum});
+  const ChatEventIsForumToggled({this.isForum = false});
 
   /// New value of is_forum
   final bool isForum;

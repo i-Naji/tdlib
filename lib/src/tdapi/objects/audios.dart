@@ -8,7 +8,7 @@ final class Audios extends TdObject {
   /// Contains a list of audio files
   const Audios({
     required this.totalCount,
-    required this.audios,
+    this.audios = const [],
     this.extra,
     this.clientId,
   });

@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Chat].
 final class CreateBasicGroupChat extends TdFunction<Chat> {
   /// Returns an existing chat corresponding to a known basic group
-  const CreateBasicGroupChat({required this.basicGroupId, required this.force});
+  const CreateBasicGroupChat({required this.basicGroupId, this.force = false});
 
   /// Basic group identifier
   final int basicGroupId;

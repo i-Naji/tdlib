@@ -9,7 +9,7 @@ final class PremiumGiftPaymentOption extends TdObject {
   const PremiumGiftPaymentOption({
     required this.currency,
     required this.amount,
-    required this.starCount,
+    this.starCount = 0,
     required this.discountPercentage,
     required this.monthCount,
     required this.storeProductId,

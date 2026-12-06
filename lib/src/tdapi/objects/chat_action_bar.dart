@@ -45,7 +45,7 @@ final class UndecodedChatActionBar extends ChatActionBar {
 /// The chat can be reported as spam using the method reportChat with an empty option_id and message_ids. If the chat is a private chat with a user with an emoji status, then a notice about emoji status usage must be shown
 final class ChatActionBarReportSpam extends ChatActionBar {
   /// The chat can be reported as spam using the method reportChat with an empty option_id and message_ids. If the chat is a private chat with a user with an emoji status, then a notice about emoji status usage must be shown
-  const ChatActionBarReportSpam({required this.canUnarchive});
+  const ChatActionBarReportSpam({this.canUnarchive = false});
 
   /// If true, the chat was automatically archived and can be moved back to the main chat list using addChatToList simultaneously with setting chat notification settings to default using setChatNotificationSettings
   final bool canUnarchive;
@@ -101,7 +101,7 @@ final class ChatActionBarInviteMembers extends ChatActionBar {
 final class ChatActionBarReportAddBlock extends ChatActionBar {
   /// The chat is a private or secret chat, which can be reported using the method reportChat, or the other user can be blocked using the method setMessageSenderBlockList, or the other user can be added to the contact list using the method addContact. If the chat is a private chat with a user with an emoji status, then a notice about emoji status usage must be shown
   const ChatActionBarReportAddBlock({
-    required this.canUnarchive,
+    this.canUnarchive = false,
     this.accountInfo,
   });
 
@@ -197,7 +197,7 @@ final class ChatActionBarJoinRequest extends ChatActionBar {
   /// The chat is a private chat with an administrator of a chat to which the user sent a join request
   const ChatActionBarJoinRequest({
     required this.title,
-    required this.isChannel,
+    this.isChannel = false,
     required this.requestDate,
   });
 
@@ -250,9 +250,9 @@ final class ChatActionBarJoinRequest extends ChatActionBar {
 final class ChatActionBarBotInvite extends ChatActionBar {
   /// The chat is a private chat with a bot to which the current user was invited by another user. The chat can be reported as spam using the method reportChat with an empty option_id and message_ids; the user who sent the invitation will be reported. The bot can be blocked using the method setMessageSenderBlockList
   const ChatActionBarBotInvite({
-    required this.canUnarchive,
+    this.canUnarchive = false,
     required this.inviterUserId,
-    required this.ownerUserId,
+    this.ownerUserId = 0,
   });
 
   /// If true, the chat was automatically archived and can be moved back to the main chat list using addChatToList simultaneously with setting chat notification settings to default using setChatNotificationSettings

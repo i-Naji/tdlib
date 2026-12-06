@@ -8,8 +8,8 @@ final class TonWalletGaslessTransfersInfo extends TdObject {
   /// Represents state of gasless transfers for the current user
   const TonWalletGaslessTransfersInfo({
     required this.leftCount,
-    required this.resetDate,
-    required this.relayerAddress,
+    this.resetDate = 0,
+    this.relayerAddress = '',
   });
 
   /// Number of remaining gasless transfers. The daily available number of gasless transfers is available as getOption("ton_wallet_gasless_transfer_daily_count_max")

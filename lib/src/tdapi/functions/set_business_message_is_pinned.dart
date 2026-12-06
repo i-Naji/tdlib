@@ -12,7 +12,7 @@ final class SetBusinessMessageIsPinned extends TdFunction<Ok> {
     required this.businessConnectionId,
     required this.chatId,
     required this.messageId,
-    required this.isPinned,
+    this.isPinned = false,
   });
 
   /// Unique identifier of the business connection on behalf of which the message was sent

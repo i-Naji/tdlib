@@ -8,9 +8,9 @@ final class StarSubscriptions extends TdObject {
   /// Represents a list of Telegram Star subscriptions
   const StarSubscriptions({
     required this.starAmount,
-    required this.subscriptions,
+    this.subscriptions = const [],
     required this.requiredStarCount,
-    required this.nextOffset,
+    this.nextOffset = '',
     this.extra,
     this.clientId,
   });

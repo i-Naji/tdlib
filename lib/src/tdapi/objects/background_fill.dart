@@ -127,7 +127,7 @@ final class BackgroundFillGradient extends BackgroundFill {
 /// Describes a freeform gradient fill of a background
 final class BackgroundFillFreeformGradient extends BackgroundFill {
   /// Describes a freeform gradient fill of a background
-  const BackgroundFillFreeformGradient({required this.colors});
+  const BackgroundFillFreeformGradient({this.colors = const []});
 
   /// A list of 3 or 4 colors of the freeform gradient in the RGB format
   final List<int> colors;

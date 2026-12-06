@@ -46,9 +46,9 @@ final class UndecodedPaidMedia extends PaidMedia {
 final class PaidMediaPreview extends PaidMedia {
   /// The media is hidden until the invoice is paid
   const PaidMediaPreview({
-    required this.width,
-    required this.height,
-    required this.duration,
+    this.width = 0,
+    this.height = 0,
+    this.duration = 0,
     this.minithumbnail,
   });
 

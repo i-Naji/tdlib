@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class ReorderActiveUsernames extends TdFunction<Ok> {
   /// Changes the order of active usernames of the current user
-  const ReorderActiveUsernames({required this.usernames});
+  const ReorderActiveUsernames({this.usernames = const []});
 
   /// The new order of active usernames. All currently active usernames must be specified
   final List<String> usernames;

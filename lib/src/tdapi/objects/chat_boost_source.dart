@@ -87,11 +87,11 @@ final class ChatBoostSourceGiftCode extends ChatBoostSource {
 final class ChatBoostSourceGiveaway extends ChatBoostSource {
   /// The chat created a giveaway
   const ChatBoostSourceGiveaway({
-    required this.userId,
+    this.userId = 0,
     required this.giftCode,
     required this.starCount,
     required this.giveawayMessageId,
-    required this.isUnclaimed,
+    this.isUnclaimed = false,
   });
 
   /// Identifier of a user who won in the giveaway; 0 if none

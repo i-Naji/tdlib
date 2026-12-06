@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class SetPinnedSavedMessagesTopics extends TdFunction<Ok> {
   /// Changes the order of pinned Saved Messages topics
-  const SetPinnedSavedMessagesTopics({required this.savedMessagesTopicIds});
+  const SetPinnedSavedMessagesTopics({this.savedMessagesTopicIds = const []});
 
   /// Identifiers of the new pinned Saved Messages topics
   final List<int> savedMessagesTopicIds;

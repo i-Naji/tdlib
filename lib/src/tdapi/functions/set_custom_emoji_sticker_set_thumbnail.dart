@@ -10,7 +10,7 @@ final class SetCustomEmojiStickerSetThumbnail extends TdFunction<Ok> {
   /// Sets a custom emoji sticker set thumbnail
   const SetCustomEmojiStickerSetThumbnail({
     required this.name,
-    required this.customEmojiId,
+    this.customEmojiId = 0,
   });
 
   /// Sticker set name. The sticker set must be owned by the current user

@@ -7,11 +7,11 @@ part of '../tdapi.dart';
 final class StakeDiceState extends TdObject {
   /// Describes state of the stake dice
   const StakeDiceState({
-    required this.stateHash,
+    this.stateHash = '',
     required this.stakeGramAmount,
-    required this.suggestedStakeGramAmounts,
+    this.suggestedStakeGramAmounts = const [],
     required this.currentStreak,
-    required this.prizePerMille,
+    this.prizePerMille = const [],
     required this.streakPrizePerMille,
     this.extra,
     this.clientId,

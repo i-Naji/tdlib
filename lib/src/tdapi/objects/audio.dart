@@ -14,7 +14,7 @@ final class Audio extends TdObject {
     required this.mimeType,
     this.albumCoverMinithumbnail,
     this.albumCoverThumbnail,
-    required this.externalAlbumCovers,
+    this.externalAlbumCovers = const [],
     required this.audio,
   });
 

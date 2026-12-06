@@ -8,7 +8,7 @@ final class MessagePositions extends TdObject {
   /// Contains a list of message positions
   const MessagePositions({
     required this.totalCount,
-    required this.positions,
+    this.positions = const [],
     this.extra,
     this.clientId,
   });

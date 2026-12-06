@@ -10,10 +10,10 @@ final class SetInlineGameScore extends TdFunction<Ok> {
   /// Updates the game score of the specified user in a game; for bots only
   const SetInlineGameScore({
     required this.inlineMessageId,
-    required this.editMessage,
+    this.editMessage = false,
     required this.userId,
     required this.score,
-    required this.force,
+    this.force = false,
   });
 
   /// Inline message identifier

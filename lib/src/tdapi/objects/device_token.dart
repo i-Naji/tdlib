@@ -46,8 +46,8 @@ final class UndecodedDeviceToken extends DeviceToken {
 final class DeviceTokenFirebaseCloudMessaging extends DeviceToken {
   /// A token for Firebase Cloud Messaging
   const DeviceTokenFirebaseCloudMessaging({
-    required this.token,
-    required this.encrypt,
+    this.token = '',
+    this.encrypt = false,
   });
 
   /// Device registration token; may be empty to deregister a device
@@ -91,8 +91,8 @@ final class DeviceTokenFirebaseCloudMessaging extends DeviceToken {
 final class DeviceTokenApplePush extends DeviceToken {
   /// A token for the Apple Push Notification service
   const DeviceTokenApplePush({
-    required this.deviceToken,
-    required this.isAppSandbox,
+    this.deviceToken = '',
+    this.isAppSandbox = false,
   });
 
   /// Device token; may be empty to deregister a device
@@ -135,9 +135,9 @@ final class DeviceTokenApplePush extends DeviceToken {
 final class DeviceTokenApplePushVoIP extends DeviceToken {
   /// A token for the Apple Push Notification service VoIP notifications
   const DeviceTokenApplePushVoIP({
-    required this.deviceToken,
-    required this.isAppSandbox,
-    required this.encrypt,
+    this.deviceToken = '',
+    this.isAppSandbox = false,
+    this.encrypt = false,
   });
 
   /// Device token; may be empty to deregister a device
@@ -188,7 +188,7 @@ final class DeviceTokenApplePushVoIP extends DeviceToken {
 /// A token for Windows Push Notification Services
 final class DeviceTokenWindowsPush extends DeviceToken {
   /// A token for Windows Push Notification Services
-  const DeviceTokenWindowsPush({required this.accessToken});
+  const DeviceTokenWindowsPush({this.accessToken = ''});
 
   /// The access token that will be used to send notifications; may be empty to deregister a device
   final String accessToken;
@@ -219,7 +219,7 @@ final class DeviceTokenWindowsPush extends DeviceToken {
 /// A token for Microsoft Push Notification Service
 final class DeviceTokenMicrosoftPush extends DeviceToken {
   /// A token for Microsoft Push Notification Service
-  const DeviceTokenMicrosoftPush({required this.channelUri});
+  const DeviceTokenMicrosoftPush({this.channelUri = ''});
 
   /// Push notification channel URI; may be empty to deregister a device
   final String channelUri;
@@ -250,7 +250,7 @@ final class DeviceTokenMicrosoftPush extends DeviceToken {
 /// A token for Microsoft Push Notification Service VoIP channel
 final class DeviceTokenMicrosoftPushVoIP extends DeviceToken {
   /// A token for Microsoft Push Notification Service VoIP channel
-  const DeviceTokenMicrosoftPushVoIP({required this.channelUri});
+  const DeviceTokenMicrosoftPushVoIP({this.channelUri = ''});
 
   /// Push notification channel URI; may be empty to deregister a device
   final String channelUri;
@@ -284,7 +284,7 @@ final class DeviceTokenMicrosoftPushVoIP extends DeviceToken {
 final class DeviceTokenWebPush extends DeviceToken {
   /// A token for the web Push API
   const DeviceTokenWebPush({
-    required this.endpoint,
+    this.endpoint = '',
     required this.p256dhBase64url,
     required this.authBase64url,
   });
@@ -337,7 +337,7 @@ final class DeviceTokenWebPush extends DeviceToken {
 /// A token for the Simple Push API for Firefox OS
 final class DeviceTokenSimplePush extends DeviceToken {
   /// A token for the Simple Push API for Firefox OS
-  const DeviceTokenSimplePush({required this.endpoint});
+  const DeviceTokenSimplePush({this.endpoint = ''});
 
   /// Absolute URL exposed by the push service where the application server can send push messages; may be empty to deregister a device
   final String endpoint;
@@ -365,7 +365,7 @@ final class DeviceTokenSimplePush extends DeviceToken {
 /// A token for the Ubuntu Push Client service
 final class DeviceTokenUbuntuPush extends DeviceToken {
   /// A token for the Ubuntu Push Client service
-  const DeviceTokenUbuntuPush({required this.token});
+  const DeviceTokenUbuntuPush({this.token = ''});
 
   /// Token; may be empty to deregister a device
   final String token;
@@ -393,7 +393,7 @@ final class DeviceTokenUbuntuPush extends DeviceToken {
 /// A token for BlackBerry Push Service
 final class DeviceTokenBlackBerryPush extends DeviceToken {
   /// A token for BlackBerry Push Service
-  const DeviceTokenBlackBerryPush({required this.token});
+  const DeviceTokenBlackBerryPush({this.token = ''});
 
   /// Token; may be empty to deregister a device
   final String token;
@@ -421,7 +421,7 @@ final class DeviceTokenBlackBerryPush extends DeviceToken {
 /// A token for Tizen Push Service
 final class DeviceTokenTizenPush extends DeviceToken {
   /// A token for Tizen Push Service
-  const DeviceTokenTizenPush({required this.regId});
+  const DeviceTokenTizenPush({this.regId = ''});
 
   /// Push service registration identifier; may be empty to deregister a device
   final String regId;
@@ -449,7 +449,7 @@ final class DeviceTokenTizenPush extends DeviceToken {
 /// A token for HUAWEI Push Service
 final class DeviceTokenHuaweiPush extends DeviceToken {
   /// A token for HUAWEI Push Service
-  const DeviceTokenHuaweiPush({required this.token, required this.encrypt});
+  const DeviceTokenHuaweiPush({this.token = '', this.encrypt = false});
 
   /// Device registration token; may be empty to deregister a device
   final String token;

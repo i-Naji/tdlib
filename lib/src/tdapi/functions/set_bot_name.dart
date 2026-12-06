@@ -10,7 +10,7 @@ final class SetBotName extends TdFunction<Ok> {
   /// Sets the name of a bot. Can be called only if userTypeBot.can_be_edited == true
   const SetBotName({
     required this.botUserId,
-    required this.languageCode,
+    this.languageCode = '',
     required this.name,
   });
 

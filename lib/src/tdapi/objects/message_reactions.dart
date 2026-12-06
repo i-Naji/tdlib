@@ -7,10 +7,10 @@ part of '../tdapi.dart';
 final class MessageReactions extends TdObject {
   /// Contains a list of reactions added to a message
   const MessageReactions({
-    required this.reactions,
-    required this.areTags,
-    required this.paidReactors,
-    required this.canGetAddedReactions,
+    this.reactions = const [],
+    this.areTags = false,
+    this.paidReactors = const [],
+    this.canGetAddedReactions = false,
   });
 
   /// List of added reactions

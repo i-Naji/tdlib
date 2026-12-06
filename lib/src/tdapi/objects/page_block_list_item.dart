@@ -8,9 +8,9 @@ final class PageBlockListItem extends TdObject {
   /// Describes an item of a list page block
   const PageBlockListItem({
     required this.label,
-    required this.blocks,
-    required this.hasCheckbox,
-    required this.isChecked,
+    this.blocks = const [],
+    this.hasCheckbox = false,
+    this.isChecked = false,
     required this.value,
     required this.type,
   });

@@ -8,7 +8,10 @@ part of '../tdapi.dart';
 /// Returns [PushReceiverId].
 final class RegisterDevice extends TdFunction<PushReceiverId> {
   /// Registers the currently used device for receiving push notifications. Returns a globally unique identifier of the push notification subscription
-  const RegisterDevice({required this.deviceToken, required this.otherUserIds});
+  const RegisterDevice({
+    required this.deviceToken,
+    this.otherUserIds = const [],
+  });
 
   /// Device token
   final DeviceToken deviceToken;

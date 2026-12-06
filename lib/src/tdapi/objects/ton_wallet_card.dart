@@ -9,8 +9,8 @@ final class TonWalletCard extends TdObject {
   const TonWalletCard({
     required this.address,
     required this.gramAmount,
-    required this.stickers,
-    required this.backgroundNftAddress,
+    this.stickers = const [],
+    this.backgroundNftAddress = '',
     this.extra,
     this.clientId,
   });

@@ -8,9 +8,9 @@ final class PassportSuitableElement extends TdObject {
   /// Contains information about a Telegram Passport element that was requested by a service
   const PassportSuitableElement({
     required this.type,
-    required this.isSelfieRequired,
-    required this.isTranslationRequired,
-    required this.isNativeNameRequired,
+    this.isSelfieRequired = false,
+    this.isTranslationRequired = false,
+    this.isNativeNameRequired = false,
   });
 
   /// Type of the element

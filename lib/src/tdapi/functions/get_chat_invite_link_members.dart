@@ -11,7 +11,7 @@ final class GetChatInviteLinkMembers extends TdFunction<ChatInviteLinkMembers> {
   const GetChatInviteLinkMembers({
     required this.chatId,
     required this.inviteLink,
-    required this.onlyWithExpiredSubscription,
+    this.onlyWithExpiredSubscription = false,
     this.offsetMember,
     required this.limit,
   });

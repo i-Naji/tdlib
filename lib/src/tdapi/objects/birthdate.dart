@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Represents a birthdate of a user
 final class Birthdate extends TdObject {
   /// Represents a birthdate of a user
-  const Birthdate({required this.day, required this.month, required this.year});
+  const Birthdate({required this.day, required this.month, this.year = 0});
 
   /// Day of the month; 1-31
   final int day;

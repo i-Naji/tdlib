@@ -126,7 +126,7 @@ final class StoryContentLive extends StoryContent {
   /// A live story
   const StoryContentLive({
     required this.groupCallId,
-    required this.isRtmpStream,
+    this.isRtmpStream = false,
   });
 
   /// Identifier of the corresponding group call. The group call can be received through the method getGroupCall

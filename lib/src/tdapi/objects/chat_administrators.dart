@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class ChatAdministrators extends TdObject {
   /// Represents a list of chat administrators
   const ChatAdministrators({
-    required this.administrators,
+    this.administrators = const [],
     this.extra,
     this.clientId,
   });

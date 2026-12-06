@@ -11,7 +11,7 @@ final class ApproveSuggestedPost extends TdFunction<Ok> {
   const ApproveSuggestedPost({
     required this.chatId,
     required this.messageId,
-    required this.sendDate,
+    this.sendDate = 0,
   });
 
   /// Chat identifier of the channel direct messages chat

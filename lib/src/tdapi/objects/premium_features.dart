@@ -7,8 +7,8 @@ part of '../tdapi.dart';
 final class PremiumFeatures extends TdObject {
   /// Contains information about features available to Premium users
   const PremiumFeatures({
-    required this.features,
-    required this.limits,
+    this.features = const [],
+    this.limits = const [],
     this.paymentLink,
     this.extra,
     this.clientId,

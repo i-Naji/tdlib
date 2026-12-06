@@ -11,7 +11,7 @@ final class ChatRevenueAmount extends TdObject {
     required this.totalAmount,
     required this.balanceAmount,
     required this.availableAmount,
-    required this.withdrawalEnabled,
+    this.withdrawalEnabled = false,
   });
 
   /// Cryptocurrency in which revenue is calculated

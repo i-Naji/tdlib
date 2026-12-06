@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class GiftSettings extends TdObject {
   /// Contains settings for gift receiving for a user
   const GiftSettings({
-    required this.showGiftButton,
+    this.showGiftButton = false,
     required this.acceptedGiftTypes,
   });
 

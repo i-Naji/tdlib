@@ -10,8 +10,8 @@ final class ProcessChatJoinRequests extends TdFunction<Ok> {
   /// Handles all pending join requests for a given link in a chat
   const ProcessChatJoinRequests({
     required this.chatId,
-    required this.inviteLink,
-    required this.approve,
+    this.inviteLink = '',
+    this.approve = false,
   });
 
   /// Chat identifier

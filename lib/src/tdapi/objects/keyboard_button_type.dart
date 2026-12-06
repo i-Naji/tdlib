@@ -124,8 +124,8 @@ final class KeyboardButtonTypeRequestLocation extends KeyboardButtonType {
 final class KeyboardButtonTypeRequestPoll extends KeyboardButtonType {
   /// A button that allows the user to create and send a poll when pressed; available only in private chats
   const KeyboardButtonTypeRequestPoll({
-    required this.forceRegular,
-    required this.forceQuiz,
+    this.forceRegular = false,
+    this.forceQuiz = false,
   });
 
   /// If true, only regular polls must be allowed to be created
@@ -171,14 +171,14 @@ final class KeyboardButtonTypeRequestUsers extends KeyboardButtonType {
   /// A button that requests users to be shared by the current user; available only in private chats. Use the method shareUsersWithBot to complete the request
   const KeyboardButtonTypeRequestUsers({
     required this.id,
-    required this.restrictUserIsBot,
-    required this.userIsBot,
-    required this.restrictUserIsPremium,
-    required this.userIsPremium,
+    this.restrictUserIsBot = false,
+    this.userIsBot = false,
+    this.restrictUserIsPremium = false,
+    this.userIsPremium = false,
     required this.maxQuantity,
-    required this.requestName,
-    required this.requestUsername,
-    required this.requestPhoto,
+    this.requestName = false,
+    this.requestUsername = false,
+    this.requestPhoto = false,
   });
 
   /// Unique button identifier
@@ -273,18 +273,18 @@ final class KeyboardButtonTypeRequestChat extends KeyboardButtonType {
   /// A button that requests a chat to be shared by the current user; available only in private chats. Use the method shareChatWithBot to complete the request
   const KeyboardButtonTypeRequestChat({
     required this.id,
-    required this.chatIsChannel,
-    required this.restrictChatIsForum,
-    required this.chatIsForum,
-    required this.restrictChatHasUsername,
-    required this.chatHasUsername,
-    required this.chatIsCreated,
+    this.chatIsChannel = false,
+    this.restrictChatIsForum = false,
+    this.chatIsForum = false,
+    this.restrictChatHasUsername = false,
+    this.chatHasUsername = false,
+    this.chatIsCreated = false,
     this.userAdministratorRights,
     this.botAdministratorRights,
-    required this.botIsMember,
-    required this.requestTitle,
-    required this.requestUsername,
-    required this.requestPhoto,
+    this.botIsMember = false,
+    this.requestTitle = false,
+    this.requestUsername = false,
+    this.requestPhoto = false,
   });
 
   /// Unique button identifier
@@ -418,8 +418,8 @@ final class KeyboardButtonTypeRequestManagedBot extends KeyboardButtonType {
   /// A button that requests creation of a managed bot by the current user; available only in private chats. Use the method createBot to complete the request
   const KeyboardButtonTypeRequestManagedBot({
     required this.id,
-    required this.suggestedName,
-    required this.suggestedUsername,
+    this.suggestedName = '',
+    this.suggestedUsername = '',
   });
 
   /// Unique button identifier

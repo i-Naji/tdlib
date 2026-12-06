@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class UserTonWalletAddress extends TdObject {
   /// Contains TON wallet address of a user
   const UserTonWalletAddress({
-    required this.userId,
+    this.userId = 0,
     required this.walletAddress,
     required this.publicKey,
     this.extra,

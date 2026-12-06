@@ -10,7 +10,7 @@ final class ReorderInstalledStickerSets extends TdFunction<Ok> {
   /// Changes the order of installed sticker sets
   const ReorderInstalledStickerSets({
     required this.stickerType,
-    required this.stickerSetIds,
+    this.stickerSetIds = const [],
   });
 
   /// Type of the sticker sets to reorder

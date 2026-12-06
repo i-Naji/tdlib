@@ -10,7 +10,7 @@ final class InputPhoto extends TdObject {
     required this.photo,
     this.thumbnail,
     this.video,
-    required this.addedStickerFileIds,
+    this.addedStickerFileIds = const [],
     required this.width,
     required this.height,
   });

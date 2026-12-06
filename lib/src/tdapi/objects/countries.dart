@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Contains information about countries
 final class Countries extends TdObject {
   /// Contains information about countries
-  const Countries({required this.countries, this.extra, this.clientId});
+  const Countries({this.countries = const [], this.extra, this.clientId});
 
   /// The list of countries
   final List<CountryInfo> countries;

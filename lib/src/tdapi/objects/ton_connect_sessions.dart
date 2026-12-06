@@ -6,7 +6,11 @@ part of '../tdapi.dart';
 /// Contains a list of TON Connect sessions
 final class TonConnectSessions extends TdObject {
   /// Contains a list of TON Connect sessions
-  const TonConnectSessions({required this.sessions, this.extra, this.clientId});
+  const TonConnectSessions({
+    this.sessions = const [],
+    this.extra,
+    this.clientId,
+  });
 
   /// The list of sessions
   final List<TonConnectSession> sessions;

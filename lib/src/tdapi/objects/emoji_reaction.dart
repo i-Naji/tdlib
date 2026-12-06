@@ -9,7 +9,7 @@ final class EmojiReaction extends TdObject {
   const EmojiReaction({
     required this.emoji,
     required this.title,
-    required this.isActive,
+    this.isActive = false,
     required this.staticIcon,
     required this.appearAnimation,
     required this.selectAnimation,

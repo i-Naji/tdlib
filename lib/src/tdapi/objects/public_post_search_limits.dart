@@ -9,9 +9,9 @@ final class PublicPostSearchLimits extends TdObject {
   const PublicPostSearchLimits({
     required this.dailyFreeQueryCount,
     required this.remainingFreeQueryCount,
-    required this.nextFreeQueryIn,
+    this.nextFreeQueryIn = 0,
     required this.starCount,
-    required this.isCurrentQueryFree,
+    this.isCurrentQueryFree = false,
     this.extra,
     this.clientId,
   });

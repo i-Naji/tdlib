@@ -8,8 +8,8 @@ final class FoundWebApp extends TdObject {
   /// Contains information about a Web App found by its short name
   const FoundWebApp({
     required this.webApp,
-    required this.requestWriteAccess,
-    required this.skipConfirmation,
+    this.requestWriteAccess = false,
+    this.skipConfirmation = false,
     this.extra,
     this.clientId,
   });

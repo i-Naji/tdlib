@@ -13,7 +13,7 @@ final class SendMessageAlbum extends TdFunction<Messages> {
     this.topicId,
     this.replyTo,
     this.options,
-    required this.inputMessageContents,
+    this.inputMessageContents = const [],
   });
 
   /// Target chat

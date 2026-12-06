@@ -11,8 +11,8 @@ final class AcceptOauthRequest extends TdFunction<HttpUrl> {
   const AcceptOauthRequest({
     required this.url,
     required this.matchCode,
-    required this.allowWriteAccess,
-    required this.allowPhoneNumberAccess,
+    this.allowWriteAccess = false,
+    this.allowPhoneNumberAccess = false,
     this.tonConnectConnectData,
   });
 

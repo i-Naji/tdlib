@@ -9,7 +9,7 @@ final class ChatStatisticsMessageSenderInfo extends TdObject {
   const ChatStatisticsMessageSenderInfo({
     required this.userId,
     required this.sentMessageCount,
-    required this.averageCharacterCount,
+    this.averageCharacterCount = 0,
   });
 
   /// User identifier

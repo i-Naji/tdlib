@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [NetworkStatistics].
 final class GetNetworkStatistics extends TdFunction<NetworkStatistics> {
   /// Returns network data usage statistics. Can be called before authorization
-  const GetNetworkStatistics({required this.onlyCurrent});
+  const GetNetworkStatistics({this.onlyCurrent = false});
 
   /// Pass true to get statistics only for the current library launch
   final bool onlyCurrent;

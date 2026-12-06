@@ -9,8 +9,8 @@ final class StoryInfo extends TdObject {
   const StoryInfo({
     required this.storyId,
     required this.date,
-    required this.isForCloseFriends,
-    required this.isLive,
+    this.isForCloseFriends = false,
+    this.isLive = false,
   });
 
   /// Unique story identifier among stories of the chat

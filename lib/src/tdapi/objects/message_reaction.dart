@@ -9,9 +9,9 @@ final class MessageReaction extends TdObject {
   const MessageReaction({
     required this.type,
     required this.totalCount,
-    required this.isChosen,
+    this.isChosen = false,
     this.usedSenderId,
-    required this.recentSenderIds,
+    this.recentSenderIds = const [],
   });
 
   /// Type of the reaction

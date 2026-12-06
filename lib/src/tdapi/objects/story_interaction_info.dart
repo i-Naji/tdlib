@@ -8,9 +8,9 @@ final class StoryInteractionInfo extends TdObject {
   /// Contains information about interactions with a story
   const StoryInteractionInfo({
     required this.viewCount,
-    required this.forwardCount,
-    required this.reactionCount,
-    required this.recentViewerUserIds,
+    this.forwardCount = 0,
+    this.reactionCount = 0,
+    this.recentViewerUserIds = const [],
   });
 
   /// Number of times the story was viewed

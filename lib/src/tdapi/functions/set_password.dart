@@ -10,10 +10,10 @@ final class SetPassword extends TdFunction<PasswordState> {
   /// Changes the 2-step verification password for the current user. If a new recovery email address is specified, then the change will not be applied until the new recovery email address is confirmed
   const SetPassword({
     required this.oldPassword,
-    required this.newPassword,
-    required this.newHint,
-    required this.setRecoveryEmailAddress,
-    required this.newRecoveryEmailAddress,
+    this.newPassword = '',
+    this.newHint = '',
+    this.setRecoveryEmailAddress = false,
+    this.newRecoveryEmailAddress = '',
   });
 
   /// Previous 2-step verification password of the user

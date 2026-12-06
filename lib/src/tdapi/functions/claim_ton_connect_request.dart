@@ -12,7 +12,7 @@ final class ClaimTonConnectRequest extends TdFunction<Ok> {
     required this.sessionId,
     required this.messageId,
     required this.dappRequestId,
-    required this.isRejected,
+    this.isRejected = false,
   });
 
   /// Unique identifier of the TON Connect session

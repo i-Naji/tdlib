@@ -11,7 +11,7 @@ final class AnswerCallbackQuery extends TdFunction<Ok> {
   const AnswerCallbackQuery({
     required this.callbackQueryId,
     required this.text,
-    required this.showAlert,
+    this.showAlert = false,
     required this.url,
     required this.cacheTime,
   });

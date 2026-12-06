@@ -9,10 +9,10 @@ final class QuickReplyMessage extends TdObject {
   const QuickReplyMessage({
     required this.id,
     this.sendingState,
-    required this.canBeEdited,
-    required this.replyToMessageId,
+    this.canBeEdited = false,
+    this.replyToMessageId = 0,
     required this.viaBotUserId,
-    required this.mediaAlbumId,
+    this.mediaAlbumId = 0,
     required this.content,
     this.replyMarkup,
     this.extra,

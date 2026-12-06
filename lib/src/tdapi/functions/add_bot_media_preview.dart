@@ -10,7 +10,7 @@ final class AddBotMediaPreview extends TdFunction<BotMediaPreview> {
   /// Adds a new media preview to the beginning of the list of media previews of a bot. Returns the added preview after addition is completed server-side. The total number of previews must not exceed getOption("bot_media_preview_count_max") for the given language
   const AddBotMediaPreview({
     required this.botUserId,
-    required this.languageCode,
+    this.languageCode = '',
     required this.content,
   });
 

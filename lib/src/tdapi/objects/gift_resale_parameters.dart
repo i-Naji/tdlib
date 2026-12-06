@@ -10,9 +10,9 @@ final class GiftResaleParameters extends TdObject {
     required this.starCount,
     required this.gramCentCount,
     required this.gramAmount,
-    required this.gramOnly,
-    required this.isFixedOnChain,
-    required this.canBeManaged,
+    this.gramOnly = false,
+    this.isFixedOnChain = false,
+    this.canBeManaged = false,
   });
 
   /// Resale price of the gift in Telegram Stars

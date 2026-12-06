@@ -8,7 +8,10 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class SetPassportElementErrors extends TdFunction<Ok> {
   /// Informs the user that some of the elements in their Telegram Passport contain errors; for bots only. The user will not be able to resend the elements until the errors are fixed
-  const SetPassportElementErrors({required this.userId, required this.errors});
+  const SetPassportElementErrors({
+    required this.userId,
+    this.errors = const [],
+  });
 
   /// User identifier
   final int userId;

@@ -8,7 +8,7 @@ part of '../tdapi.dart';
 /// Returns [Ok].
 final class DeleteTonWallet extends TdFunction<Ok> {
   /// Deletes the current TON wallet of the user and creates a new one; can be used only if getOption("can_use_ton_wallet")
-  const DeleteTonWallet({required this.password});
+  const DeleteTonWallet({this.password = ''});
 
   /// Password of the current user; pass an empty string unless an error with a message "PASSWORD_MISSING" was received for a passwordless request
   final String password;

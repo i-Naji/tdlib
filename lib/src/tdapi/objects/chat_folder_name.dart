@@ -6,7 +6,7 @@ part of '../tdapi.dart';
 /// Describes name of a chat folder
 final class ChatFolderName extends TdObject {
   /// Describes name of a chat folder
-  const ChatFolderName({required this.text, required this.animateCustomEmoji});
+  const ChatFolderName({required this.text, this.animateCustomEmoji = false});
 
   /// The text of the chat folder name; 1-12 characters without line feeds. May contain only CustomEmoji entities
   final FormattedText text;

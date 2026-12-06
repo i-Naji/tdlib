@@ -12,8 +12,8 @@ final class AddMessageReaction extends TdFunction<Ok> {
     required this.chatId,
     required this.messageId,
     required this.reactionType,
-    required this.isBig,
-    required this.updateRecentReactions,
+    this.isBig = false,
+    this.updateRecentReactions = false,
   });
 
   /// Identifier of the chat to which the message belongs

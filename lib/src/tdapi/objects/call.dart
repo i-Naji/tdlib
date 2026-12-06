@@ -8,10 +8,10 @@ final class Call extends TdObject {
   /// Describes a call
   const Call({
     required this.id,
-    required this.uniqueId,
+    this.uniqueId = 0,
     required this.userId,
-    required this.isOutgoing,
-    required this.isVideo,
+    this.isOutgoing = false,
+    this.isVideo = false,
     required this.state,
   });
 

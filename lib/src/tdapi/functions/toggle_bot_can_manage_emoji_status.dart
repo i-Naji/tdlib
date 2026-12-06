@@ -10,7 +10,7 @@ final class ToggleBotCanManageEmojiStatus extends TdFunction<Ok> {
   /// Toggles whether the bot can manage the emoji status of the current user
   const ToggleBotCanManageEmojiStatus({
     required this.botUserId,
-    required this.canManageEmojiStatus,
+    this.canManageEmojiStatus = false,
   });
 
   /// User identifier of the bot

@@ -8,7 +8,7 @@ final class LiveStoryDonors extends TdObject {
   /// Contains a list of users and chats that spend the most money on paid messages and reactions in a live story
   const LiveStoryDonors({
     required this.totalStarCount,
-    required this.topDonors,
+    this.topDonors = const [],
     this.extra,
     this.clientId,
   });

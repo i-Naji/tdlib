@@ -9,7 +9,7 @@ part of '../tdapi.dart';
 final class CanSendMessageToUser
     extends TdFunction<CanSendMessageToUserResult> {
   /// Checks whether the current user can message another user or try to create a chat with them
-  const CanSendMessageToUser({required this.userId, required this.onlyLocal});
+  const CanSendMessageToUser({required this.userId, this.onlyLocal = false});
 
   /// Identifier of the other user
   final int userId;
