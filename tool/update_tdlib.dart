@@ -132,15 +132,17 @@ Future<int> _update(
     b.commit = await _fullCommit(b.commit);
     b.schema = await _text('$_raw/${b.commit}/td/generate/scheme/td_api.tl');
   }
+  // Doc comments change often without touching the API, so they don't count.
   final groups = <String, List<Build>>{};
   for (final b in found.values) {
-    groups.putIfAbsent(b.schema, () => []).add(b);
+    groups.putIfAbsent(_apiOnly(b.schema), () => []).add(b);
   }
   final best = groups.values.reduce((a, b) => b.length > a.length ? b : a);
-  final schemaCommit = (best.firstWhere(
+  final primary = best.firstWhere(
     (b) => b.platform == 'desktop',
     orElse: () => best.first,
-  )).commit;
+  );
+  final schemaCommit = primary.commit;
   if (currentInfo['version'] == version &&
       currentInfo['schemaCommit'] == schemaCommit &&
       !ownBuilds) {
@@ -153,7 +155,7 @@ Future<int> _update(
   final commits = <String>[schemaCommit];
   for (final b in found.values) {
     if (!commits.contains(b.commit)) commits.add(b.commit);
-    if (b.schema != best.first.schema) {
+    if (!best.contains(b)) {
       notes.add(
         '${_names[b.platform]} build is from `${b.commit.substring(0, 9)}`, '
         'its schema differs',
@@ -198,7 +200,7 @@ Future<int> _update(
   );
 
   final oldSchema = File('data/td_api.tl').readAsStringSync();
-  File('data/td_api.tl').writeAsStringSync(best.first.schema);
+  File('data/td_api.tl').writeAsStringSync(primary.schema);
   File('data/README.md').writeAsStringSync(
     '[TDLib](https://github.com/tdlib/td) $version API schema, commit '
     '[${schemaCommit.substring(0, 9)}](https://github.com/tdlib/td/blob/$schemaCommit/td/generate/scheme/td_api.tl).\n',
@@ -207,7 +209,7 @@ Future<int> _update(
   await _run('dart', ['format', 'lib/src/tdapi']);
 
   _setVersion(version);
-  final changes = _schemaChanges(oldSchema, best.first.schema);
+  final changes = _schemaChanges(oldSchema, primary.schema);
   final changelog = File('CHANGELOG.md');
   changelog.writeAsStringSync(
     '## $version\n'
@@ -522,3 +524,10 @@ int _compareVersions(String a, String b) {
   }
   return 0;
 }
+
+/// [schema] without comments and blank lines, to compare APIs.
+String _apiOnly(String schema) => schema
+    .split('\n')
+    .map((l) => l.trim())
+    .where((l) => l.isNotEmpty && !l.startsWith('//'))
+    .join('\n');
