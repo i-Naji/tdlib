@@ -1,2 +1,8 @@
-* linguist-vendored
-* .dart linguist-vendored=false
+# Language stats count hand-written code only.
+data/web_pkg/** linguist-generated
+example/android/** linguist-vendored
+example/ios/** linguist-vendored
+example/linux/** linguist-vendored
+example/macos/** linguist-vendored
+example/windows/** linguist-vendored
+example/web/** linguist-vendored
