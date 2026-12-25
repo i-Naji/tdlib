@@ -94,7 +94,7 @@ final class StarSubscriptionTypeBot extends StarSubscriptionType {
   const StarSubscriptionTypeBot({
     this.isCanceledByBot = false,
     required this.title,
-    required this.photo,
+    this.photo,
     required this.invoiceLink,
   });
 
@@ -104,8 +104,8 @@ final class StarSubscriptionTypeBot extends StarSubscriptionType {
   /// Subscription invoice title
   final String title;
 
-  /// Subscription invoice photo
-  final Photo photo;
+  /// Subscription invoice photo; may be null
+  final Photo? photo;
 
   /// The link to the subscription invoice
   final String invoiceLink;
@@ -115,7 +115,7 @@ final class StarSubscriptionTypeBot extends StarSubscriptionType {
       StarSubscriptionTypeBot(
         isCanceledByBot: _readBool(json['is_canceled_by_bot']),
         title: _readString(json['title']),
-        photo: _readObject(json['photo'], Photo.fromJson),
+        photo: _readOptional(json['photo'], Photo.fromJson),
         invoiceLink: _readString(json['invoice_link']),
       );
 
@@ -124,7 +124,7 @@ final class StarSubscriptionTypeBot extends StarSubscriptionType {
     '@type': CONSTRUCTOR,
     'is_canceled_by_bot': isCanceledByBot,
     'title': title,
-    'photo': photo.toJson(),
+    'photo': photo?.toJson(),
     'invoice_link': invoiceLink,
   };
 
@@ -134,12 +134,12 @@ final class StarSubscriptionTypeBot extends StarSubscriptionType {
   StarSubscriptionTypeBot copyWith({
     bool? isCanceledByBot,
     String? title,
-    Photo? photo,
+    Photo? Function()? photo,
     String? invoiceLink,
   }) => StarSubscriptionTypeBot(
     isCanceledByBot: isCanceledByBot ?? this.isCanceledByBot,
     title: title ?? this.title,
-    photo: photo ?? this.photo,
+    photo: photo != null ? photo() : this.photo,
     invoiceLink: invoiceLink ?? this.invoiceLink,
   );
 

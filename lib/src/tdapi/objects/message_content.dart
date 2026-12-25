@@ -133,9 +133,9 @@ final class MessageRichMessage extends MessageContent {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// An animation message (GIF-style).
+/// An animation message (GIF-style)
 final class MessageAnimation extends MessageContent {
-  /// An animation message (GIF-style).
+  /// An animation message (GIF-style)
   const MessageAnimation({
     required this.animation,
     required this.caption,

@@ -3,11 +3,11 @@
 
 part of '../tdapi.dart';
 
-/// Recognizes speech in an audio file and returns the recognized text; can be used only if getOption("can_recognize_speech") or speech recognition trial is available; must not be used in secret chats. The file must be in OGG format with the Opus codec and must have a size of up to 1 MB
+/// Recognizes speech in an audio file and returns the recognized text; for Telegram Premium users only, unless a speech recognition trial is available; must not be used in secret chats. The file must be in OGG format with the Opus codec and must have a size of up to 1 MB
 ///
 /// Returns [Text].
 final class RecognizeSpeechInFile extends TdFunction<Text> {
-  /// Recognizes speech in an audio file and returns the recognized text; can be used only if getOption("can_recognize_speech") or speech recognition trial is available; must not be used in secret chats. The file must be in OGG format with the Opus codec and must have a size of up to 1 MB
+  /// Recognizes speech in an audio file and returns the recognized text; for Telegram Premium users only, unless a speech recognition trial is available; must not be used in secret chats. The file must be in OGG format with the Opus codec and must have a size of up to 1 MB
   const RecognizeSpeechInFile({
     required this.audioFile,
     this.recognitionId = 0,

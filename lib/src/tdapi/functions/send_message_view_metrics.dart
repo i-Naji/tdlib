@@ -13,8 +13,10 @@ final class SendMessageViewMetrics extends TdFunction<Ok> {
     required this.messageId,
     required this.timeInViewMs,
     required this.activeTimeInViewMs,
-    required this.heightToViewportRatioPerMille,
-    required this.seenRangeRatioPerMille,
+    this.heightToViewportRatioPerMille = 0,
+    this.seenRangeRatioPerMille = 0,
+    this.source,
+    this.recommendation,
   });
 
   /// Chat identifier
@@ -29,11 +31,17 @@ final class SendMessageViewMetrics extends TdFunction<Ok> {
   /// The amount of time the message was seen by at least 1 pixel within 15 seconds after any action from the user, in milliseconds
   final int activeTimeInViewMs;
 
-  /// The ratio of the post height to the viewport height in 1/1000 fractions
+  /// The ratio of the full message height to the viewport height in 1/1000 fractions, even for message previews; 0 if the full message height is unknown
   final int heightToViewportRatioPerMille;
 
-  /// The ratio of the viewed post height to the full post height in 1/1000 fractions; 0-1000
+  /// The ratio of the viewed message height to the full message height in 1/1000 fractions; 0-1000; 0 if the full message height is unknown
   final int seenRangeRatioPerMille;
+
+  /// Source of the message view; pass null if unknown
+  final MessageSource? source;
+
+  /// The newsfeed recommendation that led to the message view; pass null if the view isn't related to a recommendation
+  final NewsfeedRecommendation? recommendation;
 
   @override
   Map<String, dynamic> toJson([dynamic extra]) => {
@@ -44,6 +52,8 @@ final class SendMessageViewMetrics extends TdFunction<Ok> {
     'active_time_in_view_ms': activeTimeInViewMs,
     'height_to_viewport_ratio_per_mille': heightToViewportRatioPerMille,
     'seen_range_ratio_per_mille': seenRangeRatioPerMille,
+    'source': source?.toJson(),
+    'recommendation': recommendation?.toJson(),
     '@extra': ?extra,
   };
 
@@ -56,6 +66,8 @@ final class SendMessageViewMetrics extends TdFunction<Ok> {
     int? activeTimeInViewMs,
     int? heightToViewportRatioPerMille,
     int? seenRangeRatioPerMille,
+    MessageSource? Function()? source,
+    NewsfeedRecommendation? Function()? recommendation,
   }) => SendMessageViewMetrics(
     chatId: chatId ?? this.chatId,
     messageId: messageId ?? this.messageId,
@@ -65,6 +77,10 @@ final class SendMessageViewMetrics extends TdFunction<Ok> {
         heightToViewportRatioPerMille ?? this.heightToViewportRatioPerMille,
     seenRangeRatioPerMille:
         seenRangeRatioPerMille ?? this.seenRangeRatioPerMille,
+    source: source != null ? source() : this.source,
+    recommendation: recommendation != null
+        ? recommendation()
+        : this.recommendation,
   );
 
   /// TDLib type name.

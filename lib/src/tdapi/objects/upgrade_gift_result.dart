@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class UpgradeGiftResult extends TdObject {
   /// Contains result of gift upgrading
   const UpgradeGiftResult({
-    required this.gift,
+    this.gift,
     required this.receivedGiftId,
     this.isSaved = false,
     this.canBeTransferred = false,
@@ -20,8 +20,8 @@ final class UpgradeGiftResult extends TdObject {
     this.clientId,
   });
 
-  /// The upgraded gift
-  final UpgradedGift gift;
+  /// The upgraded gift; may be null for bots
+  final UpgradedGift? gift;
 
   /// Unique identifier of the received gift for the current user
   final String receivedGiftId;
@@ -58,7 +58,7 @@ final class UpgradeGiftResult extends TdObject {
   /// Parses a [UpgradeGiftResult] from TDLib JSON.
   factory UpgradeGiftResult.fromJson(Map<String, dynamic> json) =>
       UpgradeGiftResult(
-        gift: _readObject(json['gift'], UpgradedGift.fromJson),
+        gift: _readOptional(json['gift'], UpgradedGift.fromJson),
         receivedGiftId: _readString(json['received_gift_id']),
         isSaved: _readBool(json['is_saved']),
         canBeTransferred: _readBool(json['can_be_transferred']),
@@ -76,7 +76,7 @@ final class UpgradeGiftResult extends TdObject {
   @override
   Map<String, dynamic> toJson() => {
     '@type': CONSTRUCTOR,
-    'gift': gift.toJson(),
+    'gift': gift?.toJson(),
     'received_gift_id': receivedGiftId,
     'is_saved': isSaved,
     'can_be_transferred': canBeTransferred,
@@ -90,7 +90,7 @@ final class UpgradeGiftResult extends TdObject {
   /// Returns a copy with the given fields replaced. For a nullable
   /// field pass a function, e.g. `field: () => null` to clear it.
   UpgradeGiftResult copyWith({
-    UpgradedGift? gift,
+    UpgradedGift? Function()? gift,
     String? receivedGiftId,
     bool? isSaved,
     bool? canBeTransferred,
@@ -102,7 +102,7 @@ final class UpgradeGiftResult extends TdObject {
     dynamic extra,
     int? clientId,
   }) => UpgradeGiftResult(
-    gift: gift ?? this.gift,
+    gift: gift != null ? gift() : this.gift,
     receivedGiftId: receivedGiftId ?? this.receivedGiftId,
     isSaved: isSaved ?? this.isSaved,
     canBeTransferred: canBeTransferred ?? this.canBeTransferred,

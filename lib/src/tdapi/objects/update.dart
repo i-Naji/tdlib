@@ -5,7 +5,7 @@ part of '../tdapi.dart';
 
 /// Contains notifications about data changes
 ///
-/// One of: [UpdateAuthorizationState], [UpdateNewMessage], [UpdateMessageSendAcknowledged], [UpdateMessageSendSucceeded], [UpdateMessageSendFailed], [UpdateMessageContent], [UpdateMessageEphemeralContent], [UpdateMessageEdited], [UpdateMessageIsPinned], [UpdateMessageInteractionInfo], [UpdateMessageContentOpened], [UpdateMessageMentionRead], [UpdateMessageUnreadReactions], [UpdateMessageContainsUnreadPollVotes], [UpdateMessageFactCheck], [UpdateMessageSuggestedPostInfo], [UpdateMessageLiveLocationViewed], [UpdateVideoPublished], [UpdateNewChat], [UpdateChatTitle], [UpdateChatPhoto], [UpdateChatAccentColors], [UpdateChatPermissions], [UpdateChatLastMessage], [UpdateChatPosition], [UpdateChatAddedToList], [UpdateChatRemovedFromList], [UpdateChatReadInbox], [UpdateChatReadOutbox], [UpdateChatActionBar], [UpdateChatBusinessBotManageBar], [UpdateChatAvailableReactions], [UpdateChatDraftMessage], [UpdateChatTextCompositionParameters], [UpdateChatEmojiStatus], [UpdateChatMessageSender], [UpdateChatMessageAutoDeleteTime], [UpdateChatNotificationSettings], [UpdateChatPendingJoinRequests], [UpdateChatReplyMarkup], [UpdateChatBackground], [UpdateChatTheme], [UpdateChatUnreadMentionCount], [UpdateChatUnreadReactionCount], [UpdateChatUnreadPollVoteCount], [UpdateChatVideoChat], [UpdateChatDefaultDisableNotification], [UpdateChatHasProtectedContent], [UpdateChatIsTranslatable], [UpdateChatIsMarkedAsUnread], [UpdateChatViewAsTopics], [UpdateChatBlockList], [UpdateChatHasScheduledMessages], [UpdateChatHasWelcomeMessages], [UpdateChatFolders], [UpdateChatOnlineMemberCount], [UpdateSavedMessagesTopic], [UpdateSavedMessagesTopicCount], [UpdateDirectMessagesChatTopic], [UpdateTopicMessageCount], [UpdateQuickReplyShortcut], [UpdateQuickReplyShortcutDeleted], [UpdateQuickReplyShortcuts], [UpdateQuickReplyShortcutMessages], [UpdateChatWelcomeMessages], [UpdateForumTopicInfo], [UpdateForumTopic], [UpdateScopeNotificationSettings], [UpdateReactionNotificationSettings], [UpdateNotification], [UpdateNotificationGroup], [UpdateActiveNotifications], [UpdateHavePendingNotifications], [UpdateDeleteMessages], [UpdateChatAction], [UpdatePendingMessage], [UpdateStopMessageDraft], [UpdateCommunity], [UpdateUserStatus], [UpdateUser], [UpdateBasicGroup], [UpdateSupergroup], [UpdateSecretChat], [UpdateUserFullInfo], [UpdateBasicGroupFullInfo], [UpdateSupergroupFullInfo], [UpdateCommunityFullInfo], [UpdateServiceNotification], [UpdateNewOauthRequest], [UpdateFile], [UpdateFileGenerationStart], [UpdateFileGenerationStop], [UpdateFileDownloads], [UpdateFileAddedToDownloads], [UpdateFileDownload], [UpdateFileRemovedFromDownloads], [UpdateApplicationVerificationRequired], [UpdateApplicationRecaptchaVerificationRequired], [UpdateCall], [UpdateGroupCall], [UpdateGroupCallParticipant], [UpdateGroupCallParticipants], [UpdateGroupCallVerificationState], [UpdateNewGroupCallMessage], [UpdateNewGroupCallPaidReaction], [UpdateGroupCallMessageSendFailed], [UpdateGroupCallMessagesDeleted], [UpdateLiveStoryTopDonors], [UpdateNewCallSignalingData], [UpdateGiftAuctionState], [UpdateActiveGiftAuctions], [UpdateUserPrivacySettingRules], [UpdateUnreadMessageCount], [UpdateUnreadChatCount], [UpdateChatJoinResult], [UpdateStory], [UpdateStoryDeleted], [UpdateStoryPostSucceeded], [UpdateStoryPostFailed], [UpdateChatActiveStories], [UpdateStoryListChatCount], [UpdateStoryStealthMode], [UpdateAllowedBotUsernamePremiumSuffixes], [UpdateTrustedMiniAppBots], [UpdateOption], [UpdateStickerSet], [UpdateInstalledStickerSets], [UpdateTrendingStickerSets], [UpdateRecentStickers], [UpdateFavoriteStickers], [UpdateSavedAnimations], [UpdateSavedNotificationSounds], [UpdateDefaultBackground], [UpdateEmojiChatThemes], [UpdateAccentColors], [UpdateProfileAccentColors], [UpdateWebBrowserSettings], [UpdateLanguagePackStrings], [UpdateConnectionState], [UpdateWebProxyCarrierOpened], [UpdateWebProxyCarrierData], [UpdateWebProxyCarrierClosed], [UpdateFreezeState], [UpdateAgeVerificationParameters], [UpdateTermsOfService], [UpdateUnconfirmedSession], [UpdateAttachmentMenuBots], [UpdateWebAppMessageSent], [UpdateActiveEmojiReactions], [UpdateAvailableMessageEffects], [UpdateDefaultReactionType], [UpdateDefaultPaidReactionType], [UpdateSavedMessagesTags], [UpdateActiveLiveLocationMessages], [UpdateOwnedStarCount], [UpdateOwnedGramCount], [UpdateTonWalletState], [UpdateTonWalletGaslessTransfersInfo], [UpdateTonWalletTonConnectSession], [UpdateTonWalletTonConnectSessionDisconnectRequired], [UpdateChatRevenueAmount], [UpdateStarRevenueStatus], [UpdateGramRevenueStatus], [UpdateSpeechRecognitionTrial], [UpdateSpeechRecognitionInFile], [UpdateGroupCallMessageLevels], [UpdateDiceEmojis], [UpdateStakeDiceState], [UpdateAnimatedEmojiMessageClicked], [UpdateAnimationSearchParameters], [UpdateTextCompositionStyles], [UpdateSuggestedActions], [UpdateSpeedLimitNotification], [UpdateContactCloseBirthdays], [UpdateAutosaveSettings], [UpdateBusinessConnection], [UpdateNewBusinessMessage], [UpdateBusinessMessageEdited], [UpdateBusinessMessagesDeleted], [UpdateNewInlineQuery], [UpdateNewChosenInlineResult], [UpdateNewGuestQuery], [UpdateNewCallbackQuery], [UpdateNewInlineCallbackQuery], [UpdateNewBusinessCallbackQuery], [UpdateNewWidgetQuery], [UpdateNewInlineWidgetQuery], [UpdateNewWidgetCopyQuery], [UpdateNewShippingQuery], [UpdateNewPreCheckoutQuery], [UpdateNewCustomEvent], [UpdateNewCustomQuery], [UpdateUserSubscription], [UpdatePoll], [UpdatePollAnswer], [UpdateManagedBot], [UpdateChatMember], [UpdateNewChatJoinRequest], [UpdateChatBoost], [UpdateMessageReaction], [UpdateMessageReactions], [UpdatePaidMediaPurchased]; or [UndecodedUpdate] for a type newer than this API.
+/// One of: [UpdateAuthorizationState], [UpdateNewMessage], [UpdateMessageSendAcknowledged], [UpdateMessageSendSucceeded], [UpdateMessageSendFailed], [UpdateMessageContent], [UpdateMessageEphemeralContent], [UpdateMessageEdited], [UpdateMessageIsPinned], [UpdateMessageInteractionInfo], [UpdateMessageContentOpened], [UpdateMessageMentionRead], [UpdateMessageUnreadReactions], [UpdateMessageContainsUnreadPollVotes], [UpdateMessageFactCheck], [UpdateMessageSuggestedPostInfo], [UpdateMessageLiveLocationViewed], [UpdateVideoPublished], [UpdateNewChat], [UpdateChatTitle], [UpdateChatPhoto], [UpdateChatAccentColors], [UpdateChatPermissions], [UpdateChatLastMessage], [UpdateChatPosition], [UpdateChatAddedToList], [UpdateChatRemovedFromList], [UpdateChatReadInbox], [UpdateChatReadOutbox], [UpdateChatActionBar], [UpdateChatBusinessBotManageBar], [UpdateChatAvailableReactions], [UpdateChatDraftMessage], [UpdateChatTextCompositionParameters], [UpdateChatEmojiStatus], [UpdateChatMessageSender], [UpdateChatMessageAutoDeleteTime], [UpdateChatNotificationSettings], [UpdateChatPendingJoinRequests], [UpdateChatReplyMarkup], [UpdateChatBackground], [UpdateChatTheme], [UpdateChatUnreadMentionCount], [UpdateChatUnreadReactionCount], [UpdateChatUnreadPollVoteCount], [UpdateChatVideoChat], [UpdateChatDefaultDisableNotification], [UpdateChatHasProtectedContent], [UpdateChatIsTranslatable], [UpdateChatIsMarkedAsUnread], [UpdateChatIsMarkedAsSpam], [UpdateChatViewAsTopics], [UpdateChatBlockList], [UpdateChatHasScheduledMessages], [UpdateChatHasWelcomeMessages], [UpdateChatFolders], [UpdateNewsfeedReadPosition], [UpdateChatOnlineMemberCount], [UpdateSavedMessagesTopic], [UpdateSavedMessagesTopicCount], [UpdateDirectMessagesChatTopic], [UpdateTopicMessageCount], [UpdateQuickReplyShortcut], [UpdateQuickReplyShortcutDeleted], [UpdateQuickReplyShortcuts], [UpdateQuickReplyShortcutMessages], [UpdateChatWelcomeMessages], [UpdateForumTopicInfo], [UpdateForumTopic], [UpdateScopeNotificationSettings], [UpdateReactionNotificationSettings], [UpdateNotification], [UpdateNotificationGroup], [UpdateActiveNotifications], [UpdateHavePendingNotifications], [UpdateDeleteMessages], [UpdateChatAction], [UpdatePendingMessage], [UpdateStopMessageDraft], [UpdateCommunity], [UpdateUserStatus], [UpdateUser], [UpdateBasicGroup], [UpdateSupergroup], [UpdateSecretChat], [UpdateUserFullInfo], [UpdateBasicGroupFullInfo], [UpdateSupergroupFullInfo], [UpdateCommunityFullInfo], [UpdateServiceNotification], [UpdateNewOauthRequest], [UpdateFile], [UpdateFileGenerationStart], [UpdateFileGenerationStop], [UpdateFileDownloads], [UpdateFileAddedToDownloads], [UpdateFileDownload], [UpdateFileRemovedFromDownloads], [UpdateApplicationVerificationRequired], [UpdateApplicationRecaptchaVerificationRequired], [UpdateCall], [UpdateGroupCall], [UpdateGroupCallParticipant], [UpdateGroupCallParticipants], [UpdateGroupCallVerificationState], [UpdateNewGroupCallMessage], [UpdateNewGroupCallPaidReaction], [UpdateGroupCallMessageSendFailed], [UpdateGroupCallMessagesDeleted], [UpdateLiveStoryTopDonors], [UpdateNewCallSignalingData], [UpdateGiftAuctionState], [UpdateActiveGiftAuctions], [UpdateUserPrivacySettingRules], [UpdateUnreadMessageCount], [UpdateUnreadChatCount], [UpdateChatJoinResult], [UpdateStory], [UpdateStoryDeleted], [UpdateStoryPostSucceeded], [UpdateStoryPostFailed], [UpdateChatActiveStories], [UpdateStoryListChatCount], [UpdateStoryStealthMode], [UpdateAllowedBotUsernamePremiumSuffixes], [UpdateTrustedMiniAppBots], [UpdateOption], [UpdateStickerSet], [UpdateInstalledStickerSets], [UpdateTrendingStickerSets], [UpdateRecentStickers], [UpdateFavoriteStickers], [UpdateSavedAnimations], [UpdateSavedNotificationSounds], [UpdateDefaultBackground], [UpdateEmojiChatThemes], [UpdateAccentColors], [UpdateProfileAccentColors], [UpdateWebBrowserSettings], [UpdateLanguagePackStrings], [UpdateConnectionState], [UpdateWebProxyCarrierOpened], [UpdateWebProxyCarrierData], [UpdateWebProxyCarrierClosed], [UpdateFreezeState], [UpdateAgeVerificationParameters], [UpdateTermsOfService], [UpdateUnconfirmedSession], [UpdateAttachmentMenuBots], [UpdateWebAppMessageSent], [UpdateActiveEmojiReactions], [UpdateAvailableMessageEffects], [UpdateDefaultReactionType], [UpdateDefaultPaidReactionType], [UpdateSavedMessagesTags], [UpdateActiveLiveLocationMessages], [UpdateOwnedStarCount], [UpdateOwnedGramCount], [UpdateTonWalletState], [UpdateTonWalletGaslessTransfersInfo], [UpdateTonWalletTonConnectSession], [UpdateTonWalletTonConnectSessionDisconnectRequired], [UpdateChatRevenueAmount], [UpdateStarRevenueStatus], [UpdateGramRevenueStatus], [UpdateSpeechRecognitionTrial], [UpdateSpeechRecognitionInFile], [UpdateGroupCallMessageLevels], [UpdateDiceEmojis], [UpdateStakeDiceState], [UpdateAnimatedEmojiMessageClicked], [UpdateAnimationSearchParameters], [UpdateTextCompositionStyles], [UpdateSuggestedActions], [UpdateSpeedLimitNotification], [UpdateContactCloseBirthdays], [UpdateAutosaveSettings], [UpdateBusinessConnection], [UpdateNewBusinessMessage], [UpdateBusinessMessageEdited], [UpdateBusinessMessagesDeleted], [UpdateNewInlineQuery], [UpdateNewChosenInlineResult], [UpdateNewGuestQuery], [UpdateNewCallbackQuery], [UpdateNewInlineCallbackQuery], [UpdateNewBusinessCallbackQuery], [UpdateNewWidgetQuery], [UpdateNewInlineWidgetQuery], [UpdateNewWidgetCopyQuery], [UpdateNewBotProfileWidgetQuery], [UpdateNewShippingQuery], [UpdateNewPreCheckoutQuery], [UpdateNewCustomEvent], [UpdateNewCustomQuery], [UpdateUserSubscription], [UpdatePoll], [UpdatePollAnswer], [UpdateManagedBot], [UpdateChatMember], [UpdateNewChatJoinRequest], [UpdateChatBoost], [UpdateMessageReaction], [UpdateMessageReactions], [UpdatePaidMediaPurchased]; or [UndecodedUpdate] for a type newer than this API.
 sealed class Update extends TdObject {
   const Update();
 
@@ -1007,7 +1007,7 @@ final class UpdateMessageFactCheck extends Update {
   const UpdateMessageFactCheck({
     required this.chatId,
     required this.messageId,
-    required this.factCheck,
+    this.factCheck,
     this.extra,
     this.clientId,
   });
@@ -1018,8 +1018,8 @@ final class UpdateMessageFactCheck extends Update {
   /// Message identifier
   final int messageId;
 
-  /// The new fact-check
-  final FactCheck factCheck;
+  /// The new fact-check; may be null if none
+  final FactCheck? factCheck;
 
   /// "@extra" of the request this object answers.
   @override
@@ -1034,7 +1034,7 @@ final class UpdateMessageFactCheck extends Update {
       UpdateMessageFactCheck(
         chatId: _readInt(json['chat_id']),
         messageId: _readInt(json['message_id']),
-        factCheck: _readObject(json['fact_check'], FactCheck.fromJson),
+        factCheck: _readOptional(json['fact_check'], FactCheck.fromJson),
         extra: json['@extra'],
         clientId: _readClientId(json['@client_id']),
       );
@@ -1044,7 +1044,7 @@ final class UpdateMessageFactCheck extends Update {
     '@type': CONSTRUCTOR,
     'chat_id': chatId,
     'message_id': messageId,
-    'fact_check': factCheck.toJson(),
+    'fact_check': factCheck?.toJson(),
   };
 
   /// Returns a copy with the given fields replaced. For a nullable
@@ -1053,13 +1053,13 @@ final class UpdateMessageFactCheck extends Update {
   UpdateMessageFactCheck copyWith({
     int? chatId,
     int? messageId,
-    FactCheck? factCheck,
+    FactCheck? Function()? factCheck,
     dynamic extra,
     int? clientId,
   }) => UpdateMessageFactCheck(
     chatId: chatId ?? this.chatId,
     messageId: messageId ?? this.messageId,
-    factCheck: factCheck ?? this.factCheck,
+    factCheck: factCheck != null ? factCheck() : this.factCheck,
     extra: extra ?? this.extra,
     clientId: clientId ?? this.clientId,
   );
@@ -1077,7 +1077,7 @@ final class UpdateMessageSuggestedPostInfo extends Update {
   const UpdateMessageSuggestedPostInfo({
     required this.chatId,
     required this.messageId,
-    required this.suggestedPostInfo,
+    this.suggestedPostInfo,
     this.extra,
     this.clientId,
   });
@@ -1088,8 +1088,8 @@ final class UpdateMessageSuggestedPostInfo extends Update {
   /// Message identifier
   final int messageId;
 
-  /// The new information about the suggested post
-  final SuggestedPostInfo suggestedPostInfo;
+  /// The new information about the suggested post; may be null if the message is no longer a suggested post
+  final SuggestedPostInfo? suggestedPostInfo;
 
   /// "@extra" of the request this object answers.
   @override
@@ -1104,7 +1104,7 @@ final class UpdateMessageSuggestedPostInfo extends Update {
       UpdateMessageSuggestedPostInfo(
         chatId: _readInt(json['chat_id']),
         messageId: _readInt(json['message_id']),
-        suggestedPostInfo: _readObject(
+        suggestedPostInfo: _readOptional(
           json['suggested_post_info'],
           SuggestedPostInfo.fromJson,
         ),
@@ -1117,7 +1117,7 @@ final class UpdateMessageSuggestedPostInfo extends Update {
     '@type': CONSTRUCTOR,
     'chat_id': chatId,
     'message_id': messageId,
-    'suggested_post_info': suggestedPostInfo.toJson(),
+    'suggested_post_info': suggestedPostInfo?.toJson(),
   };
 
   /// Returns a copy with the given fields replaced. For a nullable
@@ -1126,13 +1126,15 @@ final class UpdateMessageSuggestedPostInfo extends Update {
   UpdateMessageSuggestedPostInfo copyWith({
     int? chatId,
     int? messageId,
-    SuggestedPostInfo? suggestedPostInfo,
+    SuggestedPostInfo? Function()? suggestedPostInfo,
     dynamic extra,
     int? clientId,
   }) => UpdateMessageSuggestedPostInfo(
     chatId: chatId ?? this.chatId,
     messageId: messageId ?? this.messageId,
-    suggestedPostInfo: suggestedPostInfo ?? this.suggestedPostInfo,
+    suggestedPostInfo: suggestedPostInfo != null
+        ? suggestedPostInfo()
+        : this.suggestedPostInfo,
     extra: extra ?? this.extra,
     clientId: clientId ?? this.clientId,
   );
@@ -3347,6 +3349,68 @@ final class UpdateChatIsMarkedAsUnread extends Update {
   String getConstructor() => CONSTRUCTOR;
 }
 
+/// A chat was automatically marked as spam or the mark was removed
+final class UpdateChatIsMarkedAsSpam extends Update {
+  /// A chat was automatically marked as spam or the mark was removed
+  const UpdateChatIsMarkedAsSpam({
+    required this.chatId,
+    this.isMarkedAsSpam = false,
+    this.extra,
+    this.clientId,
+  });
+
+  /// Chat identifier
+  final int chatId;
+
+  /// New value of is_marked_as_spam
+  final bool isMarkedAsSpam;
+
+  /// "@extra" of the request this object answers.
+  @override
+  final dynamic extra;
+
+  /// Identifier of the TDLib client that sent this object.
+  @override
+  final int? clientId;
+
+  /// Parses a [UpdateChatIsMarkedAsSpam] from TDLib JSON.
+  factory UpdateChatIsMarkedAsSpam.fromJson(Map<String, dynamic> json) =>
+      UpdateChatIsMarkedAsSpam(
+        chatId: _readInt(json['chat_id']),
+        isMarkedAsSpam: _readBool(json['is_marked_as_spam']),
+        extra: json['@extra'],
+        clientId: _readClientId(json['@client_id']),
+      );
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'chat_id': chatId,
+    'is_marked_as_spam': isMarkedAsSpam,
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  UpdateChatIsMarkedAsSpam copyWith({
+    int? chatId,
+    bool? isMarkedAsSpam,
+    dynamic extra,
+    int? clientId,
+  }) => UpdateChatIsMarkedAsSpam(
+    chatId: chatId ?? this.chatId,
+    isMarkedAsSpam: isMarkedAsSpam ?? this.isMarkedAsSpam,
+    extra: extra ?? this.extra,
+    clientId: clientId ?? this.clientId,
+  );
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR = 'updateChatIsMarkedAsSpam';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
 /// A chat's default appearance has changed
 final class UpdateChatViewAsTopics extends Update {
   /// A chat's default appearance has changed
@@ -3663,6 +3727,71 @@ final class UpdateChatFolders extends Update {
 
   /// TDLib type name.
   static const String CONSTRUCTOR = 'updateChatFolders';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// The position of the last read message in the newsfeed has changed
+final class UpdateNewsfeedReadPosition extends Update {
+  /// The position of the last read message in the newsfeed has changed
+  const UpdateNewsfeedReadPosition({
+    required this.chatFolderId,
+    required this.readPosition,
+    this.extra,
+    this.clientId,
+  });
+
+  /// Identifier of the chat folder to which the newsfeed belongs; 0 for the newsfeed of all joined channels
+  final int chatFolderId;
+
+  /// The new position of the last read message
+  final NewsfeedPosition readPosition;
+
+  /// "@extra" of the request this object answers.
+  @override
+  final dynamic extra;
+
+  /// Identifier of the TDLib client that sent this object.
+  @override
+  final int? clientId;
+
+  /// Parses a [UpdateNewsfeedReadPosition] from TDLib JSON.
+  factory UpdateNewsfeedReadPosition.fromJson(Map<String, dynamic> json) =>
+      UpdateNewsfeedReadPosition(
+        chatFolderId: _readInt(json['chat_folder_id']),
+        readPosition: _readObject(
+          json['read_position'],
+          NewsfeedPosition.fromJson,
+        ),
+        extra: json['@extra'],
+        clientId: _readClientId(json['@client_id']),
+      );
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'chat_folder_id': chatFolderId,
+    'read_position': readPosition.toJson(),
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  UpdateNewsfeedReadPosition copyWith({
+    int? chatFolderId,
+    NewsfeedPosition? readPosition,
+    dynamic extra,
+    int? clientId,
+  }) => UpdateNewsfeedReadPosition(
+    chatFolderId: chatFolderId ?? this.chatFolderId,
+    readPosition: readPosition ?? this.readPosition,
+    extra: extra ?? this.extra,
+    clientId: clientId ?? this.clientId,
+  );
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR = 'updateNewsfeedReadPosition';
 
   @override
   String getConstructor() => CONSTRUCTOR;
@@ -12236,6 +12365,92 @@ final class UpdateNewWidgetCopyQuery extends Update {
 
   /// TDLib type name.
   static const String CONSTRUCTOR = 'updateNewWidgetCopyQuery';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// A new incoming query from the profile widget of the bot; for bots only
+final class UpdateNewBotProfileWidgetQuery extends Update {
+  /// A new incoming query from the profile widget of the bot; for bots only
+  const UpdateNewBotProfileWidgetQuery({
+    required this.id,
+    required this.senderUserId,
+    required this.queryType,
+    required this.data,
+    this.walletCard,
+    this.extra,
+    this.clientId,
+  });
+
+  /// Unique query identifier
+  final int id;
+
+  /// Identifier of the user who sent the query
+  final int senderUserId;
+
+  /// Type of the query
+  final WidgetQueryType queryType;
+
+  /// Data of the query
+  final String data;
+
+  /// TON wallet card of the user who sent the query; may be null if none
+  final TonWalletCard? walletCard;
+
+  /// "@extra" of the request this object answers.
+  @override
+  final dynamic extra;
+
+  /// Identifier of the TDLib client that sent this object.
+  @override
+  final int? clientId;
+
+  /// Parses a [UpdateNewBotProfileWidgetQuery] from TDLib JSON.
+  factory UpdateNewBotProfileWidgetQuery.fromJson(Map<String, dynamic> json) =>
+      UpdateNewBotProfileWidgetQuery(
+        id: _readInt(json['id']),
+        senderUserId: _readInt(json['sender_user_id']),
+        queryType: _readObject(json['query_type'], WidgetQueryType.fromJson),
+        data: _readString(json['data']),
+        walletCard: _readOptional(json['wallet_card'], TonWalletCard.fromJson),
+        extra: json['@extra'],
+        clientId: _readClientId(json['@client_id']),
+      );
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'id': id.toString(),
+    'sender_user_id': senderUserId,
+    'query_type': queryType.toJson(),
+    'data': data,
+    'wallet_card': walletCard?.toJson(),
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  UpdateNewBotProfileWidgetQuery copyWith({
+    int? id,
+    int? senderUserId,
+    WidgetQueryType? queryType,
+    String? data,
+    TonWalletCard? Function()? walletCard,
+    dynamic extra,
+    int? clientId,
+  }) => UpdateNewBotProfileWidgetQuery(
+    id: id ?? this.id,
+    senderUserId: senderUserId ?? this.senderUserId,
+    queryType: queryType ?? this.queryType,
+    data: data ?? this.data,
+    walletCard: walletCard != null ? walletCard() : this.walletCard,
+    extra: extra ?? this.extra,
+    clientId: clientId ?? this.clientId,
+  );
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR = 'updateNewBotProfileWidgetQuery';
 
   @override
   String getConstructor() => CONSTRUCTOR;

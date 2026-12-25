@@ -26,6 +26,7 @@ final class BotInfo extends TdObject {
     this.canGetRevenueStatistics = false,
     this.canManageEmojiStatus = false,
     this.hasMediaPreviews = false,
+    this.profileWidget,
     this.editCommandsLink,
     this.editDescriptionLink,
     this.editDescriptionMediaLink,
@@ -89,6 +90,9 @@ final class BotInfo extends TdObject {
   /// True, if the bot has media previews
   final bool hasMediaPreviews;
 
+  /// Widget that must be shown instead of the bot's profile; may be null if none
+  final BotProfileWidget? profileWidget;
+
   /// The internal link that can be used to edit bot commands; may be null
   final InternalLinkType? editCommandsLink;
 
@@ -139,6 +143,10 @@ final class BotInfo extends TdObject {
     canGetRevenueStatistics: _readBool(json['can_get_revenue_statistics']),
     canManageEmojiStatus: _readBool(json['can_manage_emoji_status']),
     hasMediaPreviews: _readBool(json['has_media_previews']),
+    profileWidget: _readOptional(
+      json['profile_widget'],
+      BotProfileWidget.fromJson,
+    ),
     editCommandsLink: _readOptional(
       json['edit_commands_link'],
       InternalLinkType.fromJson,
@@ -181,6 +189,7 @@ final class BotInfo extends TdObject {
     'can_get_revenue_statistics': canGetRevenueStatistics,
     'can_manage_emoji_status': canManageEmojiStatus,
     'has_media_previews': hasMediaPreviews,
+    'profile_widget': profileWidget?.toJson(),
     'edit_commands_link': editCommandsLink?.toJson(),
     'edit_description_link': editDescriptionLink?.toJson(),
     'edit_description_media_link': editDescriptionMediaLink?.toJson(),
@@ -209,6 +218,7 @@ final class BotInfo extends TdObject {
     bool? canGetRevenueStatistics,
     bool? canManageEmojiStatus,
     bool? hasMediaPreviews,
+    BotProfileWidget? Function()? profileWidget,
     InternalLinkType? Function()? editCommandsLink,
     InternalLinkType? Function()? editDescriptionLink,
     InternalLinkType? Function()? editDescriptionMediaLink,
@@ -245,6 +255,7 @@ final class BotInfo extends TdObject {
         canGetRevenueStatistics ?? this.canGetRevenueStatistics,
     canManageEmojiStatus: canManageEmojiStatus ?? this.canManageEmojiStatus,
     hasMediaPreviews: hasMediaPreviews ?? this.hasMediaPreviews,
+    profileWidget: profileWidget != null ? profileWidget() : this.profileWidget,
     editCommandsLink: editCommandsLink != null
         ? editCommandsLink()
         : this.editCommandsLink,

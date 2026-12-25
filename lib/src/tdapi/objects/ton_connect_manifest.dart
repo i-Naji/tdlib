@@ -74,7 +74,7 @@ final class TonConnectManifestInfo extends TonConnectManifest {
   const TonConnectManifestInfo({
     required this.url,
     required this.name,
-    required this.icon,
+    this.icon,
   });
 
   /// URL of the dApp
@@ -83,15 +83,15 @@ final class TonConnectManifestInfo extends TonConnectManifest {
   /// Name of the dApp
   final String name;
 
-  /// App icon in PNG or ICO format
-  final Document icon;
+  /// App icon in PNG or ICO format; may be null if the dApp has no icon
+  final Document? icon;
 
   /// Parses a [TonConnectManifestInfo] from TDLib JSON.
   factory TonConnectManifestInfo.fromJson(Map<String, dynamic> json) =>
       TonConnectManifestInfo(
         url: _readString(json['url']),
         name: _readString(json['name']),
-        icon: _readObject(json['icon'], Document.fromJson),
+        icon: _readOptional(json['icon'], Document.fromJson),
       );
 
   @override
@@ -99,7 +99,7 @@ final class TonConnectManifestInfo extends TonConnectManifest {
     '@type': CONSTRUCTOR,
     'url': url,
     'name': name,
-    'icon': icon.toJson(),
+    'icon': icon?.toJson(),
   };
 
   /// Returns a copy with the given fields replaced. For a nullable
@@ -108,11 +108,11 @@ final class TonConnectManifestInfo extends TonConnectManifest {
   TonConnectManifestInfo copyWith({
     String? url,
     String? name,
-    Document? icon,
+    Document? Function()? icon,
   }) => TonConnectManifestInfo(
     url: url ?? this.url,
     name: name ?? this.name,
-    icon: icon ?? this.icon,
+    icon: icon != null ? icon() : this.icon,
   );
 
   /// TDLib type name.

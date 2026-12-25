@@ -17,7 +17,7 @@ final class GiftsForResale extends TdObject {
     this.clientId,
   });
 
-  /// Total number of gifts found
+  /// Approximate total number of gifts found
   final int totalCount;
 
   /// The gifts

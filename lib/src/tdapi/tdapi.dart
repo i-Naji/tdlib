@@ -115,6 +115,7 @@ part 'functions/clear_recently_found_chats.dart';
 part 'functions/clear_searched_for_tags.dart';
 part 'functions/click_animated_emoji_message.dart';
 part 'functions/click_chat_sponsored_message.dart';
+part 'functions/click_newsfeed_sponsored_message.dart';
 part 'functions/click_premium_subscription_button.dart';
 part 'functions/click_video_message_advertisement.dart';
 part 'functions/close.dart';
@@ -231,6 +232,8 @@ part 'functions/display_upgraded_gift.dart';
 part 'functions/download_file.dart';
 part 'functions/drop_gift_original_details.dart';
 part 'functions/edit_bot_media_preview.dart';
+part 'functions/edit_bot_profile_widget_chat_data.dart';
+part 'functions/edit_bot_profile_widget_data.dart';
 part 'functions/edit_business_chat_link.dart';
 part 'functions/edit_business_message_caption.dart';
 part 'functions/edit_business_message_checklist.dart';
@@ -311,6 +314,8 @@ part 'functions/get_bot_info_short_description.dart';
 part 'functions/get_bot_media_preview_info.dart';
 part 'functions/get_bot_media_previews.dart';
 part 'functions/get_bot_name.dart';
+part 'functions/get_bot_profile_widget_public_data.dart';
+part 'functions/get_bot_profile_widget_query_answer.dart';
 part 'functions/get_bot_similar_bot_count.dart';
 part 'functions/get_bot_similar_bots.dart';
 part 'functions/get_business_account_star_amount.dart';
@@ -319,6 +324,7 @@ part 'functions/get_business_chat_links.dart';
 part 'functions/get_business_connected_bot.dart';
 part 'functions/get_business_connection.dart';
 part 'functions/get_business_features.dart';
+part 'functions/get_call_packet_recovery_model.dart';
 part 'functions/get_callback_query_answer.dart';
 part 'functions/get_callback_query_message.dart';
 part 'functions/get_chat.dart';
@@ -375,6 +381,8 @@ part 'functions/get_close_friends.dart';
 part 'functions/get_collectible_item_info.dart';
 part 'functions/get_commands.dart';
 part 'functions/get_community_add_chat_requests.dart';
+part 'functions/get_community_administrators.dart';
+part 'functions/get_community_banned_members.dart';
 part 'functions/get_community_full_info.dart';
 part 'functions/get_community_member_chats.dart';
 part 'functions/get_connected_affiliate_program.dart';
@@ -500,6 +508,9 @@ part 'functions/get_message_viewers.dart';
 part 'functions/get_messages.dart';
 part 'functions/get_network_statistics.dart';
 part 'functions/get_new_chat_privacy_settings.dart';
+part 'functions/get_newsfeed.dart';
+part 'functions/get_newsfeed_interest_categories.dart';
+part 'functions/get_newsfeed_sponsored_messages.dart';
 part 'functions/get_oauth_link_info.dart';
 part 'functions/get_on_ramp_payment_availability.dart';
 part 'functions/get_on_ramp_payment_limits.dart';
@@ -548,6 +559,7 @@ part 'functions/get_recently_opened_chats.dart';
 part 'functions/get_recently_visited_t_me_urls.dart';
 part 'functions/get_recommended_chat_folders.dart';
 part 'functions/get_recommended_chats.dart';
+part 'functions/get_recommended_newsfeed.dart';
 part 'functions/get_recovery_email_address.dart';
 part 'functions/get_remote_file.dart';
 part 'functions/get_replied_message.dart';
@@ -617,9 +629,12 @@ part 'functions/get_ton_wallet_card_background_gift_collection_names.dart';
 part 'functions/get_ton_wallet_nfts.dart';
 part 'functions/get_ton_wallet_ownership_proof_challenge.dart';
 part 'functions/get_ton_wallet_secret_phrase.dart';
+part 'functions/get_ton_wallet_stake_transaction.dart';
+part 'functions/get_ton_wallet_staking_info.dart';
 part 'functions/get_ton_wallet_transaction.dart';
 part 'functions/get_ton_wallet_transaction_by_msg_hash.dart';
 part 'functions/get_ton_wallet_transactions.dart';
+part 'functions/get_ton_wallet_unstake_transaction.dart';
 part 'functions/get_top_chats.dart';
 part 'functions/get_trending_sticker_sets.dart';
 part 'functions/get_upgraded_gift.dart';
@@ -678,6 +693,7 @@ part 'functions/load_saved_messages_topics.dart';
 part 'functions/load_ton_wallet_gasless_transfers_info.dart';
 part 'functions/load_ton_wallet_state.dart';
 part 'functions/log_out.dart';
+part 'functions/mark_chat_as_not_spam.dart';
 part 'functions/mark_checklist_tasks_as_done.dart';
 part 'functions/mint_gift.dart';
 part 'functions/open_bot_similar_bot.dart';
@@ -716,6 +732,7 @@ part 'functions/read_all_forum_topic_reactions.dart';
 part 'functions/read_business_message.dart';
 part 'functions/read_chat_list.dart';
 part 'functions/read_file_part.dart';
+part 'functions/read_newsfeed.dart';
 part 'functions/readd_quick_reply_shortcut_messages.dart';
 part 'functions/recognize_speech.dart';
 part 'functions/recognize_speech_in_file.dart';
@@ -776,6 +793,7 @@ part 'functions/report_chat.dart';
 part 'functions/report_chat_photo.dart';
 part 'functions/report_chat_sponsored_message.dart';
 part 'functions/report_message_reactions.dart';
+part 'functions/report_newsfeed_sponsored_message.dart';
 part 'functions/report_phone_number_code_missing.dart';
 part 'functions/report_sponsored_chat.dart';
 part 'functions/report_story.dart';
@@ -829,6 +847,7 @@ part 'functions/search_public_stories_by_tag.dart';
 part 'functions/search_public_stories_by_venue.dart';
 part 'functions/search_quote.dart';
 part 'functions/search_recently_found_chats.dart';
+part 'functions/search_recommended_newsfeed.dart';
 part 'functions/search_saved_messages.dart';
 part 'functions/search_secret_messages.dart';
 part 'functions/search_sticker_set.dart';
@@ -860,6 +879,7 @@ part 'functions/send_inline_query_result_message.dart';
 part 'functions/send_message.dart';
 part 'functions/send_message_album.dart';
 part 'functions/send_message_view_metrics.dart';
+part 'functions/send_newsfeed_event.dart';
 part 'functions/send_passport_authorization_form.dart';
 part 'functions/send_payment_form.dart';
 part 'functions/send_phone_number_code.dart';
@@ -932,6 +952,7 @@ part 'functions/set_chat_theme.dart';
 part 'functions/set_chat_title.dart';
 part 'functions/set_close_friends.dart';
 part 'functions/set_commands.dart';
+part 'functions/set_community_member_administrator_rights.dart';
 part 'functions/set_community_name.dart';
 part 'functions/set_community_notification_settings.dart';
 part 'functions/set_community_permissions.dart';
@@ -973,6 +994,8 @@ part 'functions/set_message_sender_bot_verification.dart';
 part 'functions/set_name.dart';
 part 'functions/set_network_type.dart';
 part 'functions/set_new_chat_privacy_settings.dart';
+part 'functions/set_newsfeed_interest_categories.dart';
+part 'functions/set_newsfeed_message_interest.dart';
 part 'functions/set_option.dart';
 part 'functions/set_paid_message_reaction_type.dart';
 part 'functions/set_passport_element.dart';
@@ -1058,6 +1081,7 @@ part 'functions/toggle_chat_default_disable_notification.dart';
 part 'functions/toggle_chat_folder_tags.dart';
 part 'functions/toggle_chat_gift_notifications.dart';
 part 'functions/toggle_chat_has_protected_content.dart';
+part 'functions/toggle_chat_is_hidden_from_chat_lists.dart';
 part 'functions/toggle_chat_is_marked_as_unread.dart';
 part 'functions/toggle_chat_is_pinned.dart';
 part 'functions/toggle_chat_is_translatable.dart';
@@ -1111,6 +1135,7 @@ part 'functions/upgrade_gift.dart';
 part 'functions/upload_sticker_file.dart';
 part 'functions/validate_order_info.dart';
 part 'functions/view_messages.dart';
+part 'functions/view_newsfeed_sponsored_message.dart';
 part 'functions/view_premium_feature.dart';
 part 'functions/view_sponsored_chat.dart';
 part 'functions/view_trending_sticker_sets.dart';
@@ -1181,6 +1206,7 @@ part 'objects/bot_media_preview.dart';
 part 'objects/bot_media_preview_info.dart';
 part 'objects/bot_media_previews.dart';
 part 'objects/bot_menu_button.dart';
+part 'objects/bot_profile_widget.dart';
 part 'objects/bot_setting.dart';
 part 'objects/bot_verification.dart';
 part 'objects/bot_verification_parameters.dart';
@@ -1212,6 +1238,7 @@ part 'objects/button_style.dart';
 part 'objects/call.dart';
 part 'objects/call_discard_reason.dart';
 part 'objects/call_id.dart';
+part 'objects/call_packet_recovery_model.dart';
 part 'objects/call_problem.dart';
 part 'objects/call_protocol.dart';
 part 'objects/call_server.dart';
@@ -1310,7 +1337,11 @@ part 'objects/communities.dart';
 part 'objects/community.dart';
 part 'objects/community_add_chat_request.dart';
 part 'objects/community_add_chat_requests.dart';
+part 'objects/community_administrator.dart';
 part 'objects/community_administrator_rights.dart';
+part 'objects/community_administrators.dart';
+part 'objects/community_banned_member.dart';
+part 'objects/community_banned_members.dart';
 part 'objects/community_chat.dart';
 part 'objects/community_full_info.dart';
 part 'objects/community_id.dart';
@@ -1581,6 +1612,14 @@ part 'objects/network_statistics_entry.dart';
 part 'objects/network_type.dart';
 part 'objects/new_chat_privacy_settings.dart';
 part 'objects/new_sticker.dart';
+part 'objects/newsfeed_action.dart';
+part 'objects/newsfeed_interest_categories.dart';
+part 'objects/newsfeed_interest_category.dart';
+part 'objects/newsfeed_item.dart';
+part 'objects/newsfeed_position.dart';
+part 'objects/newsfeed_recommendation.dart';
+part 'objects/newsfeed_recommendations.dart';
+part 'objects/newsfeed_sponsored_messages.dart';
 part 'objects/notification.dart';
 part 'objects/notification_group.dart';
 part 'objects/notification_group_type.dart';
@@ -1861,6 +1900,8 @@ part 'objects/ton_wallet_message.dart';
 part 'objects/ton_wallet_ownership_proof.dart';
 part 'objects/ton_wallet_ownership_proof_challenge.dart';
 part 'objects/ton_wallet_secret_phrase.dart';
+part 'objects/ton_wallet_staking_info.dart';
+part 'objects/ton_wallet_staking_transaction.dart';
 part 'objects/ton_wallet_state.dart';
 part 'objects/ton_wallet_transaction.dart';
 part 'objects/ton_wallet_transaction_state.dart';
@@ -1938,16 +1979,15 @@ part 'objects/widget_query_type.dart';
 part 'objects/widget_query_wallet.dart';
 
 /// TDLib version this API was generated for.
-const String tdlibVersion = '1.8.71';
+const String tdlibVersion = '1.8.72';
 
 /// TDLib commit whose td_api.tl this API was generated from.
-const String tdlibSchemaCommit = '1b9efe84d6e9a2e2f6eadeeea32b0726d2b8c25d';
+const String tdlibSchemaCommit = 'ba53e6aefe05047ca11c476bfad519c5d580e7d5';
 
 /// TDLib commits whose td_api.tl matches this API exactly.
 const List<String> tdlibCompatibleCommits = [
-  '1b9efe84d6e9a2e2f6eadeeea32b0726d2b8c25d',
-  'fb93d53452290a7d3baa471e0e527e2a81e3411d',
-  '96f502d3381f5b6b081c2c70a4dae8cfa09e3d56',
+  'ba53e6aefe05047ca11c476bfad519c5d580e7d5',
+  '13dc0eb1222c037858df722cb0141ec436bb23b2',
 ];
 
 /// Base class of every TDLib object.
@@ -2524,6 +2564,8 @@ final Map<String, TdObjectFactory> tdObjectFactories = {
   'tonNfts': TonNfts.fromJson,
   'tonWalletCardSticker': TonWalletCardSticker.fromJson,
   'tonWalletCard': TonWalletCard.fromJson,
+  'tonWalletStakingInfo': TonWalletStakingInfo.fromJson,
+  'tonWalletStakingTransaction': TonWalletStakingTransaction.fromJson,
   'inputTonWalletCardSticker': InputTonWalletCardSticker.fromJson,
   'upgradedGiftCollectionNames': UpgradedGiftCollectionNames.fromJson,
   'tonWalletTransactionStateSucceeded':
@@ -2554,6 +2596,12 @@ final Map<String, TdObjectFactory> tdObjectFactories = {
       TonWalletTransactionTypeTelegramGiftOfferDecline.fromJson,
   'tonWalletTransactionTypeTelegramGiftOfferExpiration':
       TonWalletTransactionTypeTelegramGiftOfferExpiration.fromJson,
+  'tonWalletTransactionTypeStakingDeposit':
+      TonWalletTransactionTypeStakingDeposit.fromJson,
+  'tonWalletTransactionTypeStakingWithdrawal':
+      TonWalletTransactionTypeStakingWithdrawal.fromJson,
+  'tonWalletTransactionTypeStakingWithdrawalRequest':
+      TonWalletTransactionTypeStakingWithdrawalRequest.fromJson,
   'tonWalletTransactionTypeKeyChange':
       TonWalletTransactionTypeKeyChange.fromJson,
   'tonWalletTransaction': TonWalletTransaction.fromJson,
@@ -2630,6 +2678,10 @@ final Map<String, TdObjectFactory> tdObjectFactories = {
   'communityAddChatRequest': CommunityAddChatRequest.fromJson,
   'communityAddChatRequests': CommunityAddChatRequests.fromJson,
   'communityMemberChats': CommunityMemberChats.fromJson,
+  'communityAdministrator': CommunityAdministrator.fromJson,
+  'communityAdministrators': CommunityAdministrators.fromJson,
+  'communityBannedMember': CommunityBannedMember.fromJson,
+  'communityBannedMembers': CommunityBannedMembers.fromJson,
   'userRating': UserRating.fromJson,
   'restrictionInfo': RestrictionInfo.fromJson,
   'emojiStatusTypeCustomEmoji': EmojiStatusTypeCustomEmoji.fromJson,
@@ -2639,6 +2691,7 @@ final Map<String, TdObjectFactory> tdObjectFactories = {
   'emojiStatusCustomEmojis': EmojiStatusCustomEmojis.fromJson,
   'usernames': Usernames.fromJson,
   'user': User.fromJson,
+  'botProfileWidget': BotProfileWidget.fromJson,
   'botInfo': BotInfo.fromJson,
   'userFullInfo': UserFullInfo.fromJson,
   'users': Users.fromJson,
@@ -2768,6 +2821,22 @@ final Map<String, TdObjectFactory> tdObjectFactories = {
   'messageCalendarDay': MessageCalendarDay.fromJson,
   'messageCalendar': MessageCalendar.fromJson,
   'chatMessageCounts': ChatMessageCounts.fromJson,
+  'newsfeedPosition': NewsfeedPosition.fromJson,
+  'newsfeedItemMessage': NewsfeedItemMessage.fromJson,
+  'newsfeedItemMessageAlbum': NewsfeedItemMessageAlbum.fromJson,
+  'newsfeedItemInterestCategories': NewsfeedItemInterestCategories.fromJson,
+  'newsfeedRecommendations': NewsfeedRecommendations.fromJson,
+  'newsfeedRecommendation': NewsfeedRecommendation.fromJson,
+  'newsfeedInterestCategory': NewsfeedInterestCategory.fromJson,
+  'newsfeedInterestCategories': NewsfeedInterestCategories.fromJson,
+  'newsfeedActionShareMessage': NewsfeedActionShareMessage.fromJson,
+  'newsfeedActionCopyMessageLink': NewsfeedActionCopyMessageLink.fromJson,
+  'newsfeedActionOpenLink': NewsfeedActionOpenLink.fromJson,
+  'newsfeedActionOpenMedia': NewsfeedActionOpenMedia.fromJson,
+  'newsfeedActionHideChat': NewsfeedActionHideChat.fromJson,
+  'newsfeedActionOpenChat': NewsfeedActionOpenChat.fromJson,
+  'newsfeedActionOpenMessage': NewsfeedActionOpenMessage.fromJson,
+  'newsfeedActionOpenInstantView': NewsfeedActionOpenInstantView.fromJson,
   'businessMessage': BusinessMessage.fromJson,
   'businessMessages': BusinessMessages.fromJson,
   'messageSourceChatHistory': MessageSourceChatHistory.fromJson,
@@ -2782,10 +2851,13 @@ final Map<String, TdObjectFactory> tdObjectFactories = {
   'messageSourceChatEventLog': MessageSourceChatEventLog.fromJson,
   'messageSourceNotification': MessageSourceNotification.fromJson,
   'messageSourceScreenshot': MessageSourceScreenshot.fromJson,
+  'messageSourceNewsfeed': MessageSourceNewsfeed.fromJson,
+  'messageSourceStory': MessageSourceStory.fromJson,
   'messageSourceOther': MessageSourceOther.fromJson,
   'advertisementSponsor': AdvertisementSponsor.fromJson,
   'sponsoredMessage': SponsoredMessage.fromJson,
   'sponsoredMessages': SponsoredMessages.fromJson,
+  'newsfeedSponsoredMessages': NewsfeedSponsoredMessages.fromJson,
   'sponsoredChat': SponsoredChat.fromJson,
   'sponsoredChats': SponsoredChats.fromJson,
   'videoMessageAdvertisement': VideoMessageAdvertisement.fromJson,
@@ -3595,6 +3667,7 @@ final Map<String, TdObjectFactory> tdObjectFactories = {
   'callServerTypeTelegramReflector': CallServerTypeTelegramReflector.fromJson,
   'callServerTypeWebrtc': CallServerTypeWebrtc.fromJson,
   'callServer': CallServer.fromJson,
+  'callPacketRecoveryModel': CallPacketRecoveryModel.fromJson,
   'callId': CallId.fromJson,
   'groupCallId': GroupCallId.fromJson,
   'inputCallDiscarded': InputCallDiscarded.fromJson,
@@ -4548,11 +4621,13 @@ final Map<String, TdObjectFactory> tdObjectFactories = {
   'updateChatHasProtectedContent': UpdateChatHasProtectedContent.fromJson,
   'updateChatIsTranslatable': UpdateChatIsTranslatable.fromJson,
   'updateChatIsMarkedAsUnread': UpdateChatIsMarkedAsUnread.fromJson,
+  'updateChatIsMarkedAsSpam': UpdateChatIsMarkedAsSpam.fromJson,
   'updateChatViewAsTopics': UpdateChatViewAsTopics.fromJson,
   'updateChatBlockList': UpdateChatBlockList.fromJson,
   'updateChatHasScheduledMessages': UpdateChatHasScheduledMessages.fromJson,
   'updateChatHasWelcomeMessages': UpdateChatHasWelcomeMessages.fromJson,
   'updateChatFolders': UpdateChatFolders.fromJson,
+  'updateNewsfeedReadPosition': UpdateNewsfeedReadPosition.fromJson,
   'updateChatOnlineMemberCount': UpdateChatOnlineMemberCount.fromJson,
   'updateSavedMessagesTopic': UpdateSavedMessagesTopic.fromJson,
   'updateSavedMessagesTopicCount': UpdateSavedMessagesTopicCount.fromJson,
@@ -4693,6 +4768,7 @@ final Map<String, TdObjectFactory> tdObjectFactories = {
   'updateNewWidgetQuery': UpdateNewWidgetQuery.fromJson,
   'updateNewInlineWidgetQuery': UpdateNewInlineWidgetQuery.fromJson,
   'updateNewWidgetCopyQuery': UpdateNewWidgetCopyQuery.fromJson,
+  'updateNewBotProfileWidgetQuery': UpdateNewBotProfileWidgetQuery.fromJson,
   'updateNewShippingQuery': UpdateNewShippingQuery.fromJson,
   'updateNewPreCheckoutQuery': UpdateNewPreCheckoutQuery.fromJson,
   'updateNewCustomEvent': UpdateNewCustomEvent.fromJson,

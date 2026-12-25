@@ -1199,6 +1199,21 @@ extension type const TdApi._(TdClient _client) {
     ),
   );
 
+  /// Changes administrator rights of a user in a community; requires can_promote_members administrator right in the community
+  ///
+  /// Returns [Ok].
+  Future<Ok> setCommunityMemberAdministratorRights({
+    required int communityId,
+    required int userId,
+    CommunityAdministratorRights? rights,
+  }) => _client.invoke(
+    SetCommunityMemberAdministratorRights(
+      communityId: communityId,
+      userId: userId,
+      rights: rights,
+    ),
+  );
+
   /// Returns chats in a community that were joined by a member of the community; requires can_ban_members administrator right in the community. Can be used to show chats that will be affected by the member ban
   ///
   /// Returns [CommunityMemberChats].
@@ -1207,6 +1222,30 @@ extension type const TdApi._(TdClient _client) {
     required MessageSender memberId,
   }) => _client.invoke(
     GetCommunityMemberChats(communityId: communityId, memberId: memberId),
+  );
+
+  /// Returns the list of administrators of a community; requires administrator privileges in the community
+  ///
+  /// Returns [CommunityAdministrators].
+  Future<CommunityAdministrators> getCommunityAdministrators({
+    required int communityId,
+  }) => _client.invoke(GetCommunityAdministrators(communityId: communityId));
+
+  /// Returns members banned in a community; requires can_ban_members administrator right in the community
+  ///
+  /// Returns [CommunityBannedMembers].
+  Future<CommunityBannedMembers> getCommunityBannedMembers({
+    required int communityId,
+    required String query,
+    required int offset,
+    required int limit,
+  }) => _client.invoke(
+    GetCommunityBannedMembers(
+      communityId: communityId,
+      query: query,
+      offset: offset,
+      limit: limit,
+    ),
   );
 
   /// Deletes a community; requires owner privileges
@@ -1242,6 +1281,100 @@ extension type const TdApi._(TdClient _client) {
       offset: offset,
       limit: limit,
       onlyLocal: onlyLocal,
+    ),
+  );
+
+  /// Returns messages from the newsfeed in reverse chronological order. The newsfeed contains messages from all channels joined by the current user, including the channels hidden from chat lists, or only from the channels in a chat folder. Can be used only if getOption("is_newsfeed_available"). If getOption("need_premium_for_newsfeed"), then the method can be used only by Telegram Premium users
+  ///
+  /// Returns [Messages].
+  Future<Messages> getNewsfeed({
+    int chatFolderId = 0,
+    NewsfeedPosition? fromPosition,
+    bool fromReadPosition = false,
+    required int offset,
+    required int limit,
+  }) => _client.invoke(
+    GetNewsfeed(
+      chatFolderId: chatFolderId,
+      fromPosition: fromPosition,
+      fromReadPosition: fromReadPosition,
+      offset: offset,
+      limit: limit,
+    ),
+  );
+
+  /// Marks messages in the newsfeed as read up to the specified position
+  ///
+  /// Returns [Ok].
+  Future<Ok> readNewsfeed({
+    int chatFolderId = 0,
+    required NewsfeedPosition position,
+  }) => _client.invoke(
+    ReadNewsfeed(chatFolderId: chatFolderId, position: position),
+  );
+
+  /// Returns recommended messages from channels for the newsfeed. Can be used only if getOption("is_newsfeed_available"). If getOption("need_premium_for_newsfeed"), then the method can be used only by Telegram Premium users
+  ///
+  /// Returns [NewsfeedRecommendations].
+  Future<NewsfeedRecommendations> getRecommendedNewsfeed({
+    required int limit,
+    bool refresh = false,
+  }) => _client.invoke(GetRecommendedNewsfeed(limit: limit, refresh: refresh));
+
+  /// Returns recommended messages from channels for the newsfeed that are relevant to a query. Can be used only if getOption("is_newsfeed_available"). If getOption("need_premium_for_newsfeed"), then the method can be used only by Telegram Premium users
+  ///
+  /// Returns [NewsfeedRecommendations].
+  Future<NewsfeedRecommendations> searchRecommendedNewsfeed({
+    required String query,
+    required int limit,
+  }) => _client.invoke(SearchRecommendedNewsfeed(query: query, limit: limit));
+
+  /// Returns the list of interest categories, which are used to recommend messages for the newsfeed, and the categories chosen by the current user
+  ///
+  /// Returns [NewsfeedInterestCategories].
+  Future<NewsfeedInterestCategories> getNewsfeedInterestCategories() =>
+      _client.invoke(const GetNewsfeedInterestCategories());
+
+  /// Changes the list of interest categories chosen by the current user, which are used to recommend messages for the newsfeed
+  ///
+  /// Returns [Ok].
+  Future<Ok> setNewsfeedInterestCategories({
+    List<int> categoryIds = const [],
+  }) => _client.invoke(SetNewsfeedInterestCategories(categoryIds: categoryIds));
+
+  /// Informs the server whether a recommended message from the newsfeed is interesting to the current user. The information is used to improve recommendations
+  ///
+  /// Returns [Ok].
+  Future<Ok> setNewsfeedMessageInterest({
+    required int chatId,
+    required int messageId,
+    bool isInteresting = false,
+  }) => _client.invoke(
+    SetNewsfeedMessageInterest(
+      chatId: chatId,
+      messageId: messageId,
+      isInteresting: isInteresting,
+    ),
+  );
+
+  /// Informs TDLib about an action with a message or a chat from the newsfeed that can't be observed by the server
+  ///
+  /// Returns [Ok].
+  Future<Ok> sendNewsfeedEvent({
+    required int chatId,
+    int messageId = 0,
+    required NewsfeedAction action,
+    int durationMs = 0,
+    MessageSource? source,
+    NewsfeedRecommendation? recommendation,
+  }) => _client.invoke(
+    SendNewsfeedEvent(
+      chatId: chatId,
+      messageId: messageId,
+      action: action,
+      durationMs: durationMs,
+      source: source,
+      recommendation: recommendation,
     ),
   );
 
@@ -1729,6 +1862,46 @@ extension type const TdApi._(TdClient _client) {
     ),
   );
 
+  /// Returns sponsored messages to be shown in the newsfeed. If all received sponsored messages were shown, then the method must be called again to receive more sponsored messages. If no sponsored messages were received, then the method must not be called again until the newsfeed is reopened. If no sponsored message was shown before the end of the newsfeed, then the first one must be shown after the last message
+  ///
+  /// Returns [NewsfeedSponsoredMessages].
+  Future<NewsfeedSponsoredMessages> getNewsfeedSponsoredMessages({
+    bool forRecommendations = false,
+  }) => _client.invoke(
+    GetNewsfeedSponsoredMessages(forRecommendations: forRecommendations),
+  );
+
+  /// Informs TDLib that the user viewed a sponsored message from the newsfeed
+  ///
+  /// Returns [Ok].
+  Future<Ok> viewNewsfeedSponsoredMessage({required int messageId}) =>
+      _client.invoke(ViewNewsfeedSponsoredMessage(messageId: messageId));
+
+  /// Informs TDLib that the user opened the sponsored chat from a sponsored message in the newsfeed via the button, the name, the chat photo, a mention in the sponsored message text, or the media in the sponsored message
+  ///
+  /// Returns [Ok].
+  Future<Ok> clickNewsfeedSponsoredMessage({
+    required int messageId,
+    bool isMediaClick = false,
+    bool fromFullscreen = false,
+  }) => _client.invoke(
+    ClickNewsfeedSponsoredMessage(
+      messageId: messageId,
+      isMediaClick: isMediaClick,
+      fromFullscreen: fromFullscreen,
+    ),
+  );
+
+  /// Reports a sponsored message from the newsfeed to Telegram moderators
+  ///
+  /// Returns [ReportSponsoredResult].
+  Future<ReportSponsoredResult> reportNewsfeedSponsoredMessage({
+    required int messageId,
+    required String optionId,
+  }) => _client.invoke(
+    ReportNewsfeedSponsoredMessage(messageId: messageId, optionId: optionId),
+  );
+
   /// Removes an active notification from the notification list. Needs to be called only if the notification is removed by the current user
   ///
   /// Returns [Ok].
@@ -2042,7 +2215,7 @@ extension type const TdApi._(TdClient _client) {
     RateSpeechRecognition(chatId: chatId, messageId: messageId, isGood: isGood),
   );
 
-  /// Recognizes speech in an audio file and returns the recognized text; can be used only if getOption("can_recognize_speech") or speech recognition trial is available; must not be used in secret chats. The file must be in OGG format with the Opus codec and must have a size of up to 1 MB
+  /// Recognizes speech in an audio file and returns the recognized text; for Telegram Premium users only, unless a speech recognition trial is available; must not be used in secret chats. The file must be in OGG format with the Opus codec and must have a size of up to 1 MB
   ///
   /// Returns [Text].
   Future<Text> recognizeSpeechInFile({
@@ -2059,7 +2232,7 @@ extension type const TdApi._(TdClient _client) {
     int chatId = 0,
   }) => _client.invoke(GetSpeechRecognitionLanguages(chatId: chatId));
 
-  /// Returns the newest models for on-device speech recognition supported by the given version of the speech recognition library, including models for speech language and voice activity detection. If the request fails or no models are returned, then built-in models or recognizeSpeech must be used instead. The method is supposed to be called after an application update, before the first on-device speech recognition, and from application settings
+  /// Returns the newest models for on-device speech recognition supported by the given version of the speech recognition library, including models for speech language and voice activity detection. If the request fails or no models are returned, then built-in models or recognizeSpeech must be used instead. The method is supposed to be called after an application update, before the first on-device speech recognition, and from application settings. On-device speech recognition can be used only if getOption("can_recognize_speech") is true
   ///
   /// Returns [SpeechRecognitionModels].
   Future<SpeechRecognitionModels> getSpeechRecognitionModels({
@@ -2549,6 +2722,26 @@ extension type const TdApi._(TdClient _client) {
       publicData: publicData,
       cacheTime: cacheTime,
     ),
+  );
+
+  /// Edits public data of the profile widget of the bot; for bots only
+  ///
+  /// Returns [Ok].
+  Future<Ok> editBotProfileWidgetData({
+    required String publicData,
+    int cacheTime = 0,
+  }) => _client.invoke(
+    EditBotProfileWidgetData(publicData: publicData, cacheTime: cacheTime),
+  );
+
+  /// Edits data of the profile widget of the bot that is specific to a user; for bots only
+  ///
+  /// Returns [Ok].
+  Future<Ok> editBotProfileWidgetChatData({
+    required int userId,
+    required String chatData,
+  }) => _client.invoke(
+    EditBotProfileWidgetChatData(userId: userId, chatData: chatData),
   );
 
   /// Edits the text, media, or reply markup of an ephemeral message sent by the bot; for bots only
@@ -4264,6 +4457,28 @@ extension type const TdApi._(TdClient _client) {
   }) =>
       _client.invoke(GetWidgetPublicData(chatId: chatId, messageId: messageId));
 
+  /// Sends a profile widget query to a bot and returns an answer. Returns an error with code 502 if the bot fails to answer the query before the query timeout expires
+  ///
+  /// Returns [WidgetQueryAnswer].
+  Future<WidgetQueryAnswer> getBotProfileWidgetQueryAnswer({
+    required int botUserId,
+    required WidgetQueryType queryType,
+    required String data,
+  }) => _client.invoke(
+    GetBotProfileWidgetQueryAnswer(
+      botUserId: botUserId,
+      queryType: queryType,
+      data: data,
+    ),
+  );
+
+  /// Returns the current public data of the profile widget of a bot. Must be called only if the widget is visible on the screen and asked to poll its public data
+  ///
+  /// Returns [WidgetPublicData].
+  Future<WidgetPublicData> getBotProfileWidgetPublicData({
+    required int botUserId,
+  }) => _client.invoke(GetBotProfileWidgetPublicData(botUserId: botUserId));
+
   /// Sets the result of a shipping query; for bots only
   ///
   /// Returns [Ok].
@@ -4497,8 +4712,10 @@ extension type const TdApi._(TdClient _client) {
     required int messageId,
     required int timeInViewMs,
     required int activeTimeInViewMs,
-    required int heightToViewportRatioPerMille,
-    required int seenRangeRatioPerMille,
+    int heightToViewportRatioPerMille = 0,
+    int seenRangeRatioPerMille = 0,
+    MessageSource? source,
+    NewsfeedRecommendation? recommendation,
   }) => _client.invoke(
     SendMessageViewMetrics(
       chatId: chatId,
@@ -4507,6 +4724,8 @@ extension type const TdApi._(TdClient _client) {
       activeTimeInViewMs: activeTimeInViewMs,
       heightToViewportRatioPerMille: heightToViewportRatioPerMille,
       seenRangeRatioPerMille: seenRangeRatioPerMille,
+      source: source,
+      recommendation: recommendation,
     ),
   );
 
@@ -4928,7 +5147,7 @@ extension type const TdApi._(TdClient _client) {
     ),
   );
 
-  /// Changes the message auto-delete or self-destruct (for secret chats) time in a chat. Requires can_change_info administrator right in basic groups, supergroups, and channels. Message auto-delete time can't be changed in a chat with the current user (Saved Messages) and the chat 777000 (Telegram).
+  /// Changes the message auto-delete or self-destruct (for secret chats) time in a chat. Requires can_change_info administrator right in basic groups, supergroups, and channels. Message auto-delete time can't be changed in a chat with the current user (Saved Messages) and the chat 777000 (Telegram)
   ///
   /// Returns [Ok].
   Future<Ok> setChatMessageAutoDeleteTime({
@@ -5234,6 +5453,19 @@ extension type const TdApi._(TdClient _client) {
   /// Returns [Ok].
   Future<Ok> leaveChat({required int chatId}) =>
       _client.invoke(LeaveChat(chatId: chatId));
+
+  /// Changes whether a channel chat is hidden from chat lists, so that its messages are shown only in the newsfeed. Can be used to join a channel to show it only in the newsfeed. Can be used only if getOption("is_newsfeed_available"). If getOption("need_premium_for_newsfeed"), then the method can be used only by Telegram Premium users
+  ///
+  /// Returns [ChatJoinResult].
+  Future<ChatJoinResult> toggleChatIsHiddenFromChatLists({
+    required int chatId,
+    bool isHiddenFromChatLists = false,
+  }) => _client.invoke(
+    ToggleChatIsHiddenFromChatLists(
+      chatId: chatId,
+      isHiddenFromChatLists: isHiddenFromChatLists,
+    ),
+  );
 
   /// Adds a new member to a chat; requires can_invite_users member right. Members can't be added to private or secret chats. Returns information about members who weren't added
   ///
@@ -6671,6 +6903,13 @@ extension type const TdApi._(TdClient _client) {
     required InputCall callId,
     required InputFile logFile,
   }) => _client.invoke(SendCallLog(callId: callId, logFile: logFile));
+
+  /// Returns a model for recovery of lost packets in calls
+  ///
+  /// Returns [CallPacketRecoveryModel].
+  Future<CallPacketRecoveryModel> getCallPacketRecoveryModel({
+    required int version,
+  }) => _client.invoke(GetCallPacketRecoveryModel(version: version));
 
   /// Returns the list of participant identifiers on whose behalf a video chat in the chat can be joined
   ///
@@ -9319,7 +9558,7 @@ extension type const TdApi._(TdClient _client) {
     ProcessGiftPurchaseOffer(messageId: messageId, accept: accept),
   );
 
-  /// Sends an on-chain offer to purchase an upgraded gift for TON Grams; can be used only if getOption("can_use_ton_wallet"). Returns the transaction that must be sent from the TON wallet of the current user to create the offer. The offer is created only after the transaction is executed on the TON blockchain
+  /// Sends an on-chain offer to purchase an upgraded gift for TON Grams; can be used only if getOption("can_use_ton_wallet") and getOption("can_send_on_chain_gift_purchase_offers"). Returns the transaction that must be sent from the TON wallet of the current user to create the offer. The offer is created only after the transaction is executed on the TON blockchain
   ///
   /// Returns [GiftOnChainPurchaseOfferTransaction].
   Future<GiftOnChainPurchaseOfferTransaction> sendGiftOnChainPurchaseOffer({
@@ -9519,12 +9758,14 @@ extension type const TdApi._(TdClient _client) {
     SetGiftResalePrice(receivedGiftId: receivedGiftId, price: price),
   );
 
-  /// Returns upgraded gifts that can be bought from other owners using sendResoldGift or getGiftOnChainPurchaseTransaction
+  /// Returns upgraded gifts that can be bought from other owners using sendResoldGift or getGiftOnChainPurchaseTransaction. If more than one gift identifier is specified, then the rarity of the attributes in giftsForResale.models, giftsForResale.symbols, and giftsForResale.backdrops is upgradedGiftAttributeRarityPerMille with per_mille == 0 and must not be shown
   ///
   /// Returns [GiftsForResale].
   Future<GiftsForResale> searchGiftsForResale({
-    required int giftId,
+    List<int> giftIds = const [],
+    String query = '',
     required GiftForResaleOrder order,
+    bool reverseOrder = false,
     bool forCrafting = false,
     bool forStars = false,
     bool forGrams = false,
@@ -9534,8 +9775,10 @@ extension type const TdApi._(TdClient _client) {
     required int limit,
   }) => _client.invoke(
     SearchGiftsForResale(
-      giftId: giftId,
+      giftIds: giftIds,
+      query: query,
       order: order,
+      reverseOrder: reverseOrder,
       forCrafting: forCrafting,
       forStars: forStars,
       forGrams: forGrams,
@@ -9981,6 +10224,12 @@ extension type const TdApi._(TdClient _client) {
   Future<Ok> removeChatActionBar({required int chatId}) =>
       _client.invoke(RemoveChatActionBar(chatId: chatId));
 
+  /// Removes the spam mark from a chat that was automatically marked as spam. The chat is moved to the main chat list and its notification settings are reset to the default
+  ///
+  /// Returns [Ok].
+  Future<Ok> markChatAsNotSpam({required int chatId}) =>
+      _client.invoke(MarkChatAsNotSpam(chatId: chatId));
+
   /// Reports a chat to the Telegram moderators. A chat can be reported only from the chat action bar, if chat.can_be_reported, or if messageProperties.can_report_chat
   ///
   /// Returns [ReportChatResult].
@@ -10193,7 +10442,7 @@ extension type const TdApi._(TdClient _client) {
     ),
   );
 
-  /// Sends a transaction signed by the application from the TON wallet of the current user without adding a message about it to any chat; can be used only if getOption("can_use_ton_wallet"). Use the method to send transactions described by upgradedGiftDepositInfo, giftOnChainPurchaseOfferTransaction, and GiftOnChainSaleTransaction objects
+  /// Sends a transaction signed by the application from the TON wallet of the current user without adding a message about it to any chat; can be used only if getOption("can_use_ton_wallet"). Use the method to send transactions described by GiftOnChainSaleTransaction, giftOnChainPurchaseOfferTransaction, tonWalletStakingTransaction, and upgradedGiftDepositInfo objects
   ///
   /// Returns [TonWalletTransferResult].
   Future<TonWalletTransferResult> sendTonWalletTransaction({
@@ -10259,6 +10508,32 @@ extension type const TdApi._(TdClient _client) {
       stickers: stickers,
       backgroundNftAddress: backgroundNftAddress,
     ),
+  );
+
+  /// Returns information about staking of TON Grams from the TON wallet of the current user; can be used only if getOption("can_use_ton_wallet_staking"). The information may be up to 2 minutes old. The method must be called again 3-5 seconds after a staking transaction is sent
+  ///
+  /// Returns [TonWalletStakingInfo].
+  Future<TonWalletStakingInfo> getTonWalletStakingInfo() =>
+      _client.invoke(const GetTonWalletStakingInfo());
+
+  /// Returns a transaction for staking of TON Grams from the TON wallet of the current user; can be used only if getOption("can_use_ton_wallet_staking"). The staked amount is 1000000000 less than the amount attached to the transaction; the rest will be returned to the wallet
+  ///
+  /// Returns [TonWalletStakingTransaction].
+  Future<TonWalletStakingTransaction> getTonWalletStakeTransaction({
+    required int amount,
+    bool stakeAll = false,
+  }) => _client.invoke(
+    GetTonWalletStakeTransaction(amount: amount, stakeAll: stakeAll),
+  );
+
+  /// Returns a transaction for withdrawal of staked TON Grams to the TON wallet of the current user; can be used only if getOption("can_use_ton_wallet_staking"). The withdrawn TON Grams are either received immediately or added to tonWalletStakingInfo.pending_amount and received automatically after the end of the current staking round
+  ///
+  /// Returns [TonWalletStakingTransaction].
+  Future<TonWalletStakingTransaction> getTonWalletUnstakeTransaction({
+    required int amount,
+    bool withdrawAll = false,
+  }) => _client.invoke(
+    GetTonWalletUnstakeTransaction(amount: amount, withdrawAll: withdrawAll),
   );
 
   /// Returns active TON Connect sessions; can be used only if getOption("can_use_ton_wallet")

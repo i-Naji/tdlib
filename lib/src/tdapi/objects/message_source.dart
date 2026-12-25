@@ -5,7 +5,7 @@ part of '../tdapi.dart';
 
 /// Describes source of a message
 ///
-/// One of: [MessageSourceChatHistory], [MessageSourceMessageThreadHistory], [MessageSourceForumTopicHistory], [MessageSourceDirectMessagesChatTopicHistory], [MessageSourceHistoryPreview], [MessageSourceChatList], [MessageSourceSearch], [MessageSourceChatEventLog], [MessageSourceNotification], [MessageSourceScreenshot], [MessageSourceOther]; or [UndecodedMessageSource] for a type newer than this API.
+/// One of: [MessageSourceChatHistory], [MessageSourceMessageThreadHistory], [MessageSourceForumTopicHistory], [MessageSourceDirectMessagesChatTopicHistory], [MessageSourceHistoryPreview], [MessageSourceChatList], [MessageSourceSearch], [MessageSourceChatEventLog], [MessageSourceNotification], [MessageSourceScreenshot], [MessageSourceNewsfeed], [MessageSourceStory], [MessageSourceOther]; or [UndecodedMessageSource] for a type newer than this API.
 sealed class MessageSource extends TdObject {
   const MessageSource();
 
@@ -283,6 +283,54 @@ final class MessageSourceScreenshot extends MessageSource {
 
   /// TDLib type name.
   static const String CONSTRUCTOR = 'messageSourceScreenshot';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// The message is from the newsfeed, including recommended messages
+final class MessageSourceNewsfeed extends MessageSource {
+  /// The message is from the newsfeed, including recommended messages
+  const MessageSourceNewsfeed();
+
+  /// Parses a [MessageSourceNewsfeed] from TDLib JSON.
+  factory MessageSourceNewsfeed.fromJson(Map<String, dynamic> json) =>
+      const MessageSourceNewsfeed();
+
+  @override
+  Map<String, dynamic> toJson() => {'@type': CONSTRUCTOR};
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  MessageSourceNewsfeed copyWith() => const MessageSourceNewsfeed();
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR = 'messageSourceNewsfeed';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// The message is from a story; for example, the message was reposted to a story
+final class MessageSourceStory extends MessageSource {
+  /// The message is from a story; for example, the message was reposted to a story
+  const MessageSourceStory();
+
+  /// Parses a [MessageSourceStory] from TDLib JSON.
+  factory MessageSourceStory.fromJson(Map<String, dynamic> json) =>
+      const MessageSourceStory();
+
+  @override
+  Map<String, dynamic> toJson() => {'@type': CONSTRUCTOR};
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  MessageSourceStory copyWith() => const MessageSourceStory();
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR = 'messageSourceStory';
 
   @override
   String getConstructor() => CONSTRUCTOR;

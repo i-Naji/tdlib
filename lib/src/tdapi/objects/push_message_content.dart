@@ -75,9 +75,9 @@ final class PushMessageContentHidden extends PushMessageContent {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// An animation message (GIF-style).
+/// An animation message (GIF-style)
 final class PushMessageContentAnimation extends PushMessageContent {
-  /// An animation message (GIF-style).
+  /// An animation message (GIF-style)
   const PushMessageContentAnimation({
     this.animation,
     required this.caption,

@@ -25,6 +25,7 @@ final class Chat extends TdObject {
     this.hasProtectedContent = false,
     this.isTranslatable = false,
     this.isMarkedAsUnread = false,
+    this.isMarkedAsSpam = false,
     this.viewAsTopics = false,
     this.hasScheduledMessages = false,
     this.hasWelcomeMessages = false,
@@ -109,6 +110,9 @@ final class Chat extends TdObject {
 
   /// True, if the chat is marked as unread
   final bool isMarkedAsUnread;
+
+  /// True, if the chat was automatically marked as spam. The mark can be removed using markChatAsNotSpam
+  final bool isMarkedAsSpam;
 
   /// True, if the chat is a forum supergroup that must be shown in the "View as topics" mode, or the Saved Messages chat that must be shown in the "View as chats" mode
   final bool viewAsTopics;
@@ -233,6 +237,7 @@ final class Chat extends TdObject {
     hasProtectedContent: _readBool(json['has_protected_content']),
     isTranslatable: _readBool(json['is_translatable']),
     isMarkedAsUnread: _readBool(json['is_marked_as_unread']),
+    isMarkedAsSpam: _readBool(json['is_marked_as_spam']),
     viewAsTopics: _readBool(json['view_as_topics']),
     hasScheduledMessages: _readBool(json['has_scheduled_messages']),
     hasWelcomeMessages: _readBool(json['has_welcome_messages']),
@@ -301,6 +306,7 @@ final class Chat extends TdObject {
     'has_protected_content': hasProtectedContent,
     'is_translatable': isTranslatable,
     'is_marked_as_unread': isMarkedAsUnread,
+    'is_marked_as_spam': isMarkedAsSpam,
     'view_as_topics': viewAsTopics,
     'has_scheduled_messages': hasScheduledMessages,
     'has_welcome_messages': hasWelcomeMessages,
@@ -351,6 +357,7 @@ final class Chat extends TdObject {
     bool? hasProtectedContent,
     bool? isTranslatable,
     bool? isMarkedAsUnread,
+    bool? isMarkedAsSpam,
     bool? viewAsTopics,
     bool? hasScheduledMessages,
     bool? hasWelcomeMessages,
@@ -405,6 +412,7 @@ final class Chat extends TdObject {
     hasProtectedContent: hasProtectedContent ?? this.hasProtectedContent,
     isTranslatable: isTranslatable ?? this.isTranslatable,
     isMarkedAsUnread: isMarkedAsUnread ?? this.isMarkedAsUnread,
+    isMarkedAsSpam: isMarkedAsSpam ?? this.isMarkedAsSpam,
     viewAsTopics: viewAsTopics ?? this.viewAsTopics,
     hasScheduledMessages: hasScheduledMessages ?? this.hasScheduledMessages,
     hasWelcomeMessages: hasWelcomeMessages ?? this.hasWelcomeMessages,
