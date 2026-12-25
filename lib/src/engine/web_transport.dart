@@ -104,7 +104,8 @@ final class TdwebTransport extends TdTransport {
 
   void _receiveIn(double seconds) {
     if (_closed) return;
-    final micros = (seconds * 1e6).clamp(1000, 60e6).toInt();
+    // At most a second: TDLib doesn't shorten its timeout while closing.
+    final micros = (seconds * 1e6).clamp(1000, 1e6).toInt();
     _timer?.cancel();
     _timer = Timer(Duration(microseconds: micros), _receive);
   }
