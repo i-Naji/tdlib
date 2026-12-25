@@ -18,6 +18,7 @@ final class Supergroup extends TdObject {
     this.hasLocation = false,
     this.signMessages = false,
     this.showMessageSender = false,
+    this.isHiddenFromChatLists = false,
     this.joinToSendMessages = false,
     this.joinByRequest = false,
     this.isSlowModeEnabled = false,
@@ -69,6 +70,9 @@ final class Supergroup extends TdObject {
 
   /// True, if messages sent to the channel have information about the sender user. This field is only applicable to channels
   final bool showMessageSender;
+
+  /// True, if the channel isn't shown in chat lists because the current user joined it only for the newsfeed. This field is only applicable to channels
+  final bool isHiddenFromChatLists;
 
   /// True, if users need to join the supergroup before they can send messages. May be false only for discussion supergroups and channel direct messages groups
   final bool joinToSendMessages;
@@ -136,6 +140,7 @@ final class Supergroup extends TdObject {
     hasLocation: _readBool(json['has_location']),
     signMessages: _readBool(json['sign_messages']),
     showMessageSender: _readBool(json['show_message_sender']),
+    isHiddenFromChatLists: _readBool(json['is_hidden_from_chat_lists']),
     joinToSendMessages: _readBool(json['join_to_send_messages']),
     joinByRequest: _readBool(json['join_by_request']),
     isSlowModeEnabled: _readBool(json['is_slow_mode_enabled']),
@@ -180,6 +185,7 @@ final class Supergroup extends TdObject {
     'has_location': hasLocation,
     'sign_messages': signMessages,
     'show_message_sender': showMessageSender,
+    'is_hidden_from_chat_lists': isHiddenFromChatLists,
     'join_to_send_messages': joinToSendMessages,
     'join_by_request': joinByRequest,
     'is_slow_mode_enabled': isSlowModeEnabled,
@@ -211,6 +217,7 @@ final class Supergroup extends TdObject {
     bool? hasLocation,
     bool? signMessages,
     bool? showMessageSender,
+    bool? isHiddenFromChatLists,
     bool? joinToSendMessages,
     bool? joinByRequest,
     bool? isSlowModeEnabled,
@@ -241,6 +248,7 @@ final class Supergroup extends TdObject {
     hasLocation: hasLocation ?? this.hasLocation,
     signMessages: signMessages ?? this.signMessages,
     showMessageSender: showMessageSender ?? this.showMessageSender,
+    isHiddenFromChatLists: isHiddenFromChatLists ?? this.isHiddenFromChatLists,
     joinToSendMessages: joinToSendMessages ?? this.joinToSendMessages,
     joinByRequest: joinByRequest ?? this.joinByRequest,
     isSlowModeEnabled: isSlowModeEnabled ?? this.isSlowModeEnabled,

@@ -7,271 +7,21 @@
 		exports["tdlib"] = factory();
 	else
 		root["tdlib"] = factory();
-})(this, function() {
-return /******/ (function(modules) { // webpackBootstrap
-/******/ 	// install a JSONP callback for chunk loading
-/******/ 	function webpackJsonpCallback(data) {
-/******/ 		var chunkIds = data[0];
-/******/ 		var moreModules = data[1];
-/******/
-/******/
-/******/ 		// add "moreModules" to the modules object,
-/******/ 		// then flag all "chunkIds" as loaded and fire callback
-/******/ 		var moduleId, chunkId, i = 0, resolves = [];
-/******/ 		for(;i < chunkIds.length; i++) {
-/******/ 			chunkId = chunkIds[i];
-/******/ 			if(Object.prototype.hasOwnProperty.call(installedChunks, chunkId) && installedChunks[chunkId]) {
-/******/ 				resolves.push(installedChunks[chunkId][0]);
-/******/ 			}
-/******/ 			installedChunks[chunkId] = 0;
-/******/ 		}
-/******/ 		for(moduleId in moreModules) {
-/******/ 			if(Object.prototype.hasOwnProperty.call(moreModules, moduleId)) {
-/******/ 				modules[moduleId] = moreModules[moduleId];
-/******/ 			}
-/******/ 		}
-/******/ 		if(parentJsonpFunction) parentJsonpFunction(data);
-/******/
-/******/ 		while(resolves.length) {
-/******/ 			resolves.shift()();
-/******/ 		}
-/******/
-/******/ 	};
-/******/
-/******/
-/******/ 	// The module cache
-/******/ 	var installedModules = {};
-/******/
-/******/ 	// object to store loaded and loading chunks
-/******/ 	// undefined = chunk not loaded, null = chunk preloaded/prefetched
-/******/ 	// Promise = chunk loading, 0 = chunk loaded
-/******/ 	var installedChunks = {
-/******/ 		0: 0
-/******/ 	};
-/******/
-/******/
-/******/
-/******/ 	// script path function
-/******/ 	function jsonpScriptSrc(chunkId) {
-/******/ 		return __webpack_require__.p + "" + chunkId + ".tdlib.js"
-/******/ 	}
-/******/
-/******/ 	// The require function
-/******/ 	function __webpack_require__(moduleId) {
-/******/
-/******/ 		// Check if module is in cache
-/******/ 		if(installedModules[moduleId]) {
-/******/ 			return installedModules[moduleId].exports;
-/******/ 		}
-/******/ 		// Create a new module (and put it into the cache)
-/******/ 		var module = installedModules[moduleId] = {
-/******/ 			i: moduleId,
-/******/ 			l: false,
-/******/ 			exports: {}
-/******/ 		};
-/******/
-/******/ 		// Execute the module function
-/******/ 		modules[moduleId].call(module.exports, module, module.exports, __webpack_require__);
-/******/
-/******/ 		// Flag the module as loaded
-/******/ 		module.l = true;
-/******/
-/******/ 		// Return the exports of the module
-/******/ 		return module.exports;
-/******/ 	}
-/******/
-/******/ 	// This file contains only the entry chunk.
-/******/ 	// The chunk loading function for additional chunks
-/******/ 	__webpack_require__.e = function requireEnsure(chunkId) {
-/******/ 		var promises = [];
-/******/
-/******/
-/******/ 		// JSONP chunk loading for javascript
-/******/
-/******/ 		var installedChunkData = installedChunks[chunkId];
-/******/ 		if(installedChunkData !== 0) { // 0 means "already installed".
-/******/
-/******/ 			// a Promise means "currently loading".
-/******/ 			if(installedChunkData) {
-/******/ 				promises.push(installedChunkData[2]);
-/******/ 			} else {
-/******/ 				// setup Promise in chunk cache
-/******/ 				var promise = new Promise(function(resolve, reject) {
-/******/ 					installedChunkData = installedChunks[chunkId] = [resolve, reject];
-/******/ 				});
-/******/ 				promises.push(installedChunkData[2] = promise);
-/******/
-/******/ 				// start chunk loading
-/******/ 				var script = document.createElement('script');
-/******/ 				var onScriptComplete;
-/******/
-/******/ 				script.charset = 'utf-8';
-/******/ 				script.timeout = 120;
-/******/ 				if (__webpack_require__.nc) {
-/******/ 					script.setAttribute("nonce", __webpack_require__.nc);
-/******/ 				}
-/******/ 				script.src = jsonpScriptSrc(chunkId);
-/******/
-/******/ 				// create error before stack unwound to get useful stacktrace later
-/******/ 				var error = new Error();
-/******/ 				onScriptComplete = function (event) {
-/******/ 					// avoid mem leaks in IE.
-/******/ 					script.onerror = script.onload = null;
-/******/ 					clearTimeout(timeout);
-/******/ 					var chunk = installedChunks[chunkId];
-/******/ 					if(chunk !== 0) {
-/******/ 						if(chunk) {
-/******/ 							var errorType = event && (event.type === 'load' ? 'missing' : event.type);
-/******/ 							var realSrc = event && event.target && event.target.src;
-/******/ 							error.message = 'Loading chunk ' + chunkId + ' failed.\n(' + errorType + ': ' + realSrc + ')';
-/******/ 							error.name = 'ChunkLoadError';
-/******/ 							error.type = errorType;
-/******/ 							error.request = realSrc;
-/******/ 							chunk[1](error);
-/******/ 						}
-/******/ 						installedChunks[chunkId] = undefined;
-/******/ 					}
-/******/ 				};
-/******/ 				var timeout = setTimeout(function(){
-/******/ 					onScriptComplete({ type: 'timeout', target: script });
-/******/ 				}, 120000);
-/******/ 				script.onerror = script.onload = onScriptComplete;
-/******/ 				document.head.appendChild(script);
-/******/ 			}
-/******/ 		}
-/******/ 		return Promise.all(promises);
-/******/ 	};
-/******/
-/******/ 	// expose the modules object (__webpack_modules__)
-/******/ 	__webpack_require__.m = modules;
-/******/
-/******/ 	// expose the module cache
-/******/ 	__webpack_require__.c = installedModules;
-/******/
-/******/ 	// define getter function for harmony exports
-/******/ 	__webpack_require__.d = function(exports, name, getter) {
-/******/ 		if(!__webpack_require__.o(exports, name)) {
-/******/ 			Object.defineProperty(exports, name, { enumerable: true, get: getter });
-/******/ 		}
-/******/ 	};
-/******/
-/******/ 	// define __esModule on exports
-/******/ 	__webpack_require__.r = function(exports) {
-/******/ 		if(typeof Symbol !== 'undefined' && Symbol.toStringTag) {
-/******/ 			Object.defineProperty(exports, Symbol.toStringTag, { value: 'Module' });
-/******/ 		}
-/******/ 		Object.defineProperty(exports, '__esModule', { value: true });
-/******/ 	};
-/******/
-/******/ 	// create a fake namespace object
-/******/ 	// mode & 1: value is a module id, require it
-/******/ 	// mode & 2: merge all properties of value into the ns
-/******/ 	// mode & 4: return value when already ns object
-/******/ 	// mode & 8|1: behave like require
-/******/ 	__webpack_require__.t = function(value, mode) {
-/******/ 		if(mode & 1) value = __webpack_require__(value);
-/******/ 		if(mode & 8) return value;
-/******/ 		if((mode & 4) && typeof value === 'object' && value && value.__esModule) return value;
-/******/ 		var ns = Object.create(null);
-/******/ 		__webpack_require__.r(ns);
-/******/ 		Object.defineProperty(ns, 'default', { enumerable: true, value: value });
-/******/ 		if(mode & 2 && typeof value != 'string') for(var key in value) __webpack_require__.d(ns, key, function(key) { return value[key]; }.bind(null, key));
-/******/ 		return ns;
-/******/ 	};
-/******/
-/******/ 	// getDefaultExport function for compatibility with non-harmony modules
-/******/ 	__webpack_require__.n = function(module) {
-/******/ 		var getter = module && module.__esModule ?
-/******/ 			function getDefault() { return module['default']; } :
-/******/ 			function getModuleExports() { return module; };
-/******/ 		__webpack_require__.d(getter, 'a', getter);
-/******/ 		return getter;
-/******/ 	};
-/******/
-/******/ 	// Object.prototype.hasOwnProperty.call
-/******/ 	__webpack_require__.o = function(object, property) { return Object.prototype.hasOwnProperty.call(object, property); };
-/******/
-/******/ 	// __webpack_public_path__
-/******/ 	__webpack_require__.p = "";
-/******/
-/******/ 	// on error function for async loading
-/******/ 	__webpack_require__.oe = function(err) { console.error(err); throw err; };
-/******/
-/******/ 	var jsonpArray = this["webpackJsonptdlib"] = this["webpackJsonptdlib"] || [];
-/******/ 	var oldJsonpFunction = jsonpArray.push.bind(jsonpArray);
-/******/ 	jsonpArray.push = webpackJsonpCallback;
-/******/ 	jsonpArray = jsonpArray.slice();
-/******/ 	for(var i = 0; i < jsonpArray.length; i++) webpackJsonpCallback(jsonpArray[i]);
-/******/ 	var parentJsonpFunction = oldJsonpFunction;
-/******/
-/******/
-/******/ 	// Load entry module and return exports
-/******/ 	return __webpack_require__(__webpack_require__.s = 13);
-/******/ })
-/************************************************************************/
-/******/ ([
-/* 0 */
-/***/ (function(module, exports, __webpack_require__) {
+})(this, () => {
+return /******/ (() => { // webpackBootstrap
+/******/ 	var __webpack_modules__ = ({
 
-// TODO(Babel 8): Remove this file.
+/***/ 790
+(module, __unused_webpack_exports, __webpack_require__) {
 
-var runtime = __webpack_require__(16)();
-module.exports = runtime;
-
-// Copied from https://github.com/facebook/regenerator/blob/main/packages/runtime/runtime.js#L736=
-try {
-  regeneratorRuntime = runtime;
-} catch (accidentalStrictMode) {
-  if (typeof globalThis === "object") {
-    globalThis.regeneratorRuntime = runtime;
-  } else {
-    Function("r", "regeneratorRuntime = r")(runtime);
-  }
-}
-
-
-/***/ }),
-/* 1 */
-/***/ (function(module, exports) {
-
-function asyncGeneratorStep(n, t, e, r, o, a, c) {
-  try {
-    var i = n[a](c),
-      u = i.value;
-  } catch (n) {
-    return void e(n);
-  }
-  i.done ? t(u) : Promise.resolve(u).then(r, o);
-}
-function _asyncToGenerator(n) {
-  return function () {
-    var t = this,
-      e = arguments;
-    return new Promise(function (r, o) {
-      var a = n.apply(t, e);
-      function _next(n) {
-        asyncGeneratorStep(a, r, o, _next, _throw, "next", n);
-      }
-      function _throw(n) {
-        asyncGeneratorStep(a, r, o, _next, _throw, "throw", n);
-      }
-      _next(void 0);
-    });
-  };
-}
-module.exports = _asyncToGenerator, module.exports.__esModule = true, module.exports["default"] = module.exports;
-
-/***/ }),
-/* 2 */
-/***/ (function(module, exports, __webpack_require__) {
-
-/* WEBPACK VAR INJECTION */(function(global) {var require;var require;/*!
+/*!
     localForage -- Offline Storage, Improved
     Version 1.10.0
     https://localforage.github.io/localForage
     (c) 2013-2017 Mozilla, Apache License 2.0
 */
-(function(f){if(true){module.exports=f()}else { var g; }})(function(){var define,module,exports;return (function e(t,n,r){function s(o,u){if(!n[o]){if(!t[o]){var a=typeof require=="function"&&require;if(!u&&a)return require(o,!0);if(i)return i(o,!0);var f=new Error("Cannot find module '"+o+"'");throw (f.code="MODULE_NOT_FOUND", f)}var l=n[o]={exports:{}};t[o][0].call(l.exports,function(e){var n=t[o][1][e];return s(n?n:e)},l,l.exports,e,t,n,r)}return n[o].exports}var i=typeof require=="function"&&require;for(var o=0;o<r.length;o++)s(r[o]);return s})({1:[function(_dereq_,module,exports){
+(function(f){if(true){module.exports=f()}else // removed by dead control flow
+{ var g; }})(function(){var define,module,exports;return (function e(t,n,r){function s(o,u){if(!n[o]){if(!t[o]){var a=undefined;if(!u&&a)return require(o,!0);if(i)return i(o,!0);var f=new Error("Cannot find module '"+o+"'");throw (f.code="MODULE_NOT_FOUND", f)}var l=n[o]={exports:{}};t[o][0].call(l.exports,function(e){var n=t[o][1][e];return s(n?n:e)},l,l.exports,e,t,n,r)}return n[o].exports}var i=undefined;for(var o=0;o<r.length;o++)s(r[o]);return s})({1:[function(_dereq_,module,exports){
 (function (global){
 'use strict';
 var Mutation = global.MutationObserver || global.WebKitMutationObserver;
@@ -343,7 +93,7 @@ function immediate(task) {
   }
 }
 
-}).call(this,typeof global !== "undefined" ? global : typeof self !== "undefined" ? self : typeof window !== "undefined" ? window : {})
+}).call(this,typeof __webpack_require__.g !== "undefined" ? __webpack_require__.g : typeof self !== "undefined" ? self : typeof window !== "undefined" ? window : {})
 },{}],2:[function(_dereq_,module,exports){
 'use strict';
 var immediate = _dereq_(1);
@@ -606,7 +356,7 @@ if (typeof global.Promise !== 'function') {
   global.Promise = _dereq_(2);
 }
 
-}).call(this,typeof global !== "undefined" ? global : typeof self !== "undefined" ? self : typeof window !== "undefined" ? window : {})
+}).call(this,typeof __webpack_require__.g !== "undefined" ? __webpack_require__.g : typeof self !== "undefined" ? self : typeof window !== "undefined" ? window : {})
 },{"2":2}],4:[function(_dereq_,module,exports){
 'use strict';
 
@@ -3082,576 +2832,338 @@ module.exports = localforage_js;
 },{"3":3}]},{},[4])(4)
 });
 
-/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(12)))
 
-/***/ }),
-/* 3 */
-/***/ (function(module, exports) {
+/***/ }
 
-function _classCallCheck(a, n) {
-  if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function");
-}
-module.exports = _classCallCheck, module.exports.__esModule = true, module.exports["default"] = module.exports;
-
-/***/ }),
-/* 4 */
-/***/ (function(module, exports, __webpack_require__) {
-
-var toPropertyKey = __webpack_require__(14);
-function _defineProperties(e, r) {
-  for (var t = 0; t < r.length; t++) {
-    var o = r[t];
-    o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, toPropertyKey(o.key), o);
-  }
-}
-function _createClass(e, r, t) {
-  return r && _defineProperties(e.prototype, r), t && _defineProperties(e, t), Object.defineProperty(e, "prototype", {
-    writable: !1
-  }), e;
-}
-module.exports = _createClass, module.exports.__esModule = true, module.exports["default"] = module.exports;
-
-/***/ }),
-/* 5 */
-/***/ (function(module, exports) {
-
-function _typeof(o) {
-  "@babel/helpers - typeof";
-
-  return module.exports = _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) {
-    return typeof o;
-  } : function (o) {
-    return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o;
-  }, module.exports.__esModule = true, module.exports["default"] = module.exports, _typeof(o);
-}
-module.exports = _typeof, module.exports.__esModule = true, module.exports["default"] = module.exports;
-
-/***/ }),
-/* 6 */
-/***/ (function(module, exports) {
-
-function _OverloadYield(e, d) {
-  this.v = e, this.k = d;
-}
-module.exports = _OverloadYield, module.exports.__esModule = true, module.exports["default"] = module.exports;
-
-/***/ }),
-/* 7 */
-/***/ (function(module, exports, __webpack_require__) {
-
-var regeneratorDefine = __webpack_require__(8);
-function _regenerator() {
-  /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/babel/babel/blob/main/packages/babel-helpers/LICENSE */
-  var e,
-    t,
-    r = "function" == typeof Symbol ? Symbol : {},
-    n = r.iterator || "@@iterator",
-    o = r.toStringTag || "@@toStringTag";
-  function i(r, n, o, i) {
-    var c = n && n.prototype instanceof Generator ? n : Generator,
-      u = Object.create(c.prototype);
-    return regeneratorDefine(u, "_invoke", function (r, n, o) {
-      var i,
-        c,
-        u,
-        f = 0,
-        p = o || [],
-        y = !1,
-        G = {
-          p: 0,
-          n: 0,
-          v: e,
-          a: d,
-          f: d.bind(e, 4),
-          d: function d(t, r) {
-            return i = t, c = 0, u = e, G.n = r, a;
-          }
-        };
-      function d(r, n) {
-        for (c = r, u = n, t = 0; !y && f && !o && t < p.length; t++) {
-          var o,
-            i = p[t],
-            d = G.p,
-            l = i[2];
-          r > 3 ? (o = l === n) && (u = i[(c = i[4]) ? 5 : (c = 3, 3)], i[4] = i[5] = e) : i[0] <= d && ((o = r < 2 && d < i[1]) ? (c = 0, G.v = n, G.n = i[1]) : d < l && (o = r < 3 || i[0] > n || n > l) && (i[4] = r, i[5] = n, G.n = l, c = 0));
-        }
-        if (o || r > 1) return a;
-        throw y = !0, n;
-      }
-      return function (o, p, l) {
-        if (f > 1) throw TypeError("Generator is already running");
-        for (y && 1 === p && d(p, l), c = p, u = l; (t = c < 2 ? e : u) || !y;) {
-          i || (c ? (c > 1 && (G.n = c < 3 ? -1 : u), d(c, u)) : G.v = u);
-          try {
-            if (f = 2, i) {
-              if (c || (o = "next"), t = i[o]) {
-                if (!(t = t.call(i, u))) throw TypeError("iterator result is not an object");
-                if (!t.done) return t;
-                u = t.value, c < 2 && (c = 0);
-              } else 1 === c && (t = i["return"]) && t.call(i), c < 2 && (u = TypeError("The iterator does not provide a '" + o + "' method"), c = 1);
-              i = e;
-            } else if ((t = (y = G.n < 0) ? u : r.call(n, G)) !== a) break;
-          } catch (t) {
-            i = e, c = 1, u = t;
-          } finally {
-            f = 1;
-          }
-        }
-        return {
-          value: t,
-          done: y
-        };
-      };
-    }(r, o, i), !0), u;
-  }
-  var a = {};
-  function Generator() {}
-  function GeneratorFunction() {}
-  function GeneratorFunctionPrototype() {}
-  t = Object.getPrototypeOf;
-  var c = [][n] ? t(t([][n]())) : (regeneratorDefine(t = {}, n, function () {
-      return this;
-    }), t),
-    u = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(c);
-  function f(e) {
-    return Object.setPrototypeOf ? Object.setPrototypeOf(e, GeneratorFunctionPrototype) : (e.__proto__ = GeneratorFunctionPrototype, regeneratorDefine(e, o, "GeneratorFunction")), e.prototype = Object.create(u), e;
-  }
-  return GeneratorFunction.prototype = GeneratorFunctionPrototype, regeneratorDefine(u, "constructor", GeneratorFunctionPrototype), regeneratorDefine(GeneratorFunctionPrototype, "constructor", GeneratorFunction), GeneratorFunction.displayName = "GeneratorFunction", regeneratorDefine(GeneratorFunctionPrototype, o, "GeneratorFunction"), regeneratorDefine(u), regeneratorDefine(u, o, "Generator"), regeneratorDefine(u, n, function () {
-    return this;
-  }), regeneratorDefine(u, "toString", function () {
-    return "[object Generator]";
-  }), (module.exports = _regenerator = function _regenerator() {
-    return {
-      w: i,
-      m: f
-    };
-  }, module.exports.__esModule = true, module.exports["default"] = module.exports)();
-}
-module.exports = _regenerator, module.exports.__esModule = true, module.exports["default"] = module.exports;
-
-/***/ }),
-/* 8 */
-/***/ (function(module, exports) {
-
-function _regeneratorDefine(e, r, n, t) {
-  var i = Object.defineProperty;
-  try {
-    i({}, "", {});
-  } catch (e) {
-    i = 0;
-  }
-  module.exports = _regeneratorDefine = function regeneratorDefine(e, r, n, t) {
-    function o(r, n) {
-      _regeneratorDefine(e, r, function (e) {
-        return this._invoke(r, n, e);
-      });
-    }
-    r ? i ? i(e, r, {
-      value: n,
-      enumerable: !t,
-      configurable: !t,
-      writable: !t
-    }) : e[r] = n : (o("next", 0), o("throw", 1), o("return", 2));
-  }, module.exports.__esModule = true, module.exports["default"] = module.exports, _regeneratorDefine(e, r, n, t);
-}
-module.exports = _regeneratorDefine, module.exports.__esModule = true, module.exports["default"] = module.exports;
-
-/***/ }),
-/* 9 */
-/***/ (function(module, exports, __webpack_require__) {
-
-var regenerator = __webpack_require__(7);
-var regeneratorAsyncIterator = __webpack_require__(10);
-function _regeneratorAsyncGen(r, e, t, o, n) {
-  return new regeneratorAsyncIterator(regenerator().w(r, e, t, o), n || Promise);
-}
-module.exports = _regeneratorAsyncGen, module.exports.__esModule = true, module.exports["default"] = module.exports;
-
-/***/ }),
-/* 10 */
-/***/ (function(module, exports, __webpack_require__) {
-
-var OverloadYield = __webpack_require__(6);
-var regeneratorDefine = __webpack_require__(8);
-function AsyncIterator(t, e) {
-  function n(r, o, i, f) {
-    try {
-      var c = t[r](o),
-        u = c.value;
-      return u instanceof OverloadYield ? e.resolve(u.v).then(function (t) {
-        n("next", t, i, f);
-      }, function (t) {
-        n("throw", t, i, f);
-      }) : e.resolve(u).then(function (t) {
-        c.value = t, i(c);
-      }, function (t) {
-        return n("throw", t, i, f);
-      });
-    } catch (t) {
-      f(t);
-    }
-  }
-  var r;
-  this.next || (regeneratorDefine(AsyncIterator.prototype), regeneratorDefine(AsyncIterator.prototype, "function" == typeof Symbol && Symbol.asyncIterator || "@asyncIterator", function () {
-    return this;
-  })), regeneratorDefine(this, "_invoke", function (t, o, i) {
-    function f() {
-      return new e(function (e, r) {
-        n(t, i, e, r);
-      });
-    }
-    return r = r ? r.then(f, f) : f();
-  }, !0);
-}
-module.exports = AsyncIterator, module.exports.__esModule = true, module.exports["default"] = module.exports;
-
-/***/ }),
-/* 11 */
-/***/ (function(module, exports, __webpack_require__) {
-
-module.exports = __webpack_require__.p + "1e5d88ad78242540dcd03f0f63e02dd4.wasm";
-
-/***/ }),
-/* 12 */
-/***/ (function(module, exports) {
-
-var g;
-
-// This works in non-strict mode
-g = (function() {
-	return this;
-})();
-
-try {
-	// This works if eval is allowed (see CSP)
-	g = g || new Function("return this")();
-} catch (e) {
-	// This works if the window reference is available
-	if (typeof window === "object") g = window;
-}
-
-// g can still be undefined, but nothing to do about it...
-// We return undefined, instead of nothing here, so it's
-// easier to handle this case. if(!global) { ...}
-
-module.exports = g;
-
-
-/***/ }),
-/* 13 */
-/***/ (function(module, exports, __webpack_require__) {
-
-module.exports = __webpack_require__(20);
-
-
-/***/ }),
-/* 14 */
-/***/ (function(module, exports, __webpack_require__) {
-
-var _typeof = __webpack_require__(5)["default"];
-var toPrimitive = __webpack_require__(15);
-function toPropertyKey(t) {
-  var i = toPrimitive(t, "string");
-  return "symbol" == _typeof(i) ? i : i + "";
-}
-module.exports = toPropertyKey, module.exports.__esModule = true, module.exports["default"] = module.exports;
-
-/***/ }),
-/* 15 */
-/***/ (function(module, exports, __webpack_require__) {
-
-var _typeof = __webpack_require__(5)["default"];
-function toPrimitive(t, e) {
-  if ("object" != _typeof(t) || !t) return t;
-  var r;
-  if ("undefined" != typeof Symbol && void 0 !== (r = t[Symbol.toPrimitive])) {
-    var i = r.call(t, e || "default");
-    if ("object" != _typeof(i)) return i;
-    throw new TypeError("@@toPrimitive must return a primitive value.");
-  }
-  return ("string" === e ? String : Number)(t);
-}
-module.exports = toPrimitive, module.exports.__esModule = true, module.exports["default"] = module.exports;
-
-/***/ }),
-/* 16 */
-/***/ (function(module, exports, __webpack_require__) {
-
-var OverloadYield = __webpack_require__(6);
-var regenerator = __webpack_require__(7);
-var regeneratorAsync = __webpack_require__(17);
-var regeneratorAsyncGen = __webpack_require__(9);
-var regeneratorAsyncIterator = __webpack_require__(10);
-var regeneratorKeys = __webpack_require__(18);
-var regeneratorValues = __webpack_require__(19);
-function _regeneratorRuntime() {
-  "use strict";
-
-  var r = regenerator(),
-    e = r.m(_regeneratorRuntime),
-    t = (Object.getPrototypeOf ? Object.getPrototypeOf(e) : e.__proto__).constructor;
-  function n(r) {
-    var e = "function" == typeof r && r.constructor;
-    return !!e && (e === t || "GeneratorFunction" === (e.displayName || e.name));
-  }
-  var o = {
-    "throw": 1,
-    "return": 2,
-    "break": 3,
-    "continue": 3
-  };
-  function a(r) {
-    var e, t;
-    return function (n) {
-      e || (e = {
-        stop: function stop() {
-          return t(n.a, 2);
-        },
-        "catch": function _catch() {
-          return n.v;
-        },
-        abrupt: function abrupt(r, e) {
-          return t(n.a, o[r], e);
-        },
-        delegateYield: function delegateYield(r, o, a) {
-          return e.resultName = o, t(n.d, regeneratorValues(r), a);
-        },
-        finish: function finish(r) {
-          return t(n.f, r);
-        }
-      }, t = function t(r, _t, o) {
-        n.p = e.prev, n.n = e.next;
-        try {
-          return r(_t, o);
-        } finally {
-          e.next = n.n;
-        }
-      }), e.resultName && (e[e.resultName] = n.v, e.resultName = void 0), e.sent = n.v, e.next = n.n;
-      try {
-        return r.call(this, e);
-      } finally {
-        n.p = e.prev, n.n = e.next;
-      }
-    };
-  }
-  return (module.exports = _regeneratorRuntime = function _regeneratorRuntime() {
-    return {
-      wrap: function wrap(e, t, n, o) {
-        return r.w(a(e), t, n, o && o.reverse());
-      },
-      isGeneratorFunction: n,
-      mark: r.m,
-      awrap: function awrap(r, e) {
-        return new OverloadYield(r, e);
-      },
-      AsyncIterator: regeneratorAsyncIterator,
-      async: function async(r, e, t, o, u) {
-        return (n(e) ? regeneratorAsyncGen : regeneratorAsync)(a(r), e, t, o, u);
-      },
-      keys: regeneratorKeys,
-      values: regeneratorValues
-    };
-  }, module.exports.__esModule = true, module.exports["default"] = module.exports)();
-}
-module.exports = _regeneratorRuntime, module.exports.__esModule = true, module.exports["default"] = module.exports;
-
-/***/ }),
-/* 17 */
-/***/ (function(module, exports, __webpack_require__) {
-
-var regeneratorAsyncGen = __webpack_require__(9);
-function _regeneratorAsync(n, e, r, t, o) {
-  var a = regeneratorAsyncGen(n, e, r, t, o);
-  return a.next().then(function (n) {
-    return n.done ? n.value : a.next();
-  });
-}
-module.exports = _regeneratorAsync, module.exports.__esModule = true, module.exports["default"] = module.exports;
-
-/***/ }),
-/* 18 */
-/***/ (function(module, exports) {
-
-function _regeneratorKeys(e) {
-  var n = Object(e),
-    r = [];
-  for (var t in n) r.unshift(t);
-  return function e() {
-    for (; r.length;) if ((t = r.pop()) in n) return e.value = t, e.done = !1, e;
-    return e.done = !0, e;
-  };
-}
-module.exports = _regeneratorKeys, module.exports.__esModule = true, module.exports["default"] = module.exports;
-
-/***/ }),
-/* 19 */
-/***/ (function(module, exports, __webpack_require__) {
-
-var _typeof = __webpack_require__(5)["default"];
-function _regeneratorValues(e) {
-  if (null != e) {
-    var t = e["function" == typeof Symbol && Symbol.iterator || "@@iterator"],
-      r = 0;
-    if (t) return t.call(e);
-    if ("function" == typeof e.next) return e;
-    if (!isNaN(e.length)) return {
-      next: function next() {
-        return e && r >= e.length && (e = void 0), {
-          value: e && e[r++],
-          done: !e
-        };
-      }
-    };
-  }
-  throw new TypeError(_typeof(e) + " is not iterable");
-}
-module.exports = _regeneratorValues, module.exports.__esModule = true, module.exports["default"] = module.exports;
-
-/***/ }),
-/* 20 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
+/******/ 	});
+/************************************************************************/
+/******/ 	// The module cache
+/******/ 	const __webpack_module_cache__ = {};
+/******/ 	
+/******/ 	// The require function
+/******/ 	function __webpack_require__(moduleId) {
+/******/ 		// Check if module is in cache
+/******/ 		const cachedModule = __webpack_module_cache__[moduleId];
+/******/ 		if (cachedModule !== undefined) {
+/******/ 			return cachedModule.exports;
+/******/ 		}
+/******/ 		// Create a new module (and put it into the cache)
+/******/ 		const module = __webpack_module_cache__[moduleId] = {
+/******/ 			// no module.id needed
+/******/ 			// no module.loaded needed
+/******/ 			exports: {}
+/******/ 		};
+/******/ 	
+/******/ 		// Execute the module function
+/******/ 		__webpack_modules__[moduleId].call(module.exports, module, module.exports, __webpack_require__);
+/******/ 	
+/******/ 		// Return the exports of the module
+/******/ 		return module.exports;
+/******/ 	}
+/******/ 	
+/******/ 	// expose the modules object (__webpack_modules__)
+/******/ 	__webpack_require__.m = __webpack_modules__;
+/******/ 	
+/************************************************************************/
+/******/ 	/* webpack/runtime/compat get default export */
+/******/ 	// getDefaultExport function for compatibility with non-harmony modules
+/******/ 	__webpack_require__.n = (module) => {
+/******/ 		const getter = module && module.__esModule ?
+/******/ 			() => (module['default']) :
+/******/ 			() => (module);
+/******/ 		__webpack_require__.d(getter, { a: getter });
+/******/ 		return getter;
+/******/ 	};
+/******/ 	
+/******/ 	/* webpack/runtime/create fake namespace object */
+/******/ 	(() => {
+/******/ 		const getProto = Object.getPrototypeOf;
+/******/ 		let leafPrototypes;
+/******/ 		// create a fake namespace object
+/******/ 		// mode & 1: value is a module id, require it
+/******/ 		// mode & 2: merge all properties of value into the ns
+/******/ 		// mode & 4: return value when already ns object
+/******/ 		// mode & 16: return value when it's Promise-like
+/******/ 		// mode & 8|1: behave like require
+/******/ 		__webpack_require__.t = function(value, mode) {
+/******/ 			if(mode & 1) value = this(value);
+/******/ 			if(mode & 8) return value;
+/******/ 			if(typeof value === 'object' && value) {
+/******/ 				if((mode & 4) && value.__esModule) return value;
+/******/ 				if((mode & 16) && typeof value.then === 'function') return value;
+/******/ 			}
+/******/ 			const ns = Object.create(null);
+/******/ 			__webpack_require__.r(ns);
+/******/ 			const def = Object.create(null);
+/******/ 			leafPrototypes = leafPrototypes || [null, getProto({}), getProto([]), getProto(getProto)];
+/******/ 			for(var current = mode & 2 && value; (typeof current == 'object' || typeof current == 'function') && !~leafPrototypes.indexOf(current); current = getProto(current)) {
+/******/ 				Object.getOwnPropertyNames(current).forEach((key) => (def[key] = () => (value[key])));
+/******/ 			}
+/******/ 			def['default'] = () => (value);
+/******/ 			__webpack_require__.d(ns, def);
+/******/ 			return ns;
+/******/ 		};
+/******/ 	})();
+/******/ 	
+/******/ 	/* webpack/runtime/define property getters */
+/******/ 	// define getter/value functions for harmony exports
+/******/ 	__webpack_require__.d = (exports, definition) => {
+/******/ 		for(var key in definition) {
+/******/ 			if(__webpack_require__.o(definition, key) && !__webpack_require__.o(exports, key)) {
+/******/ 				Object.defineProperty(exports, key, { enumerable: true, get: definition[key] });
+/******/ 			}
+/******/ 		}
+/******/ 	};
+/******/ 	
+/******/ 	/* webpack/runtime/ensure chunk */
+/******/ 	__webpack_require__.f = {};
+/******/ 	// This file contains only the entry chunk.
+/******/ 	// The chunk loading function for additional chunks
+/******/ 	__webpack_require__.e = (chunkId) => {
+/******/ 		const promises = [];
+/******/ 		__webpack_require__.f.j(chunkId, promises);
+/******/ 		return Promise.all(promises);
+/******/ 	};
+/******/ 	
+/******/ 	/* webpack/runtime/get javascript chunk filename */
+/******/ 	// This function allow to reference async chunks
+/******/ 	__webpack_require__.u = (chunkId) => (chunkId + ".tdlib.js");
+/******/ 	
+/******/ 	/* webpack/runtime/global */
+/******/ 	__webpack_require__.g = (function() {
+/******/ 		if (typeof globalThis === 'object') return globalThis;
+/******/ 		try {
+/******/ 			return this || new Function('return this')();
+/******/ 		} catch (e) {
+/******/ 			if (typeof window === 'object') return window;
+/******/ 		}
+/******/ 	})();
+/******/ 	
+/******/ 	/* webpack/runtime/hasOwnProperty shorthand */
+/******/ 	__webpack_require__.o = (obj, prop) => (Object.prototype.hasOwnProperty.call(obj, prop));
+/******/ 	
+/******/ 	/* webpack/runtime/load script */
+/******/ 	(() => {
+/******/ 		const inProgress = {};
+/******/ 		const dataWebpackPrefix = "tdlib:";
+/******/ 		// loadScript function to load a script via script tag
+/******/ 		__webpack_require__.l = (url, done, key, chunkId) => {
+/******/ 			if(inProgress[url]) { inProgress[url].push(done); return; }
+/******/ 			let script, needAttach;
+/******/ 			if(key !== undefined) {
+/******/ 				const scripts = document.getElementsByTagName("script");
+/******/ 				for(var i = 0; i < scripts.length; i++) {
+/******/ 					const s = scripts[i];
+/******/ 					if(s.getAttribute("src") == url || s.getAttribute("data-webpack") == dataWebpackPrefix + key) { script = s; break; }
+/******/ 				}
+/******/ 			}
+/******/ 			if(!script) {
+/******/ 				needAttach = true;
+/******/ 				script = document.createElement('script');
+/******/ 		
+/******/ 				script.charset = 'utf-8';
+/******/ 				if (__webpack_require__.nc) {
+/******/ 					script.setAttribute("nonce", __webpack_require__.nc);
+/******/ 				}
+/******/ 				script.setAttribute("data-webpack", dataWebpackPrefix + key);
+/******/ 		
+/******/ 				script.src = url;
+/******/ 			}
+/******/ 			inProgress[url] = [done];
+/******/ 			const onScriptComplete = (prev, event) => {
+/******/ 				// avoid mem leaks in IE.
+/******/ 				script.onerror = script.onload = null;
+/******/ 				clearTimeout(timeout);
+/******/ 				const doneFns = inProgress[url];
+/******/ 				delete inProgress[url];
+/******/ 				script.parentNode?.removeChild(script);
+/******/ 				doneFns?.forEach((fn) => (fn(event)));
+/******/ 				if(prev) return prev(event);
+/******/ 			}
+/******/ 			const timeout = setTimeout(onScriptComplete.bind(0, 0, { type: 'timeout', target: script }), 120000);
+/******/ 			script.onerror = onScriptComplete.bind(0, script.onerror);
+/******/ 			script.onload = onScriptComplete.bind(0, script.onload);
+/******/ 			needAttach && document.head.appendChild(script);
+/******/ 		};
+/******/ 	})();
+/******/ 	
+/******/ 	/* webpack/runtime/make namespace object */
+/******/ 	// define __esModule on exports
+/******/ 	__webpack_require__.r = (exports) => {
+/******/ 		Object.defineProperties(exports, { [Symbol.toStringTag]: { value: 'Module' }, __esModule: { value: true } });
+/******/ 	};
+/******/ 	
+/******/ 	/* webpack/runtime/publicPath */
+/******/ 	__webpack_require__.p = "";
+/******/ 	
+/******/ 	/* webpack/runtime/jsonp chunk loading */
+/******/ 	(() => {
+/******/ 		// no baseURI
+/******/ 		
+/******/ 		// object to store loaded and loading chunks
+/******/ 		// undefined = chunk not loaded, null = chunk preloaded/prefetched
+/******/ 		// [resolve, reject, Promise] = chunk loading, 0 = chunk loaded
+/******/ 		const installedChunks = {
+/******/ 			792: 0
+/******/ 		};
+/******/ 		
+/******/ 		__webpack_require__.f.j = (chunkId, promises) => {
+/******/ 				// JSONP chunk loading for javascript
+/******/ 				let installedChunkData = __webpack_require__.o(installedChunks, chunkId) ? installedChunks[chunkId] : undefined;
+/******/ 				if(installedChunkData !== 0) { // 0 means "already installed".
+/******/ 		
+/******/ 					// a Promise means "currently loading".
+/******/ 					if(installedChunkData) {
+/******/ 						promises.push(installedChunkData[2]);
+/******/ 					} else {
+/******/ 						if(true) { // all chunks have JS
+/******/ 							// setup Promise in chunk cache
+/******/ 							const promise = new Promise((resolve, reject) => (installedChunkData = installedChunks[chunkId] = [resolve, reject]));
+/******/ 							promises.push(installedChunkData[2] = promise);
+/******/ 		
+/******/ 							// create error before stack unwound to get useful stacktrace later
+/******/ 							const error = new Error();
+/******/ 							const loadingEnded = (event) => {
+/******/ 								if(__webpack_require__.o(installedChunks, chunkId)) {
+/******/ 									installedChunkData = installedChunks[chunkId];
+/******/ 									if(installedChunkData !== 0) installedChunks[chunkId] = undefined;
+/******/ 									if(installedChunkData) {
+/******/ 										const errorType = event && (event.type === 'load' ? 'missing' : event.type);
+/******/ 										const realSrc = event?.target?.src;
+/******/ 										error.message = 'Loading chunk ' + chunkId + ' failed.\n(' + errorType + ': ' + realSrc + ')';
+/******/ 										error.name = 'ChunkLoadError';
+/******/ 										error.type = errorType;
+/******/ 										error.request = realSrc;
+/******/ 										error.event = event;
+/******/ 										installedChunkData[1](error);
+/******/ 									}
+/******/ 								}
+/******/ 							};
+/******/ 							__webpack_require__.l(__webpack_require__.p + __webpack_require__.u(chunkId), loadingEnded, "chunk-" + chunkId, chunkId);
+/******/ 						}
+/******/ 					}
+/******/ 				}
+/******/ 		};
+/******/ 		
+/******/ 		// no prefetching
+/******/ 		
+/******/ 		// no preloaded
+/******/ 		
+/******/ 		// no HMR
+/******/ 		
+/******/ 		// no HMR manifest
+/******/ 		
+/******/ 		// no on chunks loaded
+/******/ 		
+/******/ 		// install a JSONP callback for chunk loading
+/******/ 		const webpackJsonpCallback = (parentChunkLoadingFunction, data) => {
+/******/ 			let [chunkIds, moreModules, runtime] = data;
+/******/ 			// add "moreModules" to the modules object,
+/******/ 			// then flag all "chunkIds" as loaded and fire callback
+/******/ 			var moduleId, chunkId, i = 0;
+/******/ 			if(chunkIds.some((id) => (installedChunks[id] !== 0))) {
+/******/ 				for(moduleId in moreModules) {
+/******/ 					if(__webpack_require__.o(moreModules, moduleId)) {
+/******/ 						__webpack_require__.m[moduleId] = moreModules[moduleId];
+/******/ 					}
+/******/ 				}
+/******/ 				if(runtime) var result = runtime(__webpack_require__);
+/******/ 			}
+/******/ 			if(parentChunkLoadingFunction) parentChunkLoadingFunction(data);
+/******/ 			for(;i < chunkIds.length; i++) {
+/******/ 				chunkId = chunkIds[i];
+/******/ 				if(__webpack_require__.o(installedChunks, chunkId) && installedChunks[chunkId]) {
+/******/ 					installedChunks[chunkId][0]();
+/******/ 				}
+/******/ 				installedChunks[chunkId] = 0;
+/******/ 			}
+/******/ 		
+/******/ 		}
+/******/ 		
+/******/ 		const chunkLoadingGlobal = Array.isArray(this["webpackChunktdlib"]) ? this["webpackChunktdlib"] : (this["webpackChunktdlib"] = []);
+/******/ 		chunkLoadingGlobal.forEach(webpackJsonpCallback.bind(null, 0));
+/******/ 		chunkLoadingGlobal.push = webpackJsonpCallback.bind(null, chunkLoadingGlobal.push.bind(chunkLoadingGlobal));
+/******/ 	})();
+/******/ 	
+/************************************************************************/
+let __webpack_exports__ = {};
+// This entry needs to be wrapped in an IIFE because it needs to be in strict mode.
+(() => {
 "use strict";
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/typeof.js
-var helpers_typeof = __webpack_require__(5);
-var typeof_default = /*#__PURE__*/__webpack_require__.n(helpers_typeof);
+// EXPORTS
+__webpack_require__.d(__webpack_exports__, {
+  "default": () => (/* binding */ src)
+});
 
-// EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/asyncToGenerator.js
-var asyncToGenerator = __webpack_require__(1);
-var asyncToGenerator_default = /*#__PURE__*/__webpack_require__.n(asyncToGenerator);
-
-// EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/classCallCheck.js
-var classCallCheck = __webpack_require__(3);
-var classCallCheck_default = /*#__PURE__*/__webpack_require__.n(classCallCheck);
-
-// EXTERNAL MODULE: ./node_modules/@babel/runtime/helpers/createClass.js
-var createClass = __webpack_require__(4);
-var createClass_default = /*#__PURE__*/__webpack_require__.n(createClass);
-
-// EXTERNAL MODULE: ./node_modules/@babel/runtime/regenerator/index.js
-var regenerator = __webpack_require__(0);
-var regenerator_default = /*#__PURE__*/__webpack_require__.n(regenerator);
-
-// CONCATENATED MODULE: ./src/logger.js
-
-
-var logger_Logger = /*#__PURE__*/function () {
-  function Logger() {
-    classCallCheck_default()(this, Logger);
+;// ./src/logger.js
+class Logger {
+  constructor() {
     this.setVerbosity('WARNING');
   }
-  return createClass_default()(Logger, [{
-    key: "debug",
-    value: function debug() {
-      if (this.checkVerbosity(4)) {
-        var _console;
-        (_console = console).log.apply(_console, arguments);
-      }
+  debug(...str) {
+    if (this.checkVerbosity(4)) {
+      console.log(...str);
     }
-  }, {
-    key: "log",
-    value: function log() {
-      if (this.checkVerbosity(4)) {
-        var _console2;
-        (_console2 = console).log.apply(_console2, arguments);
-      }
+  }
+  log(...str) {
+    if (this.checkVerbosity(4)) {
+      console.log(...str);
     }
-  }, {
-    key: "info",
-    value: function info() {
-      if (this.checkVerbosity(3)) {
-        var _console3;
-        (_console3 = console).info.apply(_console3, arguments);
-      }
+  }
+  info(...str) {
+    if (this.checkVerbosity(3)) {
+      console.info(...str);
     }
-  }, {
-    key: "warn",
-    value: function warn() {
-      if (this.checkVerbosity(2)) {
-        var _console4;
-        (_console4 = console).warn.apply(_console4, arguments);
-      }
+  }
+  warn(...str) {
+    if (this.checkVerbosity(2)) {
+      console.warn(...str);
     }
-  }, {
-    key: "error",
-    value: function error() {
-      if (this.checkVerbosity(1)) {
-        var _console5;
-        (_console5 = console).error.apply(_console5, arguments);
-      }
+  }
+  error(...str) {
+    if (this.checkVerbosity(1)) {
+      console.error(...str);
     }
-  }, {
-    key: "setVerbosity",
-    value: function setVerbosity(level) {
-      var default_level = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 'info';
-      if (level === undefined) {
-        level = default_level;
-      }
-      if (typeof level === 'string') {
-        level = {
-          ERROR: 1,
-          WARNING: 2,
-          INFO: 3,
-          LOG: 4,
-          DEBUG: 4
-        }[level.toUpperCase()] || 2;
-      }
-      this.level = level;
+  }
+  setVerbosity(level, default_level = 'info') {
+    if (level === undefined) {
+      level = default_level;
     }
-  }, {
-    key: "checkVerbosity",
-    value: function checkVerbosity(level) {
-      return this.level >= level;
+    if (typeof level === 'string') {
+      level = {
+        ERROR: 1,
+        WARNING: 2,
+        INFO: 3,
+        LOG: 4,
+        DEBUG: 4
+      }[level.toUpperCase()] || 2;
     }
-  }]);
-}();
-var log = new logger_Logger();
-/* harmony default export */ var logger = (log);
+    this.level = level;
+  }
+  checkVerbosity(level) {
+    return this.level >= level;
+  }
+}
+let log = new Logger();
+/* harmony default export */ const logger = (log);
 // EXTERNAL MODULE: ./node_modules/localforage/dist/localforage.js
-var localforage = __webpack_require__(2);
+var localforage = __webpack_require__(790);
 var localforage_default = /*#__PURE__*/__webpack_require__.n(localforage);
-
-// CONCATENATED MODULE: ./src/wasm-utils.js
-
-
+;// ./src/wasm-utils.js
 // 1. +++ fetchAndInstantiate() +++ //
 
 // This library function fetches the wasm module at 'url', instantiates it with
 // the given 'importObject', and returns the instantiated object instance
 
-function instantiateStreaming(_x, _x2) {
-  return _instantiateStreaming.apply(this, arguments);
-}
-function _instantiateStreaming() {
-  _instantiateStreaming = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee(url, importObject) {
-    var result;
-    return regenerator_default.a.wrap(function (_context) {
-      while (1) switch (_context.prev = _context.next) {
-        case 0:
-          _context.next = 1;
-          return WebAssembly.instantiateStreaming(fetch(url), importObject);
-        case 1:
-          result = _context.sent;
-          return _context.abrupt("return", result.instance);
-        case 2:
-        case "end":
-          return _context.stop();
-      }
-    }, _callee);
-  }));
-  return _instantiateStreaming.apply(this, arguments);
+async function instantiateStreaming(url, importObject) {
+  let result = await WebAssembly.instantiateStreaming(fetch(url), importObject);
+  return result.instance;
 }
 function fetchAndInstantiate(url, importObject) {
-  return fetch(url).then(function (response) {
-    return response.arrayBuffer();
-  }).then(function (bytes) {
-    return WebAssembly.instantiate(bytes, importObject);
-  }).then(function (results) {
-    return results.instance;
-  });
+  return fetch(url).then(response => response.arrayBuffer()).then(bytes => WebAssembly.instantiate(bytes, importObject)).then(results => results.instance);
 }
 
 // 2. +++ instantiateCachedURL() +++ //
@@ -3664,25 +3176,25 @@ function fetchAndInstantiate(url, importObject) {
 // any call to instantiateCachedURL() will conservatively clear out the entire
 // cache to avoid stale modules.
 function instantiateCachedURL(dbVersion, url, importObject) {
-  var dbName = 'wasm-cache';
-  var storeName = 'wasm-cache';
+  const dbName = 'wasm-cache';
+  const storeName = 'wasm-cache';
 
   // This helper function Promise-ifies the operation of opening an IndexedDB
   // database and clearing out the cache when the version changes.
   function openDatabase() {
-    return new Promise(function (resolve, reject) {
+    return new Promise((resolve, reject) => {
       var request = indexedDB.open(dbName, dbVersion);
       request.onerror = reject.bind(null, 'Error opening wasm cache database');
-      request.onsuccess = function () {
+      request.onsuccess = () => {
         resolve(request.result);
       };
-      request.onupgradeneeded = function (event) {
+      request.onupgradeneeded = event => {
         var db = request.result;
         if (db.objectStoreNames.contains(storeName)) {
-          console.log("Clearing out version ".concat(event.oldVersion, " wasm cache"));
+          console.log(`Clearing out version ${event.oldVersion} wasm cache`);
           db.deleteObjectStore(storeName);
         }
-        console.log("Creating version ".concat(event.newVersion, " wasm cache"));
+        console.log(`Creating version ${event.newVersion} wasm cache`);
         db.createObjectStore(storeName);
       };
     });
@@ -3691,12 +3203,12 @@ function instantiateCachedURL(dbVersion, url, importObject) {
   // This helper function Promise-ifies the operation of looking up 'url' in the
   // given IDBDatabase.
   function lookupInDatabase(db) {
-    return new Promise(function (resolve, reject) {
+    return new Promise((resolve, reject) => {
       var store = db.transaction([storeName]).objectStore(storeName);
       var request = store.get(url);
-      request.onerror = reject.bind(null, "Error getting wasm module ".concat(url));
-      request.onsuccess = function (event) {
-        if (request.result) resolve(request.result);else reject("Module ".concat(url, " was not found in wasm cache"));
+      request.onerror = reject.bind(null, `Error getting wasm module ${url}`);
+      request.onsuccess = event => {
+        if (request.result) resolve(request.result);else reject(`Module ${url} was not found in wasm cache`);
       };
     });
   }
@@ -3706,37 +3218,33 @@ function instantiateCachedURL(dbVersion, url, importObject) {
   function storeInDatabase(db, module) {
     var store = db.transaction([storeName], 'readwrite').objectStore(storeName);
     var request = store.put(module, url);
-    request.onerror = function (err) {
-      console.log("Failed to store in wasm cache: ".concat(err));
+    request.onerror = err => {
+      console.log(`Failed to store in wasm cache: ${err}`);
     };
-    request.onsuccess = function (err) {
-      console.log("Successfully stored ".concat(url, " in wasm cache"));
+    request.onsuccess = err => {
+      console.log(`Successfully stored ${url} in wasm cache`);
     };
   }
 
   // This helper function fetches 'url', compiles it into a Module,
   // instantiates the Module with the given import object.
   function fetchAndInstantiate() {
-    return fetch(url).then(function (response) {
-      return response.arrayBuffer();
-    }).then(function (buffer) {
-      return WebAssembly.instantiate(buffer, importObject);
-    });
+    return fetch(url).then(response => response.arrayBuffer()).then(buffer => WebAssembly.instantiate(buffer, importObject));
   }
 
   // With all the Promise helper functions defined, we can now express the core
   // logic of an IndexedDB cache lookup. We start by trying to open a database.
-  return openDatabase().then(function (db) {
+  return openDatabase().then(db => {
     // Now see if we already have a compiled Module with key 'url' in 'db':
-    return lookupInDatabase(db).then(function (module) {
+    return lookupInDatabase(db).then(module => {
       // We do! Instantiate it with the given import object.
-      console.log("Found ".concat(url, " in wasm cache"));
+      console.log(`Found ${url} in wasm cache`);
       return WebAssembly.instantiate(module, importObject);
-    }, function (errMsg) {
+    }, errMsg => {
       // Nope! Compile from scratch and then store the compiled Module in 'db'
       // with key 'url' for next time.
       console.log(errMsg);
-      return fetchAndInstantiate().then(function (results) {
+      return fetchAndInstantiate().then(results => {
         try {
           storeInDatabase(db, results.module);
         } catch (e) {
@@ -3745,1674 +3253,888 @@ function instantiateCachedURL(dbVersion, url, importObject) {
         return results.instance;
       });
     });
-  }, function (errMsg) {
+  }, errMsg => {
     // If opening the database failed (due to permissions or quota), fall back
     // to simply fetching and compiling the module and don't try to store the
     // results.
     console.log(errMsg);
-    return fetchAndInstantiate().then(function (results) {
-      return results.instance;
-    });
+    return fetchAndInstantiate().then(results => results.instance);
   });
 }
-function instantiateAny(_x3, _x4, _x5) {
-  return _instantiateAny.apply(this, arguments);
+async function instantiateAny(version, url, importObject) {
+  console.log("instantiate");
+  try {
+    return await instantiateStreaming(url, importObject);
+  } catch (e) {
+    console.log("instantiateStreaming failed", e);
+  }
+  try {
+    return await instantiateCachedURL(version, url, importObject);
+  } catch (e) {
+    console.log("instantiateCachedURL failed", e);
+  }
+  throw new Error("can't instantiate wasm");
 }
-function _instantiateAny() {
-  _instantiateAny = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee2(version, url, importObject) {
-    var _t, _t2;
-    return regenerator_default.a.wrap(function (_context2) {
-      while (1) switch (_context2.prev = _context2.next) {
-        case 0:
-          console.log("instantiate");
-          _context2.prev = 1;
-          _context2.next = 2;
-          return instantiateStreaming(url, importObject);
-        case 2:
-          return _context2.abrupt("return", _context2.sent);
-        case 3:
-          _context2.prev = 3;
-          _t = _context2["catch"](1);
-          console.log("instantiateStreaming failed", _t);
-          _context2.prev = 4;
-          _context2.next = 5;
-          return instantiateCachedURL(version, url, importObject);
-        case 5:
-          return _context2.abrupt("return", _context2.sent);
-        case 6:
-          _context2.prev = 6;
-          _t2 = _context2["catch"](4);
-          console.log("instantiateCachedURL failed", _t2);
-          throw new Error("can't instantiate wasm");
-        case 7:
-        case "end":
-          return _context2.stop();
+;// ./src/prebuilt/release/td_wasm.wasm
+const td_wasm_namespaceObject = __webpack_require__.p + "26433eb3c44ec81b580d.wasm";
+;// ./src/td.js
+/* unused harmony import specifier */ var td_localforage;
+/* unused harmony import specifier */ var td_log;
+
+
+
+
+const tdlibVersion = 6;
+const localForageDrivers = [(localforage_default()).INDEXEDDB, (localforage_default()).LOCALSTORAGE, 'memoryDriver'];
+async function initLocalForage() {
+  // Implement the driver here.
+  const memoryDriver = {
+    _driver: 'memoryDriver',
+    _initStorage: function (options) {
+      const dbInfo = {};
+      if (options) {
+        for (const i in options) {
+          dbInfo[i] = options[i];
+        }
       }
-    }, _callee2, null, [[1, 3], [4, 6]]);
-  }));
-  return _instantiateAny.apply(this, arguments);
+      this._dbInfo = dbInfo;
+      this._map = new Map();
+    },
+    clear: async function () {
+      this._map.clear();
+    },
+    getItem: async function (key) {
+      const value = this._map.get(key);
+      console.log('getItem', this._map, key, value);
+      return value;
+    },
+    iterate: async function (iteratorCallback) {
+      td_log.error('iterate is not supported');
+    },
+    key: async function (n) {
+      td_log.error('key n is not supported');
+    },
+    keys: async function () {
+      return this._map.keys();
+    },
+    length: async function () {
+      return this._map.size();
+    },
+    removeItem: async function (key) {
+      this._map.delete(key);
+    },
+    setItem: async function (key, value) {
+      const originalValue = this._map.get(key);
+      console.log('setItem', this._map, key, value);
+      this._map.set(key, value);
+      return originalValue;
+    }
+  };
+
+  // Add the driver to localForage.
+  td_localforage.defineDriver(memoryDriver);
 }
-// EXTERNAL MODULE: ./src/prebuilt/release/td_wasm.wasm
-var release_td_wasm = __webpack_require__(11);
-var td_wasm_default = /*#__PURE__*/__webpack_require__.n(release_td_wasm);
-
-// CONCATENATED MODULE: ./src/td.js
-
-
-
-
-function _createForOfIteratorHelper(r, e) { var t = "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (!t) { if (Array.isArray(r) || (t = _unsupportedIterableToArray(r)) || e && r && "number" == typeof r.length) { t && (r = t); var _n = 0, F = function F() {}; return { s: F, n: function n() { return _n >= r.length ? { done: !0 } : { done: !1, value: r[_n++] }; }, e: function e(r) { throw r; }, f: F }; } throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); } var o, a = !0, u = !1; return { s: function s() { t = t.call(r); }, n: function n() { var r = t.next(); return a = r.done, r; }, e: function e(r) { u = !0, o = r; }, f: function f() { try { a || null == t["return"] || t["return"](); } finally { if (u) throw o; } } }; }
-function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
-function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
-
-
-
-
-
-var tdlibVersion = 6;
-var localForageDrivers = [localforage_default.a.INDEXEDDB, localforage_default.a.LOCALSTORAGE, 'memoryDriver'];
-function initLocalForage() {
-  return _initLocalForage.apply(this, arguments);
+async function loadTdlibWasm(onModule, wasmUrl) {
+  console.log('loadTdlibWasm');
+  const td_module = await __webpack_require__.e(/* import() */ 717).then(() => (__webpack_require__.t(717, 23)));
+  const createTdwebModule = td_module.default;
+  logger.info('receive td_wasm.js', td_module, createTdwebModule);
+  let td_wasm = td_wasm_namespaceObject;
+  if (wasmUrl) {
+    td_wasm = wasmUrl;
+  }
+  let module = createTdwebModule({
+    instantiateWasm: (imports, successCallback) => {
+      logger.info('start instantiateWasm', td_wasm, imports);
+      const next = instance => {
+        logger.info('finish instantiateWasm');
+        successCallback(instance);
+      };
+      instantiateAny(tdlibVersion, td_wasm, imports).then(next);
+      return {};
+    }
+  });
+  logger.info('Wait module');
+  module = await module;
+  logger.info('Loaded module', module);
+  onModule(module);
+  return module;
 }
-function _initLocalForage() {
-  _initLocalForage = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee27() {
-    var memoryDriver;
-    return regenerator_default.a.wrap(function (_context27) {
-      while (1) switch (_context27.prev = _context27.next) {
-        case 0:
-          // Implement the driver here.
-          memoryDriver = {
-            _driver: 'memoryDriver',
-            _initStorage: function _initStorage(options) {
-              var dbInfo = {};
-              if (options) {
-                for (var i in options) {
-                  dbInfo[i] = options[i];
-                }
-              }
-              this._dbInfo = dbInfo;
-              this._map = new Map();
-            },
-            clear: function () {
-              var _clear = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee19() {
-                return regenerator_default.a.wrap(function (_context19) {
-                  while (1) switch (_context19.prev = _context19.next) {
-                    case 0:
-                      this._map.clear();
-                    case 1:
-                    case "end":
-                      return _context19.stop();
-                  }
-                }, _callee19, this);
-              }));
-              function clear() {
-                return _clear.apply(this, arguments);
-              }
-              return clear;
-            }(),
-            getItem: function () {
-              var _getItem = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee20(key) {
-                var value;
-                return regenerator_default.a.wrap(function (_context20) {
-                  while (1) switch (_context20.prev = _context20.next) {
-                    case 0:
-                      value = this._map.get(key);
-                      console.log('getItem', this._map, key, value);
-                      return _context20.abrupt("return", value);
-                    case 1:
-                    case "end":
-                      return _context20.stop();
-                  }
-                }, _callee20, this);
-              }));
-              function getItem(_x30) {
-                return _getItem.apply(this, arguments);
-              }
-              return getItem;
-            }(),
-            iterate: function () {
-              var _iterate = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee21(iteratorCallback) {
-                return regenerator_default.a.wrap(function (_context21) {
-                  while (1) switch (_context21.prev = _context21.next) {
-                    case 0:
-                      logger.error('iterate is not supported');
-                    case 1:
-                    case "end":
-                      return _context21.stop();
-                  }
-                }, _callee21);
-              }));
-              function iterate(_x31) {
-                return _iterate.apply(this, arguments);
-              }
-              return iterate;
-            }(),
-            key: function () {
-              var _key = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee22(n) {
-                return regenerator_default.a.wrap(function (_context22) {
-                  while (1) switch (_context22.prev = _context22.next) {
-                    case 0:
-                      logger.error('key n is not supported');
-                    case 1:
-                    case "end":
-                      return _context22.stop();
-                  }
-                }, _callee22);
-              }));
-              function key(_x32) {
-                return _key.apply(this, arguments);
-              }
-              return key;
-            }(),
-            keys: function () {
-              var _keys = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee23() {
-                return regenerator_default.a.wrap(function (_context23) {
-                  while (1) switch (_context23.prev = _context23.next) {
-                    case 0:
-                      return _context23.abrupt("return", this._map.keys());
-                    case 1:
-                    case "end":
-                      return _context23.stop();
-                  }
-                }, _callee23, this);
-              }));
-              function keys() {
-                return _keys.apply(this, arguments);
-              }
-              return keys;
-            }(),
-            length: function () {
-              var _length = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee24() {
-                return regenerator_default.a.wrap(function (_context24) {
-                  while (1) switch (_context24.prev = _context24.next) {
-                    case 0:
-                      return _context24.abrupt("return", this._map.size());
-                    case 1:
-                    case "end":
-                      return _context24.stop();
-                  }
-                }, _callee24, this);
-              }));
-              function length() {
-                return _length.apply(this, arguments);
-              }
-              return length;
-            }(),
-            removeItem: function () {
-              var _removeItem = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee25(key) {
-                return regenerator_default.a.wrap(function (_context25) {
-                  while (1) switch (_context25.prev = _context25.next) {
-                    case 0:
-                      this._map["delete"](key);
-                    case 1:
-                    case "end":
-                      return _context25.stop();
-                  }
-                }, _callee25, this);
-              }));
-              function removeItem(_x33) {
-                return _removeItem.apply(this, arguments);
-              }
-              return removeItem;
-            }(),
-            setItem: function () {
-              var _setItem = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee26(key, value) {
-                var originalValue;
-                return regenerator_default.a.wrap(function (_context26) {
-                  while (1) switch (_context26.prev = _context26.next) {
-                    case 0:
-                      originalValue = this._map.get(key);
-                      console.log('setItem', this._map, key, value);
-                      this._map.set(key, value);
-                      return _context26.abrupt("return", originalValue);
-                    case 1:
-                    case "end":
-                      return _context26.stop();
-                  }
-                }, _callee26, this);
-              }));
-              function setItem(_x34, _x35) {
-                return _setItem.apply(this, arguments);
-              }
-              return setItem;
-            }()
-          }; // Add the driver to localForage.
-          localforage_default.a.defineDriver(memoryDriver);
-        case 1:
-        case "end":
-          return _context27.stop();
+async function loadTdlib(onModule, wasmUrl) {
+  const wasmSupported = (() => {
+    try {
+      if (typeof WebAssembly === 'object' && typeof WebAssembly.instantiate === 'function') {
+        const module = new WebAssembly.Module(Uint8Array.of(0x0, 0x61, 0x73, 0x6d, 0x01, 0x00, 0x00, 0x00));
+        if (module instanceof WebAssembly.Module) return new WebAssembly.Instance(module) instanceof WebAssembly.Instance;
       }
-    }, _callee27);
-  }));
-  return _initLocalForage.apply(this, arguments);
+    } catch (e) {}
+    return false;
+  })();
+  if (!wasmSupported) {
+    logger.error('WebAssembly is not supported, trying to use it anyway');
+  }
+  return loadTdlibWasm(onModule, wasmUrl);
 }
-function loadTdlibWasm(_x, _x2) {
-  return _loadTdlibWasm.apply(this, arguments);
-}
-function _loadTdlibWasm() {
-  _loadTdlibWasm = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee28(onFS, wasmUrl) {
-    var td_module, createTdwebModule, td_wasm, module;
-    return regenerator_default.a.wrap(function (_context28) {
-      while (1) switch (_context28.prev = _context28.next) {
-        case 0:
-          console.log('loadTdlibWasm');
-          _context28.next = 1;
-          return Promise.all(/* import() */[__webpack_require__.e(1), __webpack_require__.e(2)]).then(__webpack_require__.t.bind(null, 28, 7));
-        case 1:
-          td_module = _context28.sent;
-          createTdwebModule = td_module["default"];
-          logger.info('receive td_wasm.js', td_module, createTdwebModule);
-          td_wasm = td_wasm_default.a;
-          if (wasmUrl) {
-            td_wasm = wasmUrl;
-          }
-          module = createTdwebModule({
-            onRuntimeInitialized: function onRuntimeInitialized() {
-              logger.info('runtime initialized');
-              onFS(module.FS);
-            },
-            instantiateWasm: function instantiateWasm(imports, successCallback) {
-              logger.info('start instantiateWasm', td_wasm, imports);
-              var next = function next(instance) {
-                logger.info('finish instantiateWasm');
-                successCallback(instance);
-              };
-              instantiateAny(tdlibVersion, td_wasm, imports).then(next);
-              return {};
-            }
-          });
-          logger.info('Wait module');
-          _context28.next = 2;
-          return module;
-        case 2:
-          module = _context28.sent;
-          logger.info('Loaded module', module);
-          //onFS(module.FS);
-          return _context28.abrupt("return", module);
-        case 3:
-        case "end":
-          return _context28.stop();
-      }
-    }, _callee28);
-  }));
-  return _loadTdlibWasm.apply(this, arguments);
-}
-function loadTdlib(_x3, _x4) {
-  return _loadTdlib.apply(this, arguments);
-}
-function _loadTdlib() {
-  _loadTdlib = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee29(onFS, wasmUrl) {
-    var wasmSupported;
-    return regenerator_default.a.wrap(function (_context29) {
-      while (1) switch (_context29.prev = _context29.next) {
-        case 0:
-          wasmSupported = function () {
-            try {
-              if ((typeof WebAssembly === "undefined" ? "undefined" : typeof_default()(WebAssembly)) === 'object' && typeof WebAssembly.instantiate === 'function') {
-                var module = new WebAssembly.Module(Uint8Array.of(0x0, 0x61, 0x73, 0x6d, 0x01, 0x00, 0x00, 0x00));
-                if (module instanceof WebAssembly.Module) return new WebAssembly.Instance(module) instanceof WebAssembly.Instance;
-              }
-            } catch (e) {}
-            return false;
-          }();
-          if (!wasmSupported) {
-            logger.error('WebAssembly is not supported, trying to use it anyway');
-          }
-          return _context29.abrupt("return", loadTdlibWasm(onFS, wasmUrl));
-        case 1:
-        case "end":
-          return _context29.stop();
-      }
-    }, _callee29);
-  }));
-  return _loadTdlib.apply(this, arguments);
-}
-var td_OutboundFileSystem = /*#__PURE__*/function () {
-  function OutboundFileSystem(root, FS) {
-    classCallCheck_default()(this, OutboundFileSystem);
+class OutboundFileSystem {
+  constructor(root, FS, WORKERFS) {
     this.root = root;
     this.nextFileId = 0;
     this.FS = FS;
+    this.WORKERFS = WORKERFS;
     this.files = new Set();
     FS.mkdir(root);
   }
-  return createClass_default()(OutboundFileSystem, [{
-    key: "blobToPath",
-    value: function blobToPath(blob, name) {
-      var dir = this.root + '/' + this.nextFileId;
-      if (!name) {
-        name = 'blob';
-      }
-      this.nextFileId++;
-      this.FS.mkdir(dir);
-      this.FS.mount(this.FS.filesystems.WORKERFS, {
-        blobs: [{
-          name: name,
-          data: blob
-        }]
-      }, dir);
-      var path = dir + '/' + name;
-      this.files.add(path);
-      return path;
+  blobToPath(blob, name) {
+    const dir = this.root + '/' + this.nextFileId;
+    if (!name) {
+      name = 'blob';
     }
-  }, {
-    key: "forgetPath",
-    value: function forgetPath(path) {
-      if (this.files.has(path)) {
-        this.FS.unmount(path);
-        this.files["delete"](path);
-      }
-    }
-  }]);
-}();
-var td_InboundFileSystem = /*#__PURE__*/function () {
-  function InboundFileSystem() {
-    classCallCheck_default()(this, InboundFileSystem);
+    this.nextFileId++;
+    this.FS.mkdir(dir);
+    this.FS.mount(this.WORKERFS, {
+      blobs: [{
+        name: name,
+        data: blob
+      }]
+    }, dir);
+    const path = dir + '/' + name;
+    this.files.add(path);
+    return path;
   }
-  return createClass_default()(InboundFileSystem, [{
-    key: "load_pids",
-    value: function () {
-      var _load_pids = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee() {
-        var keys_start, idb, read, keys, keys_time;
-        return regenerator_default.a.wrap(function (_context) {
-          while (1) switch (_context.prev = _context.next) {
-            case 0:
-              keys_start = performance.now();
-              logger.debug('InboundFileSystem::create::keys start');
-              //const keys = await this.store.keys();
-              _context.next = 1;
-              return this.idb;
-            case 1:
-              idb = _context.sent;
-              read = idb.transaction(['keyvaluepairs'], 'readonly').objectStore('keyvaluepairs');
-              _context.next = 2;
-              return new Promise(function (resolve, reject) {
-                var request = read.getAllKeys();
-                request.onsuccess = function () {
-                  return resolve(request.result);
-                };
-                request.onerror = function () {
-                  return reject(request.error);
-                };
-              });
-            case 2:
-              keys = _context.sent;
-              keys_time = (performance.now() - keys_start) / 1000;
-              logger.debug('InboundFileSystem::create::keys ' + keys_time + ' ' + keys.length);
-              this.pids = new Set(keys);
-            case 3:
-            case "end":
-              return _context.stop();
-          }
-        }, _callee, this);
-      }));
-      function load_pids() {
-        return _load_pids.apply(this, arguments);
-      }
-      return load_pids;
-    }()
-  }, {
-    key: "has",
-    value: function has(pid) {
-      if (!this.pids) {
-        return true;
-      }
-      return this.pids.has(pid);
+  forgetPath(path) {
+    if (this.files.has(path)) {
+      this.FS.unmount(path);
+      this.files.delete(path);
     }
-  }, {
-    key: "forget",
-    value: function forget(pid) {
+  }
+}
+class InboundFileSystem {
+  static async create(dbName, root, module_promise) {
+    const start = performance.now();
+    try {
+      const ifs = new InboundFileSystem();
+      ifs.pending = [];
+      ifs.pendingHasTimeout = false;
+      ifs.persistCount = 0;
+      ifs.persistSize = 0;
+      ifs.pendingI = 0;
+      ifs.inPersist = false;
+      ifs.totalCount = 0;
+      ifs.root = root;
+
+      //ifs.store = localforage.createInstance({
+      //name: dbName,
+      //driver: localForageDrivers
+      //});
+      logger.debug('IDB name: ' + dbName);
+      ifs.idb = new Promise((resolve, reject) => {
+        const request = indexedDB.open(dbName);
+        request.onsuccess = () => resolve(request.result);
+        request.onerror = () => reject(request.error);
+        request.onupgradeneeded = () => {
+          request.result.createObjectStore('keyvaluepairs');
+        };
+      });
+      ifs.load_pids();
+      const FS = (await module_promise).FS;
+      await ifs.idb;
+      ifs.FS = FS;
+      ifs.FS.mkdir(root);
+      const create_time = (performance.now() - start) / 1000;
+      logger.debug('InboundFileSystem::create ' + create_time);
+      return ifs;
+    } catch (e) {
+      logger.error('Failed to init Inbound FileSystem: ', e);
+    }
+  }
+  async load_pids() {
+    const keys_start = performance.now();
+    logger.debug('InboundFileSystem::create::keys start');
+    //const keys = await this.store.keys();
+
+    let idb = await this.idb;
+    let read = idb.transaction(['keyvaluepairs'], 'readonly').objectStore('keyvaluepairs');
+    const keys = await new Promise((resolve, reject) => {
+      const request = read.getAllKeys();
+      request.onsuccess = () => resolve(request.result);
+      request.onerror = () => reject(request.error);
+    });
+    const keys_time = (performance.now() - keys_start) / 1000;
+    logger.debug('InboundFileSystem::create::keys ' + keys_time + ' ' + keys.length);
+    this.pids = new Set(keys);
+  }
+  has(pid) {
+    if (!this.pids) {
+      return true;
+    }
+    return this.pids.has(pid);
+  }
+  forget(pid) {
+    if (this.pids) {
+      this.pids.delete(pid);
+    }
+  }
+  async doPersist(pid, path, arr, resolve, reject, write) {
+    this.persistCount++;
+    let size = arr.length;
+    this.persistSize += size;
+    try {
+      //log.debug('persist.do start', pid, path, arr.length);
+      //await this.store.setItem(pid, new Blob([arr]));
+      await new Promise((resolve, reject) => {
+        const request = write.put(new Blob([arr]), pid);
+        request.onsuccess = () => resolve(request.result);
+        request.onerror = () => reject(request.error);
+      });
       if (this.pids) {
-        this.pids["delete"](pid);
+        this.pids.add(pid);
       }
+      this.FS.unlink(path);
+    } catch (e) {
+      logger.error('Failed persist ' + path + ' ', e);
     }
-  }, {
-    key: "doPersist",
-    value: function () {
-      var _doPersist = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee2(pid, path, arr, resolve, reject, write) {
-        var size, _t;
-        return regenerator_default.a.wrap(function (_context2) {
-          while (1) switch (_context2.prev = _context2.next) {
-            case 0:
-              this.persistCount++;
-              size = arr.length;
-              this.persistSize += size;
-              _context2.prev = 1;
-              _context2.next = 2;
-              return new Promise(function (resolve, reject) {
-                var request = write.put(new Blob([arr]), pid);
-                request.onsuccess = function () {
-                  return resolve(request.result);
-                };
-                request.onerror = function () {
-                  return reject(request.error);
-                };
-              });
-            case 2:
-              if (this.pids) {
-                this.pids.add(pid);
-              }
-              this.FS.unlink(path);
-              _context2.next = 4;
-              break;
-            case 3:
-              _context2.prev = 3;
-              _t = _context2["catch"](1);
-              logger.error('Failed persist ' + path + ' ', _t);
-            case 4:
-              //log.debug('persist.do finish', pid, path, arr.length);
-              this.persistCount--;
-              this.persistSize -= size;
-              resolve();
-              this.tryFinishPersist();
-            case 5:
-            case "end":
-              return _context2.stop();
-          }
-        }, _callee2, this, [[1, 3]]);
-      }));
-      function doPersist(_x5, _x6, _x7, _x8, _x9, _x0) {
-        return _doPersist.apply(this, arguments);
-      }
-      return doPersist;
-    }()
-  }, {
-    key: "flushPersist",
-    value: function () {
-      var _flushPersist = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee3() {
-        var idb, write, q;
-        return regenerator_default.a.wrap(function (_context3) {
-          while (1) switch (_context3.prev = _context3.next) {
-            case 0:
-              if (!this.inPersist) {
-                _context3.next = 1;
-                break;
-              }
-              return _context3.abrupt("return");
-            case 1:
-              logger.debug('persist.flush');
-              this.inPersist = true;
-              _context3.next = 2;
-              return this.idb;
-            case 2:
-              idb = _context3.sent;
-              this.writeBegin = performance.now();
-              write = idb.transaction(['keyvaluepairs'], 'readwrite').objectStore('keyvaluepairs');
-              while (this.pendingI < this.pending.length && this.persistCount < 20 && this.persistSize < 50 << 20) {
-                q = this.pending[this.pendingI];
-                this.pending[this.pendingI] = null;
-                // TODO: add to transaction
-                this.doPersist(q.pid, q.path, q.arr, q.resolve, q.reject, write);
-                this.pendingI++;
-                this.totalCount++;
-              }
-              logger.debug('persist.flush transaction cnt=' + this.persistCount + ', size=' + this.persistSize);
-              this.inPersist = false;
-              this.tryFinishPersist();
-            case 3:
-            case "end":
-              return _context3.stop();
-          }
-        }, _callee3, this);
-      }));
-      function flushPersist() {
-        return _flushPersist.apply(this, arguments);
-      }
-      return flushPersist;
-    }()
-  }, {
-    key: "tryFinishPersist",
-    value: function () {
-      var _tryFinishPersist = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee4() {
-        return regenerator_default.a.wrap(function (_context4) {
-          while (1) switch (_context4.prev = _context4.next) {
-            case 0:
-              if (!this.inPersist) {
-                _context4.next = 1;
-                break;
-              }
-              return _context4.abrupt("return");
-            case 1:
-              if (!(this.persistCount !== 0)) {
-                _context4.next = 2;
-                break;
-              }
-              return _context4.abrupt("return");
-            case 2:
-              logger.debug('persist.finish ' + (performance.now() - this.writeBegin) / 1000);
-              if (!(this.pendingI === this.pending.length)) {
-                _context4.next = 3;
-                break;
-              }
-              this.pending = [];
-              this.pendingHasTimeout = false;
-              this.pendingI = 0;
-              logger.debug('persist.finish done');
-              return _context4.abrupt("return");
-            case 3:
-              logger.debug('persist.finish continue');
-              this.flushPersist();
-            case 4:
-            case "end":
-              return _context4.stop();
-          }
-        }, _callee4, this);
-      }));
-      function tryFinishPersist() {
-        return _tryFinishPersist.apply(this, arguments);
-      }
-      return tryFinishPersist;
-    }()
-  }, {
-    key: "persist",
-    value: function () {
-      var _persist = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee5(pid, path, arr) {
-        var _this = this;
-        return regenerator_default.a.wrap(function (_context5) {
-          while (1) switch (_context5.prev = _context5.next) {
-            case 0:
-              if (!this.pendingHasTimeout) {
-                this.pendingHasTimeout = true;
-                logger.debug('persist set timeout');
-                setTimeout(function () {
-                  _this.flushPersist();
-                }, 1);
-              }
-              _context5.next = 1;
-              return new Promise(function (resolve, reject) {
-                _this.pending.push({
-                  pid: pid,
-                  path: path,
-                  arr: arr,
-                  resolve: resolve,
-                  reject: reject
-                });
-              });
-            case 1:
-            case "end":
-              return _context5.stop();
-          }
-        }, _callee5, this);
-      }));
-      function persist(_x1, _x10, _x11) {
-        return _persist.apply(this, arguments);
-      }
-      return persist;
-    }()
-  }, {
-    key: "unlink",
-    value: function () {
-      var _unlink = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee6(pid) {
-        var idb, _t2;
-        return regenerator_default.a.wrap(function (_context6) {
-          while (1) switch (_context6.prev = _context6.next) {
-            case 0:
-              logger.debug('Unlink ' + pid);
-              _context6.prev = 1;
-              this.forget(pid);
-              //await this.store.removeItem(pid);
-              _context6.next = 2;
-              return this.idb;
-            case 2:
-              idb = _context6.sent;
-              _context6.next = 3;
-              return new Promise(function (resolve, reject) {
-                var write = idb.transaction(['keyvaluepairs'], 'readwrite').objectStore('keyvaluepairs');
-                var request = write["delete"](pid);
-                request.onsuccess = function () {
-                  return resolve(request.result);
-                };
-                request.onerror = function () {
-                  return reject(request.error);
-                };
-              });
-            case 3:
-              _context6.next = 5;
-              break;
-            case 4:
-              _context6.prev = 4;
-              _t2 = _context6["catch"](1);
-              logger.error('Failed unlink ' + pid + ' ', _t2);
-            case 5:
-            case "end":
-              return _context6.stop();
-          }
-        }, _callee6, this, [[1, 4]]);
-      }));
-      function unlink(_x12) {
-        return _unlink.apply(this, arguments);
-      }
-      return unlink;
-    }()
-  }], [{
-    key: "create",
-    value: function () {
-      var _create = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee7(dbName, root, FS_promise) {
-        var start, ifs, FS, create_time, _t3;
-        return regenerator_default.a.wrap(function (_context7) {
-          while (1) switch (_context7.prev = _context7.next) {
-            case 0:
-              start = performance.now();
-              _context7.prev = 1;
-              ifs = new InboundFileSystem();
-              ifs.pending = [];
-              ifs.pendingHasTimeout = false;
-              ifs.persistCount = 0;
-              ifs.persistSize = 0;
-              ifs.pendingI = 0;
-              ifs.inPersist = false;
-              ifs.totalCount = 0;
-              ifs.root = root;
-
-              //ifs.store = localforage.createInstance({
-              //name: dbName,
-              //driver: localForageDrivers
-              //});
-              logger.debug('IDB name: ' + dbName);
-              ifs.idb = new Promise(function (resolve, reject) {
-                var request = indexedDB.open(dbName);
-                request.onsuccess = function () {
-                  return resolve(request.result);
-                };
-                request.onerror = function () {
-                  return reject(request.error);
-                };
-                request.onupgradeneeded = function () {
-                  request.result.createObjectStore('keyvaluepairs');
-                };
-              });
-              ifs.load_pids();
-              _context7.next = 2;
-              return FS_promise;
-            case 2:
-              FS = _context7.sent;
-              _context7.next = 3;
-              return ifs.idb;
-            case 3:
-              ifs.FS = FS;
-              ifs.FS.mkdir(root);
-              create_time = (performance.now() - start) / 1000;
-              logger.debug('InboundFileSystem::create ' + create_time);
-              return _context7.abrupt("return", ifs);
-            case 4:
-              _context7.prev = 4;
-              _t3 = _context7["catch"](1);
-              logger.error('Failed to init Inbound FileSystem: ', _t3);
-            case 5:
-            case "end":
-              return _context7.stop();
-          }
-        }, _callee7, null, [[1, 4]]);
-      }));
-      function create(_x13, _x14, _x15) {
-        return _create.apply(this, arguments);
-      }
-      return create;
-    }()
-  }]);
-}();
-var td_DbFileSystem = /*#__PURE__*/function () {
-  function DbFileSystem() {
-    classCallCheck_default()(this, DbFileSystem);
+    //log.debug('persist.do finish', pid, path, arr.length);
+    this.persistCount--;
+    this.persistSize -= size;
+    resolve();
+    this.tryFinishPersist();
   }
-  return createClass_default()(DbFileSystem, [{
-    key: "sync",
-    value: function () {
-      var _sync = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee8(force) {
-        var _this2 = this;
-        var start;
-        return regenerator_default.a.wrap(function (_context8) {
-          while (1) switch (_context8.prev = _context8.next) {
-            case 0:
-              if (!this.readOnly) {
-                _context8.next = 1;
-                break;
-              }
-              return _context8.abrupt("return");
-            case 1:
-              if (!(this.syncActive > 0 && !force)) {
-                _context8.next = 2;
-                break;
-              }
-              logger.debug('SYNC: skip');
-              return _context8.abrupt("return");
-            case 2:
-              this.syncActive++;
-              start = performance.now();
-              _context8.next = 3;
-              return new Promise(function (resolve, reject) {
-                _this2.FS.syncfs(false, function () {
-                  var syncfs_time = (performance.now() - start) / 1000;
-                  _this2.syncfs_total_time += syncfs_time;
-                  logger.debug('SYNC: ' + syncfs_time);
-                  logger.debug('SYNC total: ' + _this2.syncfs_total_time);
-                  resolve();
-                });
-              });
-            case 3:
-              this.syncActive--;
-            case 4:
-            case "end":
-              return _context8.stop();
-          }
-        }, _callee8, this);
-      }));
-      function sync(_x16) {
-        return _sync.apply(this, arguments);
-      }
-      return sync;
-    }()
-  }, {
-    key: "close",
-    value: function () {
-      var _close = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee9() {
-        return regenerator_default.a.wrap(function (_context9) {
-          while (1) switch (_context9.prev = _context9.next) {
-            case 0:
-              clearInterval(this.syncfsInterval);
-              _context9.next = 1;
-              return this.sync(true);
-            case 1:
-            case "end":
-              return _context9.stop();
-          }
-        }, _callee9, this);
-      }));
-      function close() {
-        return _close.apply(this, arguments);
-      }
-      return close;
-    }()
-  }, {
-    key: "destroy",
-    value: function () {
-      var _destroy = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee0() {
-        var req;
-        return regenerator_default.a.wrap(function (_context0) {
-          while (1) switch (_context0.prev = _context0.next) {
-            case 0:
-              clearInterval(this.syncfsInterval);
-              if (!this.readOnly) {
-                _context0.next = 1;
-                break;
-              }
-              return _context0.abrupt("return");
-            case 1:
-              this.FS.unmount(this.root);
-              req = indexedDB.deleteDatabase(this.root);
-              _context0.next = 2;
-              return new Promise(function (resolve, reject) {
-                req.onsuccess = function (e) {
-                  logger.info('SUCCESS');
-                  resolve(e.result);
-                };
-                req.onerror = function (e) {
-                  logger.info('ONERROR');
-                  reject(e.error);
-                };
-                req.onblocked = function (e) {
-                  logger.info('ONBLOCKED');
-                  reject('blocked');
-                };
-              });
-            case 2:
-            case "end":
-              return _context0.stop();
-          }
-        }, _callee0, this);
-      }));
-      function destroy() {
-        return _destroy.apply(this, arguments);
-      }
-      return destroy;
-    }()
-  }], [{
-    key: "create",
-    value: function () {
-      var _create2 = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee1(root, FS_promise) {
-        var readOnly,
-          start,
-          dbfs,
-          FS,
-          _rmrf,
-          dirs,
-          root_dir,
-          key,
-          value,
-          i,
-          dir,
-          create_time,
-          _args1 = arguments,
-          _t4,
-          _t5,
-          _t6;
-        return regenerator_default.a.wrap(function (_context1) {
-          while (1) switch (_context1.prev = _context1.next) {
-            case 0:
-              readOnly = _args1.length > 2 && _args1[2] !== undefined ? _args1[2] : false;
-              start = performance.now();
-              _context1.prev = 1;
-              dbfs = new DbFileSystem();
-              dbfs.root = root;
-              _context1.next = 2;
-              return FS_promise;
-            case 2:
-              FS = _context1.sent;
-              dbfs.FS = FS;
-              dbfs.syncfs_total_time = 0;
-              dbfs.readOnly = readOnly;
-              dbfs.syncActive = 0;
-              FS.mkdir(root);
-              FS.mount(FS.filesystems.IDBFS, {}, root);
-              _context1.next = 3;
-              return new Promise(function (resolve, reject) {
-                FS.syncfs(true, function (err) {
-                  resolve();
-                });
-              });
-            case 3:
-              _rmrf = function rmrf(path) {
-                logger.debug('rmrf ', path);
-                var info;
-                try {
-                  info = FS.lookupPath(path);
-                } catch (e) {
-                  return;
-                }
-                logger.debug('rmrf ', path, info);
-                if (info.node.isFolder) {
-                  for (var key in info.node.contents) {
-                    _rmrf(info.path + '/' + info.node.contents[key].name);
-                  }
-                  logger.debug('rmdir ', path);
-                  FS.rmdir(path);
-                } else {
-                  logger.debug('unlink ', path);
-                  FS.unlink(path);
-                }
-              }; //const dirs = ['thumbnails', 'profile_photos', 'secret', 'stickers', 'temp', 'wallpapers', 'secret_thumbnails', 'passport'];
-              dirs = [];
-              root_dir = FS.lookupPath(root);
-              _t4 = regenerator_default.a.keys(root_dir.node.contents);
-            case 4:
-              if ((_t5 = _t4()).done) {
-                _context1.next = 6;
-                break;
-              }
-              key = _t5.value;
-              value = root_dir.node.contents[key];
-              logger.debug('node ', key, value);
-              if (value.isFolder) {
-                _context1.next = 5;
-                break;
-              }
-              return _context1.abrupt("continue", 4);
-            case 5:
-              dirs.push(root_dir.path + '/' + value.name);
-              _context1.next = 4;
-              break;
-            case 6:
-              for (i in dirs) {
-                dir = dirs[i];
-                _rmrf(dir);
-                //FS.mkdir(dir);
-                //FS.mount(FS.filesystems.MEMFS, {}, dir);
-              }
-              dbfs.syncfsInterval = setInterval(function () {
-                dbfs.sync();
-              }, 5000);
-              create_time = (performance.now() - start) / 1000;
-              logger.debug('DbFileSystem::create ' + create_time);
-              return _context1.abrupt("return", dbfs);
-            case 7:
-              _context1.prev = 7;
-              _t6 = _context1["catch"](1);
-              logger.error('Failed to init DbFileSystem: ', _t6);
-            case 8:
-            case "end":
-              return _context1.stop();
-          }
-        }, _callee1, null, [[1, 7]]);
-      }));
-      function create(_x17, _x18) {
-        return _create2.apply(this, arguments);
-      }
-      return create;
-    }()
-  }]);
-}();
-var td_TdFileSystem = /*#__PURE__*/function () {
-  function TdFileSystem() {
-    classCallCheck_default()(this, TdFileSystem);
+  async flushPersist() {
+    if (this.inPersist) {
+      return;
+    }
+    logger.debug('persist.flush');
+    this.inPersist = true;
+    let idb = await this.idb;
+    this.writeBegin = performance.now();
+    let write = idb.transaction(['keyvaluepairs'], 'readwrite').objectStore('keyvaluepairs');
+    while (this.pendingI < this.pending.length && this.persistCount < 20 && this.persistSize < 50 << 20) {
+      var q = this.pending[this.pendingI];
+      this.pending[this.pendingI] = null;
+      // TODO: add to transaction
+      this.doPersist(q.pid, q.path, q.arr, q.resolve, q.reject, write);
+      this.pendingI++;
+      this.totalCount++;
+    }
+    logger.debug('persist.flush transaction cnt=' + this.persistCount + ', size=' + this.persistSize);
+    this.inPersist = false;
+    this.tryFinishPersist();
   }
-  return createClass_default()(TdFileSystem, [{
-    key: "destroy",
-    value: function () {
-      var _destroy2 = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee10() {
-        return regenerator_default.a.wrap(function (_context10) {
-          while (1) switch (_context10.prev = _context10.next) {
-            case 0:
-              _context10.next = 1;
-              return this.dbFileSystem.destroy();
-            case 1:
-            case "end":
-              return _context10.stop();
+  async tryFinishPersist() {
+    if (this.inPersist) {
+      return;
+    }
+    if (this.persistCount !== 0) {
+      return;
+    }
+    logger.debug('persist.finish ' + (performance.now() - this.writeBegin) / 1000);
+    if (this.pendingI === this.pending.length) {
+      this.pending = [];
+      this.pendingHasTimeout = false;
+      this.pendingI = 0;
+      logger.debug('persist.finish done');
+      return;
+    }
+    logger.debug('persist.finish continue');
+    this.flushPersist();
+  }
+  async persist(pid, path, arr) {
+    if (!this.pendingHasTimeout) {
+      this.pendingHasTimeout = true;
+      logger.debug('persist set timeout');
+      setTimeout(() => {
+        this.flushPersist();
+      }, 1);
+    }
+    await new Promise((resolve, reject) => {
+      this.pending.push({
+        pid: pid,
+        path: path,
+        arr: arr,
+        resolve: resolve,
+        reject: reject
+      });
+    });
+  }
+  async unlink(pid) {
+    logger.debug('Unlink ' + pid);
+    try {
+      this.forget(pid);
+      //await this.store.removeItem(pid);
+      let idb = await this.idb;
+      await new Promise((resolve, reject) => {
+        let write = idb.transaction(['keyvaluepairs'], 'readwrite').objectStore('keyvaluepairs');
+        const request = write.delete(pid);
+        request.onsuccess = () => resolve(request.result);
+        request.onerror = () => reject(request.error);
+      });
+    } catch (e) {
+      logger.error('Failed unlink ' + pid + ' ', e);
+    }
+  }
+}
+class DbFileSystem {
+  static async create(root, module_promise, readOnly = false) {
+    const start = performance.now();
+    try {
+      const dbfs = new DbFileSystem();
+      dbfs.root = root;
+      const module = await module_promise;
+      const FS = module.FS;
+      dbfs.FS = FS;
+      dbfs.syncfs_total_time = 0;
+      dbfs.readOnly = readOnly;
+      dbfs.syncActive = 0;
+      FS.mkdir(root);
+      FS.mount(module.IDBFS, {}, root);
+      await new Promise((resolve, reject) => {
+        FS.syncfs(true, err => {
+          resolve();
+        });
+      });
+      const rmrf = path => {
+        logger.debug('rmrf ', path);
+        let info;
+        try {
+          info = FS.lookupPath(path);
+        } catch (e) {
+          return;
+        }
+        logger.debug('rmrf ', path, info);
+        if (info.node.isFolder) {
+          for (const key in info.node.contents) {
+            rmrf(info.path + '/' + info.node.contents[key].name);
           }
-        }, _callee10, this);
-      }));
-      function destroy() {
-        return _destroy2.apply(this, arguments);
+          logger.debug('rmdir ', path);
+          FS.rmdir(path);
+        } else {
+          logger.debug('unlink ', path);
+          FS.unlink(path);
+        }
+      };
+      //const dirs = ['thumbnails', 'profile_photos', 'secret', 'stickers', 'temp', 'wallpapers', 'secret_thumbnails', 'passport'];
+      const dirs = [];
+      const root_dir = FS.lookupPath(root);
+      for (const key in root_dir.node.contents) {
+        const value = root_dir.node.contents[key];
+        logger.debug('node ', key, value);
+        if (!value.isFolder) {
+          continue;
+        }
+        dirs.push(root_dir.path + '/' + value.name);
       }
-      return destroy;
-    }()
-  }], [{
-    key: "init_fs",
-    value: function () {
-      var _init_fs = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee11(prefix, FS_promise) {
-        var FS;
-        return regenerator_default.a.wrap(function (_context11) {
-          while (1) switch (_context11.prev = _context11.next) {
-            case 0:
-              _context11.next = 1;
-              return FS_promise;
-            case 1:
-              FS = _context11.sent;
-              FS.mkdir(prefix);
-              return _context11.abrupt("return", FS);
-            case 2:
-            case "end":
-              return _context11.stop();
-          }
-        }, _callee11);
-      }));
-      function init_fs(_x19, _x20) {
-        return _init_fs.apply(this, arguments);
+      for (const i in dirs) {
+        const dir = dirs[i];
+        rmrf(dir);
+        //FS.mkdir(dir);
+        //FS.mount(module.MEMFS, {}, dir);
       }
-      return init_fs;
-    }()
-  }, {
-    key: "create",
-    value: function () {
-      var _create3 = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee12(instanceName, FS_promise) {
-        var readOnly,
-          tdfs,
-          prefix,
-          inboundFileSystem,
-          dbFileSystem,
-          _FS,
-          _args12 = arguments,
-          _t7,
-          _t8,
-          _t9;
-        return regenerator_default.a.wrap(function (_context12) {
-          while (1) switch (_context12.prev = _context12.next) {
-            case 0:
-              readOnly = _args12.length > 2 && _args12[2] !== undefined ? _args12[2] : false;
-              _context12.prev = 1;
-              tdfs = new TdFileSystem();
-              prefix = '/' + instanceName;
-              tdfs.prefix = prefix;
-              FS_promise = TdFileSystem.init_fs(prefix, FS_promise);
+      dbfs.syncfsInterval = setInterval(() => {
+        dbfs.sync();
+      }, 5000);
+      const create_time = (performance.now() - start) / 1000;
+      logger.debug('DbFileSystem::create ' + create_time);
+      return dbfs;
+    } catch (e) {
+      logger.error('Failed to init DbFileSystem: ', e);
+    }
+  }
+  async sync(force) {
+    if (this.readOnly) {
+      return;
+    }
+    if (this.syncActive > 0 && !force) {
+      logger.debug('SYNC: skip');
+      return;
+    }
+    this.syncActive++;
+    const start = performance.now();
+    await new Promise((resolve, reject) => {
+      this.FS.syncfs(false, () => {
+        const syncfs_time = (performance.now() - start) / 1000;
+        this.syncfs_total_time += syncfs_time;
+        logger.debug('SYNC: ' + syncfs_time);
+        logger.debug('SYNC total: ' + this.syncfs_total_time);
+        resolve();
+      });
+    });
+    this.syncActive--;
+  }
+  async close() {
+    clearInterval(this.syncfsInterval);
+    await this.sync(true);
+  }
+  async destroy() {
+    clearInterval(this.syncfsInterval);
+    if (this.readOnly) {
+      return;
+    }
+    this.FS.unmount(this.root);
+    const req = indexedDB.deleteDatabase(this.root);
+    await new Promise((resolve, reject) => {
+      req.onsuccess = function (e) {
+        logger.info('SUCCESS');
+        resolve(e.result);
+      };
+      req.onerror = function (e) {
+        logger.info('ONERROR');
+        reject(e.error);
+      };
+      req.onblocked = function (e) {
+        logger.info('ONBLOCKED');
+        reject('blocked');
+      };
+    });
+  }
+}
+class TdFileSystem {
+  static async init_fs(prefix, module_promise) {
+    const module = await module_promise;
+    module.FS.mkdir(prefix);
+    return module;
+  }
+  static async create(instanceName, module_promise, readOnly = false) {
+    try {
+      const tdfs = new TdFileSystem();
+      const prefix = '/' + instanceName;
+      tdfs.prefix = prefix;
+      module_promise = TdFileSystem.init_fs(prefix, module_promise);
 
-              //MEMFS. Store to IDB and delete files as soon as possible
-              inboundFileSystem = td_InboundFileSystem.create(instanceName, prefix + '/inboundfs', FS_promise); //IDBFS. MEMFS which is flushed to IDB from time to time
-              dbFileSystem = td_DbFileSystem.create(prefix + '/dbfs', FS_promise, readOnly);
-              _context12.next = 2;
-              return FS_promise;
-            case 2:
-              _FS = _context12.sent;
-              tdfs.FS = _FS;
+      //MEMFS. Store to IDB and delete files as soon as possible
+      const inboundFileSystem = InboundFileSystem.create(instanceName, prefix + '/inboundfs', module_promise);
 
-              //WORKERFS. Temporary stores Blobs for outbound files
-              tdfs.outboundFileSystem = new td_OutboundFileSystem(prefix + '/outboundfs', tdfs.FS);
-              _t7 = tdfs;
-              _context12.next = 3;
-              return inboundFileSystem;
-            case 3:
-              _t7.inboundFileSystem = _context12.sent;
-              _t8 = tdfs;
-              _context12.next = 4;
-              return dbFileSystem;
-            case 4:
-              _t8.dbFileSystem = _context12.sent;
-              return _context12.abrupt("return", tdfs);
-            case 5:
-              _context12.prev = 5;
-              _t9 = _context12["catch"](1);
-              logger.error('Failed to init TdFileSystem: ', _t9);
-            case 6:
-            case "end":
-              return _context12.stop();
-          }
-        }, _callee12, null, [[1, 5]]);
-      }));
-      function create(_x21, _x22) {
-        return _create3.apply(this, arguments);
-      }
-      return create;
-    }()
-  }]);
-}();
-var td_TdClient = /*#__PURE__*/function () {
-  function TdClient(callback) {
-    classCallCheck_default()(this, TdClient);
-    logger.info('Start worker');
+      //IDBFS. MEMFS which is flushed to IDB from time to time
+      const dbFileSystem = DbFileSystem.create(prefix + '/dbfs', module_promise, readOnly);
+      const module = await module_promise;
+      tdfs.FS = module.FS;
+
+      //WORKERFS. Temporary stores Blobs for outbound files
+      tdfs.outboundFileSystem = new OutboundFileSystem(prefix + '/outboundfs', tdfs.FS, module.WORKERFS);
+      tdfs.inboundFileSystem = await inboundFileSystem;
+      tdfs.dbFileSystem = await dbFileSystem;
+      return tdfs;
+    } catch (e) {
+      logger.error('Failed to init TdFileSystem: ', e);
+    }
+  }
+  async destroy() {
+    await this.dbFileSystem.destroy();
+  }
+}
+class TdClient {
+  constructor(callback) {
+    td_log.info('Start worker');
     this.pendingQueries = [];
     this.isPending = true;
     this.callback = callback;
     this.wasInit = false;
   }
-  return createClass_default()(TdClient, [{
-    key: "testLocalForage",
-    value: function () {
-      var _testLocalForage = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee13() {
-        var DRIVERS, _i, _DRIVERS, driverName, x, _t0;
-        return regenerator_default.a.wrap(function (_context13) {
-          while (1) switch (_context13.prev = _context13.next) {
-            case 0:
-              _context13.next = 1;
-              return initLocalForage();
-            case 1:
-              DRIVERS = [localforage_default.a.INDEXEDDB, 'memoryDriver', localforage_default.a.LOCALSTORAGE, localforage_default.a.WEBSQL, localForageDrivers];
-              _i = 0, _DRIVERS = DRIVERS;
-            case 2:
-              if (!(_i < _DRIVERS.length)) {
-                _context13.next = 10;
-                break;
-              }
-              driverName = _DRIVERS[_i];
-              console.log('Test ', driverName);
-              _context13.prev = 3;
-              _context13.next = 4;
-              return localforage_default.a.setDriver(driverName);
-            case 4:
-              console.log('A');
-              _context13.next = 5;
-              return localforage_default.a.setItem('hello', 'world');
-            case 5:
-              console.log('B');
-              _context13.next = 6;
-              return localforage_default.a.getItem('hello');
-            case 6:
-              x = _context13.sent;
-              console.log('receive ', x);
-              _context13.next = 7;
-              return localforage_default.a.clear();
-            case 7:
-              console.log('C');
-              _context13.next = 9;
-              break;
-            case 8:
-              _context13.prev = 8;
-              _t0 = _context13["catch"](3);
-              console.log('Error', _t0);
-            case 9:
-              _i++;
-              _context13.next = 2;
-              break;
-            case 10:
-            case "end":
-              return _context13.stop();
-          }
-        }, _callee13, null, [[3, 8]]);
-      }));
-      function testLocalForage() {
-        return _testLocalForage.apply(this, arguments);
-      }
-      return testLocalForage;
-    }()
-  }, {
-    key: "init",
-    value: function () {
-      var _init = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee14(options) {
-        var _this3 = this;
-        var FS_promise, tdfs_promise;
-        return regenerator_default.a.wrap(function (_context14) {
-          while (1) switch (_context14.prev = _context14.next) {
-            case 0:
-              if (!this.wasInit) {
-                _context14.next = 1;
-                break;
-              }
-              return _context14.abrupt("return");
-            case 1:
-              //await this.testLocalForage();
-              logger.setVerbosity(options.jsLogVerbosityLevel);
-              this.wasInit = true;
-              options = options || {};
-              FS_promise = new Promise(function (resolve) {
-                _this3.onFS = resolve;
-              });
-              tdfs_promise = td_TdFileSystem.create(options.instanceName, FS_promise, options.readOnly);
-              this.useDatabase = true;
-              if ('useDatabase' in options) {
-                this.useDatabase = options.useDatabase;
-              }
-              logger.info('load TdModule');
-              _context14.next = 2;
-              return loadTdlib(this.onFS, options.wasmUrl);
-            case 2:
-              this.TdModule = _context14.sent;
-              logger.info('loaded TdModule');
-              this.td_functions = {
-                td_create: this.TdModule.cwrap('td_emscripten_create_client_id', 'number', []),
-                td_send: this.TdModule.cwrap('td_emscripten_send', null, ['number', 'string']),
-                td_execute: this.TdModule.cwrap('td_emscripten_execute', 'string', ['string']),
-                td_receive: this.TdModule.cwrap('td_emscripten_receive', 'string', []),
-                td_set_verbosity: function td_set_verbosity(verbosity) {
-                  _this3.td_functions.td_execute(JSON.stringify({
-                    '@type': 'setLogVerbosityLevel',
-                    new_verbosity_level: verbosity
-                  }));
-                },
-                td_get_timeout: this.TdModule.cwrap('td_emscripten_get_timeout', 'number', [])
-              };
-              //this.onFS(this.TdModule.FS);
-              this.FS = this.TdModule.FS;
-              this.TdModule['websocket']['on']('error', function (error) {
-                _this3.scheduleReceiveSoon();
-              });
-              this.TdModule['websocket']['on']('open', function (fd) {
-                _this3.scheduleReceiveSoon();
-              });
-              this.TdModule['websocket']['on']('listen', function (fd) {
-                _this3.scheduleReceiveSoon();
-              });
-              this.TdModule['websocket']['on']('connection', function (fd) {
-                _this3.scheduleReceiveSoon();
-              });
-              this.TdModule['websocket']['on']('message', function (fd) {
-                _this3.scheduleReceiveSoon();
-              });
-              this.TdModule['websocket']['on']('close', function (fd) {
-                _this3.scheduleReceiveSoon();
-              });
-
-              // wait till it is allowed to start
-              this.callback({
-                '@type': 'inited'
-              });
-              _context14.next = 3;
-              return new Promise(function (resolve) {
-                _this3.onStart = resolve;
-              });
-            case 3:
-              this.isStarted = true;
-              logger.info('may start now');
-              if (!this.isClosing) {
-                _context14.next = 4;
-                break;
-              }
-              return _context14.abrupt("return");
-            case 4:
-              logger.info('FS start init');
-              _context14.next = 5;
-              return tdfs_promise;
-            case 5:
-              this.tdfs = _context14.sent;
-              logger.info('FS inited');
-              this.callback({
-                '@type': 'fsInited'
-              });
-
-              // no async initialization after this point
-              if (options.logVerbosityLevel === undefined) {
-                options.logVerbosityLevel = 2;
-              }
-              this.td_functions.td_set_verbosity(options.logVerbosityLevel);
-              this.client_id = this.td_functions.td_create();
-              this.savingFiles = new Map();
-              this.send({
-                '@type': 'setOption',
-                name: 'store_all_files_in_files_directory',
-                value: {
-                  '@type': 'optionValueBoolean',
-                  value: true
-                }
-              });
-              this.send({
-                '@type': 'setOption',
-                name: 'language_pack_database_path',
-                value: {
-                  '@type': 'optionValueString',
-                  value: this.tdfs.dbFileSystem.root + '/language'
-                }
-              });
-              this.send({
-                '@type': 'setOption',
-                name: 'ignore_background_updates',
-                value: {
-                  '@type': 'optionValueBoolean',
-                  value: !this.useDatabase
-                }
-              });
-              this.flushPendingQueries();
-              this.receive();
-            case 6:
-            case "end":
-              return _context14.stop();
-          }
-        }, _callee14, this);
-      }));
-      function init(_x23) {
-        return _init.apply(this, arguments);
-      }
-      return init;
-    }()
-  }, {
-    key: "prepareQueryRecursive",
-    value: function prepareQueryRecursive(query) {
-      if (query['@type'] === 'inputFileBlob') {
-        return {
-          '@type': 'inputFileLocal',
-          path: this.tdfs.outboundFileSystem.blobToPath(query.data, query.name)
-        };
-      }
-      for (var key in query) {
-        var field = query[key];
-        if (field && typeof_default()(field) === 'object') {
-          query[key] = this.prepareQueryRecursive(field);
-        }
-      }
-      return query;
-    }
-  }, {
-    key: "prepareQuery",
-    value: function prepareQuery(query) {
-      if (query['@type'] === 'setTdlibParameters') {
-        query.database_directory = this.tdfs.dbFileSystem.root;
-        query.files_directory = this.tdfs.inboundFileSystem.root;
-        var useDb = this.useDatabase;
-        query.use_file_database = useDb;
-        query.use_chat_info_database = useDb;
-        query.use_message_database = useDb;
-        query.use_secret_chats = useDb;
-      }
-      if (query['@type'] === 'getLanguagePackString') {
-        query.language_pack_database_path = this.tdfs.dbFileSystem.root + '/language';
-      }
-      return this.prepareQueryRecursive(query);
-    }
-  }, {
-    key: "onStart",
-    value: function onStart() {
-      //nop
-      logger.info('ignore on_start');
-    }
-  }, {
-    key: "deleteIdbKey",
-    value: function deleteIdbKey(query) {
-      try {} catch (e) {
-        this.callback({
-          '@type': 'error',
-          '@extra': query['@extra'],
-          code: 400,
-          message: e
-        });
-        return;
-      }
-      this.callback({
-        '@type': 'ok',
-        '@extra': query['@extra']
-      });
-    }
-  }, {
-    key: "readFilePart",
-    value: function readFilePart(query) {
-      var res;
+  async testLocalForage() {
+    await initLocalForage();
+    const DRIVERS = [td_localforage.INDEXEDDB, 'memoryDriver', td_localforage.LOCALSTORAGE, td_localforage.WEBSQL, localForageDrivers];
+    for (const driverName of DRIVERS) {
+      console.log('Test ', driverName);
       try {
-        //const file_size = this.FS.stat(query.path).size;
-        var stream = this.FS.open(query.path, 'r');
-        var buf = new Uint8Array(query.count);
-        this.FS.read(stream, buf, 0, query.count, query.offset);
-        this.FS.close(stream);
-        res = buf;
-      } catch (e) {
-        this.callback({
-          '@type': 'error',
-          '@extra': query['@extra'],
-          code: 400,
-          message: e.toString()
-        });
-        return;
+        await td_localforage.setDriver(driverName);
+        console.log('A');
+        await td_localforage.setItem('hello', 'world');
+        console.log('B');
+        const x = await td_localforage.getItem('hello');
+        console.log('receive ', x);
+        await td_localforage.clear();
+        console.log('C');
+      } catch (error) {
+        console.log('Error', error);
       }
-      this.callback({
-        '@type': 'filePart',
-        '@extra': query['@extra'],
-        data: res
-      }, [res.buffer]);
     }
-  }, {
-    key: "send",
-    value: function send(query) {
-      if (this.isClosing) {
-        return;
-      }
-      if (this.wasFatalError) {
-        if (query['@type'] === 'destroy') {
-          this.destroy({
-            '@type': 'ok',
-            '@extra': query['@extra']
-          });
-        }
-        return;
-      }
-      if (query['@type'] === 'init') {
-        this.init(query.options);
-        return;
-      }
-      if (query['@type'] === 'start') {
-        logger.info('on_start');
-        this.onStart();
-        return;
-      }
-      if (query['@type'] === 'setJsLogVerbosityLevel') {
-        logger.setVerbosity(query.new_verbosity_level);
-        return;
-      }
-      if (this.isPending) {
-        this.pendingQueries.push(query);
-        return;
-      }
-      if (query['@type'] === 'setLogVerbosityLevel' || query['@type'] === 'getLogVerbosityLevel' || query['@type'] === 'setLogTagVerbosityLevel' || query['@type'] === 'getLogTagVerbosityLevel' || query['@type'] === 'getLogTags') {
-        this.execute(query);
-        return;
-      }
-      if (query['@type'] === 'readFilePart') {
-        this.readFilePart(query);
-        return;
-      }
-      if (query['@type'] === 'deleteIdbKey') {
-        this.deleteIdbKey(query);
-        return;
-      }
-      query = this.prepareQuery(query);
-      this.td_functions.td_send(this.client_id, JSON.stringify(query));
+  }
+  async init(options) {
+    if (this.wasInit) {
+      return;
+    }
+    //await this.testLocalForage();
+    td_log.setVerbosity(options.jsLogVerbosityLevel);
+    this.wasInit = true;
+    options = options || {};
+    const module_promise = new Promise(resolve => {
+      this.onModule = resolve;
+    });
+    const tdfs_promise = TdFileSystem.create(options.instanceName, module_promise, options.readOnly);
+    this.useDatabase = true;
+    if ('useDatabase' in options) {
+      this.useDatabase = options.useDatabase;
+    }
+    td_log.info('load TdModule');
+    this.TdModule = await loadTdlib(this.onModule, options.wasmUrl);
+    td_log.info('loaded TdModule');
+    this.td_functions = {
+      td_create: this.TdModule.cwrap('td_emscripten_create_client_id', 'number', []),
+      td_send: this.TdModule.cwrap('td_emscripten_send', null, ['number', 'string']),
+      td_execute: this.TdModule.cwrap('td_emscripten_execute', 'string', ['string']),
+      td_receive: this.TdModule.cwrap('td_emscripten_receive', 'string', []),
+      td_set_verbosity: verbosity => {
+        this.td_functions.td_execute(JSON.stringify({
+          '@type': 'setLogVerbosityLevel',
+          new_verbosity_level: verbosity
+        }));
+      },
+      td_get_timeout: this.TdModule.cwrap('td_emscripten_get_timeout', 'number', [])
+    };
+    this.FS = this.TdModule.FS;
+    this.TdModule['websocket']['on']('error', error => {
       this.scheduleReceiveSoon();
+    });
+    this.TdModule['websocket']['on']('open', fd => {
+      this.scheduleReceiveSoon();
+    });
+    this.TdModule['websocket']['on']('listen', fd => {
+      this.scheduleReceiveSoon();
+    });
+    this.TdModule['websocket']['on']('connection', fd => {
+      this.scheduleReceiveSoon();
+    });
+    this.TdModule['websocket']['on']('message', fd => {
+      this.scheduleReceiveSoon();
+    });
+    this.TdModule['websocket']['on']('close', fd => {
+      this.scheduleReceiveSoon();
+    });
+
+    // wait till it is allowed to start
+    this.callback({
+      '@type': 'inited'
+    });
+    await new Promise(resolve => {
+      this.onStart = resolve;
+    });
+    this.isStarted = true;
+    td_log.info('may start now');
+    if (this.isClosing) {
+      return;
     }
-  }, {
-    key: "execute",
-    value: function execute(query) {
-      try {
-        var res = this.td_functions.td_execute(JSON.stringify(query));
-        var response = JSON.parse(res);
+    td_log.info('FS start init');
+    this.tdfs = await tdfs_promise;
+    td_log.info('FS inited');
+    this.callback({
+      '@type': 'fsInited'
+    });
+
+    // no async initialization after this point
+    if (options.logVerbosityLevel === undefined) {
+      options.logVerbosityLevel = 2;
+    }
+    this.td_functions.td_set_verbosity(options.logVerbosityLevel);
+    this.client_id = this.td_functions.td_create();
+    this.savingFiles = new Map();
+    this.send({
+      '@type': 'setOption',
+      name: 'store_all_files_in_files_directory',
+      value: {
+        '@type': 'optionValueBoolean',
+        value: true
+      }
+    });
+    this.send({
+      '@type': 'setOption',
+      name: 'language_pack_database_path',
+      value: {
+        '@type': 'optionValueString',
+        value: this.tdfs.dbFileSystem.root + '/language'
+      }
+    });
+    this.send({
+      '@type': 'setOption',
+      name: 'ignore_background_updates',
+      value: {
+        '@type': 'optionValueBoolean',
+        value: !this.useDatabase
+      }
+    });
+    this.flushPendingQueries();
+    this.receive();
+  }
+  prepareQueryRecursive(query) {
+    if (query['@type'] === 'inputFileBlob') {
+      return {
+        '@type': 'inputFileLocal',
+        path: this.tdfs.outboundFileSystem.blobToPath(query.data, query.name)
+      };
+    }
+    for (const key in query) {
+      const field = query[key];
+      if (field && typeof field === 'object') {
+        query[key] = this.prepareQueryRecursive(field);
+      }
+    }
+    return query;
+  }
+  prepareQuery(query) {
+    if (query['@type'] === 'setTdlibParameters') {
+      query.database_directory = this.tdfs.dbFileSystem.root;
+      query.files_directory = this.tdfs.inboundFileSystem.root;
+      const useDb = this.useDatabase;
+      query.use_file_database = useDb;
+      query.use_chat_info_database = useDb;
+      query.use_message_database = useDb;
+      query.use_secret_chats = useDb;
+    }
+    if (query['@type'] === 'getLanguagePackString') {
+      query.language_pack_database_path = this.tdfs.dbFileSystem.root + '/language';
+    }
+    return this.prepareQueryRecursive(query);
+  }
+  onStart() {
+    //nop
+    td_log.info('ignore on_start');
+  }
+  deleteIdbKey(query) {
+    try {} catch (e) {
+      this.callback({
+        '@type': 'error',
+        '@extra': query['@extra'],
+        code: 400,
+        message: e
+      });
+      return;
+    }
+    this.callback({
+      '@type': 'ok',
+      '@extra': query['@extra']
+    });
+  }
+  readFilePart(query) {
+    let res;
+    try {
+      //const file_size = this.FS.stat(query.path).size;
+      const stream = this.FS.open(query.path, 'r');
+      const buf = new Uint8Array(query.count);
+      this.FS.read(stream, buf, 0, query.count, query.offset);
+      this.FS.close(stream);
+      res = buf;
+    } catch (e) {
+      this.callback({
+        '@type': 'error',
+        '@extra': query['@extra'],
+        code: 400,
+        message: e.toString()
+      });
+      return;
+    }
+    this.callback({
+      '@type': 'filePart',
+      '@extra': query['@extra'],
+      data: res
+    }, [res.buffer]);
+  }
+  send(query) {
+    if (this.isClosing) {
+      return;
+    }
+    if (this.wasFatalError) {
+      if (query['@type'] === 'destroy') {
+        this.destroy({
+          '@type': 'ok',
+          '@extra': query['@extra']
+        });
+      }
+      return;
+    }
+    if (query['@type'] === 'init') {
+      this.init(query.options);
+      return;
+    }
+    if (query['@type'] === 'start') {
+      td_log.info('on_start');
+      this.onStart();
+      return;
+    }
+    if (query['@type'] === 'setJsLogVerbosityLevel') {
+      td_log.setVerbosity(query.new_verbosity_level);
+      return;
+    }
+    if (this.isPending) {
+      this.pendingQueries.push(query);
+      return;
+    }
+    if (query['@type'] === 'setLogVerbosityLevel' || query['@type'] === 'getLogVerbosityLevel' || query['@type'] === 'setLogTagVerbosityLevel' || query['@type'] === 'getLogTagVerbosityLevel' || query['@type'] === 'getLogTags') {
+      this.execute(query);
+      return;
+    }
+    if (query['@type'] === 'readFilePart') {
+      this.readFilePart(query);
+      return;
+    }
+    if (query['@type'] === 'deleteIdbKey') {
+      this.deleteIdbKey(query);
+      return;
+    }
+    query = this.prepareQuery(query);
+    this.td_functions.td_send(this.client_id, JSON.stringify(query));
+    this.scheduleReceiveSoon();
+  }
+  execute(query) {
+    try {
+      const res = this.td_functions.td_execute(JSON.stringify(query));
+      const response = JSON.parse(res);
+      this.callback(response);
+    } catch (error) {
+      this.onFatalError(error);
+    }
+  }
+  receive() {
+    this.cancelReceive();
+    if (this.wasFatalError) {
+      return;
+    }
+    try {
+      while (true) {
+        const msg = this.td_functions.td_receive();
+        if (!msg) {
+          break;
+        }
+        const response = this.prepareResponse(JSON.parse(msg));
+        if (response['@type'] === 'updateAuthorizationState' && response.authorization_state['@type'] === 'authorizationStateClosed') {
+          this.close(response);
+          break;
+        }
         this.callback(response);
-      } catch (error) {
-        this.onFatalError(error);
       }
+      this.scheduleReceive();
+    } catch (error) {
+      this.onFatalError(error);
     }
-  }, {
-    key: "receive",
-    value: function receive() {
+  }
+  cancelReceive() {
+    if (this.receiveTimeout) {
+      clearTimeout(this.receiveTimeout);
+      delete this.receiveTimeout;
+    }
+    delete this.receiveSoon;
+  }
+  scheduleReceiveSoon() {
+    if (this.receiveSoon) {
+      return;
+    }
+    this.cancelReceive();
+    this.receiveSoon = true;
+    this.scheduleReceiveIn(0.001);
+  }
+  scheduleReceive() {
+    if (this.receiveSoon) {
+      return;
+    }
+    this.cancelReceive();
+    const timeout = this.td_functions.td_get_timeout();
+    this.scheduleReceiveIn(timeout);
+  }
+  scheduleReceiveIn(timeout) {
+    //return;
+    td_log.debug('Scheduler receive in ' + timeout + 's');
+    this.receiveTimeout = setTimeout(() => this.receive(), timeout * 1000);
+  }
+  onFatalError(error) {
+    this.wasFatalError = true;
+    this.asyncOnFatalError(error);
+  }
+  async close(last_update) {
+    // close db and cancel all timers
+    this.isClosing = true;
+    if (this.isStarted) {
+      td_log.debug('close worker: start');
+      await this.tdfs.dbFileSystem.close();
       this.cancelReceive();
-      if (this.wasFatalError) {
-        return;
-      }
-      try {
-        while (true) {
-          var msg = this.td_functions.td_receive();
-          if (!msg) {
-            break;
-          }
-          var response = this.prepareResponse(JSON.parse(msg));
-          if (response['@type'] === 'updateAuthorizationState' && response.authorization_state['@type'] === 'authorizationStateClosed') {
-            this.close(response);
-            break;
-          }
-          this.callback(response);
-        }
-        this.scheduleReceive();
-      } catch (error) {
-        this.onFatalError(error);
-      }
+      td_log.debug('close worker: finish');
     }
-  }, {
-    key: "cancelReceive",
-    value: function cancelReceive() {
-      if (this.receiveTimeout) {
-        clearTimeout(this.receiveTimeout);
-        delete this.receiveTimeout;
-      }
-      delete this.receiveSoon;
+    this.callback(last_update);
+  }
+  async destroy(result) {
+    try {
+      td_log.info('destroy tdfs ...');
+      await this.tdfs.destroy();
+      td_log.info('destroy tdfs ok');
+    } catch (e) {
+      td_log.error('Failed destroy', e);
     }
-  }, {
-    key: "scheduleReceiveSoon",
-    value: function scheduleReceiveSoon() {
-      if (this.receiveSoon) {
-        return;
+    this.callback(result);
+    this.callback({
+      '@type': 'updateAuthorizationState',
+      authorization_state: {
+        '@type': 'authorizationStateClosed'
       }
-      this.cancelReceive();
-      this.receiveSoon = true;
-      this.scheduleReceiveIn(0.001);
-    }
-  }, {
-    key: "scheduleReceive",
-    value: function scheduleReceive() {
-      if (this.receiveSoon) {
-        return;
-      }
-      this.cancelReceive();
-      var timeout = this.td_functions.td_get_timeout();
-      this.scheduleReceiveIn(timeout);
-    }
-  }, {
-    key: "scheduleReceiveIn",
-    value: function scheduleReceiveIn(timeout) {
-      var _this4 = this;
-      //return;
-      logger.debug('Scheduler receive in ' + timeout + 's');
-      this.receiveTimeout = setTimeout(function () {
-        return _this4.receive();
-      }, timeout * 1000);
-    }
-  }, {
-    key: "onFatalError",
-    value: function onFatalError(error) {
-      this.wasFatalError = true;
-      this.asyncOnFatalError(error);
-    }
-  }, {
-    key: "close",
-    value: function () {
-      var _close2 = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee15(last_update) {
-        return regenerator_default.a.wrap(function (_context15) {
-          while (1) switch (_context15.prev = _context15.next) {
-            case 0:
-              // close db and cancel all timers
-              this.isClosing = true;
-              if (!this.isStarted) {
-                _context15.next = 2;
-                break;
-              }
-              logger.debug('close worker: start');
-              _context15.next = 1;
-              return this.tdfs.dbFileSystem.close();
-            case 1:
-              this.cancelReceive();
-              logger.debug('close worker: finish');
-            case 2:
-              this.callback(last_update);
-            case 3:
-            case "end":
-              return _context15.stop();
-          }
-        }, _callee15, this);
-      }));
-      function close(_x24) {
-        return _close2.apply(this, arguments);
-      }
-      return close;
-    }()
-  }, {
-    key: "destroy",
-    value: function () {
-      var _destroy3 = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee16(result) {
-        var _t1;
-        return regenerator_default.a.wrap(function (_context16) {
-          while (1) switch (_context16.prev = _context16.next) {
-            case 0:
-              _context16.prev = 0;
-              logger.info('destroy tdfs ...');
-              _context16.next = 1;
-              return this.tdfs.destroy();
-            case 1:
-              logger.info('destroy tdfs ok');
-              _context16.next = 3;
-              break;
-            case 2:
-              _context16.prev = 2;
-              _t1 = _context16["catch"](0);
-              logger.error('Failed destroy', _t1);
-            case 3:
-              this.callback(result);
-              this.callback({
-                '@type': 'updateAuthorizationState',
-                authorization_state: {
-                  '@type': 'authorizationStateClosed'
-                }
-              });
-            case 4:
-            case "end":
-              return _context16.stop();
-          }
-        }, _callee16, this, [[0, 2]]);
-      }));
-      function destroy(_x25) {
-        return _destroy3.apply(this, arguments);
-      }
-      return destroy;
-    }()
-  }, {
-    key: "asyncOnFatalError",
-    value: function () {
-      var _asyncOnFatalError = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee17(error) {
-        return regenerator_default.a.wrap(function (_context17) {
-          while (1) switch (_context17.prev = _context17.next) {
-            case 0:
-              _context17.next = 1;
-              return this.tdfs.dbFileSystem.sync();
-            case 1:
-              this.callback({
-                '@type': 'updateFatalError',
-                error: error
-              });
-            case 2:
-            case "end":
-              return _context17.stop();
-          }
-        }, _callee17, this);
-      }));
-      function asyncOnFatalError(_x26) {
-        return _asyncOnFatalError.apply(this, arguments);
-      }
-      return asyncOnFatalError;
-    }()
-  }, {
-    key: "saveFile",
-    value: function saveFile(pid, file) {
-      var isSaving = this.savingFiles.has(pid);
-      this.savingFiles.set(pid, file);
-      if (isSaving) {
-        return file;
-      }
-      try {
-        var arr = this.FS.readFile(file.local.path);
-        if (arr) {
-          file = Object.assign({}, file);
-          file.arr = arr;
-          this.doSaveFile(pid, file, arr);
-        }
-      } catch (e) {
-        logger.error('Failed to readFile: ', e);
-      }
+    });
+  }
+  async asyncOnFatalError(error) {
+    await this.tdfs.dbFileSystem.sync();
+    this.callback({
+      '@type': 'updateFatalError',
+      error: error
+    });
+  }
+  saveFile(pid, file) {
+    const isSaving = this.savingFiles.has(pid);
+    this.savingFiles.set(pid, file);
+    if (isSaving) {
       return file;
     }
-  }, {
-    key: "doSaveFile",
-    value: function () {
-      var _doSaveFile = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee18(pid, file, arr) {
-        return regenerator_default.a.wrap(function (_context18) {
-          while (1) switch (_context18.prev = _context18.next) {
-            case 0:
-              _context18.next = 1;
-              return this.tdfs.inboundFileSystem.persist(pid, file.local.path, arr);
-            case 1:
-              file = this.savingFiles.get(pid);
-              file.idb_key = pid;
-              this.callback({
-                '@type': 'updateFile',
-                file: file
-              });
-              this.savingFiles["delete"](pid);
-            case 2:
-            case "end":
-              return _context18.stop();
-          }
-        }, _callee18, this);
-      }));
-      function doSaveFile(_x27, _x28, _x29) {
-        return _doSaveFile.apply(this, arguments);
+    try {
+      const arr = this.FS.readFile(file.local.path);
+      if (arr) {
+        file = Object.assign({}, file);
+        file.arr = arr;
+        this.doSaveFile(pid, file, arr);
       }
-      return doSaveFile;
-    }()
-  }, {
-    key: "prepareFile",
-    value: function prepareFile(file) {
-      var pid = file.remote.unique_id ? file.remote.unique_id : file.remote.id;
-      if (!pid) {
-        return file;
-      }
-      if (file.local.is_downloading_active) {
-        this.tdfs.inboundFileSystem.forget(pid);
-      } else if (this.tdfs.inboundFileSystem.has(pid)) {
-        file.idb_key = pid;
-        return file;
-      }
-      if (file.local.is_downloading_completed) {
-        file = this.saveFile(pid, file);
-      }
+    } catch (e) {
+      td_log.error('Failed to readFile: ', e);
+    }
+    return file;
+  }
+  async doSaveFile(pid, file, arr) {
+    await this.tdfs.inboundFileSystem.persist(pid, file.local.path, arr);
+    file = this.savingFiles.get(pid);
+    file.idb_key = pid;
+    this.callback({
+      '@type': 'updateFile',
+      file: file
+    });
+    this.savingFiles.delete(pid);
+  }
+  prepareFile(file) {
+    const pid = file.remote.unique_id ? file.remote.unique_id : file.remote.id;
+    if (!pid) {
       return file;
     }
-  }, {
-    key: "prepareResponse",
-    value: function prepareResponse(response) {
-      if (response['@type'] === 'file') {
-        return this.prepareFile(response);
-      }
-      for (var key in response) {
-        var field = response[key];
-        if (field && typeof_default()(field) === 'object') {
-          response[key] = this.prepareResponse(field);
-        }
-      }
-      return response;
+    if (file.local.is_downloading_active) {
+      this.tdfs.inboundFileSystem.forget(pid);
+    } else if (this.tdfs.inboundFileSystem.has(pid)) {
+      file.idb_key = pid;
+      return file;
     }
-  }, {
-    key: "flushPendingQueries",
-    value: function flushPendingQueries() {
-      this.isPending = false;
-      var _iterator = _createForOfIteratorHelper(this.pendingQueries),
-        _step;
-      try {
-        for (_iterator.s(); !(_step = _iterator.n()).done;) {
-          var query = _step.value;
-          this.send(query);
-        }
-      } catch (err) {
-        _iterator.e(err);
-      } finally {
-        _iterator.f();
+    if (file.local.is_downloading_completed) {
+      file = this.saveFile(pid, file);
+    }
+    return file;
+  }
+  prepareResponse(response) {
+    if (response['@type'] === 'file') {
+      return this.prepareFile(response);
+    }
+    for (const key in response) {
+      const field = response[key];
+      if (field && typeof field === 'object') {
+        response[key] = this.prepareResponse(field);
       }
     }
-  }]);
-}();
-
-// CONCATENATED MODULE: ./src/index.js
-
-
-
-
-
+    return response;
+  }
+  flushPendingQueries() {
+    this.isPending = false;
+    for (const query of this.pendingQueries) {
+      this.send(query);
+    }
+  }
+}
+;
+;// ./src/index.js
 // tdweb entry for package:tdlib: TDLib on the page's main thread.
 //
 // Stock tdweb runs TDLib in a web worker and wraps every request. The Dart
@@ -5422,75 +4144,46 @@ var td_TdClient = /*#__PURE__*/function () {
 // tdweb's worker.js without the worker bootstrap.
 
 
-var src_TdClient = /*#__PURE__*/function () {
-  function TdClient() {
-    classCallCheck_default()(this, TdClient);
+class src_TdClient {
+  // options: { instanceName, readOnly, wasmUrl, jsLogVerbosityLevel }.
+  // A string (the old "wasm" mode argument) is ignored.
+  async init(options) {
+    if (this.wasInit) {
+      return;
+    }
+    this.wasInit = true;
+    options = options && typeof options === 'object' ? options : {};
+    logger.setVerbosity(options.jsLogVerbosityLevel || 'warning');
+    let onFS;
+    const FS_promise = new Promise(resolve => {
+      onFS = resolve;
+    });
+    const tdfs_promise = TdFileSystem.create(options.instanceName || 'tdlib', FS_promise, options.readOnly || false);
+    const module = await loadTdlib(onFS, options.wasmUrl);
+    this.TdModule = module;
+    this.FS = module.FS;
+    this.tdfs = await tdfs_promise;
+    this.td_create = module.cwrap('td_emscripten_create_client_id', 'number', []);
+    this.td_send = module.cwrap('td_emscripten_send', null, ['number', 'string']);
+    this.td_execute = module.cwrap('td_emscripten_execute', 'string', ['string']);
+    this.td_receive = module.cwrap('td_emscripten_receive', 'string', []);
+    this.td_get_timeout = module.cwrap('td_emscripten_get_timeout', 'number', []);
   }
-  return createClass_default()(TdClient, [{
-    key: "init",
-    value: // options: { instanceName, readOnly, wasmUrl, jsLogVerbosityLevel }.
-    // A string (the old "wasm" mode argument) is ignored.
-    function () {
-      var _init = asyncToGenerator_default()(/*#__PURE__*/regenerator_default.a.mark(function _callee(options) {
-        var onFS, FS_promise, tdfs_promise, module;
-        return regenerator_default.a.wrap(function (_context) {
-          while (1) switch (_context.prev = _context.next) {
-            case 0:
-              if (!this.wasInit) {
-                _context.next = 1;
-                break;
-              }
-              return _context.abrupt("return");
-            case 1:
-              this.wasInit = true;
-              options = options && typeof_default()(options) === 'object' ? options : {};
-              logger.setVerbosity(options.jsLogVerbosityLevel || 'warning');
-              FS_promise = new Promise(function (resolve) {
-                onFS = resolve;
-              });
-              tdfs_promise = td_TdFileSystem.create(options.instanceName || 'tdlib', FS_promise, options.readOnly || false);
-              _context.next = 2;
-              return loadTdlib(onFS, options.wasmUrl);
-            case 2:
-              module = _context.sent;
-              this.TdModule = module;
-              this.FS = module.FS;
-              _context.next = 3;
-              return tdfs_promise;
-            case 3:
-              this.tdfs = _context.sent;
-              this.td_create = module.cwrap('td_emscripten_create_client_id', 'number', []);
-              this.td_send = module.cwrap('td_emscripten_send', null, ['number', 'string']);
-              this.td_execute = module.cwrap('td_emscripten_execute', 'string', ['string']);
-              this.td_receive = module.cwrap('td_emscripten_receive', 'string', []);
-              this.td_get_timeout = module.cwrap('td_emscripten_get_timeout', 'number', []);
-            case 4:
-            case "end":
-              return _context.stop();
-          }
-        }, _callee, this);
-      }));
-      function init(_x) {
-        return _init.apply(this, arguments);
-      }
-      return init;
-    }() // Persistent directory (IndexedDB) to pass as database_directory.
-  }, {
-    key: "database_directory",
-    get: function get() {
-      return this.tdfs.dbFileSystem.root;
-    }
 
-    // Directory to pass as files_directory.
-  }, {
-    key: "files_directory",
-    get: function get() {
-      return this.tdfs.inboundFileSystem.root;
-    }
-  }]);
-}();
-/* harmony default export */ var src = __webpack_exports__["default"] = (src_TdClient);
+  // Persistent directory (IndexedDB) to pass as database_directory.
+  get database_directory() {
+    return this.tdfs.dbFileSystem.root;
+  }
 
-/***/ })
-/******/ ]);
+  // Directory to pass as files_directory.
+  get files_directory() {
+    return this.tdfs.inboundFileSystem.root;
+  }
+}
+/* harmony default export */ const src = (src_TdClient);
+})();
+
+/******/ 	return __webpack_exports__;
+/******/ })()
+;
 });

@@ -124,26 +124,26 @@ final class LinkPreviewTypeAnimation extends LinkPreviewType {
 /// The link is a link to an app in the App Store or on Google Play
 final class LinkPreviewTypeApp extends LinkPreviewType {
   /// The link is a link to an app in the App Store or on Google Play
-  const LinkPreviewTypeApp({required this.photo});
+  const LinkPreviewTypeApp({this.photo});
 
-  /// Photo for the app
-  final Photo photo;
+  /// Photo for the app; may be null
+  final Photo? photo;
 
   /// Parses a [LinkPreviewTypeApp] from TDLib JSON.
   factory LinkPreviewTypeApp.fromJson(Map<String, dynamic> json) =>
-      LinkPreviewTypeApp(photo: _readObject(json['photo'], Photo.fromJson));
+      LinkPreviewTypeApp(photo: _readOptional(json['photo'], Photo.fromJson));
 
   @override
   Map<String, dynamic> toJson() => {
     '@type': CONSTRUCTOR,
-    'photo': photo.toJson(),
+    'photo': photo?.toJson(),
   };
 
   /// Returns a copy with the given fields replaced. For a nullable
   /// field pass a function, e.g. `field: () => null` to clear it.
   @override
-  LinkPreviewTypeApp copyWith({Photo? photo}) =>
-      LinkPreviewTypeApp(photo: photo ?? this.photo);
+  LinkPreviewTypeApp copyWith({Photo? Function()? photo}) =>
+      LinkPreviewTypeApp(photo: photo != null ? photo() : this.photo);
 
   /// TDLib type name.
   static const String CONSTRUCTOR = 'linkPreviewTypeApp';

@@ -7,7 +7,7 @@ part of '../tdapi.dart';
 final class CommunityFullInfo extends TdObject {
   /// Contains full information about a community
   const CommunityFullInfo({
-    required this.photo,
+    this.photo,
     this.chats = const [],
     this.administratorCount = 0,
     this.bannedCount = 0,
@@ -17,8 +17,8 @@ final class CommunityFullInfo extends TdObject {
     this.clientId,
   });
 
-  /// Photo of the community
-  final ChatPhoto photo;
+  /// Photo of the community; may be null
+  final ChatPhoto? photo;
 
   /// Chats belonging to the community
   final List<CommunityChat> chats;
@@ -46,7 +46,7 @@ final class CommunityFullInfo extends TdObject {
   /// Parses a [CommunityFullInfo] from TDLib JSON.
   factory CommunityFullInfo.fromJson(Map<String, dynamic> json) =>
       CommunityFullInfo(
-        photo: _readObject(json['photo'], ChatPhoto.fromJson),
+        photo: _readOptional(json['photo'], ChatPhoto.fromJson),
         chats: _readList<CommunityChat>(
           json['chats'],
           (e) => _readObject(e, CommunityChat.fromJson),
@@ -65,7 +65,7 @@ final class CommunityFullInfo extends TdObject {
   @override
   Map<String, dynamic> toJson() => {
     '@type': CONSTRUCTOR,
-    'photo': photo.toJson(),
+    'photo': photo?.toJson(),
     'chats': [for (final e in chats) e.toJson()],
     'administrator_count': administratorCount,
     'banned_count': bannedCount,
@@ -76,7 +76,7 @@ final class CommunityFullInfo extends TdObject {
   /// Returns a copy with the given fields replaced. For a nullable
   /// field pass a function, e.g. `field: () => null` to clear it.
   CommunityFullInfo copyWith({
-    ChatPhoto? photo,
+    ChatPhoto? Function()? photo,
     List<CommunityChat>? chats,
     int? administratorCount,
     int? bannedCount,
@@ -85,7 +85,7 @@ final class CommunityFullInfo extends TdObject {
     dynamic extra,
     int? clientId,
   }) => CommunityFullInfo(
-    photo: photo ?? this.photo,
+    photo: photo != null ? photo() : this.photo,
     chats: chats ?? this.chats,
     administratorCount: administratorCount ?? this.administratorCount,
     bannedCount: bannedCount ?? this.bannedCount,

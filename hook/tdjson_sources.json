@@ -1,112 +1,111 @@
 {
   "tdlib": {
-    "version": "1.8.71",
-    "schemaCommit": "1b9efe84d6e9a2e2f6eadeeea32b0726d2b8c25d",
+    "version": "1.8.72",
+    "schemaCommit": "ba53e6aefe05047ca11c476bfad519c5d580e7d5",
     "compatibleCommits": [
-      "1b9efe84d6e9a2e2f6eadeeea32b0726d2b8c25d",
-      "fb93d53452290a7d3baa471e0e527e2a81e3411d",
-      "96f502d3381f5b6b081c2c70a4dae8cfa09e3d56"
+      "ba53e6aefe05047ca11c476bfad519c5d580e7d5",
+      "13dc0eb1222c037858df722cb0141ec436bb23b2"
     ]
   },
   "targets": {
     "android-arm": {
-      "source": "FaiBah/TDLibAndroidPrebuilt v1.8.71-fb93d53-JSON",
-      "commit": "fb93d53452290a7d3baa471e0e527e2a81e3411d",
-      "url": "https://github.com/FaiBah/TDLibAndroidPrebuilt/releases/download/v1.8.71-fb93d53-JSON/tdlib-JSON-armeabi-v7a.zip",
+      "source": "FaiBah/TDLibAndroidPrebuilt v1.8.72-ba53e6a-JSON",
+      "commit": "ba53e6aefe05047ca11c476bfad519c5d580e7d5",
+      "url": "https://github.com/FaiBah/TDLibAndroidPrebuilt/releases/download/v1.8.72-ba53e6a-JSON/tdlib-JSON-armeabi-v7a.zip",
       "format": "zip",
       "member": "libs/armeabi-v7a/libtdjson.so",
-      "sha256": "8a8d88fa5a6f4bb5f13c616f6bb13a6bce627d93947b463d0e5b2a551d3f511a"
+      "sha256": "f74a41b5de905836c239918d2b667e2a96556bcc282d43657c37b2e48634bea8"
     },
     "android-arm64": {
-      "source": "FaiBah/TDLibAndroidPrebuilt v1.8.71-fb93d53-JSON",
-      "commit": "fb93d53452290a7d3baa471e0e527e2a81e3411d",
-      "url": "https://github.com/FaiBah/TDLibAndroidPrebuilt/releases/download/v1.8.71-fb93d53-JSON/tdlib-JSON-arm64-v8a.zip",
+      "source": "FaiBah/TDLibAndroidPrebuilt v1.8.72-ba53e6a-JSON",
+      "commit": "ba53e6aefe05047ca11c476bfad519c5d580e7d5",
+      "url": "https://github.com/FaiBah/TDLibAndroidPrebuilt/releases/download/v1.8.72-ba53e6a-JSON/tdlib-JSON-arm64-v8a.zip",
       "format": "zip",
       "member": "libs/arm64-v8a/libtdjson.so",
-      "sha256": "5979d54b58a9f4da33cf85b7d7f4108398628a78ad03fa5ae5b0cf2c83d18d47"
+      "sha256": "5a4e4a7efa8951067b7f803e75081784126c134655aebc8b4ccff4d365d344c7"
     },
     "android-ia32": {
-      "source": "FaiBah/TDLibAndroidPrebuilt v1.8.71-fb93d53-JSON",
-      "commit": "fb93d53452290a7d3baa471e0e527e2a81e3411d",
-      "url": "https://github.com/FaiBah/TDLibAndroidPrebuilt/releases/download/v1.8.71-fb93d53-JSON/tdlib-JSON-x86.zip",
+      "source": "FaiBah/TDLibAndroidPrebuilt v1.8.72-ba53e6a-JSON",
+      "commit": "ba53e6aefe05047ca11c476bfad519c5d580e7d5",
+      "url": "https://github.com/FaiBah/TDLibAndroidPrebuilt/releases/download/v1.8.72-ba53e6a-JSON/tdlib-JSON-x86.zip",
       "format": "zip",
       "member": "libs/x86/libtdjson.so",
-      "sha256": "d5e82a8a4fbe2fb0999c0cb797b1412b8e896d6a2e45df5d4b5367e04e8fb004"
+      "sha256": "56ecf6a706b678ef78b987c70dbc7b2b4525c8f461a22cae723fc15af537cc86"
     },
     "android-x64": {
-      "source": "FaiBah/TDLibAndroidPrebuilt v1.8.71-fb93d53-JSON",
-      "commit": "fb93d53452290a7d3baa471e0e527e2a81e3411d",
-      "url": "https://github.com/FaiBah/TDLibAndroidPrebuilt/releases/download/v1.8.71-fb93d53-JSON/tdlib-JSON-x86_64.zip",
+      "source": "FaiBah/TDLibAndroidPrebuilt v1.8.72-ba53e6a-JSON",
+      "commit": "ba53e6aefe05047ca11c476bfad519c5d580e7d5",
+      "url": "https://github.com/FaiBah/TDLibAndroidPrebuilt/releases/download/v1.8.72-ba53e6a-JSON/tdlib-JSON-x86_64.zip",
       "format": "zip",
       "member": "libs/x86_64/libtdjson.so",
-      "sha256": "11ff8c49031ea00ffaeaf261fa1dfffd88308713fdad887c8b47a7c07ee8366e"
+      "sha256": "297e143747882dc93060875e0d417c2ab8fdc082b0cbe23a91f9bf6b086b7427"
     },
     "ios-arm64": {
-      "source": "Swiftgram/TDLibFramework 1.8.71-96f502d3",
-      "commit": "96f502d3381f5b6b081c2c70a4dae8cfa09e3d56",
-      "url": "https://github.com/Swiftgram/TDLibFramework/releases/download/1.8.71-96f502d3/TDLibFramework.zip",
+      "source": "g000sha256/tdl-coroutines 20.0.0",
+      "commit": "13dc0eb1222c037858df722cb0141ec436bb23b2",
+      "url": "https://repo.maven.apache.org/maven2/dev/g000sha256/tdl-coroutines-iosarm64/20.0.0/tdl-coroutines-iosarm64-20.0.0-cinterop-main.klib",
       "format": "zip",
-      "member": "TDLibFramework.xcframework/ios-arm64/TDLibFramework.framework/TDLibFramework",
+      "member": "default/targets/ios_arm64/included/libtdjson.a",
       "kind": "static",
-      "sha256": "f5e7e8f6345ede186ceaf7881cc4f06955d3344e819e76f4179a142d2a7eb131"
+      "sha256": "459940866f254dac4122ba043da2e31094ea7156c4416a8778f18d76f1e4d1fc"
     },
     "iossimulator-arm64": {
-      "source": "Swiftgram/TDLibFramework 1.8.71-96f502d3",
-      "commit": "96f502d3381f5b6b081c2c70a4dae8cfa09e3d56",
-      "url": "https://github.com/Swiftgram/TDLibFramework/releases/download/1.8.71-96f502d3/TDLibFramework.zip",
+      "source": "g000sha256/tdl-coroutines 20.0.0",
+      "commit": "13dc0eb1222c037858df722cb0141ec436bb23b2",
+      "url": "https://repo.maven.apache.org/maven2/dev/g000sha256/tdl-coroutines-iossimulatorarm64/20.0.0/tdl-coroutines-iossimulatorarm64-20.0.0-cinterop-main.klib",
       "format": "zip",
-      "member": "TDLibFramework.xcframework/ios-arm64_x86_64-simulator/TDLibFramework.framework/TDLibFramework",
+      "member": "default/targets/ios_simulator_arm64/included/libtdjson.a",
       "kind": "static",
-      "sha256": "f5e7e8f6345ede186ceaf7881cc4f06955d3344e819e76f4179a142d2a7eb131"
+      "sha256": "2a1e7e68856b73dd5763e4a4e826c71b6a09053eb55c4395cefa74dfcdd74811"
     },
     "iossimulator-x64": {
-      "source": "Swiftgram/TDLibFramework 1.8.71-96f502d3",
-      "commit": "96f502d3381f5b6b081c2c70a4dae8cfa09e3d56",
-      "url": "https://github.com/Swiftgram/TDLibFramework/releases/download/1.8.71-96f502d3/TDLibFramework.zip",
+      "source": "g000sha256/tdl-coroutines 20.0.0",
+      "commit": "13dc0eb1222c037858df722cb0141ec436bb23b2",
+      "url": "https://repo.maven.apache.org/maven2/dev/g000sha256/tdl-coroutines-iosx64/20.0.0/tdl-coroutines-iosx64-20.0.0-cinterop-main.klib",
       "format": "zip",
-      "member": "TDLibFramework.xcframework/ios-arm64_x86_64-simulator/TDLibFramework.framework/TDLibFramework",
+      "member": "default/targets/ios_x64/included/libtdjson.a",
       "kind": "static",
-      "sha256": "f5e7e8f6345ede186ceaf7881cc4f06955d3344e819e76f4179a142d2a7eb131"
+      "sha256": "0d1985069315a950f6bde6d5a7ec744f372e596cabe377cd399943d96f80a23c"
     },
     "linux-arm64": {
-      "source": "prebuilt-tdlib 0.1008071.0",
-      "commit": "1b9efe84d6e9a2e2f6eadeeea32b0726d2b8c25d",
-      "url": "https://registry.npmjs.org/@prebuilt-tdlib/linux-arm64-glibc/-/linux-arm64-glibc-0.1008071.0.tgz",
+      "source": "prebuilt-tdlib 0.1008072.0",
+      "commit": "ba53e6aefe05047ca11c476bfad519c5d580e7d5",
+      "url": "https://registry.npmjs.org/@prebuilt-tdlib/linux-arm64-glibc/-/linux-arm64-glibc-0.1008072.0.tgz",
       "format": "tgz",
       "member": "package/libtdjson.so",
-      "integrity": "sha512-t9IxxJswmNeHyFfDTKwCEXXAkCvosIaecDT1Wpx0aPAOqIkPVJ56PIUEGHALgEaGuRUUGyVkRqpDEYpHDe3BlQ=="
+      "integrity": "sha512-JPioZZbhFMpun7VrSaLJWneDaKcguIT7t9CSqDK0702D7Wy78qFl/zbYAeuMwFbLVhRP55s4r5rckCpSVfKltw=="
     },
     "linux-x64": {
-      "source": "prebuilt-tdlib 0.1008071.0",
-      "commit": "1b9efe84d6e9a2e2f6eadeeea32b0726d2b8c25d",
-      "url": "https://registry.npmjs.org/@prebuilt-tdlib/linux-x64-glibc/-/linux-x64-glibc-0.1008071.0.tgz",
+      "source": "prebuilt-tdlib 0.1008072.0",
+      "commit": "ba53e6aefe05047ca11c476bfad519c5d580e7d5",
+      "url": "https://registry.npmjs.org/@prebuilt-tdlib/linux-x64-glibc/-/linux-x64-glibc-0.1008072.0.tgz",
       "format": "tgz",
       "member": "package/libtdjson.so",
-      "integrity": "sha512-SqoVrsqzwcduK1+dmDP6B51wfp5gzHdOXy8Ehw2eAkspm/KiimVXxCi4Uc9uHqXp2BcSGPAYusoF07vuIYOOJQ=="
+      "integrity": "sha512-hsbFa5ASedbfhtXHEBMgfavvUEJUlQ3wLq7gZYMAc3lb1W4VTCowb3NaEBJnLOZt20m1SHtAHZKxDdiwRm6u3Q=="
     },
     "macos-arm64": {
-      "source": "prebuilt-tdlib 0.1008071.0",
-      "commit": "1b9efe84d6e9a2e2f6eadeeea32b0726d2b8c25d",
-      "url": "https://registry.npmjs.org/@prebuilt-tdlib/darwin-arm64/-/darwin-arm64-0.1008071.0.tgz",
+      "source": "prebuilt-tdlib 0.1008072.0",
+      "commit": "ba53e6aefe05047ca11c476bfad519c5d580e7d5",
+      "url": "https://registry.npmjs.org/@prebuilt-tdlib/darwin-arm64/-/darwin-arm64-0.1008072.0.tgz",
       "format": "tgz",
       "member": "package/libtdjson.dylib",
-      "integrity": "sha512-vBESDiVOeCe54c1l/tQeHYJtnXpeFDV5jc8DmfkEc3q9cSOpzZrsst7pT+V1/xfP05QOi2YmnSjLDO5Va/IT6A=="
+      "integrity": "sha512-58ABTo389II7OnFUSDnGpu86nXKhH+c6uTYDS0aX2mrBGgO450UfZRuoZwi22qmxle4T8/KqY2LiT7Axjd4HUg=="
     },
     "macos-x64": {
-      "source": "prebuilt-tdlib 0.1008071.0",
-      "commit": "1b9efe84d6e9a2e2f6eadeeea32b0726d2b8c25d",
-      "url": "https://registry.npmjs.org/@prebuilt-tdlib/darwin-x64/-/darwin-x64-0.1008071.0.tgz",
+      "source": "prebuilt-tdlib 0.1008072.0",
+      "commit": "ba53e6aefe05047ca11c476bfad519c5d580e7d5",
+      "url": "https://registry.npmjs.org/@prebuilt-tdlib/darwin-x64/-/darwin-x64-0.1008072.0.tgz",
       "format": "tgz",
       "member": "package/libtdjson.dylib",
-      "integrity": "sha512-MKDwIYJvuXE+Bnah7uhNx5Lf5p8d1BmisMhl0xBuwm87BTftR9AmhllFCuwcaMPcdUjj86WrwvcH/FfSF++52A=="
+      "integrity": "sha512-722sdEMIzpvuDaqmVTfm5lTSwzC5g/V3hvtmuG++pidcn8C6FGt0xDIbIN9l141wINLoAbGiNigQkSp4ysSwfA=="
     },
     "windows-x64": {
-      "source": "prebuilt-tdlib 0.1008071.0",
-      "commit": "1b9efe84d6e9a2e2f6eadeeea32b0726d2b8c25d",
-      "url": "https://registry.npmjs.org/@prebuilt-tdlib/win32-x64/-/win32-x64-0.1008071.0.tgz",
+      "source": "prebuilt-tdlib 0.1008072.0",
+      "commit": "ba53e6aefe05047ca11c476bfad519c5d580e7d5",
+      "url": "https://registry.npmjs.org/@prebuilt-tdlib/win32-x64/-/win32-x64-0.1008072.0.tgz",
       "format": "tgz",
       "member": "package/tdjson.dll",
-      "integrity": "sha512-B9d0mfRUaF/SnotZO7O5QSd+BjOiGj21yledOirk4AT2FTwPH0ech28lwXnepvLSfc/EQpCbMUdisqJNhjgPDA=="
+      "integrity": "sha512-+w/A+4wxkDUb0F6AZbqcV/pcQAdzyC6g1X605jMfr8xXS2AeN2Qz0MqIbzL7ZmRxdP8Vuqu8mOItSasn3SL4tA=="
     }
   }
 }

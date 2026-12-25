@@ -17,6 +17,7 @@ final class Gift extends TdObject {
     this.hasColors = false,
     this.isForBirthday = false,
     this.isPremium = false,
+    this.isNew = false,
     this.auctionInfo,
     this.nextSendDate = 0,
     this.userLimits,
@@ -56,6 +57,9 @@ final class Gift extends TdObject {
   /// True, if the gift can be bought only by Telegram Premium subscribers
   final bool isPremium;
 
+  /// True, if the gift is new and must be marked with a "NEW" badge
+  final bool isNew;
+
   /// Information about the auction at which the gift can be purchased; may be null if the gift can be purchased directly
   final GiftAuction? auctionInfo;
 
@@ -89,6 +93,7 @@ final class Gift extends TdObject {
     hasColors: _readBool(json['has_colors']),
     isForBirthday: _readBool(json['is_for_birthday']),
     isPremium: _readBool(json['is_premium']),
+    isNew: _readBool(json['is_new']),
     auctionInfo: _readOptional(json['auction_info'], GiftAuction.fromJson),
     nextSendDate: _readInt(json['next_send_date']),
     userLimits: _readOptional(json['user_limits'], GiftPurchaseLimits.fromJson),
@@ -114,6 +119,7 @@ final class Gift extends TdObject {
     'has_colors': hasColors,
     'is_for_birthday': isForBirthday,
     'is_premium': isPremium,
+    'is_new': isNew,
     'auction_info': auctionInfo?.toJson(),
     'next_send_date': nextSendDate,
     'user_limits': userLimits?.toJson(),
@@ -136,6 +142,7 @@ final class Gift extends TdObject {
     bool? hasColors,
     bool? isForBirthday,
     bool? isPremium,
+    bool? isNew,
     GiftAuction? Function()? auctionInfo,
     int? nextSendDate,
     GiftPurchaseLimits? Function()? userLimits,
@@ -154,6 +161,7 @@ final class Gift extends TdObject {
     hasColors: hasColors ?? this.hasColors,
     isForBirthday: isForBirthday ?? this.isForBirthday,
     isPremium: isPremium ?? this.isPremium,
+    isNew: isNew ?? this.isNew,
     auctionInfo: auctionInfo != null ? auctionInfo() : this.auctionInfo,
     nextSendDate: nextSendDate ?? this.nextSendDate,
     userLimits: userLimits != null ? userLimits() : this.userLimits,

@@ -5,7 +5,7 @@ part of '../tdapi.dart';
 
 /// Describes type of transaction with a TON wallet
 ///
-/// One of: [TonWalletTransactionTypeOnRampDeposit], [TonWalletTransactionTypeTransfer], [TonWalletTransactionTypeNftTransfer], [TonWalletTransactionTypeTelegramGiftTransfer], [TonWalletTransactionTypeTelegramGiftPurchase], [TonWalletTransactionTypeTelegramGiftSale], [TonWalletTransactionTypeTelegramGiftListing], [TonWalletTransactionTypeTelegramGiftDelisting], [TonWalletTransactionTypeTelegramGiftOfferCreation], [TonWalletTransactionTypeTelegramGiftOfferAcceptance], [TonWalletTransactionTypeTelegramGiftOfferCancellation], [TonWalletTransactionTypeTelegramGiftOfferDecline], [TonWalletTransactionTypeTelegramGiftOfferExpiration], [TonWalletTransactionTypeKeyChange]; or [UndecodedTonWalletTransactionType] for a type newer than this API.
+/// One of: [TonWalletTransactionTypeOnRampDeposit], [TonWalletTransactionTypeTransfer], [TonWalletTransactionTypeNftTransfer], [TonWalletTransactionTypeTelegramGiftTransfer], [TonWalletTransactionTypeTelegramGiftPurchase], [TonWalletTransactionTypeTelegramGiftSale], [TonWalletTransactionTypeTelegramGiftListing], [TonWalletTransactionTypeTelegramGiftDelisting], [TonWalletTransactionTypeTelegramGiftOfferCreation], [TonWalletTransactionTypeTelegramGiftOfferAcceptance], [TonWalletTransactionTypeTelegramGiftOfferCancellation], [TonWalletTransactionTypeTelegramGiftOfferDecline], [TonWalletTransactionTypeTelegramGiftOfferExpiration], [TonWalletTransactionTypeStakingDeposit], [TonWalletTransactionTypeStakingWithdrawal], [TonWalletTransactionTypeStakingWithdrawalRequest], [TonWalletTransactionTypeKeyChange]; or [UndecodedTonWalletTransactionType] for a type newer than this API.
 sealed class TonWalletTransactionType extends TdObject {
   const TonWalletTransactionType();
 
@@ -879,6 +879,102 @@ final class TonWalletTransactionTypeTelegramGiftOfferExpiration
   /// TDLib type name.
   static const String CONSTRUCTOR =
       'tonWalletTransactionTypeTelegramGiftOfferExpiration';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// TON Grams were deposited for staking
+final class TonWalletTransactionTypeStakingDeposit
+    extends TonWalletTransactionType {
+  /// TON Grams were deposited for staking
+  const TonWalletTransactionTypeStakingDeposit({required this.amount});
+
+  /// The deposited amount, in the smallest units of TON Grams; always negative
+  final int amount;
+
+  /// Parses a [TonWalletTransactionTypeStakingDeposit] from TDLib JSON.
+  factory TonWalletTransactionTypeStakingDeposit.fromJson(
+    Map<String, dynamic> json,
+  ) => TonWalletTransactionTypeStakingDeposit(amount: _readInt(json['amount']));
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'amount': amount.toString(),
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  TonWalletTransactionTypeStakingDeposit copyWith({int? amount}) =>
+      TonWalletTransactionTypeStakingDeposit(amount: amount ?? this.amount);
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR = 'tonWalletTransactionTypeStakingDeposit';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// Staked TON Grams were withdrawn to the wallet
+final class TonWalletTransactionTypeStakingWithdrawal
+    extends TonWalletTransactionType {
+  /// Staked TON Grams were withdrawn to the wallet
+  const TonWalletTransactionTypeStakingWithdrawal({required this.amount});
+
+  /// The received amount including staking rewards, in the smallest units of TON Grams
+  final int amount;
+
+  /// Parses a [TonWalletTransactionTypeStakingWithdrawal] from TDLib JSON.
+  factory TonWalletTransactionTypeStakingWithdrawal.fromJson(
+    Map<String, dynamic> json,
+  ) => TonWalletTransactionTypeStakingWithdrawal(
+    amount: _readInt(json['amount']),
+  );
+
+  @override
+  Map<String, dynamic> toJson() => {
+    '@type': CONSTRUCTOR,
+    'amount': amount.toString(),
+  };
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  TonWalletTransactionTypeStakingWithdrawal copyWith({int? amount}) =>
+      TonWalletTransactionTypeStakingWithdrawal(amount: amount ?? this.amount);
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR = 'tonWalletTransactionTypeStakingWithdrawal';
+
+  @override
+  String getConstructor() => CONSTRUCTOR;
+}
+
+/// A withdrawal of staked TON Grams was requested. The TON Grams will be received in a separate transaction after the end of the current staking round
+final class TonWalletTransactionTypeStakingWithdrawalRequest
+    extends TonWalletTransactionType {
+  /// A withdrawal of staked TON Grams was requested. The TON Grams will be received in a separate transaction after the end of the current staking round
+  const TonWalletTransactionTypeStakingWithdrawalRequest();
+
+  /// Parses a [TonWalletTransactionTypeStakingWithdrawalRequest] from TDLib JSON.
+  factory TonWalletTransactionTypeStakingWithdrawalRequest.fromJson(
+    Map<String, dynamic> json,
+  ) => const TonWalletTransactionTypeStakingWithdrawalRequest();
+
+  @override
+  Map<String, dynamic> toJson() => {'@type': CONSTRUCTOR};
+
+  /// Returns a copy with the given fields replaced. For a nullable
+  /// field pass a function, e.g. `field: () => null` to clear it.
+  @override
+  TonWalletTransactionTypeStakingWithdrawalRequest copyWith() =>
+      const TonWalletTransactionTypeStakingWithdrawalRequest();
+
+  /// TDLib type name.
+  static const String CONSTRUCTOR =
+      'tonWalletTransactionTypeStakingWithdrawalRequest';
 
   @override
   String getConstructor() => CONSTRUCTOR;

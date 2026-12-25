@@ -149,9 +149,9 @@ final class InputMessageRichMessage extends InputMessageContent {
   String getConstructor() => CONSTRUCTOR;
 }
 
-/// An animation message (GIF-style).
+/// An animation message (GIF-style)
 final class InputMessageAnimation extends InputMessageContent {
-  /// An animation message (GIF-style).
+  /// An animation message (GIF-style)
   const InputMessageAnimation({
     required this.animation,
     this.caption,

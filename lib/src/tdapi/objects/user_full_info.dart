@@ -10,7 +10,7 @@ final class UserFullInfo extends TdObject {
     this.personalPhoto,
     this.photo,
     this.publicPhoto,
-    required this.communityId,
+    this.communityId = 0,
     this.blockList,
     this.canBeCalled = false,
     this.supportsVideoCalls = false,
@@ -54,7 +54,7 @@ final class UserFullInfo extends TdObject {
   /// User profile photo visible if the main photo is hidden by privacy settings; may be null. If null and user.profile_photo is null, then the photo is empty; otherwise, it is unknown. If non-null and both photo and personal_photo are null, then it is the same photo as in user.profile_photo and chat.photo. This photo isn't returned in the list of user photos
   final ChatPhoto? publicPhoto;
 
-  /// Identifier of the community to which the chat with the bot was added; for bots only
+  /// Identifier of the community to which the bot was added; 0 if none
   final int communityId;
 
   /// Block list to which the user is added; may be null if none

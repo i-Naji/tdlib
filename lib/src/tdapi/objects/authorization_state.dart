@@ -469,13 +469,13 @@ final class AuthorizationStateWaitOtherDeviceConfirmation
 final class AuthorizationStateWaitRegistration extends AuthorizationState {
   /// The user is unregistered and needs to accept the terms of service and enter their first name and last name to finish registration. Call registerUser to accept the terms of service and provide the data
   const AuthorizationStateWaitRegistration({
-    required this.termsOfService,
+    this.termsOfService,
     this.extra,
     this.clientId,
   });
 
-  /// Telegram terms of service
-  final TermsOfService termsOfService;
+  /// Telegram terms of service; may be null if there are no terms of service to accept
+  final TermsOfService? termsOfService;
 
   /// "@extra" of the request this object answers.
   @override
@@ -489,7 +489,7 @@ final class AuthorizationStateWaitRegistration extends AuthorizationState {
   factory AuthorizationStateWaitRegistration.fromJson(
     Map<String, dynamic> json,
   ) => AuthorizationStateWaitRegistration(
-    termsOfService: _readObject(
+    termsOfService: _readOptional(
       json['terms_of_service'],
       TermsOfService.fromJson,
     ),
@@ -500,18 +500,20 @@ final class AuthorizationStateWaitRegistration extends AuthorizationState {
   @override
   Map<String, dynamic> toJson() => {
     '@type': CONSTRUCTOR,
-    'terms_of_service': termsOfService.toJson(),
+    'terms_of_service': termsOfService?.toJson(),
   };
 
   /// Returns a copy with the given fields replaced. For a nullable
   /// field pass a function, e.g. `field: () => null` to clear it.
   @override
   AuthorizationStateWaitRegistration copyWith({
-    TermsOfService? termsOfService,
+    TermsOfService? Function()? termsOfService,
     dynamic extra,
     int? clientId,
   }) => AuthorizationStateWaitRegistration(
-    termsOfService: termsOfService ?? this.termsOfService,
+    termsOfService: termsOfService != null
+        ? termsOfService()
+        : this.termsOfService,
     extra: extra ?? this.extra,
     clientId: clientId ?? this.clientId,
   );
