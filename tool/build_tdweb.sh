@@ -4,7 +4,7 @@
 #   tool/build_tdweb.sh [tdlib-commit]
 #
 # The commit defaults to schemaCommit in hook/tdjson_sources.json. TDLib's
-# example/web scripts run in the emscripten/emsdk:3.1.1 image (the emsdk
+# example/web scripts run in the emscripten/emsdk:6.0.13 image (the emsdk
 # version they require), so only Docker is needed. The first build takes
 # about an hour; OpenSSL is kept for later builds.
 # tool/tdweb/index.js replaces tdweb's worker entry, see the comment there.
@@ -30,7 +30,7 @@ sed -i.orig -e "s/library: 'tdweb'/library: 'tdlib'/" \
   -e "s/filename: 'tdweb.js'/filename: 'tdlib.js'/" "$web/tdweb/webpack.config.js"
 
 docker run --rm -e CMAKE_BUILD_PARALLEL_LEVEL=${JOBS:-4} -v "$td:/td" -w /td/example/web \
-  emscripten/emsdk:3.1.1 sh -c '
+  emscripten/emsdk:6.0.13 sh -c '
   set -e
   apt-get update -qq && apt-get install -y -qq gperf php-cli >/dev/null
   [ -f build/crypto/lib/libcrypto.a ] || ./build-openssl.sh
