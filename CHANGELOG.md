@@ -1,6 +1,7 @@
 ## 1.8.72
 * Update tdlib to **1.8.72** (`ba53e6aef`), objects +33/−0/~4, functions +25/−0/~2.
 * Update the web package to TDLib 1.8.72.
+* Web: `close()` could take a minute; it takes about a second now.
 
 ## 1.8.71+1
 A new engine API, on TDLib 1.8.71.
