@@ -3,7 +3,7 @@
 
 part of '../tdapi.dart';
 
-/// Describes a transaction that must be sent from the TON wallet of the current user
+/// Describes a transaction that must be sent from the TON wallet of the current user to buy an upgraded gift on-chain, put it up for sale, change its price, or cancel its sale
 ///
 /// One of: [GiftOnChainSaleTransactionFragment], [GiftOnChainSaleTransactionFixedPrice]; or [UndecodedGiftOnChainSaleTransaction] for a type newer than this API.
 sealed class GiftOnChainSaleTransaction extends TdObject {
